@@ -1,0 +1,22 @@
+{
+ "assignments": [
+  {
+   "id": "t1", "type": "record", "due": "2026-12-24",
+   "title": "Preséntate en 30 segundos",
+   "text": "Graba tu presentación: nombre, de dónde eres, dónde vives y qué estudias. Usa las frases de la unidad 1 y envíamela.",
+   "hint": ["Hello, my name is María Fernanda.", "I'm from Colombia. I live in Bogotá.", "I study occupational health and safety."]
+  },
+  {
+   "id": "t2", "type": "phrases", "due": "2026-12-26",
+   "title": "Frases para pedir ayuda",
+   "text": "Practica estas frases hasta que te salgan sin pensar.",
+   "phrases": [
+    {"id": "t2-help", "en": "Can you help me, please?", "es": "¿Me puedes ayudar, por favor?", "note": "help = ayudar.", "gap": "help"},
+    {"id": "t2-question", "en": "I have a question.", "es": "Tengo una pregunta.", "note": "Muy útil en reuniones y clases.", "gap": "question"},
+    {"id": "t2-again", "en": "One more time, please.", "es": "Una vez más, por favor.", "note": "Otra forma de pedir que repitan.", "gap": "time"},
+    {"id": "t2-spell", "en": "How do you spell that?", "es": "¿Cómo se deletrea?", "note": "spell = deletrear. Clave para correos y nombres.", "gap": "spell"}
+   ]
+  }
+ ],
+ "challenges": { "1": { "mike": null }, "2": { "mike": null } }
+}

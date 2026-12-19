@@ -1,11 +1,11 @@
 import * as store from './store.js';
 import { runSession, esc } from './engine.js';
-import { speak } from './speech.js';
+import { speak, canRecord, startRecording, stopRecording, playBlob } from './speech.js';
 import { heroStation } from './art.js';
 
 const $ = s => document.querySelector(s);
 const view = $('#view'), app = $('#app');
-let course, units = {}, bank = {}, songs = [];
+let course, units = {}, bank = {}, songs = [], teacher = { assignments: [], challenges: {} };
 
 // ---------- Datos ----------
 async function loadCourse() {
@@ -14,7 +14,9 @@ async function loadCourse() {
   await Promise.all(ids.map(async id => {
     try { units[id] = await (await fetch(course.units[id].file, { cache: 'no-cache' })).json(); } catch { /* unidad aún no publicada */ }
   }));
+  try { teacher = await (await fetch('content/teacher.json', { cache: 'no-cache' })).json(); } catch { /* sin tareas */ }
   try { songs = await (await fetch('content/songs.json', { cache: 'no-cache' })).json(); } catch { songs = []; }
+  for (const a of teacher.assignments) for (const p of a.phrases || []) bank[p.id] = p;
   for (const u of Object.values(units)) for (const l of u.lessons) for (const p of l.phrases) bank[p.id] = p;
 }
 
@@ -63,6 +65,8 @@ const views = {
   progreso() {
     const t = store.totals(), hard = store.difficult();
     return `<div class="pad"><h1>Progreso</h1>
+      <a class="btn pri wide" style="margin:12px 0 4px" href="https://wa.me/?text=${encodeURIComponent(report())}" target="_blank" rel="noopener">Enviar reporte al profe</a>
+      <p class="small mute">Se abre WhatsApp con tu resumen de la semana listo para enviar.</p>
       <div class="stats"><div><b>${store.streak()}</b><span>días seguidos</span></div><div><b>${t.minutes}</b><span>minutos</span></div><div><b>${t.learned}</b><span>frases firmes</span></div></div>
       <h3>Frases que te cuestan</h3>
       ${hard.length ? `<div class="word-list" style="margin-top:10px">${hard.map(id => `<span>${esc(bank[id]?.en || id)}</span>`).join('')}</div>` : '<p class="mute" style="margin-top:6px">Aún nada. Aparecerán aquí las que falles.</p>'}
@@ -73,6 +77,9 @@ const views = {
   }
 };
 
+const TASK_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M15 13h18v24H15z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M19 20h10M19 25h10M19 30h6" stroke="var(--ink)" stroke-width="2.5"/></svg>';
+const CHAL_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--ink)"/><path d="M14 30l6-12 5 8 4-5 5 9" stroke="var(--or)" stroke-width="3" fill="none" stroke-linejoin="round"/></svg>';
+const dueLabel = iso => { if (!iso) return 'Pendiente'; const [y, m, d] = iso.split('-').map(Number); const dt = new Date(y, m - 1, d); const n = Math.round((dt - new Date(new Date().toDateString())) / 864e5); return n < 0 ? 'Atrasada' : n === 0 ? 'Hoy' : n === 1 ? 'Mañana' : n > 6 ? dt.toLocaleDateString('es-CO', { day: 'numeric', month: 'short' }) : dt.toLocaleDateString('es-CO', { weekday: 'long' }).replace(/^./, c => c.toUpperCase()); };
 const NOTE_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--or)"/><path d="M20 32a4 4 0 1 1-4-4h4V14l12-3v15a4 4 0 1 1-4-4h4" stroke="#fff" stroke-width="2.5" fill="none"/></svg>';
 const PLAY_SM = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/></svg>';
 const currentWeek = () => { const done = store.get().lessons; let w = 1; for (const id of Object.keys(units)) if (units[id].lessons.some(l => done[l.id])) w = Math.max(w, course.units[id].week); return w; };
@@ -118,6 +125,97 @@ function song(id) {
   ask();
 }
 
+function task(id) {
+  const a = teacher.assignments.find(x => x.id === id); if (!a) { location.hash = '#hoy'; return; }
+  if (a.type === 'phrases') {
+    for (const ph of a.phrases) bank[ph.id] = ph;
+    runSession(view, { lesson: { id: 'tarea-' + a.id, title: a.title, phrases: a.phrases }, bank,
+      onExit: () => { location.hash = '#hoy'; },
+      onDone: r => { view.innerHTML = `<div class="done-screen"><p class="mute">Tarea completa</p><div class="big">${r.score}%</div><h2 style="margin-top:8px">${esc(a.title)}</h2><p class="mute" style="margin:12px 0 24px">Tu profe la verá en tu próximo reporte.</p><a class="btn pri wide" href="#hoy">Volver al inicio</a></div>`; } });
+    return;
+  }
+  let blob = null;
+  view.innerHTML = `<div class="top"><a class="btn sec" href="#hoy" aria-label="Volver" style="min-height:44px;width:44px;padding:0">‹</a><span class="small mute">Tarea del profe · ${esc(dueLabel(a.due))}</span></div>
+    <div class="pad" style="padding-top:0"><h1>${esc(a.title)}</h1><p style="margin-top:8px">${esc(a.text)}</p></div>
+    ${a.hint ? `<div class="chat">${a.hint.map(h => `<div class="line"><b>${esc(h)}</b><button data-say="${esc(h)}" aria-label="Escuchar">${PLAY_SM}</button></div>`).join('')}</div>` : ''}
+    <div class="rec" style="margin-top:18px"><div class="btns"><button class="pri" id="r">Grabar</button><button class="sec" id="pl" disabled>Escuchar</button></div>
+    <button class="sec wide" id="send" disabled style="margin-top:10px">Enviar al profe</button><p class="small" id="tm" style="margin-top:10px"></p></div><main></main>`;
+  view.querySelectorAll('[data-say]').forEach(b => b.onclick = () => speak(b.dataset.say));
+  const r = view.querySelector('#r'), pl = view.querySelector('#pl'), send = view.querySelector('#send'), tm = view.querySelector('#tm');
+  if (!canRecord()) { r.disabled = true; tm.textContent = 'Este navegador no permite grabar.'; }
+  r.onclick = async () => {
+    if (r.dataset.on) { blob = await stopRecording(); delete r.dataset.on; r.textContent = 'Grabar de nuevo'; pl.disabled = send.disabled = !blob; tm.textContent = 'Escúchate y, si te gusta, envíala.'; return; }
+    try { await startRecording(); r.dataset.on = 1; r.textContent = 'Detener'; tm.textContent = 'Grabando…'; }
+    catch { tm.textContent = 'Permite el micrófono en Ajustes > Safari para grabarte.'; }
+  };
+  pl.onclick = () => playBlob(blob);
+  send.onclick = async () => {
+    const ext = blob.type.includes('mp4') ? 'm4a' : blob.type.includes('ogg') ? 'ogg' : 'webm';
+    const file = new File([blob], `mafe-${a.id}.${ext}`, { type: blob.type });
+    try {
+      if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], text: `Tarea: ${a.title}` }); }
+      else { tm.textContent = 'Tu celular no permite enviar el audio desde aquí. Grábalo como nota de voz en WhatsApp.'; return; }
+      store.finishLesson('tarea-' + a.id, 100); tm.textContent = 'Enviada. Tarea completa.';
+    } catch { tm.textContent = 'No se envió. Inténtalo de nuevo.'; }
+  };
+}
+
+function challenge() {
+  const wk = currentWeek();
+  const ids = Object.keys(units).filter(id => course.units[id].week <= wk).flatMap(id => units[id].lessons.flatMap(l => l.phrases));
+  const qs = ids.sort(() => Math.random() - .5);
+  let k = 0, pts = 0, left = 60, timer;
+  view.innerHTML = `<div class="top"><a class="btn sec" href="#hoy" aria-label="Salir" style="min-height:44px;width:44px;padding:0">‹</a><div class="bar"><i id="tb" style="width:100%"></i></div><b id="sc">0</b></div>
+    <div class="pad" style="padding-top:0"><h1>Reto semanal</h1><p class="mute" style="margin-top:6px">60 segundos. Elige cómo se dice en inglés. Cada acierto suma 10, cada error resta 5.</p>
+    <button class="pri wide" id="go" style="margin-top:16px">Empezar</button></div><div id="q"></div>`;
+  const q = view.querySelector('#q');
+  const ask = () => {
+    const p = qs[k % qs.length]; k++;
+    const opts = [p, ...qs.filter(x => x !== p).sort(() => Math.random() - .5).slice(0, 2)].sort(() => Math.random() - .5);
+    q.innerHTML = `<div class="prompt"><h2>${esc(p.es)}</h2></div><div class="opts" style="margin-top:16px">${opts.map(o => `<button class="sec" data-ok="${o === p ? 1 : ''}">${esc(o.en)}</button>`).join('')}</div>`;
+    q.querySelectorAll('button').forEach(b => b.onclick = () => {
+      q.querySelectorAll('button').forEach(x => { x.disabled = true; if (x.dataset.ok) x.classList.add('ok'); });
+      if (b.dataset.ok) pts += 10; else { b.classList.add('no'); pts = Math.max(0, pts - 5); }
+      view.querySelector('#sc').textContent = pts;
+      setTimeout(() => left > 0 && ask(), 450);
+    });
+  };
+  view.querySelector('#go').onclick = e => {
+    e.target.remove(); ask();
+    timer = setInterval(() => {
+      left--; const tb = view.querySelector('#tb'); if (!tb) return clearInterval(timer);
+      tb.style.width = `${left / 60 * 100}%`;
+      if (left <= 0) {
+        clearInterval(timer);
+        const st = store.get(); st.challenges = st.challenges || {}; const prev = st.challenges[wk];
+        st.challenges[wk] = Math.max(prev ?? 0, pts); store.save();
+        const mike = teacher.challenges?.[wk]?.mike;
+        q.innerHTML = `<div class="done-screen"><p class="mute">Tiempo</p><div class="big">${pts}</div>
+          <h2 style="margin-top:8px">${mike == null ? 'Ahora le toca al profe' : pts > mike ? 'Le ganaste al profe' : pts === mike ? 'Empate con el profe' : 'El profe va ganando'}</h2>
+          <p class="mute" style="margin:10px 0 20px">Tu mejor marca de la semana: ${st.challenges[wk]}${mike == null ? '' : ` · Profe: ${mike}`}</p>
+          <a class="btn sec wide" href="https://wa.me/?text=${encodeURIComponent(`Reto semana ${wk}: hice ${pts} puntos. Te toca.`)}" target="_blank" rel="noopener">Retar al profe por WhatsApp</a>
+          <a class="btn pri wide" href="#hoy" style="margin-top:10px">Volver al inicio</a></div>`;
+      }
+    }, 1000);
+  };
+}
+
+function report() {
+  const s = store.get(), dates = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - i); return store.today(d); });
+  const wkDays = dates.map(d => s.days[d]).filter(Boolean);
+  const min = wkDays.reduce((a, d) => a + d.minutes, 0), ses = wkDays.reduce((a, d) => a + d.sessions, 0);
+  const r = wkDays.reduce((a, d) => a + d.right, 0), w = wkDays.reduce((a, d) => a + d.wrong, 0);
+  const wk = currentWeek(), hard = store.difficult(6).map(id => bank[id]?.en || id);
+  const tasks = teacher.assignments.map(a => `${s.lessons['tarea-' + a.id] ? '✔' : '✘'} ${a.title}`);
+  return [`Reporte de Mafe (${new Date().toLocaleDateString('es-CO')})`,
+    `Últimos 7 días: ${min} min en ${ses} sesiones, ${wkDays.filter(d => d.sessions).length} días practicados`,
+    `Aciertos: ${r + w ? Math.round(r / (r + w) * 100) : 0}% (${r} de ${r + w})`,
+    `Racha: ${store.streak()} días · Semana del curso: ${wk}`,
+    `Reto semanal: ${s.challenges?.[wk] ?? 'sin jugar'}`,
+    tasks.length ? `Tareas:\n${tasks.join('\n')}` : '',
+    hard.length ? `Le cuestan:\n- ${hard.join('\n- ')}` : 'Sin frases difíciles esta semana'].filter(Boolean).join('\n');
+}
+
 function chapter(id) {
   const u = units[id]; if (!u?.chapter?.paragraphs) { location.hash = '#hoy'; return; }
   const c = u.chapter;
@@ -149,7 +247,11 @@ function extras() {
   const songItem = g ? `<a class="item" href="#cancion-${esc(g.id)}">${NOTE_ICON}<div><h3>Canción de la semana</h3><p>${esc(g.artist)}, ${esc(g.title)}</p></div><span class="tag">Escuchar</span></a>` : '';
   const u = nextLesson().unit;
   const chap = u.chapter?.paragraphs ? `<a class="item" href="#capitulo-${esc(u.id)}"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--ink)"/><path d="M13 15h10v20H13zM25 15h10v20H25z" fill="none" stroke="var(--or)" stroke-width="2.5"/></svg><div><h3>Capítulo de la semana</h3><p>${esc(u.chapter.title)}</p></div><span class="tag">Leer</span></a>` : '';
-  return chap + songItem + (t.items || []).map(x => `<div class="item"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M15 13h18v24H15z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M19 20h10M19 25h10M19 30h6" stroke="var(--ink)" stroke-width="2.5"/></svg>
+  const done = store.get().lessons;
+  const tasks = teacher.assignments.filter(a => !done['tarea-' + a.id]).map(a => `<a class="item" href="#tarea-${esc(a.id)}">${TASK_ICON}<div><h3>Tarea del profe</h3><p>${esc(a.title)}</p></div><span class="tag">${esc(dueLabel(a.due))}</span></a>`).join('');
+  const best = store.get().challenges?.[wk], mike = teacher.challenges?.[wk]?.mike;
+  const reto = `<a class="item" href="#reto">${CHAL_ICON}<div><h3>Reto semanal</h3><p>${best == null ? '60 segundos contra el profe' : 'Tú contra el profe'}</p></div><div class="score">${best ?? '–'} <span>${mike ?? '–'}</span></div></a>`;
+  return tasks + chap + reto + songItem + (t.items || []).map(x => `<div class="item"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M15 13h18v24H15z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M19 20h10M19 25h10M19 30h6" stroke="var(--ink)" stroke-width="2.5"/></svg>
     <div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>${x.tag ? `<span class="tag">${esc(x.tag)}</span>` : '<span></span>'}</div>`).join('');
 }
 
@@ -175,6 +277,8 @@ function route() {
   const h = (location.hash || '#hoy').slice(1);
   app.classList.remove('focus');
   if (h.startsWith('leccion-')) return lesson(h.slice(8));
+  if (h.startsWith('tarea-')) { app.classList.add('focus'); window.scrollTo(0, 0); return task(h.slice(6)); }
+  if (h === 'reto') { app.classList.add('focus'); window.scrollTo(0, 0); return challenge(); }
   if (h.startsWith('cancion-')) { app.classList.add('focus'); window.scrollTo(0, 0); return song(h.slice(8)); }
   if (h.startsWith('capitulo-')) { app.classList.add('focus'); window.scrollTo(0, 0); return chapter(h.slice(9)); }
   const v = views[h] ? h : 'hoy';

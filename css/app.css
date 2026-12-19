@@ -116,3 +116,4 @@ header.hi{display:flex;justify-content:space-between;align-items:center;padding:
 @media(prefers-reduced-motion:no-preference){.today{animation:up .5s ease both}@keyframes up{from{transform:translateY(16px);opacity:0}}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .line small[hidden]{display:none}
+.btns button:disabled,button.wide:disabled{opacity:.45}
