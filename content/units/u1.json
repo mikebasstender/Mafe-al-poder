@@ -589,9 +589,9 @@
     },
     {
      "id": "u1-years",
-     "en": "I'm thirty years old.",
-     "es": "Tengo treinta años.",
-     "note": "La edad se dice con to be: I'm thirty, no I have thirty. Cámbialo por tu edad real.",
+     "en": "I'm thirty-five years old.",
+     "es": "Tengo treinta y cinco años.",
+     "note": "La edad se dice con to be: I'm thirty-five, no I have thirty-five. El 20 de enero cambia a thirty-six.",
      "gap": "years"
     },
     {
@@ -618,7 +618,7 @@
     "examples": [
      {
       "en": "I'm thirty.",
-      "es": "Tengo treinta años."
+      "es": "Tengo treinta y cinco años."
      },
      {
       "en": "How old are you?",
