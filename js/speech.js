@@ -1,0 +1,108 @@
+// Voz: modelos con la síntesis del iPhone, grabación con el micrófono, reconocimiento si el navegador lo permite.
+import { get, save } from './store.js';
+
+export const ACCENTS = [
+  { lang: 'en-US', label: 'EE. UU.' },
+  { lang: 'en-GB', label: 'Reino Unido' },
+  { lang: 'en-AU', label: 'Australia' }
+];
+
+let voices = [];
+const loadVoices = () => { try { voices = speechSynthesis.getVoices(); } catch { voices = []; } };
+if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+
+const pickVoice = lang => {
+  const list = voices.filter(v => v.lang.replace('_', '-') === lang);
+  return list.find(v => /enhanced|premium|natural/i.test(v.name)) || list.find(v => v.localService) || list[0];
+};
+
+export function speak(text, { lang, rate } = {}) {
+  if (!('speechSynthesis' in window)) return Promise.resolve();
+  const s = get().settings;
+  return new Promise(res => {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang || s.accent; u.rate = rate || s.rate;
+    const v = pickVoice(u.lang); if (v) u.voice = v;
+    u.onend = u.onerror = res;
+    speechSynthesis.speak(u);
+  });
+}
+
+export function setAccent(lang) { get().settings.accent = lang; save(); }
+
+// ---- Grabación ----
+let rec = null, chunks = [], stream = null;
+export const canRecord = () => !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
+
+export async function startRecording(onLevel) {
+  stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  chunks = [];
+  rec = new MediaRecorder(stream);
+  rec.ondataavailable = e => e.data.size && chunks.push(e.data);
+  rec.start();
+  if (onLevel) meter(stream, onLevel);
+}
+
+export function stopRecording() {
+  return new Promise(res => {
+    if (!rec) return res(null);
+    rec.onstop = () => {
+      stream.getTracks().forEach(t => t.stop());
+      const blob = new Blob(chunks, { type: rec.mimeType || 'audio/mp4' });
+      rec = null; res(blob);
+    };
+    rec.stop();
+  });
+}
+
+function meter(s, onLevel) {
+  try {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const an = ctx.createAnalyser(); an.fftSize = 256;
+    ctx.createMediaStreamSource(s).connect(an);
+    const buf = new Uint8Array(an.frequencyBinCount);
+    const tick = () => {
+      if (!rec) { ctx.close(); return; }
+      an.getByteTimeDomainData(buf);
+      let peak = 0; for (const v of buf) peak = Math.max(peak, Math.abs(v - 128));
+      onLevel(peak / 128); requestAnimationFrame(tick);
+    };
+    tick();
+  } catch { /* sin medidor, la grabación sigue */ }
+}
+
+export function playBlob(blob) {
+  if (!blob) return Promise.resolve();
+  return new Promise(res => {
+    const a = new Audio(URL.createObjectURL(blob));
+    a.onended = a.onerror = res; a.play().catch(res);
+  });
+}
+
+// ---- Reconocimiento (opcional; en iPhone puede no estar disponible) ----
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+export const canRecognize = () => !!SR;
+
+export function recognize(lang = 'en-US', ms = 6000) {
+  return new Promise((res, rej) => {
+    const r = new SR(); r.lang = lang; r.interimResults = false; r.maxAlternatives = 3;
+    let done = false; const end = v => { if (!done) { done = true; res(v); } };
+    r.onresult = e => end([...e.results[0]].map(a => a.transcript));
+    r.onerror = e => { if (!done) { done = true; rej(e.error); } };
+    r.onend = () => end([]);
+    r.start(); setTimeout(() => { try { r.stop(); } catch {} }, ms);
+  });
+}
+
+// Compara lo reconocido con la frase: % de palabras correctas, en orden
+export function similarity(target, heard) {
+  const norm = s => s.toLowerCase().replace(/[^a-z' ]/g, ' ').split(/\s+/).filter(Boolean);
+  const a = norm(target), b = norm(heard);
+  const dp = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+    dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+  const hit = dp[a.length][b.length];
+  const missing = a.filter(w => !b.includes(w));
+  return { score: a.length ? hit / a.length : 0, missing };
+}

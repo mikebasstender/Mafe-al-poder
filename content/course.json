@@ -1,0 +1,31 @@
+{
+  "stages": [
+    { "id": "s1", "title": "Day Zero", "weeks": "1-5", "level": "A1", "goal": "Presentarte, tu trabajo, tu día y pedir que te repitan.", "units": ["u1", "u2", "u3", "u4", "u5"] },
+    { "id": "s2", "title": "The Station", "weeks": "6-10", "level": "A1-A2", "goal": "Describir lugares y riesgos, dar instrucciones, contar qué pasó.", "units": ["u6", "u7", "u8", "u9", "u10"] },
+    { "id": "s3", "title": "Lockdown", "weeks": "11-16", "level": "A2", "goal": "Experiencia laboral, planes, opiniones y reuniones.", "units": ["u11", "u12", "u13", "u14", "u15", "u16"] },
+    { "id": "s4", "title": "Evacuation", "weeks": "17-20", "level": "A2+", "goal": "Simulacros de entrevista y de examen.", "units": ["u17", "u18", "u19", "u20"] }
+  ],
+  "units": {
+    "u1": { "week": 1, "title": "Hello, I'm Mafe", "file": "content/units/u1.json" },
+    "u2": { "week": 2, "title": "My job" },
+    "u3": { "week": 3, "title": "My day" },
+    "u4": { "week": 4, "title": "Numbers, time and dates" },
+    "u5": { "week": 5, "title": "Can you repeat that?" },
+    "u6": { "week": 6, "title": "The station" },
+    "u7": { "week": 7, "title": "Hazards" },
+    "u8": { "week": 8, "title": "Protective equipment" },
+    "u9": { "week": 9, "title": "Instructions" },
+    "u10": { "week": 10, "title": "What happened?" },
+    "u11": { "week": 11, "title": "My experience" },
+    "u12": { "week": 12, "title": "Meetings" },
+    "u13": { "week": 13, "title": "Plans and goals" },
+    "u14": { "week": 14, "title": "Opinions" },
+    "u15": { "week": 15, "title": "Problems and solutions" },
+    "u16": { "week": 16, "title": "Reports" },
+    "u17": { "week": 17, "title": "Tell me about yourself" },
+    "u18": { "week": 18, "title": "Strengths and weaknesses" },
+    "u19": { "week": 19, "title": "Situational questions" },
+    "u20": { "week": 20, "title": "Mock exam" }
+  },
+  "extras": { "items": [] }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "u1",
+  "title": "Hello, I'm Mafe",
+  "chapter": { "kicker": "Capítulo 1, Day Zero", "title": "Tu primer día en la estación" },
+  "lessons": [
+    {
+      "id": "u1l1",
+      "title": "Hello!",
+      "minutes": 20,
+      "phrases": [
+        { "id": "u1-hello", "en": "Hello, I'm Mafe.", "es": "Hola, soy Mafe.", "note": "I'm es la forma corta de I am. En una conversación casi siempre se usa la corta.", "gap": "I'm" },
+        { "id": "u1-nice", "en": "Nice to meet you.", "es": "Mucho gusto.", "note": "Se dice al conocer a alguien. La respuesta típica es: Nice to meet you too.", "gap": "meet" },
+        { "id": "u1-from", "en": "I'm from Colombia.", "es": "Soy de Colombia.", "note": "from = de (origen). Ojo: no se dice I am of Colombia.", "gap": "from" },
+        { "id": "u1-name", "en": "What's your name?", "es": "¿Cómo te llamas?", "note": "Literalmente: ¿cuál es tu nombre? What's = What is.", "gap": "name" },
+        { "id": "u1-howare", "en": "How are you?", "es": "¿Cómo estás?", "note": "Respuesta corta y natural: I'm fine, thanks. And you?", "gap": "How" },
+        { "id": "u1-fine", "en": "I'm fine, thanks.", "es": "Estoy bien, gracias.", "note": "En inglés ser y estar son el mismo verbo: to be. I'm fine = estoy bien.", "gap": "fine" }
+      ],
+      "tip": {
+        "title": "Un verbo para ser y estar",
+        "body": ["En inglés, ser y estar son el mismo verbo: to be.", "I am (I'm) = yo soy / yo estoy. You are (you're) = tú eres / tú estás."],
+        "examples": [
+          { "en": "I'm Mafe.", "es": "Soy Mafe." },
+          { "en": "I'm tired.", "es": "Estoy cansada." },
+          { "en": "You're my teacher.", "es": "Eres mi profesor." }
+        ]
+      },
+      "dialogue": {
+        "title": "Llegada a la estación",
+        "setting": "Es tu primer día. El jefe de la estación te recibe en la puerta.",
+        "lines": [
+          { "who": "Chief Ortiz", "en": "Hello! What's your name?", "es": "¡Hola! ¿Cómo te llamas?" },
+          { "who": "Mafe", "en": "Hello, I'm Mafe.", "es": "Hola, soy Mafe.", "choices": [
+            { "en": "Hello, I'm Mafe.", "ok": true, "why": "Saludo y nombre: exactamente lo que te preguntaron." },
+            { "en": "I'm fine, thanks.", "ok": false, "why": "Eso responde a How are you?, no a tu nombre." }
+          ] },
+          { "who": "Chief Ortiz", "en": "Nice to meet you, Mafe. Where are you from?", "es": "Mucho gusto, Mafe. ¿De dónde eres?" },
+          { "who": "Mafe", "en": "Nice to meet you too. I'm from Colombia.", "es": "Mucho gusto también. Soy de Colombia.", "choices": [
+            { "en": "Nice to meet you too. I'm from Colombia.", "ok": true, "why": "Devuelves el saludo con too y dices tu origen con from." },
+            { "en": "Nice to meet you. I'm of Colombia.", "ok": false, "why": "El origen se dice con from, no con of." }
+          ] },
+          { "who": "Chief Ortiz", "en": "Welcome to the station.", "es": "Bienvenida a la estación." }
+        ]
+      }
+    }
+  ]
+}
