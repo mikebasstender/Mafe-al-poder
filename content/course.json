@@ -143,5 +143,157 @@
  },
  "extras": {
   "items": []
- }
+ },
+ "specials": [
+  {
+   "id": "cumple36",
+   "from": "2027-01-20",
+   "to": "2027-01-27",
+   "title": "Happy birthday, Mafe!",
+   "minutes": 15,
+   "card": "Hoy es un día especial. Tu profe te preparó una lección sorpresa.",
+   "phrases": [
+    {
+     "id": "bd-happy",
+     "en": "Happy birthday!",
+     "es": "¡Feliz cumpleaños!",
+     "note": "Lo más dicho en inglés en un cumpleaños. También: Happy birthday to you!",
+     "gap": "birthday"
+    },
+    {
+     "id": "bd-today",
+     "en": "Today is my birthday.",
+     "es": "Hoy es mi cumpleaños.",
+     "note": "today = hoy.",
+     "gap": "Today"
+    },
+    {
+     "id": "bd-36",
+     "en": "I'm thirty-six years old today.",
+     "es": "Hoy cumplo treinta y seis años.",
+     "note": "Recuerda: la edad se dice con to be, nunca con have.",
+     "gap": "thirty-six"
+    },
+    {
+     "id": "bd-wish",
+     "en": "Make a wish!",
+     "es": "¡Pide un deseo!",
+     "note": "wish = deseo. Se dice antes de soplar las velas.",
+     "gap": "wish"
+    },
+    {
+     "id": "bd-thanks",
+     "en": "Thank you for the birthday wishes.",
+     "es": "Gracias por las felicitaciones.",
+     "note": "birthday wishes = felicitaciones de cumpleaños.",
+     "gap": "wishes"
+    },
+    {
+     "id": "bd-celebrate",
+     "en": "Let's celebrate!",
+     "es": "¡Celebremos!",
+     "note": "Let's + verbo = hagamos algo juntos.",
+     "gap": "celebrate"
+    }
+   ],
+   "tip": {
+    "title": "Let's para invitar",
+    "body": [
+     "Let's + verbo = vamos a hacer algo juntos.",
+     "Sirve para todo: celebrar, empezar una reunión, comer."
+    ],
+    "examples": [
+     {
+      "en": "Let's celebrate!",
+      "es": "¡Celebremos!"
+     },
+     {
+      "en": "Let's start the meeting.",
+      "es": "Empecemos la reunión."
+     },
+     {
+      "en": "Let's eat cake.",
+      "es": "Comamos torta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Fiesta sorpresa en la estación",
+    "setting": "Entras al comedor y las luces están apagadas.",
+    "lines": [
+     {
+      "who": "Everyone",
+      "en": "Surprise! Happy birthday, Mafe!",
+      "es": "¡Sorpresa! ¡Feliz cumpleaños, Mafe!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Oh, thank you! Thank you for the birthday wishes.",
+      "es": "¡Ay, gracias! Gracias por las felicitaciones.",
+      "choices": [
+       {
+        "en": "Oh, thank you! Thank you for the birthday wishes.",
+        "ok": true,
+        "why": "Agradecer con thank you for + lo que recibes."
+       },
+       {
+        "en": "Oh, thank you! Happy birthday to you too.",
+        "ok": false,
+        "why": "Ese too sería si también fuera el cumpleaños de ellos."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "How old are you today?",
+      "es": "¿Cuántos años cumples hoy?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm thirty-six years old today.",
+      "es": "Hoy cumplo treinta y seis años.",
+      "choices": [
+       {
+        "en": "I'm thirty-six years old today.",
+        "ok": true,
+        "why": "La edad con to be."
+       },
+       {
+        "en": "I have thirty-six years today.",
+        "ok": false,
+        "why": "En inglés no se tienen años, se son: I'm thirty-six."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Here's your cake. Make a wish!",
+      "es": "Aquí está tu torta. ¡Pide un deseo!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Let's celebrate!",
+      "es": "¡Celebremos!",
+      "choices": [
+       {
+        "en": "Let's celebrate!",
+        "ok": true,
+        "why": "Let's + verbo para invitar a todos."
+       },
+       {
+        "en": "Let's celebrating!",
+        "ok": false,
+        "why": "Después de let's va el verbo base, sin -ing."
+       }
+      ]
+     },
+     {
+      "who": "Everyone",
+      "en": "Happy birthday to you!",
+      "es": "¡Feliz cumpleaños a ti!"
+     }
+    ]
+   }
+  }
+ ]
 }

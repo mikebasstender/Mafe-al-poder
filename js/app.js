@@ -16,6 +16,7 @@ async function loadCourse() {
   }));
   try { teacher = await (await fetch('content/teacher.json', { cache: 'no-cache' })).json(); } catch { /* sin tareas */ }
   try { songs = await (await fetch('content/songs.json', { cache: 'no-cache' })).json(); } catch { songs = []; }
+  for (const sp of course.specials || []) for (const p of sp.phrases) bank[p.id] = p;
   for (const a of teacher.assignments) for (const p of a.phrases || []) bank[p.id] = p;
   for (const u of Object.values(units)) for (const l of u.lessons) for (const p of l.phrases) bank[p.id] = p;
 }
@@ -80,6 +81,7 @@ const views = {
 const TASK_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M15 13h18v24H15z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M19 20h10M19 25h10M19 30h6" stroke="var(--ink)" stroke-width="2.5"/></svg>';
 const CHAL_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--ink)"/><path d="M14 30l6-12 5 8 4-5 5 9" stroke="var(--or)" stroke-width="3" fill="none" stroke-linejoin="round"/></svg>';
 const dueLabel = iso => { if (!iso) return 'Pendiente'; const [y, m, d] = iso.split('-').map(Number); const dt = new Date(y, m - 1, d); const n = Math.round((dt - new Date(new Date().toDateString())) / 864e5); return n < 0 ? 'Atrasada' : n === 0 ? 'Hoy' : n === 1 ? 'Mañana' : n > 6 ? dt.toLocaleDateString('es-CO', { day: 'numeric', month: 'short' }) : dt.toLocaleDateString('es-CO', { weekday: 'long' }).replace(/^./, c => c.toUpperCase()); };
+const GIFT_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--or)"/><path d="M14 22h20v14H14zM12 17h24v5H12zM24 17v19M24 17c-3-6-9-4-6 0M24 17c3-6 9-4 6 0" stroke="#fff" stroke-width="2.2" fill="none" stroke-linejoin="round"/></svg>';
 const NOTE_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--or)"/><path d="M20 32a4 4 0 1 1-4-4h4V14l12-3v15a4 4 0 1 1-4-4h4" stroke="#fff" stroke-width="2.5" fill="none"/></svg>';
 const PLAY_SM = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/></svg>';
 const currentWeek = () => { const done = store.get().lessons; let w = 1; for (const id of Object.keys(units)) if (units[id].lessons.some(l => done[l.id])) w = Math.max(w, course.units[id].week); return w; };
@@ -251,12 +253,16 @@ function extras() {
   const tasks = teacher.assignments.filter(a => !done['tarea-' + a.id]).map(a => `<a class="item" href="#tarea-${esc(a.id)}">${TASK_ICON}<div><h3>Tarea del profe</h3><p>${esc(a.title)}</p></div><span class="tag">${esc(dueLabel(a.due))}</span></a>`).join('');
   const best = store.get().challenges?.[wk], mike = teacher.challenges?.[wk]?.mike;
   const reto = `<a class="item" href="#reto">${CHAL_ICON}<div><h3>Reto semanal</h3><p>${best == null ? '60 segundos contra el profe' : 'Tú contra el profe'}</p></div><div class="score">${best ?? '–'} <span>${mike ?? '–'}</span></div></a>`;
-  return tasks + chap + reto + songItem + (t.items || []).map(x => `<div class="item"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M15 13h18v24H15z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M19 20h10M19 25h10M19 30h6" stroke="var(--ink)" stroke-width="2.5"/></svg>
+  const sp = activeSpecial();
+  const spItem = sp ? `<a class="item" href="#leccion-${esc(sp.id)}" style="border:2px solid var(--or)">${GIFT_ICON}<div><h3>${esc(sp.title)}</h3><p>${esc(sp.card)}</p></div><span class="tag">Abrir</span></a>` : '';
+  return spItem + tasks + chap + reto + songItem + (t.items || []).map(x => `<div class="item"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M15 13h18v24H15z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M19 20h10M19 25h10M19 30h6" stroke="var(--ink)" stroke-width="2.5"/></svg>
     <div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>${x.tag ? `<span class="tag">${esc(x.tag)}</span>` : '<span></span>'}</div>`).join('');
 }
 
+const activeSpecial = () => { const t = store.today(); return (course.specials || []).find(sp => sp.from <= t && t <= sp.to && !store.get().lessons[sp.id]); };
+
 function lesson(id) {
-  const l = allLessons().find(x => x.id === id);
+  const l = allLessons().find(x => x.id === id) || (course.specials || []).find(x => x.id === id);
   if (!l) { location.hash = '#hoy'; return; }
   app.classList.add('focus');
   runSession(view, {
