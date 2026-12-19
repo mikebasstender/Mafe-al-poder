@@ -1,0 +1,36 @@
+[
+ {
+  "id": "hello", "week": 1, "artist": "Adele", "title": "Hello",
+  "why": "Pronunciación muy clara y lenta, y empieza con lo que estás aprendiendo esta semana: saludar.",
+  "query": "Adele Hello",
+  "vocab": [
+   {"en": "hello", "es": "hola"}, {"en": "years", "es": "años"}, {"en": "to meet", "es": "encontrarse, reunirse"},
+   {"en": "everything", "es": "todo"}, {"en": "younger", "es": "más joven"}, {"en": "free", "es": "libre"},
+   {"en": "sorry", "es": "perdón, lo siento"}, {"en": "heart", "es": "corazón"}, {"en": "a thousand", "es": "mil"}, {"en": "outside", "es": "afuera"}
+  ],
+  "expressions": [
+   {"en": "It's me", "es": "Soy yo", "note": "Al teléfono o al llegar se dice It's me, no I am."},
+   {"en": "After all these years", "es": "Después de todos estos años", "note": "Muy común para hablar de alguien que no ves hace tiempo."},
+   {"en": "The other side", "es": "El otro lado", "note": "Adele lo usa como el otro lado de la distancia entre dos personas."},
+   {"en": "I'm sorry for...", "es": "Perdón por...", "note": "Después de for, el verbo va con -ing: I'm sorry for being late."}
+  ],
+  "hunt": ["hello", "me", "years", "meet", "everything", "younger", "free", "sorry", "heart", "thousand", "outside"]
+ },
+ {
+  "id": "beautiful-crazy", "week": 2, "artist": "Luke Combs", "title": "Beautiful Crazy",
+  "why": "Country con dicción clara y ritmo pausado. Habla de la rutina de una mujer: vocabulario de tu día a día.",
+  "query": "Luke Combs Beautiful Crazy",
+  "vocab": [
+   {"en": "day", "es": "día"}, {"en": "coffee", "es": "café"}, {"en": "wine", "es": "vino"}, {"en": "forever", "es": "para siempre, una eternidad"},
+   {"en": "ready", "es": "lista"}, {"en": "on time", "es": "a tiempo, puntual"}, {"en": "eyes", "es": "ojos"}, {"en": "beautiful", "es": "hermosa"},
+   {"en": "crazy", "es": "loca"}, {"en": "to amaze", "es": "asombrar"}
+  ],
+  "expressions": [
+   {"en": "Her day starts with...", "es": "Su día empieza con...", "note": "Úsalo para tu rutina: My day starts with a coffee."},
+   {"en": "It takes forever", "es": "Se demora una eternidad", "note": "Exageración muy común en conversación."},
+   {"en": "Never on time", "es": "Nunca a tiempo", "note": "on time = puntual. En el trabajo: The meeting starts on time."},
+   {"en": "Can't help but...", "es": "No puede evitar...", "note": "Expresión avanzada; por ahora solo reconócela al escucharla."}
+  ],
+  "hunt": ["day", "coffee", "wine", "forever", "ready", "time", "eyes", "beautiful", "crazy", "amaze"]
+ }
+]

@@ -1,46 +1,729 @@
 {
-  "id": "u1",
-  "title": "Hello, I'm Mafe",
-  "chapter": { "kicker": "Capítulo 1, Day Zero", "title": "Tu primer día en la estación" },
-  "lessons": [
-    {
-      "id": "u1l1",
-      "title": "Hello!",
-      "minutes": 20,
-      "phrases": [
-        { "id": "u1-hello", "en": "Hello, I'm Mafe.", "es": "Hola, soy Mafe.", "note": "I'm es la forma corta de I am. En una conversación casi siempre se usa la corta.", "gap": "I'm" },
-        { "id": "u1-nice", "en": "Nice to meet you.", "es": "Mucho gusto.", "note": "Se dice al conocer a alguien. La respuesta típica es: Nice to meet you too.", "gap": "meet" },
-        { "id": "u1-from", "en": "I'm from Colombia.", "es": "Soy de Colombia.", "note": "from = de (origen). Ojo: no se dice I am of Colombia.", "gap": "from" },
-        { "id": "u1-name", "en": "What's your name?", "es": "¿Cómo te llamas?", "note": "Literalmente: ¿cuál es tu nombre? What's = What is.", "gap": "name" },
-        { "id": "u1-howare", "en": "How are you?", "es": "¿Cómo estás?", "note": "Respuesta corta y natural: I'm fine, thanks. And you?", "gap": "How" },
-        { "id": "u1-fine", "en": "I'm fine, thanks.", "es": "Estoy bien, gracias.", "note": "En inglés ser y estar son el mismo verbo: to be. I'm fine = estoy bien.", "gap": "fine" }
-      ],
-      "tip": {
-        "title": "Un verbo para ser y estar",
-        "body": ["En inglés, ser y estar son el mismo verbo: to be.", "I am (I'm) = yo soy / yo estoy. You are (you're) = tú eres / tú estás."],
-        "examples": [
-          { "en": "I'm Mafe.", "es": "Soy Mafe." },
-          { "en": "I'm tired.", "es": "Estoy cansada." },
-          { "en": "You're my teacher.", "es": "Eres mi profesor." }
-        ]
-      },
-      "dialogue": {
-        "title": "Llegada a la estación",
-        "setting": "Es tu primer día. El jefe de la estación te recibe en la puerta.",
-        "lines": [
-          { "who": "Chief Ortiz", "en": "Hello! What's your name?", "es": "¡Hola! ¿Cómo te llamas?" },
-          { "who": "Mafe", "en": "Hello, I'm Mafe.", "es": "Hola, soy Mafe.", "choices": [
-            { "en": "Hello, I'm Mafe.", "ok": true, "why": "Saludo y nombre: exactamente lo que te preguntaron." },
-            { "en": "I'm fine, thanks.", "ok": false, "why": "Eso responde a How are you?, no a tu nombre." }
-          ] },
-          { "who": "Chief Ortiz", "en": "Nice to meet you, Mafe. Where are you from?", "es": "Mucho gusto, Mafe. ¿De dónde eres?" },
-          { "who": "Mafe", "en": "Nice to meet you too. I'm from Colombia.", "es": "Mucho gusto también. Soy de Colombia.", "choices": [
-            { "en": "Nice to meet you too. I'm from Colombia.", "ok": true, "why": "Devuelves el saludo con too y dices tu origen con from." },
-            { "en": "Nice to meet you. I'm of Colombia.", "ok": false, "why": "El origen se dice con from, no con of." }
-          ] },
-          { "who": "Chief Ortiz", "en": "Welcome to the station.", "es": "Bienvenida a la estación." }
-        ]
-      }
-    }
+ "id": "u1",
+ "title": "Hello, I'm Mafe",
+ "chapter": {
+  "kicker": "Capítulo 1, Day Zero",
+  "title": "Tu primer día en la estación",
+  "paragraphs": [
+   {
+    "en": "Mafe arrives at North Station. It's cold and dark.",
+    "es": "Mafe llega a la Estación Norte. Hace frío y está oscuro."
+   },
+   {
+    "en": "A man is at the gate. He has a radio and a hard hat.",
+    "es": "Un hombre está en la puerta. Tiene un radio y un casco."
+   },
+   {
+    "en": "\"Hello! I'm Chief Ortiz. What's your name?\"",
+    "es": "\"¡Hola! Soy el jefe Ortiz. ¿Cómo te llamas?\""
+   },
+   {
+    "en": "\"Hello, I'm Mafe. I'm the new safety officer.\"",
+    "es": "\"Hola, soy Mafe. Soy la nueva oficial de seguridad.\""
+   },
+   {
+    "en": "\"Welcome, Mafe. We need you. The station is not safe.\"",
+    "es": "\"Bienvenida, Mafe. Te necesitamos. La estación no es segura.\""
+   },
+   {
+    "en": "Mafe looks at the lab. A red light is on. Something is wrong.",
+    "es": "Mafe mira el laboratorio. Una luz roja está encendida. Algo anda mal."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Quién recibe a Mafe?",
+    "options": [
+     "Chief Ortiz",
+     "Dr. Kim",
+     "Laura"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cuál es el trabajo de Mafe?",
+    "options": [
+     "Científica",
+     "Oficial de seguridad",
+     "Recepcionista"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué ve Mafe en el laboratorio?",
+    "options": [
+     "Una puerta abierta",
+     "Una luz roja",
+     "Un radio"
+    ],
+    "answer": 1
+   }
   ]
+ },
+ "lessons": [
+  {
+   "id": "u1l1",
+   "title": "Hello!",
+   "minutes": 20,
+   "phrases": [
+    {
+     "id": "u1-hello",
+     "en": "Hello, I'm Mafe.",
+     "es": "Hola, soy Mafe.",
+     "note": "I'm es la forma corta de I am. En una conversación casi siempre se usa la corta.",
+     "gap": "I'm"
+    },
+    {
+     "id": "u1-nice",
+     "en": "Nice to meet you.",
+     "es": "Mucho gusto.",
+     "note": "Se dice al conocer a alguien. La respuesta típica es: Nice to meet you too.",
+     "gap": "meet"
+    },
+    {
+     "id": "u1-from",
+     "en": "I'm from Colombia.",
+     "es": "Soy de Colombia.",
+     "note": "from = de (origen). Ojo: no se dice I am of Colombia.",
+     "gap": "from"
+    },
+    {
+     "id": "u1-name",
+     "en": "What's your name?",
+     "es": "¿Cómo te llamas?",
+     "note": "Literalmente: ¿cuál es tu nombre? What's = What is.",
+     "gap": "name"
+    },
+    {
+     "id": "u1-howare",
+     "en": "How are you?",
+     "es": "¿Cómo estás?",
+     "note": "Respuesta corta y natural: I'm fine, thanks. And you?",
+     "gap": "How"
+    },
+    {
+     "id": "u1-fine",
+     "en": "I'm fine, thanks.",
+     "es": "Estoy bien, gracias.",
+     "note": "En inglés ser y estar son el mismo verbo: to be. I'm fine = estoy bien.",
+     "gap": "fine"
+    }
+   ],
+   "tip": {
+    "title": "Un verbo para ser y estar",
+    "body": [
+     "En inglés, ser y estar son el mismo verbo: to be.",
+     "I am (I'm) = yo soy / yo estoy. You are (you're) = tú eres / tú estás."
+    ],
+    "examples": [
+     {
+      "en": "I'm Mafe.",
+      "es": "Soy Mafe."
+     },
+     {
+      "en": "I'm tired.",
+      "es": "Estoy cansada."
+     },
+     {
+      "en": "You're my teacher.",
+      "es": "Eres mi profesor."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Llegada a la estación",
+    "setting": "Es tu primer día. El jefe de la estación te recibe en la puerta.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "Hello! What's your name?",
+      "es": "¡Hola! ¿Cómo te llamas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Hello, I'm Mafe.",
+      "es": "Hola, soy Mafe.",
+      "choices": [
+       {
+        "en": "Hello, I'm Mafe.",
+        "ok": true,
+        "why": "Saludo y nombre: exactamente lo que te preguntaron."
+       },
+       {
+        "en": "I'm fine, thanks.",
+        "ok": false,
+        "why": "Eso responde a How are you?, no a tu nombre."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Nice to meet you, Mafe. Where are you from?",
+      "es": "Mucho gusto, Mafe. ¿De dónde eres?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Nice to meet you too. I'm from Colombia.",
+      "es": "Mucho gusto también. Soy de Colombia.",
+      "choices": [
+       {
+        "en": "Nice to meet you too. I'm from Colombia.",
+        "ok": true,
+        "why": "Devuelves el saludo con too y dices tu origen con from."
+       },
+       {
+        "en": "Nice to meet you. I'm of Colombia.",
+        "ok": false,
+        "why": "El origen se dice con from, no con of."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Welcome to the station.",
+      "es": "Bienvenida a la estación."
+     }
+    ]
+   }
+  },
+  {
+   "id": "u1l2",
+   "title": "Where I live",
+   "minutes": 20,
+   "phrases": [
+    {
+     "id": "u1-live",
+     "en": "I live in Bogotá.",
+     "es": "Vivo en Bogotá.",
+     "note": "live = vivir. Con ciudades se usa in.",
+     "gap": "live"
+    },
+    {
+     "id": "u1-where",
+     "en": "Where do you live?",
+     "es": "¿Dónde vives?",
+     "note": "do no se traduce: solo marca que es pregunta.",
+     "gap": "Where"
+    },
+    {
+     "id": "u1-city",
+     "en": "It's a big city.",
+     "es": "Es una ciudad grande.",
+     "note": "En inglés el adjetivo va antes: big city, no city big.",
+     "gap": "big"
+    },
+    {
+     "id": "u1-family",
+     "en": "I live with my family.",
+     "es": "Vivo con mi familia.",
+     "note": "with = con.",
+     "gap": "with"
+    },
+    {
+     "id": "u1-like",
+     "en": "I like my city.",
+     "es": "Me gusta mi ciudad.",
+     "note": "I like = me gusta. El sujeto es I, no la ciudad.",
+     "gap": "like"
+    },
+    {
+     "id": "u1-near",
+     "en": "I live near my office.",
+     "es": "Vivo cerca de mi oficina.",
+     "note": "near = cerca de. No necesita of.",
+     "gap": "near"
+    }
+   ],
+   "tip": {
+    "title": "El adjetivo va primero",
+    "body": [
+     "En español decimos ciudad grande. En inglés es al revés: big city.",
+     "El adjetivo nunca cambia: big city, big cities."
+    ],
+    "examples": [
+     {
+      "en": "a big city",
+      "es": "una ciudad grande"
+     },
+     {
+      "en": "a new job",
+      "es": "un trabajo nuevo"
+     },
+     {
+      "en": "a safe place",
+      "es": "un lugar seguro"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "La oficina de personal",
+    "setting": "Una compañera llena tu ficha de ingreso.",
+    "lines": [
+     {
+      "who": "Laura",
+      "en": "Where do you live, Mafe?",
+      "es": "¿Dónde vives, Mafe?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I live in Bogotá.",
+      "es": "Vivo en Bogotá.",
+      "choices": [
+       {
+        "en": "I live in Bogotá.",
+        "ok": true,
+        "why": "Con ciudades se usa in."
+       },
+       {
+        "en": "I live on Bogotá.",
+        "ok": false,
+        "why": "on se usa con calles, no con ciudades."
+       }
+      ]
+     },
+     {
+      "who": "Laura",
+      "en": "Is it a big city?",
+      "es": "¿Es una ciudad grande?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, it's a big city. I like my city.",
+      "es": "Sí, es una ciudad grande. Me gusta mi ciudad.",
+      "choices": [
+       {
+        "en": "Yes, it's a big city. I like my city.",
+        "ok": true,
+        "why": "Adjetivo antes del sustantivo y I like para gustos."
+       },
+       {
+        "en": "Yes, it's a city big.",
+        "ok": false,
+        "why": "El adjetivo va antes: big city."
+       }
+      ]
+     },
+     {
+      "who": "Laura",
+      "en": "Great. Thank you!",
+      "es": "Perfecto. ¡Gracias!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "u1l3",
+   "title": "My studies",
+   "minutes": 20,
+   "phrases": [
+    {
+     "id": "u1-study",
+     "en": "I study engineering.",
+     "es": "Estudio ingeniería.",
+     "note": "study = estudiar. Las carreras van sin artículo: engineering, no the engineering.",
+     "gap": "study"
+    },
+    {
+     "id": "u1-ohs",
+     "en": "I study occupational health and safety.",
+     "es": "Estudio seguridad y salud en el trabajo.",
+     "note": "Occupational health and safety se abrevia OHS. Muy útil en tu entrevista.",
+     "gap": "safety"
+    },
+    {
+     "id": "u1-univ",
+     "en": "I'm a university student.",
+     "es": "Soy estudiante universitaria.",
+     "note": "Delante de profesiones y roles va a o an: a student.",
+     "gap": "student"
+    },
+    {
+     "id": "u1-learning",
+     "en": "I'm learning English.",
+     "es": "Estoy aprendiendo inglés.",
+     "note": "I'm learning = estoy aprendiendo (algo en curso). Los idiomas van con mayúscula: English.",
+     "gap": "learning"
+    },
+    {
+     "id": "u1-weekends",
+     "en": "I study on weekends.",
+     "es": "Estudio los fines de semana.",
+     "note": "on weekends = los fines de semana.",
+     "gap": "weekends"
+    },
+    {
+     "id": "u1-love",
+     "en": "I love my career.",
+     "es": "Me encanta mi carrera.",
+     "note": "love = encantar, más fuerte que like.",
+     "gap": "love"
+    }
+   ],
+   "tip": {
+    "title": "a o an antes de profesiones",
+    "body": [
+     "En español: soy estudiante. En inglés siempre: I'm a student.",
+     "Usa an si la palabra empieza con sonido de vocal: an engineer."
+    ],
+    "examples": [
+     {
+      "en": "I'm a student.",
+      "es": "Soy estudiante."
+     },
+     {
+      "en": "I'm an engineer.",
+      "es": "Soy ingeniera."
+     },
+     {
+      "en": "She's a manager.",
+      "es": "Ella es gerente."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Café en la estación",
+    "setting": "El científico de la estación quiere conocerte.",
+    "lines": [
+     {
+      "who": "Dr. Kim",
+      "en": "Are you a student?",
+      "es": "¿Eres estudiante?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I'm a university student.",
+      "es": "Sí, soy estudiante universitaria.",
+      "choices": [
+       {
+        "en": "Yes, I'm a university student.",
+        "ok": true,
+        "why": "Con a antes del rol."
+       },
+       {
+        "en": "Yes, I'm university student.",
+        "ok": false,
+        "why": "Falta a: I'm a student."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "What do you study?",
+      "es": "¿Qué estudias?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I study occupational health and safety.",
+      "es": "Estudio seguridad y salud en el trabajo.",
+      "choices": [
+       {
+        "en": "I study occupational health and safety.",
+        "ok": true,
+        "why": "Perfecto, y es justo lo que necesita la estación."
+       },
+       {
+        "en": "I studying occupational health and safety.",
+        "ok": false,
+        "why": "Para hábitos: I study. I'm studying necesita am."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "Perfect! We need you here.",
+      "es": "¡Perfecto! Te necesitamos aquí."
+     }
+    ]
+   }
+  },
+  {
+   "id": "u1l4",
+   "title": "Can you repeat that?",
+   "minutes": 20,
+   "phrases": [
+    {
+     "id": "u1-repeat",
+     "en": "Can you repeat that, please?",
+     "es": "¿Puedes repetirlo, por favor?",
+     "note": "La frase más útil del examen oral. Úsala sin miedo.",
+     "gap": "repeat"
+    },
+    {
+     "id": "u1-slowly",
+     "en": "Can you speak more slowly?",
+     "es": "¿Puedes hablar más despacio?",
+     "note": "more slowly = más despacio.",
+     "gap": "slowly"
+    },
+    {
+     "id": "u1-understand",
+     "en": "I don't understand.",
+     "es": "No entiendo.",
+     "note": "don't = do not. Así se niega casi todo verbo.",
+     "gap": "understand"
+    },
+    {
+     "id": "u1-mean",
+     "en": "What does it mean?",
+     "es": "¿Qué significa?",
+     "note": "mean = significar.",
+     "gap": "mean"
+    },
+    {
+     "id": "u1-howsay",
+     "en": "How do you say 'casco' in English?",
+     "es": "¿Cómo se dice casco en inglés?",
+     "note": "Casco de seguridad se dice hard hat.",
+     "gap": "say"
+    },
+    {
+     "id": "u1-sorry",
+     "en": "Sorry, I'm still learning.",
+     "es": "Perdón, todavía estoy aprendiendo.",
+     "note": "still = todavía. Una frase honesta que cae bien en entrevistas.",
+     "gap": "still"
+    }
+   ],
+   "tip": {
+    "title": "Negar con don't",
+    "body": [
+     "Para negar casi cualquier verbo con I, you, we, they: don't + verbo.",
+     "I understand → I don't understand. I like → I don't like."
+    ],
+    "examples": [
+     {
+      "en": "I don't know.",
+      "es": "No sé."
+     },
+     {
+      "en": "I don't understand.",
+      "es": "No entiendo."
+     },
+     {
+      "en": "I don't live here.",
+      "es": "No vivo aquí."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "La primera alarma",
+    "setting": "Suena una alarma y el jefe te da una instrucción rápida.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "Mafe, check the north gate now!",
+      "es": "¡Mafe, revisa la puerta norte ya!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, can you repeat that, please?",
+      "es": "Perdón, ¿puedes repetirlo, por favor?",
+      "choices": [
+       {
+        "en": "Sorry, can you repeat that, please?",
+        "ok": true,
+        "why": "Pedir que repitan es mejor que adivinar en una emergencia."
+       },
+       {
+        "en": "Sorry, I no understand.",
+        "ok": false,
+        "why": "La negación es I don't understand."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Check. The. North. Gate.",
+      "es": "Revisa. La. Puerta. Norte."
+     },
+     {
+      "who": "Mafe",
+      "en": "OK! What does 'gate' mean?",
+      "es": "¡Listo! ¿Qué significa gate?",
+      "choices": [
+       {
+        "en": "OK! What does 'gate' mean?",
+        "ok": true,
+        "why": "What does it mean? para preguntar por una palabra."
+       },
+       {
+        "en": "OK! What means gate?",
+        "ok": false,
+        "why": "La forma correcta es What does gate mean?"
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Gate means 'puerta'. Go!",
+      "es": "Gate significa puerta. ¡Ve!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "u1l5",
+   "title": "Introduce yourself",
+   "minutes": 22,
+   "phrases": [
+    {
+     "id": "u1-intro",
+     "en": "Let me introduce myself.",
+     "es": "Permítame presentarme.",
+     "note": "Frase formal perfecta para abrir una entrevista.",
+     "gap": "introduce"
+    },
+    {
+     "id": "u1-name2",
+     "en": "My name is María Fernanda.",
+     "es": "Mi nombre es María Fernanda.",
+     "note": "My name is es más formal que I'm.",
+     "gap": "name"
+    },
+    {
+     "id": "u1-callme",
+     "en": "You can call me Mafe.",
+     "es": "Puedes decirme Mafe.",
+     "note": "call me = llámame.",
+     "gap": "call"
+    },
+    {
+     "id": "u1-years",
+     "en": "I'm thirty years old.",
+     "es": "Tengo treinta años.",
+     "note": "La edad se dice con to be: I'm thirty, no I have thirty. Cámbialo por tu edad real.",
+     "gap": "years"
+    },
+    {
+     "id": "u1-pleasure",
+     "en": "It's a pleasure to be here.",
+     "es": "Es un placer estar aquí.",
+     "note": "pleasure = placer. Cierre elegante para una entrevista.",
+     "gap": "pleasure"
+    },
+    {
+     "id": "u1-thanks",
+     "en": "Thank you for your time.",
+     "es": "Gracias por su tiempo.",
+     "note": "Para terminar una entrevista o reunión.",
+     "gap": "time"
+    }
+   ],
+   "tip": {
+    "title": "La edad se dice con to be",
+    "body": [
+     "En español tenemos años. En inglés somos años: I'm thirty.",
+     "Nunca digas I have thirty years."
+    ],
+    "examples": [
+     {
+      "en": "I'm thirty.",
+      "es": "Tengo treinta años."
+     },
+     {
+      "en": "How old are you?",
+      "es": "¿Cuántos años tienes?"
+     },
+     {
+      "en": "She's twenty-five years old.",
+      "es": "Ella tiene veinticinco años."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Mini entrevista",
+    "setting": "Recursos Humanos de la estación te hace una entrevista corta.",
+    "lines": [
+     {
+      "who": "HR Manager",
+      "en": "Good morning. Please, introduce yourself.",
+      "es": "Buenos días. Por favor, preséntese."
+     },
+     {
+      "who": "Mafe",
+      "en": "Good morning. My name is María Fernanda. You can call me Mafe.",
+      "es": "Buenos días. Mi nombre es María Fernanda. Puede decirme Mafe.",
+      "choices": [
+       {
+        "en": "Good morning. My name is María Fernanda. You can call me Mafe.",
+        "ok": true,
+        "why": "Formal y natural a la vez."
+       },
+       {
+        "en": "Good morning. My name are María Fernanda.",
+        "ok": false,
+        "why": "Con my name se usa is."
+       }
+      ]
+     },
+     {
+      "who": "HR Manager",
+      "en": "Nice to meet you. Where are you from?",
+      "es": "Mucho gusto. ¿De dónde es?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm from Colombia. I live in Bogotá.",
+      "es": "Soy de Colombia. Vivo en Bogotá.",
+      "choices": [
+       {
+        "en": "I'm from Colombia. I live in Bogotá.",
+        "ok": true,
+        "why": "from para origen, in para la ciudad."
+       },
+       {
+        "en": "I'm of Colombia. I live on Bogotá.",
+        "ok": false,
+        "why": "Origen con from, ciudad con in."
+       }
+      ]
+     },
+     {
+      "who": "HR Manager",
+      "en": "And what do you study?",
+      "es": "¿Y qué estudia?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I study occupational health and safety.",
+      "es": "Estudio seguridad y salud en el trabajo.",
+      "choices": [
+       {
+        "en": "I study occupational health and safety.",
+        "ok": true,
+        "why": "Respuesta exacta y profesional."
+       },
+       {
+        "en": "I'm study occupational health and safety.",
+        "ok": false,
+        "why": "O I study o I'm studying, nunca I'm study."
+       }
+      ]
+     },
+     {
+      "who": "HR Manager",
+      "en": "Excellent. Thank you, Mafe.",
+      "es": "Excelente. Gracias, Mafe."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thank you for your time.",
+      "es": "Gracias por su tiempo.",
+      "choices": [
+       {
+        "en": "Thank you for your time.",
+        "ok": true,
+        "why": "El cierre ideal."
+       },
+       {
+        "en": "Thank you for you time.",
+        "ok": false,
+        "why": "Es your time, con r."
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
 }

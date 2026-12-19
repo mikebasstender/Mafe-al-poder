@@ -1,0 +1,701 @@
+{
+ "id": "u2",
+ "title": "My job",
+ "chapter": {
+  "kicker": "Capítulo 2, The Red Light",
+  "title": "La luz roja del laboratorio",
+  "paragraphs": [
+   {
+    "en": "The next morning, Mafe goes to the lab with Dr. Kim.",
+    "es": "A la mañana siguiente, Mafe va al laboratorio con el Dr. Kim."
+   },
+   {
+    "en": "\"What do you do here?\" Mafe asks.",
+    "es": "\"¿Qué haces aquí?\", pregunta Mafe."
+   },
+   {
+    "en": "\"I'm a scientist. I study a new virus,\" says Dr. Kim.",
+    "es": "\"Soy científico. Estudio un virus nuevo\", dice el Dr. Kim."
+   },
+   {
+    "en": "Mafe checks the room. The door is broken and there is no first aid kit.",
+    "es": "Mafe revisa el cuarto. La puerta está dañada y no hay botiquín."
+   },
+   {
+    "en": "\"This is a risk. I'm responsible for safety here,\" she says.",
+    "es": "\"Esto es un riesgo. Soy responsable de la seguridad aquí\", dice ella."
+   },
+   {
+    "en": "Then they hear a noise behind the door.",
+    "es": "Entonces oyen un ruido detrás de la puerta."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué hace el Dr. Kim?",
+    "options": [
+     "Es médico",
+     "Estudia un virus",
+     "Repara puertas"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué falta en el laboratorio?",
+    "options": [
+     "Un botiquín",
+     "Una luz",
+     "Un radio"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué oyen al final?",
+    "options": [
+     "Una alarma",
+     "Un ruido detrás de la puerta",
+     "Al jefe Ortiz"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "u2l1",
+   "title": "What do you do?",
+   "minutes": 20,
+   "phrases": [
+    {
+     "id": "u2-whatdo",
+     "en": "What do you do?",
+     "es": "¿A qué te dedicas?",
+     "note": "Pregunta típica por el trabajo. No significa qué estás haciendo.",
+     "gap": "do"
+    },
+    {
+     "id": "u2-workas",
+     "en": "I work as a safety coordinator.",
+     "es": "Trabajo como coordinadora de seguridad.",
+     "note": "work as + cargo. Puedes cambiar el cargo por el tuyo.",
+     "gap": "as"
+    },
+    {
+     "id": "u2-exec",
+     "en": "I'm an executive.",
+     "es": "Soy ejecutiva.",
+     "note": "an porque executive empieza con sonido de vocal.",
+     "gap": "executive"
+    },
+    {
+     "id": "u2-workfor",
+     "en": "I work for a big company.",
+     "es": "Trabajo para una empresa grande.",
+     "note": "work for + empresa.",
+     "gap": "for"
+    },
+    {
+     "id": "u2-office",
+     "en": "I work in an office.",
+     "es": "Trabajo en una oficina.",
+     "note": "in an office: lugar cerrado.",
+     "gap": "office"
+    },
+    {
+     "id": "u2-fulltime",
+     "en": "I work full time.",
+     "es": "Trabajo tiempo completo.",
+     "note": "full time / part time.",
+     "gap": "full"
+    }
+   ],
+   "tip": {
+    "title": "work as, work for, work in",
+    "body": [
+     "work as + cargo: I work as a manager.",
+     "work for + empresa: I work for Ecopetrol.",
+     "work in + lugar o área: I work in an office, I work in safety."
+    ],
+    "examples": [
+     {
+      "en": "I work as an engineer.",
+      "es": "Trabajo como ingeniera."
+     },
+     {
+      "en": "I work for a bank.",
+      "es": "Trabajo para un banco."
+     },
+     {
+      "en": "I work in sales.",
+      "es": "Trabajo en ventas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "En la cafetería",
+    "setting": "Un técnico nuevo se sienta contigo.",
+    "lines": [
+     {
+      "who": "Sam",
+      "en": "Hi! What do you do here?",
+      "es": "¡Hola! ¿Qué haces aquí?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I work as a safety officer.",
+      "es": "Trabajo como oficial de seguridad.",
+      "choices": [
+       {
+        "en": "I work as a safety officer.",
+        "ok": true,
+        "why": "work as + cargo."
+       },
+       {
+        "en": "I work like a safety officer.",
+        "ok": false,
+        "why": "like es como en comparaciones; para cargos se usa as."
+       }
+      ]
+     },
+     {
+      "who": "Sam",
+      "en": "Cool. Do you work full time?",
+      "es": "Genial. ¿Trabajas tiempo completo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I work full time.",
+      "es": "Sí, trabajo tiempo completo.",
+      "choices": [
+       {
+        "en": "Yes, I work full time.",
+        "ok": true,
+        "why": "Respuesta completa y clara."
+       },
+       {
+        "en": "Yes, I am work full time.",
+        "ok": false,
+        "why": "No mezcles am con work: I work."
+       }
+      ]
+     },
+     {
+      "who": "Sam",
+      "en": "Me too. Nice to meet you!",
+      "es": "Yo también. ¡Mucho gusto!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "u2l2",
+   "title": "My company",
+   "minutes": 20,
+   "phrases": [
+    {
+     "id": "u2-company",
+     "en": "My company is in the energy sector.",
+     "es": "Mi empresa está en el sector energético.",
+     "note": "sector = sector. energy sector = sector energético.",
+     "gap": "sector"
+    },
+    {
+     "id": "u2-employees",
+     "en": "We have five hundred employees.",
+     "es": "Tenemos quinientos empleados.",
+     "note": "employees = empleados.",
+     "gap": "employees"
+    },
+    {
+     "id": "u2-team",
+     "en": "I'm part of the safety team.",
+     "es": "Hago parte del equipo de seguridad.",
+     "note": "part of = parte de.",
+     "gap": "team"
+    },
+    {
+     "id": "u2-boss",
+     "en": "My boss is very professional.",
+     "es": "Mi jefe es muy profesional.",
+     "note": "boss = jefe. Más formal: manager.",
+     "gap": "boss"
+    },
+    {
+     "id": "u2-years",
+     "en": "I have worked there for three years.",
+     "es": "Trabajo ahí hace tres años.",
+     "note": "Así se dice cuánto tiempo llevas: I have worked ... for. Cambia el número por el real.",
+     "gap": "worked"
+    },
+    {
+     "id": "u2-like",
+     "en": "I like my job.",
+     "es": "Me gusta mi trabajo.",
+     "note": "job = trabajo (el puesto).",
+     "gap": "job"
+    }
+   ],
+   "tip": {
+    "title": "Cuánto tiempo llevas",
+    "body": [
+     "Para decir desde hace cuánto: I have worked there for + tiempo.",
+     "for three years = hace tres años. Es una frase hecha: apréndela entera."
+    ],
+    "examples": [
+     {
+      "en": "I have worked there for two years.",
+      "es": "Trabajo ahí hace dos años."
+     },
+     {
+      "en": "I have lived in Bogotá for ten years.",
+      "es": "Vivo en Bogotá hace diez años."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Llamada con la central",
+    "setting": "La central pide datos de tu experiencia.",
+    "lines": [
+     {
+      "who": "Central",
+      "en": "Tell me about your company.",
+      "es": "Cuénteme de su empresa."
+     },
+     {
+      "who": "Mafe",
+      "en": "My company is in the energy sector. We have five hundred employees.",
+      "es": "Mi empresa está en el sector energético. Tenemos quinientos empleados.",
+      "choices": [
+       {
+        "en": "My company is in the energy sector. We have five hundred employees.",
+        "ok": true,
+        "why": "Sector y tamaño: datos claros."
+       },
+       {
+        "en": "My company is in the sector energy.",
+        "ok": false,
+        "why": "El adjetivo va primero: energy sector."
+       }
+      ]
+     },
+     {
+      "who": "Central",
+      "en": "How long have you worked there?",
+      "es": "¿Cuánto tiempo lleva trabajando ahí?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I have worked there for three years.",
+      "es": "Trabajo ahí hace tres años.",
+      "choices": [
+       {
+        "en": "I have worked there for three years.",
+        "ok": true,
+        "why": "La estructura exacta para esta pregunta."
+       },
+       {
+        "en": "I work there since three years.",
+        "ok": false,
+        "why": "Con duración se usa for, y have worked."
+       }
+      ]
+     },
+     {
+      "who": "Central",
+      "en": "Thank you. That's very useful.",
+      "es": "Gracias. Es muy útil."
+     }
+    ]
+   }
+  },
+  {
+   "id": "u2l3",
+   "title": "My responsibilities",
+   "minutes": 22,
+   "phrases": [
+    {
+     "id": "u2-resp",
+     "en": "I'm responsible for safety.",
+     "es": "Soy responsable de la seguridad.",
+     "note": "responsible for = responsable de. Ojo: for, no of.",
+     "gap": "responsible"
+    },
+    {
+     "id": "u2-inspect",
+     "en": "I inspect work areas.",
+     "es": "Inspecciono las áreas de trabajo.",
+     "note": "inspect = inspeccionar.",
+     "gap": "inspect"
+    },
+    {
+     "id": "u2-train",
+     "en": "I train new employees.",
+     "es": "Capacito a los empleados nuevos.",
+     "note": "train = capacitar, entrenar.",
+     "gap": "train"
+    },
+    {
+     "id": "u2-report",
+     "en": "I write safety reports.",
+     "es": "Escribo informes de seguridad.",
+     "note": "report = informe. No es reporte de noticias.",
+     "gap": "reports"
+    },
+    {
+     "id": "u2-meet",
+     "en": "I meet with managers every week.",
+     "es": "Me reúno con los gerentes cada semana.",
+     "note": "meet with = reunirse con. every week = cada semana.",
+     "gap": "every"
+    },
+    {
+     "id": "u2-risks",
+     "en": "I identify risks.",
+     "es": "Identifico riesgos.",
+     "note": "risk = riesgo. hazard = peligro (la fuente del riesgo).",
+     "gap": "identify"
+    }
+   ],
+   "tip": {
+    "title": "Presente simple para tu rutina",
+    "body": [
+     "Para lo que haces normalmente se usa el verbo base: I inspect, I train, I write.",
+     "No uses I'm inspect. Es I inspect o I'm inspecting (ahora mismo)."
+    ],
+    "examples": [
+     {
+      "en": "I inspect the plant every day.",
+      "es": "Inspecciono la planta todos los días."
+     },
+     {
+      "en": "I'm inspecting the lab now.",
+      "es": "Estoy inspeccionando el laboratorio ahora."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "El jefe pregunta",
+    "setting": "Chief Ortiz quiere saber qué harás en la estación.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "What are your responsibilities?",
+      "es": "¿Cuáles son tus responsabilidades?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm responsible for safety. I inspect work areas and identify risks.",
+      "es": "Soy responsable de la seguridad. Inspecciono áreas de trabajo e identifico riesgos.",
+      "choices": [
+       {
+        "en": "I'm responsible for safety. I inspect work areas and identify risks.",
+        "ok": true,
+        "why": "Responsable de + dos acciones concretas: muy profesional."
+       },
+       {
+        "en": "I'm responsible of safety.",
+        "ok": false,
+        "why": "Es responsible for."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Do you train people too?",
+      "es": "¿También capacitas gente?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I train new employees.",
+      "es": "Sí, capacito a los empleados nuevos.",
+      "choices": [
+       {
+        "en": "Yes, I train new employees.",
+        "ok": true,
+        "why": "Verbo base para rutina."
+       },
+       {
+        "en": "Yes, I'm train new employees.",
+        "ok": false,
+        "why": "Sin am: I train."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Good. Start with the lab.",
+      "es": "Bien. Empieza por el laboratorio."
+     }
+    ]
+   }
+  },
+  {
+   "id": "u2l4",
+   "title": "Safety first",
+   "minutes": 22,
+   "phrases": [
+    {
+     "id": "u2-ppe",
+     "en": "Wear your PPE.",
+     "es": "Usa tu EPP.",
+     "note": "PPE = personal protective equipment, el EPP. wear = llevar puesto.",
+     "gap": "Wear"
+    },
+    {
+     "id": "u2-hardhat",
+     "en": "Put on your hard hat.",
+     "es": "Ponte el casco.",
+     "note": "put on = ponerse. hard hat = casco.",
+     "gap": "hard"
+    },
+    {
+     "id": "u2-exit",
+     "en": "Where is the emergency exit?",
+     "es": "¿Dónde está la salida de emergencia?",
+     "note": "exit = salida.",
+     "gap": "exit"
+    },
+    {
+     "id": "u2-firstaid",
+     "en": "We need a first aid kit.",
+     "es": "Necesitamos un botiquín.",
+     "note": "first aid kit = botiquín de primeros auxilios.",
+     "gap": "aid"
+    },
+    {
+     "id": "u2-careful",
+     "en": "Be careful, the floor is wet.",
+     "es": "Cuidado, el piso está mojado.",
+     "note": "Be careful = ten cuidado.",
+     "gap": "careful"
+    },
+    {
+     "id": "u2-dont",
+     "en": "Don't touch that.",
+     "es": "No toques eso.",
+     "note": "Don't + verbo para prohibiciones.",
+     "gap": "touch"
+    }
+   ],
+   "tip": {
+    "title": "Dar instrucciones",
+    "body": [
+     "Para una instrucción usa el verbo solo, sin sujeto: Wear, Put on, Check.",
+     "Para prohibir: Don't + verbo. Don't run. Don't touch."
+    ],
+    "examples": [
+     {
+      "en": "Check the exit.",
+      "es": "Revisa la salida."
+     },
+     {
+      "en": "Don't run.",
+      "es": "No corras."
+     },
+     {
+      "en": "Wear gloves.",
+      "es": "Usa guantes."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Inspección del laboratorio",
+    "setting": "Haces tu primera inspección con el Dr. Kim.",
+    "lines": [
+     {
+      "who": "Dr. Kim",
+      "en": "Can I go in?",
+      "es": "¿Puedo entrar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Wait. Put on your hard hat and wear your PPE.",
+      "es": "Espera. Ponte el casco y usa tu EPP.",
+      "choices": [
+       {
+        "en": "Wait. Put on your hard hat and wear your PPE.",
+        "ok": true,
+        "why": "Instrucciones con el verbo solo: claro y directo."
+       },
+       {
+        "en": "Wait. You put on hard hat.",
+        "ok": false,
+        "why": "Instrucción sin you y con your: Put on your hard hat."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "OK. What about this box?",
+      "es": "Bien. ¿Y esta caja?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Don't touch that. Be careful, the floor is wet.",
+      "es": "No toques eso. Cuidado, el piso está mojado.",
+      "choices": [
+       {
+        "en": "Don't touch that. Be careful, the floor is wet.",
+        "ok": true,
+        "why": "Prohibición con Don't y advertencia con Be careful."
+       },
+       {
+        "en": "No touch that.",
+        "ok": false,
+        "why": "Para prohibir: Don't touch."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "You're good at this!",
+      "es": "¡Eres buena en esto!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "u2l5",
+   "title": "Tell me about your job",
+   "minutes": 24,
+   "phrases": [
+    {
+     "id": "u2-tellme",
+     "en": "Tell me about your job.",
+     "es": "Cuénteme sobre su trabajo.",
+     "note": "Pregunta clásica de entrevista. Prepara 3 o 4 frases de respuesta.",
+     "gap": "about"
+    },
+    {
+     "id": "u2-currently",
+     "en": "Currently, I work as an executive.",
+     "es": "Actualmente trabajo como ejecutiva.",
+     "note": "currently = actualmente. Ojo: actually significa en realidad.",
+     "gap": "Currently"
+    },
+    {
+     "id": "u2-main",
+     "en": "My main responsibility is safety.",
+     "es": "Mi principal responsabilidad es la seguridad.",
+     "note": "main = principal.",
+     "gap": "main"
+    },
+    {
+     "id": "u2-enjoy",
+     "en": "I enjoy working with people.",
+     "es": "Disfruto trabajar con personas.",
+     "note": "enjoy + verbo con -ing.",
+     "gap": "enjoy"
+    },
+    {
+     "id": "u2-goal",
+     "en": "My goal is to grow professionally.",
+     "es": "Mi meta es crecer profesionalmente.",
+     "note": "goal = meta.",
+     "gap": "goal"
+    },
+    {
+     "id": "u2-why",
+     "en": "That's why I'm learning English.",
+     "es": "Por eso estoy aprendiendo inglés.",
+     "note": "That's why = por eso. Gran conector para entrevistas.",
+     "gap": "why"
+    }
+   ],
+   "tip": {
+    "title": "Currently, no actually",
+    "body": [
+     "Actualmente = currently. Actually = en realidad.",
+     "Es uno de los falsos amigos más comunes en entrevistas."
+    ],
+    "examples": [
+     {
+      "en": "Currently, I live in Bogotá.",
+      "es": "Actualmente vivo en Bogotá."
+     },
+     {
+      "en": "Actually, I'm from Medellín.",
+      "es": "En realidad, soy de Medellín."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Entrevista de prueba",
+    "setting": "Simulacro: el entrevistador te pregunta por tu trabajo.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Tell me about your job.",
+      "es": "Cuénteme sobre su trabajo."
+     },
+     {
+      "who": "Mafe",
+      "en": "Currently, I work as an executive. My main responsibility is safety.",
+      "es": "Actualmente trabajo como ejecutiva. Mi principal responsabilidad es la seguridad.",
+      "choices": [
+       {
+        "en": "Currently, I work as an executive. My main responsibility is safety.",
+        "ok": true,
+        "why": "Currently para el presente y main para lo principal."
+       },
+       {
+        "en": "Actually, I work as an executive.",
+        "ok": false,
+        "why": "Actually significa en realidad. Usa currently."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Do you like it?",
+      "es": "¿Le gusta?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I enjoy working with people.",
+      "es": "Sí, disfruto trabajar con personas.",
+      "choices": [
+       {
+        "en": "Yes, I enjoy working with people.",
+        "ok": true,
+        "why": "enjoy + -ing."
+       },
+       {
+        "en": "Yes, I enjoy work with people.",
+        "ok": false,
+        "why": "Después de enjoy va -ing: working."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Why are you learning English?",
+      "es": "¿Por qué está aprendiendo inglés?"
+     },
+     {
+      "who": "Mafe",
+      "en": "My goal is to grow professionally. That's why I'm learning English.",
+      "es": "Mi meta es crecer profesionalmente. Por eso estoy aprendiendo inglés.",
+      "choices": [
+       {
+        "en": "My goal is to grow professionally. That's why I'm learning English.",
+        "ok": true,
+        "why": "Meta + conector That's why: respuesta redonda."
+       },
+       {
+        "en": "My goal is grow professionally.",
+        "ok": false,
+        "why": "Falta to: My goal is to grow."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Excellent answer.",
+      "es": "Excelente respuesta."
+     }
+    ]
+   }
+  }
+ ]
+}

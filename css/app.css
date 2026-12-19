@@ -37,7 +37,7 @@ header.hi{display:flex;justify-content:space-between;align-items:center;padding:
 .hero{position:relative}
 .hero svg{display:block;width:100%;height:auto}
 .hero .cap{position:absolute;left:18px;top:14px;right:18px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.4)}
-.hero .cap small{font-size:14px;font-weight:600}
+.hero .cap{display:block}.hero .cap small{display:block;font-size:14px;font-weight:600}
 .today{background:var(--ink);color:var(--bg);margin:-28px 18px 0;position:relative;border-radius:22px;padding:20px}
 .today .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .today .min{font-family:var(--hd);font-size:44px;font-weight:800;color:var(--or);line-height:1}
@@ -115,3 +115,4 @@ header.hi{display:flex;justify-content:space-between;align-items:center;padding:
 .empty{padding:40px 18px;color:var(--mute)}
 @media(prefers-reduced-motion:no-preference){.today{animation:up .5s ease both}@keyframes up{from{transform:translateY(16px);opacity:0}}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.line small[hidden]{display:none}
