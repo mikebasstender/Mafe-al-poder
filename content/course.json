@@ -70,15 +70,18 @@
   },
   "u3": {
    "week": 3,
-   "title": "My day"
+   "title": "My day",
+   "file": "content/units/u3.json"
   },
   "u4": {
    "week": 4,
-   "title": "Numbers, time and dates"
+   "title": "Numbers, time and dates",
+   "file": "content/units/u4.json"
   },
   "u5": {
    "week": 5,
-   "title": "Can you repeat that?"
+   "title": "Can you repeat that?",
+   "file": "content/units/u5.json"
   },
   "u6": {
    "week": 6,

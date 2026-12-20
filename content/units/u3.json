@@ -1,0 +1,526 @@
+{
+ "id": "u3",
+ "title": "My day",
+ "chapter": {
+  "kicker": "Capítulo 3, Routine",
+  "title": "Una rutina extraña",
+  "paragraphs": [
+   {
+    "en": "Every day at the station is the same.",
+    "es": "Todos los días en la estación son iguales."
+   },
+   {
+    "en": "Mafe wakes up at six. She drinks coffee and checks the doors.",
+    "es": "Mafe se despierta a las seis. Toma café y revisa las puertas."
+   },
+   {
+    "en": "Dr. Kim usually works in the lab until midnight.",
+    "es": "El Dr. Kim normalmente trabaja en el laboratorio hasta la medianoche."
+   },
+   {
+    "en": "But today Sam doesn't come to breakfast. He never misses breakfast.",
+    "es": "Pero hoy Sam no viene al desayuno. Él nunca falta al desayuno."
+   },
+   {
+    "en": "Mafe goes to his room. The door is open. The room is empty.",
+    "es": "Mafe va a su cuarto. La puerta está abierta. El cuarto está vacío."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿A qué hora se despierta Mafe?",
+    "options": [
+     "A las cinco",
+     "A las seis",
+     "A las siete"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Quién no viene al desayuno?",
+    "options": [
+     "Sam",
+     "Dr. Kim",
+     "Chief Ortiz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cómo está el cuarto de Sam?",
+    "options": [
+     "Desordenado",
+     "Cerrado",
+     "Vacío"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Morning routine",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I wake up at six.",
+     "es": "Me despierto a las seis.",
+     "note": "wake up = despertarse. Con horas se usa at.",
+     "gap": "wake",
+     "id": "u3-i-wake-up-at"
+    },
+    {
+     "en": "I take a shower.",
+     "es": "Me ducho.",
+     "note": "En inglés no se dice me ducho, se dice tomo una ducha: take a shower.",
+     "gap": "shower",
+     "id": "u3-i-take-a-shower"
+    },
+    {
+     "en": "I have breakfast at seven.",
+     "es": "Desayuno a las siete.",
+     "note": "have breakfast = desayunar. have lunch, have dinner.",
+     "gap": "breakfast",
+     "id": "u3-i-have-breakfast-at"
+    },
+    {
+     "en": "I go to work by car.",
+     "es": "Voy al trabajo en carro.",
+     "note": "by car, by bus, on foot (a pie).",
+     "gap": "work",
+     "id": "u3-i-go-to-work"
+    },
+    {
+     "en": "I start work at eight.",
+     "es": "Empiezo a trabajar a las ocho.",
+     "note": "start = empezar.",
+     "gap": "start",
+     "id": "u3-i-start-work-at"
+    },
+    {
+     "en": "I'm never late.",
+     "es": "Nunca llego tarde.",
+     "note": "never = nunca. Va antes del verbo, pero después de am/is/are.",
+     "gap": "never",
+     "id": "u3-i-m-never-late"
+    }
+   ],
+   "tip": {
+    "title": "Presente simple: tu rutina",
+    "body": [
+     "Para hábitos se usa el verbo base: I work, I wake up, I go.",
+     "Las horas van con at: at six, at 7:30."
+    ],
+    "examples": [
+     {
+      "en": "I wake up at six.",
+      "es": "Me despierto a las seis."
+     },
+     {
+      "en": "I go to bed at ten.",
+      "es": "Me acuesto a las diez."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Charla en el desayuno",
+    "setting": "El Dr. Kim te pregunta por tu mañana.",
+    "lines": [
+     {
+      "who": "Dr. Kim",
+      "en": "What time do you wake up?",
+      "es": "¿A qué hora te despiertas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I wake up at six.",
+      "es": "Me despierto a las seis.",
+      "choices": [
+       {
+        "en": "I wake up at six.",
+        "ok": true,
+        "why": "Hora con at."
+       },
+       {
+        "en": "I wake up in six.",
+        "ok": false,
+        "why": "Con horas se usa at."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "That's early! Do you have breakfast?",
+      "es": "¡Qué temprano! ¿Desayunas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I have breakfast at seven.",
+      "es": "Sí, desayuno a las siete.",
+      "choices": [
+       {
+        "en": "Yes, I have breakfast at seven.",
+        "ok": true,
+        "why": "have breakfast = desayunar."
+       },
+       {
+        "en": "Yes, I take breakfast at seven.",
+        "ok": false,
+        "why": "Se dice have breakfast."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u3l1"
+  },
+  {
+   "title": "At work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I check my emails first.",
+     "es": "Primero reviso mis correos.",
+     "note": "first = primero. check = revisar.",
+     "gap": "check",
+     "id": "u3-i-check-my-emails"
+    },
+    {
+     "en": "I have meetings in the morning.",
+     "es": "Tengo reuniones en la mañana.",
+     "note": "in the morning, in the afternoon, in the evening.",
+     "gap": "meetings",
+     "id": "u3-i-have-meetings-in"
+    },
+    {
+     "en": "I have lunch at one.",
+     "es": "Almuerzo a la una.",
+     "note": "have lunch = almorzar.",
+     "gap": "lunch",
+     "id": "u3-i-have-lunch-at"
+    },
+    {
+     "en": "In the afternoon I visit the plant.",
+     "es": "En la tarde visito la planta.",
+     "note": "plant = planta industrial.",
+     "gap": "afternoon",
+     "id": "u3-in-the-afternoon-i"
+    },
+    {
+     "en": "I finish work at five.",
+     "es": "Termino de trabajar a las cinco.",
+     "note": "finish = terminar.",
+     "gap": "finish",
+     "id": "u3-i-finish-work-at"
+    },
+    {
+     "en": "I'm very busy.",
+     "es": "Estoy muy ocupada.",
+     "note": "busy = ocupada.",
+     "gap": "busy",
+     "id": "u3-i-m-very-busy"
+    }
+   ],
+   "tip": {
+    "title": "Partes del día",
+    "body": [
+     "in the morning = en la mañana",
+     "in the afternoon = en la tarde",
+     "in the evening = en la noche (temprano)",
+     "at night = de noche"
+    ],
+    "examples": [
+     {
+      "en": "I study at night.",
+      "es": "Estudio de noche."
+     },
+     {
+      "en": "I have meetings in the morning.",
+      "es": "Tengo reuniones en la mañana."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Pregunta de Recursos Humanos",
+    "setting": "Te preguntan cómo es un día de trabajo.",
+    "lines": [
+     {
+      "who": "HR Manager",
+      "en": "Tell me about a normal day at work.",
+      "es": "Cuénteme cómo es un día normal de trabajo."
+     },
+     {
+      "who": "Mafe",
+      "en": "I check my emails first. I have meetings in the morning.",
+      "es": "Primero reviso mis correos. Tengo reuniones en la mañana.",
+      "choices": [
+       {
+        "en": "I check my emails first. I have meetings in the morning.",
+        "ok": true,
+        "why": "Secuencia clara con first."
+       },
+       {
+        "en": "I check my emails first. I have meetings on the morning.",
+        "ok": false,
+        "why": "Es in the morning."
+       }
+      ]
+     },
+     {
+      "who": "HR Manager",
+      "en": "And in the afternoon?",
+      "es": "¿Y en la tarde?"
+     },
+     {
+      "who": "Mafe",
+      "en": "In the afternoon I visit the plant.",
+      "es": "En la tarde visito la planta.",
+      "choices": [
+       {
+        "en": "In the afternoon I visit the plant.",
+        "ok": true,
+        "why": "Parte del día + actividad."
+       },
+       {
+        "en": "In the afternoon I visiting the plant.",
+        "ok": false,
+        "why": "Para rutina: I visit."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u3l2"
+  },
+  {
+   "title": "He works, she works",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "My boss works in Bogotá.",
+     "es": "Mi jefe trabaja en Bogotá.",
+     "note": "Con he, she, it el verbo lleva -s: works.",
+     "gap": "works",
+     "id": "u3-my-boss-works-in"
+    },
+    {
+     "en": "She lives near the office.",
+     "es": "Ella vive cerca de la oficina.",
+     "note": "live → lives.",
+     "gap": "lives",
+     "id": "u3-she-lives-near-the"
+    },
+    {
+     "en": "He goes to the gym every day.",
+     "es": "Él va al gimnasio todos los días.",
+     "note": "go → goes. do → does.",
+     "gap": "goes",
+     "id": "u3-he-goes-to-the"
+    },
+    {
+     "en": "Does she work on Saturdays?",
+     "es": "¿Ella trabaja los sábados?",
+     "note": "Pregunta con he/she: Does + verbo sin -s.",
+     "gap": "Does",
+     "id": "u3-does-she-work-on"
+    },
+    {
+     "en": "He doesn't drink coffee.",
+     "es": "Él no toma café.",
+     "note": "Negativo con he/she: doesn't + verbo sin -s.",
+     "gap": "doesn't",
+     "id": "u3-he-doesn-t-drink"
+    },
+    {
+     "en": "My team works very hard.",
+     "es": "Mi equipo trabaja muy duro.",
+     "note": "team = it, por eso works.",
+     "gap": "hard",
+     "id": "u3-my-team-works-very"
+    }
+   ],
+   "tip": {
+    "title": "La -s de he, she, it",
+    "body": [
+     "Con he, she, it el verbo lleva -s: he works, she lives.",
+     "En preguntas y negaciones la -s pasa a does: Does he work? He doesn't work."
+    ],
+    "examples": [
+     {
+      "en": "She works.",
+      "es": "Ella trabaja."
+     },
+     {
+      "en": "Does she work?",
+      "es": "¿Ella trabaja?"
+     },
+     {
+      "en": "She doesn't work.",
+      "es": "Ella no trabaja."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "¿Dónde está Sam?",
+    "setting": "Le preguntas al jefe por Sam.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Does Sam work in the lab?",
+      "es": "¿Sam trabaja en el laboratorio?",
+      "choices": [
+       {
+        "en": "Does Sam work in the lab?",
+        "ok": true,
+        "why": "Pregunta con Does + verbo base."
+       },
+       {
+        "en": "Do Sam works in the lab?",
+        "ok": false,
+        "why": "Con he/she: Does + work, sin -s."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "No, he works in the garage.",
+      "es": "No, trabaja en el garaje."
+     },
+     {
+      "who": "Mafe",
+      "en": "He doesn't answer the radio.",
+      "es": "No contesta el radio.",
+      "choices": [
+       {
+        "en": "He doesn't answer the radio.",
+        "ok": true,
+        "why": "Negación con doesn't + verbo base."
+       },
+       {
+        "en": "He don't answer the radio.",
+        "ok": false,
+        "why": "Con he se usa doesn't."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u3l3"
+  },
+  {
+   "title": "How often?",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I always drink coffee in the morning.",
+     "es": "Siempre tomo café en la mañana.",
+     "note": "always = siempre.",
+     "gap": "always",
+     "id": "u3-i-always-drink-coffee"
+    },
+    {
+     "en": "I usually work from home on Fridays.",
+     "es": "Normalmente trabajo desde casa los viernes.",
+     "note": "usually = normalmente. Días con on.",
+     "gap": "usually",
+     "id": "u3-i-usually-work-from"
+    },
+    {
+     "en": "I sometimes study on the weekend.",
+     "es": "A veces estudio el fin de semana.",
+     "note": "sometimes = a veces.",
+     "gap": "sometimes",
+     "id": "u3-i-sometimes-study-on"
+    },
+    {
+     "en": "I never work on Sundays.",
+     "es": "Nunca trabajo los domingos.",
+     "note": "never = nunca.",
+     "gap": "Sundays",
+     "id": "u3-i-never-work-on"
+    },
+    {
+     "en": "How often do you exercise?",
+     "es": "¿Con qué frecuencia haces ejercicio?",
+     "note": "How often = con qué frecuencia.",
+     "gap": "often",
+     "id": "u3-how-often-do-you"
+    },
+    {
+     "en": "Twice a week.",
+     "es": "Dos veces por semana.",
+     "note": "once = una vez, twice = dos veces, three times = tres veces.",
+     "gap": "Twice",
+     "id": "u3-twice-a-week"
+    }
+   ],
+   "tip": {
+    "title": "Palabras de frecuencia",
+    "body": [
+     "Van antes del verbo: I always drink, I never work.",
+     "Pero después de am/is/are: I'm always busy."
+    ],
+    "examples": [
+     {
+      "en": "I'm always busy.",
+      "es": "Siempre estoy ocupada."
+     },
+     {
+      "en": "I never eat meat.",
+      "es": "Nunca como carne."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Entrevista de bienestar",
+    "setting": "La enfermera de la estación hace preguntas de salud.",
+    "lines": [
+     {
+      "who": "Nurse",
+      "en": "How often do you exercise?",
+      "es": "¿Con qué frecuencia haces ejercicio?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Twice a week.",
+      "es": "Dos veces por semana.",
+      "choices": [
+       {
+        "en": "Twice a week.",
+        "ok": true,
+        "why": "Respuesta corta y natural."
+       },
+       {
+        "en": "Two times for week.",
+        "ok": false,
+        "why": "Se dice twice a week."
+       }
+      ]
+     },
+     {
+      "who": "Nurse",
+      "en": "Do you drink coffee?",
+      "es": "¿Tomas café?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I always drink coffee in the morning.",
+      "es": "Sí, siempre tomo café en la mañana.",
+      "choices": [
+       {
+        "en": "Yes, I always drink coffee in the morning.",
+        "ok": true,
+        "why": "always antes del verbo."
+       },
+       {
+        "en": "Yes, I drink always coffee.",
+        "ok": false,
+        "why": "always va antes del verbo."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u3l4"
+  }
+ ]
+}

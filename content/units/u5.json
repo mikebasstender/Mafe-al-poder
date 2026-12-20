@@ -1,0 +1,525 @@
+{
+ "id": "u5",
+ "title": "Can you repeat that?",
+ "chapter": {
+  "kicker": "Capítulo 5, The Radio",
+  "title": "Una voz en el radio",
+  "paragraphs": [
+   {
+    "en": "At night, the radio makes a noise. A voice speaks very fast.",
+    "es": "De noche, el radio hace un ruido. Una voz habla muy rápido."
+   },
+   {
+    "en": "\"Sorry, can you speak more slowly?\" Mafe says.",
+    "es": "\"Perdón, ¿puede hablar más despacio?\", dice Mafe."
+   },
+   {
+    "en": "\"This is Sam. I'm in the garage. I don't feel well.\"",
+    "es": "\"Soy Sam. Estoy en el garaje. No me siento bien.\""
+   },
+   {
+    "en": "\"Stay there, Sam. Don't open the door.\"",
+    "es": "\"Quédate ahí, Sam. No abras la puerta.\""
+   },
+   {
+    "en": "Mafe calls Chief Ortiz. Day Zero is not a joke.",
+    "es": "Mafe llama al jefe Ortiz. El Día Cero no es un chiste."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Dónde está Sam?",
+    "options": [
+     "En el laboratorio",
+     "En el garaje",
+     "En la cafetería"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué le pide Mafe a la voz?",
+    "options": [
+     "Hablar más despacio",
+     "Hablar más fuerte",
+     "Repetir su nombre"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Cómo se siente Sam?",
+    "options": [
+     "Bien",
+     "Cansado",
+     "No se siente bien"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Survival phrases",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Sorry, I didn't catch that.",
+     "es": "Perdón, no te entendí.",
+     "note": "catch = captar. Más natural que I don't understand.",
+     "gap": "catch",
+     "id": "u5-sorry-i-didn-t"
+    },
+    {
+     "en": "Could you say that again?",
+     "es": "¿Podrías decirlo otra vez?",
+     "note": "Could es más amable que can.",
+     "gap": "again",
+     "id": "u5-could-you-say-that"
+    },
+    {
+     "en": "What do you mean?",
+     "es": "¿Qué quieres decir?",
+     "note": "Para pedir que expliquen una idea.",
+     "gap": "mean",
+     "id": "u5-what-do-you-mean"
+    },
+    {
+     "en": "Do you mean...?",
+     "es": "¿Quieres decir...?",
+     "note": "Para confirmar que entendiste.",
+     "gap": "mean",
+     "id": "u5-do-you-mean"
+    },
+    {
+     "en": "Let me think.",
+     "es": "Déjame pensar.",
+     "note": "Gana tiempo sin quedarte callada.",
+     "gap": "think",
+     "id": "u5-let-me-think"
+    },
+    {
+     "en": "That's a good question.",
+     "es": "Es una buena pregunta.",
+     "note": "Clásico de entrevistas para pensar la respuesta.",
+     "gap": "question",
+     "id": "u5-that-s-a-good"
+    }
+   ],
+   "tip": {
+    "title": "Pedir aclaración es una habilidad",
+    "body": [
+     "En un examen oral, pedir que repitan no te quita puntos. Quedarte callada sí.",
+     "Usa Could you say that again? o Sorry, I didn't catch that."
+    ],
+    "examples": [
+     {
+      "en": "Sorry, I didn't catch that.",
+      "es": "Perdón, no te entendí."
+     },
+     {
+      "en": "Could you speak more slowly?",
+      "es": "¿Podría hablar más despacio?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Una pregunta difícil",
+    "setting": "En el examen oral te hacen una pregunta rápida.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "What kind of work do you do every day?",
+      "es": "¿Qué tipo de trabajo haces cada día?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, I didn't catch that. Could you say that again?",
+      "es": "Perdón, no te entendí. ¿Podrías repetirlo?",
+      "choices": [
+       {
+        "en": "Sorry, I didn't catch that. Could you say that again?",
+        "ok": true,
+        "why": "Pedir que repitan es mejor que adivinar."
+       },
+       {
+        "en": "Yes.",
+        "ok": false,
+        "why": "Responder sin entender es arriesgado."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "What kind of work do you do every day?",
+      "es": "¿Qué tipo de trabajo haces cada día?"
+     },
+     {
+      "who": "Mafe",
+      "en": "That's a good question. I inspect work areas.",
+      "es": "Es una buena pregunta. Inspecciono áreas de trabajo.",
+      "choices": [
+       {
+        "en": "That's a good question. I inspect work areas.",
+        "ok": true,
+        "why": "Ganas tiempo y respondes."
+       },
+       {
+        "en": "That's a good question. I inspecting work areas.",
+        "ok": false,
+        "why": "Rutina: I inspect."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u5l1"
+  },
+  {
+   "title": "Small talk",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "How was your weekend?",
+     "es": "¿Qué tal tu fin de semana?",
+     "note": "Pregunta típica del lunes.",
+     "gap": "weekend",
+     "id": "u5-how-was-your-weekend"
+    },
+    {
+     "en": "It was great, thanks.",
+     "es": "Estuvo muy bien, gracias.",
+     "note": "was = pasado de is.",
+     "gap": "great",
+     "id": "u5-it-was-great-thanks"
+    },
+    {
+     "en": "Nice weather today!",
+     "es": "¡Qué buen clima hoy!",
+     "note": "Hablar del clima rompe el hielo.",
+     "gap": "weather",
+     "id": "u5-nice-weather-today"
+    },
+    {
+     "en": "Have a nice day!",
+     "es": "¡Que tengas un buen día!",
+     "note": "Despedida amable.",
+     "gap": "nice",
+     "id": "u5-have-a-nice-day"
+    },
+    {
+     "en": "See you tomorrow.",
+     "es": "Nos vemos mañana.",
+     "note": "tomorrow = mañana (el día).",
+     "gap": "tomorrow",
+     "id": "u5-see-you-tomorrow"
+    },
+    {
+     "en": "Take care.",
+     "es": "Cuídate.",
+     "note": "Despedida cálida.",
+     "gap": "care",
+     "id": "u5-take-care"
+    }
+   ],
+   "tip": {
+    "title": "Was y were",
+    "body": [
+     "was = pasado de am/is: It was great. I was tired.",
+     "were = pasado de are: You were late. They were happy."
+    ],
+    "examples": [
+     {
+      "en": "It was great.",
+      "es": "Estuvo genial."
+     },
+     {
+      "en": "We were busy.",
+      "es": "Estuvimos ocupados."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Lunes en la estación",
+    "setting": "Laura te saluda en el pasillo.",
+    "lines": [
+     {
+      "who": "Laura",
+      "en": "Hi Mafe! How was your weekend?",
+      "es": "¡Hola Mafe! ¿Qué tal tu fin de semana?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It was great, thanks. And yours?",
+      "es": "Estuvo muy bien, gracias. ¿Y el tuyo?",
+      "choices": [
+       {
+        "en": "It was great, thanks. And yours?",
+        "ok": true,
+        "why": "Respondes y devuelves la pregunta."
+       },
+       {
+        "en": "It is great, thanks.",
+        "ok": false,
+        "why": "El fin de semana ya pasó: was."
+       }
+      ]
+     },
+     {
+      "who": "Laura",
+      "en": "Quiet. See you at the meeting.",
+      "es": "Tranquilo. Nos vemos en la reunión."
+     },
+     {
+      "who": "Mafe",
+      "en": "See you. Have a nice day!",
+      "es": "Nos vemos. ¡Que tengas buen día!",
+      "choices": [
+       {
+        "en": "See you. Have a nice day!",
+        "ok": true,
+        "why": "Cierre amable."
+       },
+       {
+        "en": "See you. Have a good days!",
+        "ok": false,
+        "why": "Es a nice day, singular."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u5l2"
+  },
+  {
+   "title": "Questions about you",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Tell me about yourself.",
+     "es": "Háblame de ti.",
+     "note": "La pregunta número uno de toda entrevista.",
+     "gap": "yourself",
+     "id": "u5-tell-me-about-yourself"
+    },
+    {
+     "en": "What do you do in your free time?",
+     "es": "¿Qué haces en tu tiempo libre?",
+     "note": "free time = tiempo libre.",
+     "gap": "free",
+     "id": "u5-what-do-you-do"
+    },
+    {
+     "en": "I like music and series.",
+     "es": "Me gusta la música y las series.",
+     "note": "series se escribe igual en singular y plural.",
+     "gap": "music",
+     "id": "u5-i-like-music-and"
+    },
+    {
+     "en": "I love reading.",
+     "es": "Me encanta leer.",
+     "note": "love/like + -ing: reading, listening.",
+     "gap": "reading",
+     "id": "u5-i-love-reading"
+    },
+    {
+     "en": "Why do you want this job?",
+     "es": "¿Por qué quieres este trabajo?",
+     "note": "Prepárala para tu entrevista.",
+     "gap": "want",
+     "id": "u5-why-do-you-want"
+    },
+    {
+     "en": "Because I want to grow.",
+     "es": "Porque quiero crecer.",
+     "note": "Because = porque (respuesta). Why = por qué (pregunta).",
+     "gap": "Because",
+     "id": "u5-because-i-want-to"
+    }
+   ],
+   "tip": {
+    "title": "like + -ing",
+    "body": [
+     "Para gustos de actividades: I like reading, I love listening to music.",
+     "Ojo: listen TO music."
+    ],
+    "examples": [
+     {
+      "en": "I like reading.",
+      "es": "Me gusta leer."
+     },
+     {
+      "en": "I love listening to music.",
+      "es": "Me encanta escuchar música."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Entrevista: preguntas personales",
+    "setting": "El entrevistador quiere conocerte.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Tell me about yourself.",
+      "es": "Háblame de ti."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm Mafe. I'm from Colombia and I study occupational health and safety.",
+      "es": "Soy Mafe. Soy de Colombia y estudio seguridad y salud en el trabajo.",
+      "choices": [
+       {
+        "en": "I'm Mafe. I'm from Colombia and I study occupational health and safety.",
+        "ok": true,
+        "why": "Nombre, origen y estudios: perfecto."
+       },
+       {
+        "en": "I'm Mafe. I have thirty-five years.",
+        "ok": false,
+        "why": "La edad no es necesaria, y se diría I'm thirty-five."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "What do you do in your free time?",
+      "es": "¿Qué hace en su tiempo libre?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I love reading and listening to music.",
+      "es": "Me encanta leer y escuchar música.",
+      "choices": [
+       {
+        "en": "I love reading and listening to music.",
+        "ok": true,
+        "why": "love + -ing y listening to."
+       },
+       {
+        "en": "I love read and listen music.",
+        "ok": false,
+        "why": "love + -ing, y listen to."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u5l3"
+  },
+  {
+   "title": "Review: one minute about me",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me tell you about my day.",
+     "es": "Déjame contarte sobre mi día.",
+     "note": "Frase de apertura para hablar 1 minuto.",
+     "gap": "tell",
+     "id": "u5-let-me-tell-you"
+    },
+    {
+     "en": "First, I...",
+     "es": "Primero, yo...",
+     "note": "Conector para empezar.",
+     "gap": "First",
+     "id": "u5-first-i"
+    },
+    {
+     "en": "Then, I...",
+     "es": "Luego, yo...",
+     "note": "Conector para seguir.",
+     "gap": "Then",
+     "id": "u5-then-i"
+    },
+    {
+     "en": "After that, I...",
+     "es": "Después de eso, yo...",
+     "note": "Otro conector de secuencia.",
+     "gap": "After",
+     "id": "u5-after-that-i"
+    },
+    {
+     "en": "Finally, I...",
+     "es": "Por último, yo...",
+     "note": "Conector para terminar.",
+     "gap": "Finally",
+     "id": "u5-finally-i"
+    },
+    {
+     "en": "That's all. Thank you.",
+     "es": "Eso es todo. Gracias.",
+     "note": "Cierre limpio de una presentación.",
+     "gap": "all",
+     "id": "u5-that-s-all-thank"
+    }
+   ],
+   "tip": {
+    "title": "Conectores de secuencia",
+    "body": [
+     "First → Then → After that → Finally.",
+     "Con estos cuatro puedes hablar 1 minuto de cualquier proceso."
+    ],
+    "examples": [
+     {
+      "en": "First, I check the area.",
+      "es": "Primero reviso el área."
+     },
+     {
+      "en": "Finally, I write the report.",
+      "es": "Por último escribo el informe."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Evaluación oral",
+    "setting": "Tu profe te pide hablar de tu día.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Tell me about your day.",
+      "es": "Cuéntame sobre tu día."
+     },
+     {
+      "who": "Mafe",
+      "en": "First, I wake up at six. Then, I have breakfast.",
+      "es": "Primero me despierto a las seis. Luego desayuno.",
+      "choices": [
+       {
+        "en": "First, I wake up at six. Then, I have breakfast.",
+        "ok": true,
+        "why": "Secuencia con conectores."
+       },
+       {
+        "en": "First, I wake up in six. Then, I take breakfast.",
+        "ok": false,
+        "why": "at six y have breakfast."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And at work?",
+      "es": "¿Y en el trabajo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "After that, I check my emails. Finally, I visit the plant.",
+      "es": "Después reviso mis correos. Por último visito la planta.",
+      "choices": [
+       {
+        "en": "After that, I check my emails. Finally, I visit the plant.",
+        "ok": true,
+        "why": "Excelente uso de conectores."
+       },
+       {
+        "en": "After that, I checking my emails.",
+        "ok": false,
+        "why": "Rutina: I check."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u5l4"
+  }
+ ]
+}

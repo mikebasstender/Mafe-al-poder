@@ -1,0 +1,533 @@
+{
+ "id": "u4",
+ "title": "Numbers, time and dates",
+ "chapter": {
+  "kicker": "Capítulo 4, The Code",
+  "title": "El código de la puerta",
+  "paragraphs": [
+   {
+    "en": "The lab door has a code. Dr. Kim says the numbers fast.",
+    "es": "La puerta del laboratorio tiene un código. El Dr. Kim dice los números rápido."
+   },
+   {
+    "en": "\"Four, seven, thirteen, ninety.\"",
+    "es": "\"Cuatro, siete, trece, noventa.\""
+   },
+   {
+    "en": "\"Thirteen or thirty?\" Mafe asks.",
+    "es": "\"¿Trece o treinta?\", pregunta Mafe."
+   },
+   {
+    "en": "\"Thirteen. One, three.\" The door opens at 11:45 p.m.",
+    "es": "\"Trece. Uno, tres.\" La puerta se abre a las 11:45 p.m."
+   },
+   {
+    "en": "Inside, the calendar says January 3rd. Someone wrote: DAY ZERO.",
+    "es": "Adentro, el calendario dice 3 de enero. Alguien escribió: DÍA CERO."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué número confunde Mafe?",
+    "options": [
+     "13 o 30",
+     "4 o 14",
+     "7 o 70"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿A qué hora se abre la puerta?",
+    "options": [
+     "11:15",
+     "11:45",
+     "12:45"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué escribieron en el calendario?",
+    "options": [
+     "Help",
+     "Day zero",
+     "Exit"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Numbers",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "My phone number is three, one, five...",
+     "es": "Mi número de teléfono es tres, uno, cinco...",
+     "note": "Los teléfonos se dicen número por número. El 0 se dice oh o zero.",
+     "gap": "phone",
+     "id": "u4-my-phone-number-is"
+    },
+    {
+     "en": "Thirteen, not thirty.",
+     "es": "Trece, no treinta.",
+     "note": "thirTEEN lleva la fuerza al final; THIRty al principio.",
+     "gap": "Thirteen",
+     "id": "u4-thirteen-not-thirty"
+    },
+    {
+     "en": "There are fifteen people in my team.",
+     "es": "Hay quince personas en mi equipo.",
+     "note": "There are = hay (plural).",
+     "gap": "fifteen",
+     "id": "u4-there-are-fifteen-people"
+    },
+    {
+     "en": "It costs fifty dollars.",
+     "es": "Cuesta cincuenta dólares.",
+     "note": "cost = costar.",
+     "gap": "costs",
+     "id": "u4-it-costs-fifty-dollars"
+    },
+    {
+     "en": "Ninety percent of accidents are preventable.",
+     "es": "El noventa por ciento de los accidentes se pueden prevenir.",
+     "note": "percent = por ciento. Frase muy útil en SST.",
+     "gap": "percent",
+     "id": "u4-ninety-percent-of-accidents"
+    },
+    {
+     "en": "One hundred and twenty employees.",
+     "es": "Ciento veinte empleados.",
+     "note": "En inglés británico se dice and después de hundred.",
+     "gap": "hundred",
+     "id": "u4-one-hundred-and-twenty"
+    }
+   ],
+   "tip": {
+    "title": "Teen o ty",
+    "body": [
+     "13 thirteen, 14 fourteen... llevan la fuerza al final: thir-TEEN.",
+     "30 thirty, 40 forty... llevan la fuerza al principio: THIR-ty."
+    ],
+    "examples": [
+     {
+      "en": "thirteen, thirty",
+      "es": "trece, treinta"
+     },
+     {
+      "en": "fifteen, fifty",
+      "es": "quince, cincuenta"
+     },
+     {
+      "en": "eighteen, eighty",
+      "es": "dieciocho, ochenta"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Inventario de suministros",
+    "setting": "Cuentas el material de la estación con Laura.",
+    "lines": [
+     {
+      "who": "Laura",
+      "en": "How many hard hats are there?",
+      "es": "¿Cuántos cascos hay?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There are fifteen.",
+      "es": "Hay quince.",
+      "choices": [
+       {
+        "en": "There are fifteen.",
+        "ok": true,
+        "why": "Número + There are."
+       },
+       {
+        "en": "There is fifteen.",
+        "ok": false,
+        "why": "Para plural: There are."
+       }
+      ]
+     },
+     {
+      "who": "Laura",
+      "en": "Fifteen or fifty?",
+      "es": "¿Quince o cincuenta?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Fifteen. One, five.",
+      "es": "Quince. Uno, cinco.",
+      "choices": [
+       {
+        "en": "Fifteen. One, five.",
+        "ok": true,
+        "why": "Aclarar dígito por dígito evita errores."
+       },
+       {
+        "en": "Fifty. Five, zero.",
+        "ok": false,
+        "why": "Eran quince: one, five."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u4l1"
+  },
+  {
+   "title": "What time is it?",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What time is it?",
+     "es": "¿Qué hora es?",
+     "note": "La pregunta más común sobre la hora.",
+     "gap": "time",
+     "id": "u4-what-time-is-it"
+    },
+    {
+     "en": "It's half past ten.",
+     "es": "Son las diez y media.",
+     "note": "half past = y media.",
+     "gap": "half",
+     "id": "u4-it-s-half-past"
+    },
+    {
+     "en": "It's a quarter to nine.",
+     "es": "Son las nueve menos cuarto.",
+     "note": "a quarter to = menos cuarto. a quarter past = y cuarto.",
+     "gap": "quarter",
+     "id": "u4-it-s-a-quarter"
+    },
+    {
+     "en": "The meeting is at three thirty.",
+     "es": "La reunión es a las tres y treinta.",
+     "note": "Forma fácil: decir hora y minutos: three thirty.",
+     "gap": "meeting",
+     "id": "u4-the-meeting-is-at"
+    },
+    {
+     "en": "See you at noon.",
+     "es": "Nos vemos al mediodía.",
+     "note": "noon = mediodía. midnight = medianoche.",
+     "gap": "noon",
+     "id": "u4-see-you-at-noon"
+    },
+    {
+     "en": "I'm on time.",
+     "es": "Llego a tiempo.",
+     "note": "on time = puntual.",
+     "gap": "time",
+     "id": "u4-i-m-on-time"
+    }
+   ],
+   "tip": {
+    "title": "La forma fácil de decir la hora",
+    "body": [
+     "Di la hora y luego los minutos: 10:30 = ten thirty, 8:45 = eight forty-five.",
+     "Es correcto y todos te entienden. Half past y quarter to son para reconocerlos."
+    ],
+    "examples": [
+     {
+      "en": "It's ten thirty.",
+      "es": "Son las diez y treinta."
+     },
+     {
+      "en": "It's eight forty-five.",
+      "es": "Son las ocho y cuarenta y cinco."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "La reunión de seguridad",
+    "setting": "El jefe organiza la reunión diaria.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "What time is the safety meeting?",
+      "es": "¿A qué hora es la reunión de seguridad?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The meeting is at three thirty.",
+      "es": "La reunión es a las tres y treinta.",
+      "choices": [
+       {
+        "en": "The meeting is at three thirty.",
+        "ok": true,
+        "why": "Hora con at."
+       },
+       {
+        "en": "The meeting is in three thirty.",
+        "ok": false,
+        "why": "Con horas: at."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Please be on time.",
+      "es": "Por favor, sé puntual."
+     },
+     {
+      "who": "Mafe",
+      "en": "Don't worry. I'm always on time.",
+      "es": "No te preocupes. Siempre soy puntual.",
+      "choices": [
+       {
+        "en": "Don't worry. I'm always on time.",
+        "ok": true,
+        "why": "always después de am."
+       },
+       {
+        "en": "Don't worry. I always am on time.",
+        "ok": false,
+        "why": "Después de am: I'm always."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u4l2"
+  },
+  {
+   "title": "Dates",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Today is Monday, January fourth.",
+     "es": "Hoy es lunes 4 de enero.",
+     "note": "Las fechas usan ordinales: fourth, no four.",
+     "gap": "Monday",
+     "id": "u4-today-is-monday-january"
+    },
+    {
+     "en": "My birthday is on January twentieth.",
+     "es": "Mi cumpleaños es el 20 de enero.",
+     "note": "Fechas con on. twentieth = vigésimo.",
+     "gap": "birthday",
+     "id": "u4-my-birthday-is-on"
+    },
+    {
+     "en": "The exam is in May.",
+     "es": "El examen es en mayo.",
+     "note": "Meses con in. Días con on. Horas con at.",
+     "gap": "May",
+     "id": "u4-the-exam-is-in"
+    },
+    {
+     "en": "I was born in nineteen ninety-one.",
+     "es": "Nací en 1991.",
+     "note": "Años: nineteen ninety-one (19-91). Cambia el año por el tuyo.",
+     "gap": "born",
+     "id": "u4-i-was-born-in"
+    },
+    {
+     "en": "Next week we have an inspection.",
+     "es": "La próxima semana tenemos una inspección.",
+     "note": "next week = la próxima semana. last week = la semana pasada.",
+     "gap": "Next",
+     "id": "u4-next-week-we-have"
+    },
+    {
+     "en": "What's the date today?",
+     "es": "¿Qué fecha es hoy?",
+     "note": "Pregunta por la fecha.",
+     "gap": "date",
+     "id": "u4-what-s-the-date"
+    }
+   ],
+   "tip": {
+    "title": "at, on, in",
+    "body": [
+     "at + hora: at 9:00",
+     "on + día o fecha: on Monday, on May 3rd",
+     "in + mes, año o parte del día: in May, in 2027, in the morning"
+    ],
+    "examples": [
+     {
+      "en": "at nine",
+      "es": "a las nueve"
+     },
+     {
+      "en": "on Friday",
+      "es": "el viernes"
+     },
+     {
+      "en": "in May",
+      "es": "en mayo"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Agendar la evacuación",
+    "setting": "Organizas un simulacro con el jefe.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "When is the evacuation drill?",
+      "es": "¿Cuándo es el simulacro de evacuación?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's on Friday, January eighth.",
+      "es": "Es el viernes 8 de enero.",
+      "choices": [
+       {
+        "en": "It's on Friday, January eighth.",
+        "ok": true,
+        "why": "Día con on y fecha con ordinal."
+       },
+       {
+        "en": "It's in Friday, January eight.",
+        "ok": false,
+        "why": "on Friday y eighth."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "At what time?",
+      "es": "¿A qué hora?"
+     },
+     {
+      "who": "Mafe",
+      "en": "At ten in the morning.",
+      "es": "A las diez de la mañana.",
+      "choices": [
+       {
+        "en": "At ten in the morning.",
+        "ok": true,
+        "why": "at para la hora, in the morning."
+       },
+       {
+        "en": "On ten in the morning.",
+        "ok": false,
+        "why": "Hora con at."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u4l3"
+  },
+  {
+   "title": "Spelling",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "How do you spell your name?",
+     "es": "¿Cómo se deletrea su nombre?",
+     "note": "spell = deletrear.",
+     "gap": "spell",
+     "id": "u4-how-do-you-spell"
+    },
+    {
+     "en": "M-A-F-E.",
+     "es": "M-A-F-E.",
+     "note": "En inglés: em, ei, ef, i. Practica tu nombre completo.",
+     "id": "u4-m-a-f-e"
+    },
+    {
+     "en": "My email is mafe at company dot com.",
+     "es": "Mi correo es mafe arroba company punto com.",
+     "note": "@ = at, . = dot, _ = underscore, - = dash.",
+     "gap": "dot",
+     "id": "u4-my-email-is-mafe"
+    },
+    {
+     "en": "Can you spell that, please?",
+     "es": "¿Puede deletrearlo, por favor?",
+     "note": "Pídelo siempre con nombres y correos.",
+     "gap": "spell",
+     "id": "u4-can-you-spell-that"
+    },
+    {
+     "en": "Is that with a B or a V?",
+     "es": "¿Es con B o con V?",
+     "note": "En inglés B (bi) y V (vi) suenan diferente.",
+     "gap": "with",
+     "id": "u4-is-that-with-a"
+    },
+    {
+     "en": "Let me check.",
+     "es": "Déjeme verificar.",
+     "note": "Frase útil para ganar tiempo.",
+     "gap": "check",
+     "id": "u4-let-me-check"
+    }
+   ],
+   "tip": {
+    "title": "Letras que confunden",
+    "body": [
+     "A suena ei, E suena i, I suena ai.",
+     "G suena yi, J suena yei. B suena bi, V suena vi."
+    ],
+    "examples": [
+     {
+      "en": "A, E, I",
+      "es": "ei, i, ai"
+     },
+     {
+      "en": "G, J",
+      "es": "yi, yei"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Llamada de la central",
+    "setting": "La central necesita tus datos.",
+    "lines": [
+     {
+      "who": "Central",
+      "en": "What's your email?",
+      "es": "¿Cuál es su correo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's mafe at company dot com.",
+      "es": "Es mafe arroba company punto com.",
+      "choices": [
+       {
+        "en": "It's mafe at company dot com.",
+        "ok": true,
+        "why": "at y dot."
+       },
+       {
+        "en": "It's mafe arroba company point com.",
+        "ok": false,
+        "why": "@ = at, . = dot."
+       }
+      ]
+     },
+     {
+      "who": "Central",
+      "en": "Can you spell your name?",
+      "es": "¿Puede deletrear su nombre?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Sure. M-A-F-E.",
+      "es": "Claro. M-A-F-E.",
+      "choices": [
+       {
+        "en": "Sure. M-A-F-E.",
+        "ok": true,
+        "why": "Deletreo claro."
+       },
+       {
+        "en": "Sure. Mafe.",
+        "ok": false,
+        "why": "Te pidieron deletrear, letra por letra."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u4l4"
+  }
+ ]
+}
