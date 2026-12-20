@@ -1,0 +1,451 @@
+{
+ "id": "w65",
+ "title": "Education and learning",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Comparing systems",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The more you read, the more you learn.",
+     "es": "Entre más lees, más aprendes.",
+     "note": "The more..., the more...",
+     "gap": "more",
+     "id": "w65-the-more-you-read"
+    },
+    {
+     "en": "The earlier you start, the better.",
+     "es": "Entre más temprano empieces, mejor.",
+     "note": "The + comparative.",
+     "gap": "earlier",
+     "id": "w65-the-earlier-you-start"
+    },
+    {
+     "en": "Public universities are cheaper than private ones.",
+     "es": "Las universidades públicas son más baratas que las privadas.",
+     "note": "ones.",
+     "gap": "cheaper",
+     "id": "w65-public-universities-are-cheaper"
+    },
+    {
+     "en": "Online courses are just as good as classes.",
+     "es": "Los cursos en línea son igual de buenos que las clases.",
+     "note": "just as... as.",
+     "gap": "Online",
+     "id": "w65-online-courses-are-just"
+    },
+    {
+     "en": "Teachers are far more important than technology.",
+     "es": "Los profesores son mucho más importantes que la tecnología.",
+     "note": "far more.",
+     "gap": "far",
+     "id": "w65-teachers-are-far-more"
+    },
+    {
+     "en": "It's by far the best course I've taken.",
+     "es": "Es de lejos el mejor curso que he tomado.",
+     "note": "by far + superlative.",
+     "gap": "best",
+     "id": "w65-it-s-by-far"
+    }
+   ],
+   "tip": {
+    "title": "The more..., the more...",
+    "body": [
+     "The + comparative, the + comparative: The harder you work, the luckier you get."
+    ],
+    "examples": [
+     {
+      "en": "The sooner, the better.",
+      "es": "Entre más pronto, mejor."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Learning debate",
+    "setting": "Tom thinks apps are enough.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Apps are as good as teachers.",
+      "es": "Las apps son tan buenas como los profesores."
+     },
+     {
+      "who": "Mafe",
+      "en": "I disagree. Teachers are far more important. But the more you practice, the more you learn.",
+      "es": "No estoy de acuerdo. Los profesores son mucho más importantes. Pero entre más practicas, más aprendes.",
+      "choices": [
+       {
+        "en": "I disagree. Teachers are far more important. But the more you practice, the more you learn.",
+        "ok": true,
+        "why": "Comparatives."
+       },
+       {
+        "en": "More you practice, more you learn.",
+        "ok": false,
+        "why": "The more..., the more..."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "So apps help?",
+      "es": "¿Entonces las apps sirven?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Of course! The earlier you start, the better.",
+      "es": "¡Claro! Entre más temprano, mejor.",
+      "choices": [
+       {
+        "en": "Of course! The earlier you start, the better.",
+        "ok": true,
+        "why": "The + comparative."
+       },
+       {
+        "en": "The more early you start, the more better.",
+        "ok": false,
+        "why": "The earlier..., the better."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w65l1"
+  },
+  {
+   "title": "Learning styles",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I learn best by doing.",
+     "es": "Aprendo mejor haciendo.",
+     "note": "by + -ing.",
+     "gap": "doing",
+     "id": "w65-i-learn-best-by"
+    },
+    {
+     "en": "I'm a visual learner.",
+     "es": "Aprendo de forma visual.",
+     "note": "learner.",
+     "gap": "visual",
+     "id": "w65-i-m-a-visual"
+    },
+    {
+     "en": "Taking notes helps me remember.",
+     "es": "Tomar notas me ayuda a recordar.",
+     "note": "-ing subject.",
+     "gap": "notes",
+     "id": "w65-taking-notes-helps-me"
+    },
+    {
+     "en": "I memorize vocabulary with flashcards.",
+     "es": "Memorizo vocabulario con tarjetas.",
+     "note": "flashcards.",
+     "gap": "flashcards",
+     "id": "w65-i-memorize-vocabulary-with"
+    },
+    {
+     "en": "Teaching others is the best way to learn.",
+     "es": "Enseñar a otros es la mejor forma de aprender.",
+     "note": "Insight.",
+     "gap": "Teaching",
+     "id": "w65-teaching-others-is-the"
+    },
+    {
+     "en": "Mistakes are part of the process.",
+     "es": "Los errores son parte del proceso.",
+     "note": "Mindset.",
+     "gap": "process",
+     "id": "w65-mistakes-are-part-of"
+    }
+   ],
+   "tip": {
+    "title": "By + -ing",
+    "body": [
+     "by + -ing = haciendo: I learned by listening. You improve by practicing."
+    ],
+    "examples": [
+     {
+      "en": "I relax by reading.",
+      "es": "Me relajo leyendo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "How do you learn?",
+    "setting": "Mike asks about your style.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "How do you learn best?",
+      "es": "¿Cómo aprendes mejor?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I learn best by doing. And taking notes helps me remember.",
+      "es": "Aprendo mejor haciendo. Y tomar notas me ayuda a recordar.",
+      "choices": [
+       {
+        "en": "I learn best by doing. And taking notes helps me remember.",
+        "ok": true,
+        "why": "by + -ing."
+       },
+       {
+        "en": "I learn better doing.",
+        "ok": false,
+        "why": "by doing."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Do mistakes bother you?",
+      "es": "¿Te molestan los errores?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Not at all. Mistakes are part of the process.",
+      "es": "Para nada. Los errores son parte del proceso.",
+      "choices": [
+       {
+        "en": "Not at all. Mistakes are part of the process.",
+        "ok": true,
+        "why": "Mindset."
+       },
+       {
+        "en": "Not at all. Mistakes are part from the process.",
+        "ok": false,
+        "why": "part of."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w65l2"
+  },
+  {
+   "title": "Lifelong learning",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It's never too late to learn.",
+     "es": "Nunca es tarde para aprender.",
+     "note": "Saying.",
+     "gap": "late",
+     "id": "w65-it-s-never-too"
+    },
+    {
+     "en": "I'm studying engineering while working full time.",
+     "es": "Estudio ingeniería mientras trabajo tiempo completo.",
+     "note": "while + -ing.",
+     "gap": "full",
+     "id": "w65-i-m-studying-engineering"
+    },
+    {
+     "en": "I signed up for an online course.",
+     "es": "Me inscribí en un curso en línea.",
+     "note": "sign up for.",
+     "gap": "signed",
+     "id": "w65-i-signed-up-for"
+    },
+    {
+     "en": "I'm doing a master's degree.",
+     "es": "Estoy haciendo una maestría.",
+     "note": "master's degree.",
+     "gap": "degree",
+     "id": "w65-i-m-doing-a"
+    },
+    {
+     "en": "Balancing work and study is tough.",
+     "es": "Equilibrar trabajo y estudio es duro.",
+     "note": "tough.",
+     "gap": "tough",
+     "id": "w65-balancing-work-and-study"
+    },
+    {
+     "en": "It'll pay off in the long run.",
+     "es": "Valdrá la pena a largo plazo.",
+     "note": "pay off.",
+     "gap": "pay",
+     "id": "w65-it-ll-pay-off"
+    }
+   ],
+   "tip": {
+    "title": "Pay off",
+    "body": [
+     "pay off = dar resultados / valer la pena: Hard work pays off."
+    ],
+    "examples": [
+     {
+      "en": "All the effort paid off.",
+      "es": "Todo el esfuerzo valió la pena."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Studying and working",
+    "setting": "Oliver is impressed.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "You study and work?",
+      "es": "¿Estudias y trabajas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I'm studying engineering while working full time. It's tough.",
+      "es": "Sí, estudio ingeniería mientras trabajo tiempo completo. Es duro.",
+      "choices": [
+       {
+        "en": "Yes, I'm studying engineering while working full time. It's tough.",
+        "ok": true,
+        "why": "while + -ing."
+       },
+       {
+        "en": "Yes, I study engineering while I'm work full time.",
+        "ok": false,
+        "why": "while working."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Why do it?",
+      "es": "¿Por qué lo haces?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Because it'll pay off in the long run.",
+      "es": "Porque valdrá la pena a largo plazo.",
+      "choices": [
+       {
+        "en": "Because it'll pay off in the long run.",
+        "ok": true,
+        "why": "pay off."
+       },
+       {
+        "en": "Because it'll pay in the long run.",
+        "ok": false,
+        "why": "pay off."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w65l3"
+  },
+  {
+   "title": "Giving a talk about education",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Education opens doors.",
+     "es": "La educación abre puertas.",
+     "note": "Saying.",
+     "gap": "doors",
+     "id": "w65-education-opens-doors"
+    },
+    {
+     "en": "Not everyone has the same opportunities.",
+     "es": "No todos tienen las mismas oportunidades.",
+     "note": "Not everyone.",
+     "gap": "opportunities",
+     "id": "w65-not-everyone-has-the"
+    },
+    {
+     "en": "Access to education should be a right.",
+     "es": "El acceso a la educación debería ser un derecho.",
+     "note": "access to.",
+     "gap": "Access",
+     "id": "w65-access-to-education-should"
+    },
+    {
+     "en": "Training employees is an investment, not a cost.",
+     "es": "Capacitar empleados es una inversión, no un gasto.",
+     "note": "Argument.",
+     "gap": "investment",
+     "id": "w65-training-employees-is-an"
+    },
+    {
+     "en": "Companies that train their staff grow faster.",
+     "es": "Las empresas que capacitan a su personal crecen más rápido.",
+     "note": "Relative clause.",
+     "gap": "grow",
+     "id": "w65-companies-that-train-their"
+    },
+    {
+     "en": "Learning English changed my career.",
+     "es": "Aprender inglés cambió mi carrera.",
+     "note": "-ing subject.",
+     "gap": "career",
+     "id": "w65-learning-english-changed-my"
+    }
+   ],
+   "tip": {
+    "title": "Not everyone",
+    "body": [
+     "Not everyone + singular verb: Not everyone has a computer."
+    ],
+    "examples": [
+     {
+      "en": "Not everyone agrees.",
+      "es": "No todos están de acuerdo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Short speech",
+    "setting": "You speak at a training event.",
+    "lines": [
+     {
+      "who": "Host",
+      "en": "Why invest in training?",
+      "es": "¿Por qué invertir en capacitación?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Training employees is an investment, not a cost. Companies that train their staff grow faster.",
+      "es": "Capacitar es una inversión, no un gasto. Las empresas que capacitan crecen más rápido.",
+      "choices": [
+       {
+        "en": "Training employees is an investment, not a cost. Companies that train their staff grow faster.",
+        "ok": true,
+        "why": "Argument."
+       },
+       {
+        "en": "Companies who trains their staff grows faster.",
+        "ok": false,
+        "why": "that train... grow."
+       }
+      ]
+     },
+     {
+      "who": "Host",
+      "en": "A personal example?",
+      "es": "¿Un ejemplo personal?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Learning English changed my career.",
+      "es": "Aprender inglés cambió mi carrera.",
+      "choices": [
+       {
+        "en": "Learning English changed my career.",
+        "ok": true,
+        "why": "-ing subject."
+       },
+       {
+        "en": "Learn English changed my career.",
+        "ok": false,
+        "why": "Learning English."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w65l4"
+  }
+ ]
+}

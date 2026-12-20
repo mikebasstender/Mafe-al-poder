@@ -140,7 +140,15 @@
    "goal": "Opinar, debatir y razonar con condicionales.",
    "units": [
     "u29",
-    "u30"
+    "w62",
+    "w63",
+    "w64",
+    "w65",
+    "u30",
+    "w67",
+    "w68",
+    "w69",
+    "w70"
    ]
   },
   {
@@ -517,6 +525,46 @@
    "week": 60,
    "title": "B1 final review",
    "file": "content/units/w60.json"
+  },
+  "w62": {
+   "week": 62,
+   "title": "Technology and society",
+   "file": "content/units/w62.json"
+  },
+  "w63": {
+   "week": 63,
+   "title": "Environment and sustainability",
+   "file": "content/units/w63.json"
+  },
+  "w64": {
+   "week": 64,
+   "title": "Work-life balance and stress",
+   "file": "content/units/w64.json"
+  },
+  "w65": {
+   "week": 65,
+   "title": "Education and learning",
+   "file": "content/units/w65.json"
+  },
+  "w67": {
+   "week": 67,
+   "title": "Ethics at work",
+   "file": "content/units/w67.json"
+  },
+  "w68": {
+   "week": 68,
+   "title": "Cities and housing",
+   "file": "content/units/w68.json"
+  },
+  "w69": {
+   "week": 69,
+   "title": "Future trends and predictions",
+   "file": "content/units/w69.json"
+  },
+  "w70": {
+   "week": 70,
+   "title": "Review: argue a position",
+   "file": "content/units/w70.json"
   }
  },
  "extras": {

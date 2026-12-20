@@ -1,0 +1,461 @@
+{
+ "id": "w64",
+ "title": "Work-life balance and stress",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Gerunds and infinitives",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I enjoy working with people.",
+     "es": "Disfruto trabajar con gente.",
+     "note": "enjoy + -ing.",
+     "gap": "enjoy",
+     "id": "w64-i-enjoy-working-with"
+    },
+    {
+     "en": "I decided to take a break.",
+     "es": "Decidí tomar un descanso.",
+     "note": "decide + to.",
+     "gap": "decided",
+     "id": "w64-i-decided-to-take"
+    },
+    {
+     "en": "I can't stand working late.",
+     "es": "No soporto trabajar hasta tarde.",
+     "note": "can't stand + -ing.",
+     "gap": "stand",
+     "id": "w64-i-can-t-stand"
+    },
+    {
+     "en": "I need to learn to say no.",
+     "es": "Necesito aprender a decir que no.",
+     "note": "learn + to.",
+     "gap": "learn",
+     "id": "w64-i-need-to-learn"
+    },
+    {
+     "en": "I avoid checking email at night.",
+     "es": "Evito revisar el correo de noche.",
+     "note": "avoid + -ing.",
+     "gap": "avoid",
+     "id": "w64-i-avoid-checking-email"
+    },
+    {
+     "en": "I'm planning to take a holiday.",
+     "es": "Planeo tomar vacaciones.",
+     "note": "plan + to.",
+     "gap": "planning",
+     "id": "w64-i-m-planning-to"
+    }
+   ],
+   "tip": {
+    "title": "Verb + -ing or to",
+    "body": [
+     "+ -ing: enjoy, avoid, finish, mind, can't stand, suggest.",
+     "+ to: decide, want, need, plan, hope, learn, agree."
+    ],
+    "examples": [
+     {
+      "en": "I finished writing.",
+      "es": "Terminé de escribir."
+     },
+     {
+      "en": "I hope to see you.",
+      "es": "Espero verte."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Too much work",
+    "setting": "Priya is worried about you.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "You're always here late.",
+      "es": "Siempre te quedas hasta tarde."
+     },
+     {
+      "who": "Mafe",
+      "en": "I know. I need to learn to say no.",
+      "es": "Lo sé. Necesito aprender a decir que no.",
+      "choices": [
+       {
+        "en": "I know. I need to learn to say no.",
+        "ok": true,
+        "why": "learn + to."
+       },
+       {
+        "en": "I need learn saying no.",
+        "ok": false,
+        "why": "need to learn to say."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "What will you do?",
+      "es": "¿Qué vas a hacer?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I've decided to avoid checking email at night.",
+      "es": "Decidí evitar revisar el correo de noche.",
+      "choices": [
+       {
+        "en": "I've decided to avoid checking email at night.",
+        "ok": true,
+        "why": "decide to / avoid -ing."
+       },
+       {
+        "en": "I've decided avoiding to check email.",
+        "ok": false,
+        "why": "decided to avoid checking."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w64l1"
+  },
+  {
+   "title": "Stress",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've been under a lot of pressure lately.",
+     "es": "He estado bajo mucha presión últimamente.",
+     "note": "under pressure.",
+     "gap": "pressure",
+     "id": "w64-i-ve-been-under"
+    },
+    {
+     "en": "I'm completely burned out.",
+     "es": "Estoy completamente quemada.",
+     "note": "burned out = agotada.",
+     "gap": "burned",
+     "id": "w64-i-m-completely-burned"
+    },
+    {
+     "en": "I can't switch off.",
+     "es": "No puedo desconectarme.",
+     "note": "switch off = relax.",
+     "gap": "switch",
+     "id": "w64-i-can-t-switch"
+    },
+    {
+     "en": "My workload is overwhelming.",
+     "es": "Mi carga de trabajo es abrumadora.",
+     "note": "workload.",
+     "gap": "workload",
+     "id": "w64-my-workload-is-overwhelming"
+    },
+    {
+     "en": "I find it hard to relax.",
+     "es": "Me cuesta relajarme.",
+     "note": "find it + adjective + to.",
+     "gap": "relax",
+     "id": "w64-i-find-it-hard"
+    },
+    {
+     "en": "I need some time off.",
+     "es": "Necesito unos días libres.",
+     "note": "time off.",
+     "gap": "off",
+     "id": "w64-i-need-some-time"
+    }
+   ],
+   "tip": {
+    "title": "Find it hard to",
+    "body": [
+     "find it + adjective + to + verb: I find it hard to sleep. I find it easy to talk to her."
+    ],
+    "examples": [
+     {
+      "en": "I find it difficult to concentrate.",
+      "es": "Me cuesta concentrarme."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Honest talk",
+    "setting": "You talk to the Director.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "You look tired.",
+      "es": "Te ves cansada."
+     },
+     {
+      "who": "Mafe",
+      "en": "I've been under a lot of pressure lately. I find it hard to switch off.",
+      "es": "He estado bajo mucha presión. Me cuesta desconectarme.",
+      "choices": [
+       {
+        "en": "I've been under a lot of pressure lately. I find it hard to switch off.",
+        "ok": true,
+        "why": "Honest."
+       },
+       {
+        "en": "I find hard to switch off.",
+        "ok": false,
+        "why": "I find it hard to."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Take a few days off.",
+      "es": "Tómate unos días."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thank you. I really need some time off.",
+      "es": "Gracias. De verdad necesito descansar.",
+      "choices": [
+       {
+        "en": "Thank you. I really need some time off.",
+        "ok": true,
+        "why": "Grateful."
+       },
+       {
+        "en": "I really need some free time off.",
+        "ok": false,
+        "why": "some time off."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w64l2"
+  },
+  {
+   "title": "Healthy habits",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I make time for exercise.",
+     "es": "Saco tiempo para el ejercicio.",
+     "note": "make time for.",
+     "gap": "exercise",
+     "id": "w64-i-make-time-for"
+    },
+    {
+     "en": "I go for a walk at lunchtime.",
+     "es": "Salgo a caminar a la hora del almuerzo.",
+     "note": "go for a walk.",
+     "gap": "walk",
+     "id": "w64-i-go-for-a"
+    },
+    {
+     "en": "I try to get eight hours of sleep.",
+     "es": "Intento dormir ocho horas.",
+     "note": "get sleep.",
+     "gap": "sleep",
+     "id": "w64-i-try-to-get"
+    },
+    {
+     "en": "Meditation helps me focus.",
+     "es": "La meditación me ayuda a concentrarme.",
+     "note": "help + verb.",
+     "gap": "Meditation",
+     "id": "w64-meditation-helps-me-focus"
+    },
+    {
+     "en": "I set boundaries with my phone.",
+     "es": "Pongo límites con el celular.",
+     "note": "set boundaries.",
+     "gap": "boundaries",
+     "id": "w64-i-set-boundaries-with"
+    },
+    {
+     "en": "Spending time with friends recharges me.",
+     "es": "Pasar tiempo con amigos me recarga.",
+     "note": "-ing subject.",
+     "gap": "recharges",
+     "id": "w64-spending-time-with-friends"
+    }
+   ],
+   "tip": {
+    "title": "Help + verb",
+    "body": [
+     "help (someone) + verb, with or without to: It helps me (to) relax."
+    ],
+    "examples": [
+     {
+      "en": "Music helps me concentrate.",
+      "es": "La música me ayuda a concentrarme."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Wellness talk",
+    "setting": "You give advice to the team.",
+    "lines": [
+     {
+      "who": "Worker",
+      "en": "How do you stay calm?",
+      "es": "¿Cómo te mantienes tranquila?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I make time for exercise and I go for a walk at lunchtime.",
+      "es": "Saco tiempo para el ejercicio y salgo a caminar al almuerzo.",
+      "choices": [
+       {
+        "en": "I make time for exercise and I go for a walk at lunchtime.",
+        "ok": true,
+        "why": "Habits."
+       },
+       {
+        "en": "I do time for exercise.",
+        "ok": false,
+        "why": "make time."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Anything else?",
+      "es": "¿Algo más?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Spending time with friends recharges me.",
+      "es": "Pasar tiempo con amigos me recarga.",
+      "choices": [
+       {
+        "en": "Spending time with friends recharges me.",
+        "ok": true,
+        "why": "-ing subject."
+       },
+       {
+        "en": "Spend time with friends recharge me.",
+        "ok": false,
+        "why": "Spending... recharges."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Good idea.",
+      "es": "Buena idea."
+     }
+    ]
+   },
+   "id": "w64l3"
+  },
+  {
+   "title": "Flexible work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We now have flexible hours.",
+     "es": "Ahora tenemos horario flexible.",
+     "note": "flexible hours.",
+     "gap": "flexible",
+     "id": "w64-we-now-have-flexible"
+    },
+    {
+     "en": "I work from home twice a week.",
+     "es": "Trabajo desde casa dos veces por semana.",
+     "note": "Frequency.",
+     "gap": "twice",
+     "id": "w64-i-work-from-home"
+    },
+    {
+     "en": "It's easier to concentrate at home.",
+     "es": "Es más fácil concentrarse en casa.",
+     "note": "It's + adj + to.",
+     "gap": "concentrate",
+     "id": "w64-it-s-easier-to"
+    },
+    {
+     "en": "I miss chatting with colleagues.",
+     "es": "Extraño charlar con colegas.",
+     "note": "miss + -ing.",
+     "gap": "miss",
+     "id": "w64-i-miss-chatting-with"
+    },
+    {
+     "en": "The key is to stay organized.",
+     "es": "La clave es mantenerse organizado.",
+     "note": "The key is to.",
+     "gap": "organized",
+     "id": "w64-the-key-is-to"
+    },
+    {
+     "en": "It suits me perfectly.",
+     "es": "Me queda perfecto.",
+     "note": "suit = convenir.",
+     "gap": "suits",
+     "id": "w64-it-suits-me-perfectly"
+    }
+   ],
+   "tip": {
+    "title": "Miss + -ing",
+    "body": [
+     "miss + -ing = extrañar hacer algo: I miss living by the sea."
+    ],
+    "examples": [
+     {
+      "en": "I miss seeing you.",
+      "es": "Extraño verte."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Hybrid work",
+    "setting": "Oliver asks about your schedule.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Do you work from home?",
+      "es": "¿Trabajas desde casa?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Twice a week. It's easier to concentrate, but I miss chatting with colleagues.",
+      "es": "Dos veces por semana. Es más fácil concentrarse, pero extraño charlar con colegas.",
+      "choices": [
+       {
+        "en": "Twice a week. It's easier to concentrate, but I miss chatting with colleagues.",
+        "ok": true,
+        "why": "miss + -ing."
+       },
+       {
+        "en": "I miss to chat with colleagues.",
+        "ok": false,
+        "why": "miss chatting."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Does it work for you?",
+      "es": "¿Te funciona?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It suits me perfectly.",
+      "es": "Me queda perfecto.",
+      "choices": [
+       {
+        "en": "It suits me perfectly.",
+        "ok": true,
+        "why": "suit."
+       },
+       {
+        "en": "It suits to me perfectly.",
+        "ok": false,
+        "why": "It suits me."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w64l4"
+  }
+ ]
+}

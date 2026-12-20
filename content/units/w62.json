@@ -1,0 +1,451 @@
+{
+ "id": "w62",
+ "title": "Technology and society",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Pros and cons of technology",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Technology has made our lives easier.",
+     "es": "La tecnología nos ha facilitado la vida.",
+     "note": "Present perfect for change.",
+     "gap": "easier",
+     "id": "w62-technology-has-made-our"
+    },
+    {
+     "en": "On the downside, we're always connected.",
+     "es": "Lo malo es que siempre estamos conectados.",
+     "note": "On the downside.",
+     "gap": "downside",
+     "id": "w62-on-the-downside-we"
+    },
+    {
+     "en": "Although phones are useful, they can be addictive.",
+     "es": "Aunque los celulares son útiles, pueden ser adictivos.",
+     "note": "Although.",
+     "gap": "addictive",
+     "id": "w62-although-phones-are-useful"
+    },
+    {
+     "en": "Whereas older people prefer calls, young people text.",
+     "es": "Mientras los mayores prefieren llamar, los jóvenes escriben.",
+     "note": "Whereas = contrast.",
+     "gap": "Whereas",
+     "id": "w62-whereas-older-people-prefer"
+    },
+    {
+     "en": "It's a double-edged sword.",
+     "es": "Es un arma de doble filo.",
+     "note": "Idiom.",
+     "gap": "sword",
+     "id": "w62-it-s-a-double"
+    },
+    {
+     "en": "The benefits clearly outweigh the risks.",
+     "es": "Los beneficios claramente superan los riesgos.",
+     "note": "outweigh.",
+     "gap": "benefits",
+     "id": "w62-the-benefits-clearly-outweigh"
+    }
+   ],
+   "tip": {
+    "title": "Although, whereas, however",
+    "body": [
+     "Although + clause (one sentence). However, + new sentence. Whereas compares two facts."
+    ],
+    "examples": [
+     {
+      "en": "It's fast. However, it's expensive.",
+      "es": "Es rápido. Sin embargo, es caro."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Debate at lunch",
+    "setting": "Tom hates smartphones.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Smartphones are ruining our lives.",
+      "es": "Los celulares nos están arruinando la vida."
+     },
+     {
+      "who": "Mafe",
+      "en": "Although they can be addictive, technology has made our lives easier.",
+      "es": "Aunque pueden ser adictivos, la tecnología nos ha facilitado la vida.",
+      "choices": [
+       {
+        "en": "Although they can be addictive, technology has made our lives easier.",
+        "ok": true,
+        "why": "Balanced."
+       },
+       {
+        "en": "Although they can be addictive, but technology made life easier.",
+        "ok": false,
+        "why": "No 'but' after although."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "So you love them?",
+      "es": "¿Entonces te encantan?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Not exactly. It's a double-edged sword.",
+      "es": "No exactamente. Es un arma de doble filo.",
+      "choices": [
+       {
+        "en": "Not exactly. It's a double-edged sword.",
+        "ok": true,
+        "why": "Idiom."
+       },
+       {
+        "en": "It's a sword with two edges.",
+        "ok": false,
+        "why": "a double-edged sword."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w62l1"
+  },
+  {
+   "title": "Technology at work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Sensors detect gas leaks automatically.",
+     "es": "Los sensores detectan fugas de gas automáticamente.",
+     "note": "Safety tech.",
+     "gap": "Sensors",
+     "id": "w62-sensors-detect-gas-leaks"
+    },
+    {
+     "en": "Drones are used to inspect roofs.",
+     "es": "Se usan drones para inspeccionar techos.",
+     "note": "Passive.",
+     "gap": "Drones",
+     "id": "w62-drones-are-used-to"
+    },
+    {
+     "en": "The app sends an alert if something goes wrong.",
+     "es": "La app envía una alerta si algo sale mal.",
+     "note": "Zero conditional.",
+     "gap": "alert",
+     "id": "w62-the-app-sends-an"
+    },
+    {
+     "en": "Artificial intelligence can predict accidents.",
+     "es": "La inteligencia artificial puede predecir accidentes.",
+     "note": "predict.",
+     "gap": "predict",
+     "id": "w62-artificial-intelligence-can-predict"
+    },
+    {
+     "en": "Some workers fear losing their jobs.",
+     "es": "Algunos trabajadores temen perder su empleo.",
+     "note": "fear + -ing.",
+     "gap": "fear",
+     "id": "w62-some-workers-fear-losing"
+    },
+    {
+     "en": "Training is key to using new tools safely.",
+     "es": "La capacitación es clave para usar herramientas nuevas con seguridad.",
+     "note": "key to + -ing.",
+     "gap": "key",
+     "id": "w62-training-is-key-to"
+    }
+   ],
+   "tip": {
+    "title": "Zero conditional",
+    "body": [
+     "Facts and systems: If + present, present. If the gas level rises, the alarm sounds."
+    ],
+    "examples": [
+     {
+      "en": "If you heat ice, it melts.",
+      "es": "Si calientas el hielo, se derrite."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "New system",
+    "setting": "The Director asks about sensors.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "How does the new system work?",
+      "es": "¿Cómo funciona el sistema nuevo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "If the sensors detect gas, the app sends an alert automatically.",
+      "es": "Si los sensores detectan gas, la app envía una alerta automática.",
+      "choices": [
+       {
+        "en": "If the sensors detect gas, the app sends an alert automatically.",
+        "ok": true,
+        "why": "Zero conditional."
+       },
+       {
+        "en": "If the sensors will detect gas, the app sends an alert.",
+        "ok": false,
+        "why": "If the sensors detect."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Will workers accept it?",
+      "es": "¿Los trabajadores lo aceptarán?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Some fear losing their jobs, so training is key.",
+      "es": "Algunos temen perder el trabajo, así que la capacitación es clave.",
+      "choices": [
+       {
+        "en": "Some fear losing their jobs, so training is key.",
+        "ok": true,
+        "why": "fear + -ing."
+       },
+       {
+        "en": "Some fear to lose their jobs.",
+        "ok": false,
+        "why": "fear losing."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w62l2"
+  },
+  {
+   "title": "Social media",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I spend too much time scrolling.",
+     "es": "Paso demasiado tiempo deslizando la pantalla.",
+     "note": "spend time + -ing.",
+     "gap": "scrolling",
+     "id": "w62-i-spend-too-much"
+    },
+    {
+     "en": "Social media can spread fake news quickly.",
+     "es": "Las redes pueden difundir noticias falsas rápido.",
+     "note": "spread.",
+     "gap": "spread",
+     "id": "w62-social-media-can-spread"
+    },
+    {
+     "en": "Privacy is a growing concern.",
+     "es": "La privacidad es una preocupación creciente.",
+     "note": "concern.",
+     "gap": "concern",
+     "id": "w62-privacy-is-a-growing"
+    },
+    {
+     "en": "I've limited my screen time.",
+     "es": "He limitado mi tiempo de pantalla.",
+     "note": "Present perfect.",
+     "gap": "screen",
+     "id": "w62-i-ve-limited-my"
+    },
+    {
+     "en": "It helps me keep in touch with family.",
+     "es": "Me ayuda a seguir en contacto con la familia.",
+     "note": "help + verb.",
+     "gap": "family",
+     "id": "w62-it-helps-me-keep"
+    },
+    {
+     "en": "I try not to compare myself to others.",
+     "es": "Intento no compararme con otros.",
+     "note": "try not to.",
+     "gap": "compare",
+     "id": "w62-i-try-not-to"
+    }
+   ],
+   "tip": {
+    "title": "Spend time + -ing",
+    "body": [
+     "I spend an hour reading. Don't spend time worrying."
+    ],
+    "examples": [
+     {
+      "en": "She spends hours chatting.",
+      "es": "Pasa horas chateando."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Screen time",
+    "setting": "Priya shows her phone.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Look, six hours on my phone yesterday!",
+      "es": "¡Mira, seis horas en el celular ayer!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Me too. I spend too much time scrolling, so I've limited my screen time.",
+      "es": "Yo también. Paso mucho tiempo deslizando, así que limité mi tiempo de pantalla.",
+      "choices": [
+       {
+        "en": "Me too. I spend too much time scrolling, so I've limited my screen time.",
+        "ok": true,
+        "why": "spend + -ing."
+       },
+       {
+        "en": "I spend too much time to scroll.",
+        "ok": false,
+        "why": "spend time scrolling."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Does it help?",
+      "es": "¿Sirve?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. And I try not to compare myself to others.",
+      "es": "Sí. Y trato de no compararme con otros.",
+      "choices": [
+       {
+        "en": "Yes. And I try not to compare myself to others.",
+        "ok": true,
+        "why": "try not to."
+       },
+       {
+        "en": "I try to not compare me with others.",
+        "ok": false,
+        "why": "try not to compare myself to."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w62l3"
+  },
+  {
+   "title": "The future of work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Many jobs will be automated.",
+     "es": "Muchos trabajos serán automatizados.",
+     "note": "Future passive.",
+     "gap": "automated",
+     "id": "w62-many-jobs-will-be"
+    },
+    {
+     "en": "Remote work is here to stay.",
+     "es": "El trabajo remoto llegó para quedarse.",
+     "note": "here to stay.",
+     "gap": "stay",
+     "id": "w62-remote-work-is-here"
+    },
+    {
+     "en": "We'll need to keep learning all our lives.",
+     "es": "Tendremos que seguir aprendiendo toda la vida.",
+     "note": "keep + -ing.",
+     "gap": "learning",
+     "id": "w62-we-ll-need-to"
+    },
+    {
+     "en": "Soft skills will matter more than ever.",
+     "es": "Las habilidades blandas importarán más que nunca.",
+     "note": "soft skills.",
+     "gap": "skills",
+     "id": "w62-soft-skills-will-matter"
+    },
+    {
+     "en": "It's hard to say what will happen.",
+     "es": "Es difícil decir qué pasará.",
+     "note": "Hedge.",
+     "gap": "hard",
+     "id": "w62-it-s-hard-to"
+    },
+    {
+     "en": "Those who adapt will succeed.",
+     "es": "Los que se adapten tendrán éxito.",
+     "note": "those who.",
+     "gap": "adapt",
+     "id": "w62-those-who-adapt-will"
+    }
+   ],
+   "tip": {
+    "title": "Keep + -ing",
+    "body": [
+     "keep + -ing = seguir haciendo algo: keep learning, keep trying."
+    ],
+    "examples": [
+     {
+      "en": "Keep going!",
+      "es": "¡Sigue!"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Future talk",
+    "setting": "Oliver asks your opinion.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Will robots take our jobs?",
+      "es": "¿Los robots nos quitarán el trabajo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Many jobs will be automated, but soft skills will matter more than ever.",
+      "es": "Muchos trabajos se automatizarán, pero las habilidades blandas importarán más que nunca.",
+      "choices": [
+       {
+        "en": "Many jobs will be automated, but soft skills will matter more than ever.",
+        "ok": true,
+        "why": "Future passive."
+       },
+       {
+        "en": "Many jobs will automate.",
+        "ok": false,
+        "why": "will be automated."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "So what should we do?",
+      "es": "¿Y qué hacemos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Keep learning. Those who adapt will succeed.",
+      "es": "Seguir aprendiendo. Los que se adapten tendrán éxito.",
+      "choices": [
+       {
+        "en": "Keep learning. Those who adapt will succeed.",
+        "ok": true,
+        "why": "keep + -ing."
+       },
+       {
+        "en": "Keep to learn.",
+        "ok": false,
+        "why": "Keep learning."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w62l4"
+  }
+ ]
+}

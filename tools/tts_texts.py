@@ -2,7 +2,7 @@ import json,glob,re
 R=''
 def norm(t): return re.sub(r'\s+',' ',t.strip())
 phr,other=set(),set()
-for f in glob.glob(R+'content/units/u*.json'):
+for f in glob.glob(R+'content/units/[uw]*.json'):
     u=json.load(open(f))
     for l in u['lessons']:
         for p in l['phrases']: phr.add(norm(p['en']))

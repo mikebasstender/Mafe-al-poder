@@ -1,0 +1,451 @@
+{
+ "id": "w67",
+ "title": "Ethics at work",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Right and wrong",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It's the right thing to do.",
+     "es": "Es lo correcto.",
+     "note": "the right thing to do.",
+     "gap": "right",
+     "id": "w67-it-s-the-right"
+    },
+    {
+     "en": "That would be unethical.",
+     "es": "Eso sería poco ético.",
+     "note": "unethical.",
+     "gap": "unethical",
+     "id": "w67-that-would-be-unethical"
+    },
+    {
+     "en": "We have a duty to protect our workers.",
+     "es": "Tenemos el deber de proteger a nuestros trabajadores.",
+     "note": "duty.",
+     "gap": "duty",
+     "id": "w67-we-have-a-duty"
+    },
+    {
+     "en": "Honesty is the best policy.",
+     "es": "La honestidad es la mejor política.",
+     "note": "Saying.",
+     "gap": "Honesty",
+     "id": "w67-honesty-is-the-best"
+    },
+    {
+     "en": "It's a gray area.",
+     "es": "Es una zona gris.",
+     "note": "Not clear.",
+     "gap": "gray",
+     "id": "w67-it-s-a-gray"
+    },
+    {
+     "en": "I won't compromise on safety.",
+     "es": "No voy a transigir en seguridad.",
+     "note": "compromise on.",
+     "gap": "compromise",
+     "id": "w67-i-won-t-compromise"
+    }
+   ],
+   "tip": {
+    "title": "Compromise",
+    "body": [
+     "compromise (noun) = acuerdo intermedio. compromise on something = ceder en algo."
+    ],
+    "examples": [
+     {
+      "en": "We reached a compromise.",
+      "es": "Llegamos a un acuerdo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Pressure from above",
+    "setting": "A manager wants to skip an inspection.",
+    "lines": [
+     {
+      "who": "Manager",
+      "en": "Let's skip the inspection this time.",
+      "es": "Saltémonos la inspección esta vez."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm sorry, but that would be unethical. I won't compromise on safety.",
+      "es": "Lo siento, pero eso sería poco ético. No cedo en seguridad.",
+      "choices": [
+       {
+        "en": "I'm sorry, but that would be unethical. I won't compromise on safety.",
+        "ok": true,
+        "why": "Firm."
+       },
+       {
+        "en": "OK, no problem.",
+        "ok": false,
+        "why": "Don't accept."
+       }
+      ]
+     },
+     {
+      "who": "Manager",
+      "en": "It's just once.",
+      "es": "Es solo una vez."
+     },
+     {
+      "who": "Mafe",
+      "en": "We have a duty to protect our workers. It's the right thing to do.",
+      "es": "Tenemos el deber de proteger a los trabajadores. Es lo correcto.",
+      "choices": [
+       {
+        "en": "We have a duty to protect our workers. It's the right thing to do.",
+        "ok": true,
+        "why": "Values."
+       },
+       {
+        "en": "We have a duty of protect.",
+        "ok": false,
+        "why": "a duty to protect."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w67l1"
+  },
+  {
+   "title": "Modal perfects",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "He should have reported the incident.",
+     "es": "Debió haber reportado el incidente.",
+     "note": "should have = criticism of the past.",
+     "gap": "reported",
+     "id": "w67-he-should-have-reported"
+    },
+    {
+     "en": "They shouldn't have ignored the warning.",
+     "es": "No debieron ignorar la advertencia.",
+     "note": "shouldn't have.",
+     "gap": "ignored",
+     "id": "w67-they-shouldn-t-have"
+    },
+    {
+     "en": "She must have known about the risk.",
+     "es": "Ella debió saber del riesgo.",
+     "note": "must have = deduction.",
+     "gap": "known",
+     "id": "w67-she-must-have-known"
+    },
+    {
+     "en": "He can't have done it on purpose.",
+     "es": "No puede haberlo hecho a propósito.",
+     "note": "can't have.",
+     "gap": "purpose",
+     "id": "w67-he-can-t-have"
+    },
+    {
+     "en": "It might have been a mistake.",
+     "es": "Pudo haber sido un error.",
+     "note": "might have.",
+     "gap": "mistake",
+     "id": "w67-it-might-have-been"
+    },
+    {
+     "en": "We could have prevented it.",
+     "es": "Lo pudimos haber evitado.",
+     "note": "could have.",
+     "gap": "prevented",
+     "id": "w67-we-could-have-prevented"
+    }
+   ],
+   "tip": {
+    "title": "Modal perfects",
+    "body": [
+     "should have (crítica), must have (deducción segura), can't have (imposible), might/could have (posible)."
+    ],
+    "examples": [
+     {
+      "en": "You should have called.",
+      "es": "Debiste llamar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Investigation",
+    "setting": "You review a serious case.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "The supervisor knew about the leak?",
+      "es": "¿El supervisor sabía de la fuga?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He must have known. He should have reported it.",
+      "es": "Debió saberlo. Debió haberlo reportado.",
+      "choices": [
+       {
+        "en": "He must have known. He should have reported it.",
+        "ok": true,
+        "why": "Modal perfects."
+       },
+       {
+        "en": "He must know. He should report it.",
+        "ok": false,
+        "why": "must have known / should have reported."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Was it on purpose?",
+      "es": "¿Fue a propósito?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He can't have done it on purpose. It might have been fear.",
+      "es": "No pudo ser a propósito. Pudo haber sido miedo.",
+      "choices": [
+       {
+        "en": "He can't have done it on purpose. It might have been fear.",
+        "ok": true,
+        "why": "Deduction."
+       },
+       {
+        "en": "He can't did it on purpose.",
+        "ok": false,
+        "why": "can't have done."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w67l2"
+  },
+  {
+   "title": "Whistleblowing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "She reported the fraud to the authorities.",
+     "es": "Ella denunció el fraude ante las autoridades.",
+     "note": "report to.",
+     "gap": "fraud",
+     "id": "w67-she-reported-the-fraud"
+    },
+    {
+     "en": "Employees must feel safe to speak up.",
+     "es": "Los empleados deben sentirse seguros para hablar.",
+     "note": "speak up.",
+     "gap": "speak",
+     "id": "w67-employees-must-feel-safe"
+    },
+    {
+     "en": "Reports are treated confidentially.",
+     "es": "Los reportes se tratan con confidencialidad.",
+     "note": "Passive.",
+     "gap": "confidentially",
+     "id": "w67-reports-are-treated-confidentially"
+    },
+    {
+     "en": "Nobody will be punished for reporting.",
+     "es": "Nadie será castigado por reportar.",
+     "note": "for + -ing.",
+     "gap": "punished",
+     "id": "w67-nobody-will-be-punished"
+    },
+    {
+     "en": "It takes courage to tell the truth.",
+     "es": "Se necesita valor para decir la verdad.",
+     "note": "It takes courage.",
+     "gap": "courage",
+     "id": "w67-it-takes-courage-to"
+    },
+    {
+     "en": "Silence can be dangerous.",
+     "es": "El silencio puede ser peligroso.",
+     "note": "Value.",
+     "gap": "Silence",
+     "id": "w67-silence-can-be-dangerous"
+    }
+   ],
+   "tip": {
+    "title": "It takes",
+    "body": [
+     "It takes + quality + to: It takes courage to speak up."
+    ],
+    "examples": [
+     {
+      "en": "It takes time to learn.",
+      "es": "Aprender toma tiempo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Reporting line",
+    "setting": "A worker is afraid to report.",
+    "lines": [
+     {
+      "who": "Worker",
+      "en": "If I report my boss, will I lose my job?",
+      "es": "Si denuncio a mi jefe, ¿pierdo el trabajo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No. Reports are treated confidentially, and nobody will be punished for reporting.",
+      "es": "No. Los reportes son confidenciales y nadie será castigado por reportar.",
+      "choices": [
+       {
+        "en": "No. Reports are treated confidentially, and nobody will be punished for reporting.",
+        "ok": true,
+        "why": "Passive."
+       },
+       {
+        "en": "Reports treat confidentially.",
+        "ok": false,
+        "why": "are treated."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "I'm scared.",
+      "es": "Tengo miedo."
+     },
+     {
+      "who": "Mafe",
+      "en": "I understand. It takes courage to speak up.",
+      "es": "Entiendo. Se necesita valor para hablar.",
+      "choices": [
+       {
+        "en": "I understand. It takes courage to speak up.",
+        "ok": true,
+        "why": "Support."
+       },
+       {
+        "en": "It needs courage to speak up.",
+        "ok": false,
+        "why": "It takes courage."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w67l3"
+  },
+  {
+   "title": "Dilemmas",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What would you do in my shoes?",
+     "es": "¿Qué harías en mi lugar?",
+     "note": "in my shoes.",
+     "gap": "shoes",
+     "id": "w67-what-would-you-do"
+    },
+    {
+     "en": "On the one hand, he's my friend.",
+     "es": "Por un lado, es mi amigo.",
+     "note": "Balance.",
+     "gap": "hand",
+     "id": "w67-on-the-one-hand"
+    },
+    {
+     "en": "On the other hand, he broke the rules.",
+     "es": "Por otro lado, rompió las reglas.",
+     "note": "Balance.",
+     "gap": "rules",
+     "id": "w67-on-the-other-hand"
+    },
+    {
+     "en": "I'm torn.",
+     "es": "Estoy dividida.",
+     "note": "torn = indecisa.",
+     "gap": "torn",
+     "id": "w67-i-m-torn"
+    },
+    {
+     "en": "Rules apply to everyone.",
+     "es": "Las reglas aplican para todos.",
+     "note": "apply to.",
+     "gap": "apply",
+     "id": "w67-rules-apply-to-everyone"
+    },
+    {
+     "en": "I'd rather be fair than popular.",
+     "es": "Prefiero ser justa que popular.",
+     "note": "would rather... than.",
+     "gap": "fair",
+     "id": "w67-i-d-rather-be"
+    }
+   ],
+   "tip": {
+    "title": "Would rather... than",
+    "body": [
+     "I'd rather + verb + than + verb: I'd rather walk than drive."
+    ],
+    "examples": [
+     {
+      "en": "I'd rather be honest than nice.",
+      "es": "Prefiero ser honesta que amable."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A friend breaks the rules",
+    "setting": "Priya asks for advice.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "My friend falsified a report. What would you do in my shoes?",
+      "es": "Mi amigo falsificó un reporte. ¿Qué harías en mi lugar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "On the one hand, he's your friend. On the other hand, rules apply to everyone.",
+      "es": "Por un lado, es tu amigo. Por otro, las reglas aplican para todos.",
+      "choices": [
+       {
+        "en": "On the one hand, he's your friend. On the other hand, rules apply to everyone.",
+        "ok": true,
+        "why": "Balance."
+       },
+       {
+        "en": "From one hand... from other hand...",
+        "ok": false,
+        "why": "On the one hand... On the other hand..."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "I'm torn.",
+      "es": "Estoy dividida."
+     },
+     {
+      "who": "Mafe",
+      "en": "I know. Personally, I'd rather be fair than popular.",
+      "es": "Lo sé. Personalmente, prefiero ser justa que popular.",
+      "choices": [
+       {
+        "en": "I know. Personally, I'd rather be fair than popular.",
+        "ok": true,
+        "why": "Value."
+       },
+       {
+        "en": "I'd rather to be fair than popular.",
+        "ok": false,
+        "why": "I'd rather be."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w67l4"
+  }
+ ]
+}

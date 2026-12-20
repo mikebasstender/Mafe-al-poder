@@ -1,0 +1,451 @@
+{
+ "id": "w69",
+ "title": "Future trends and predictions",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Future continuous",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "This time next year, I'll be working in Canada.",
+     "es": "El año entrante a esta hora estaré trabajando en Canadá.",
+     "note": "will be + -ing.",
+     "gap": "working",
+     "id": "w69-this-time-next-year"
+    },
+    {
+     "en": "Don't call at eight; I'll be driving.",
+     "es": "No llames a las ocho; estaré manejando.",
+     "note": "Action in progress in the future.",
+     "gap": "driving",
+     "id": "w69-don-t-call-at"
+    },
+    {
+     "en": "Will you be using the car tomorrow?",
+     "es": "¿Vas a usar el carro mañana?",
+     "note": "Polite question.",
+     "gap": "using",
+     "id": "w69-will-you-be-using"
+    },
+    {
+     "en": "In ten years, we'll be living in smart cities.",
+     "es": "En diez años viviremos en ciudades inteligentes.",
+     "note": "Prediction.",
+     "gap": "smart",
+     "id": "w69-in-ten-years-we"
+    },
+    {
+     "en": "I'll be thinking of you.",
+     "es": "Estaré pensando en ti.",
+     "note": "Kind phrase.",
+     "gap": "thinking",
+     "id": "w69-i-ll-be-thinking"
+    },
+    {
+     "en": "They'll be landing in an hour.",
+     "es": "Aterrizarán en una hora.",
+     "note": "Future in progress.",
+     "gap": "landing",
+     "id": "w69-they-ll-be-landing"
+    }
+   ],
+   "tip": {
+    "title": "Future continuous",
+    "body": [
+     "will be + -ing: an action in progress at a future time."
+    ],
+    "examples": [
+     {
+      "en": "At ten, I'll be sleeping.",
+      "es": "A las diez estaré durmiendo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Next year",
+    "setting": "Tom asks about your plans.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Where do you see yourself next year?",
+      "es": "¿Dónde te ves el próximo año?"
+     },
+     {
+      "who": "Mafe",
+      "en": "This time next year, I'll be working on an international project.",
+      "es": "El próximo año a esta hora estaré en un proyecto internacional.",
+      "choices": [
+       {
+        "en": "This time next year, I'll be working on an international project.",
+        "ok": true,
+        "why": "Future continuous."
+       },
+       {
+        "en": "This time next year, I'll work in a project.",
+        "ok": false,
+        "why": "I'll be working on."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Will you be living abroad?",
+      "es": "¿Vivirás en el exterior?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Maybe! I'll be thinking about it.",
+      "es": "¡Quizás! Lo estaré pensando.",
+      "choices": [
+       {
+        "en": "Maybe! I'll be thinking about it.",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "Maybe! I'll be think about it.",
+        "ok": false,
+        "why": "I'll be thinking."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w69l1"
+  },
+  {
+   "title": "Future perfect",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "By 2030, we'll have reduced emissions by half.",
+     "es": "Para 2030 habremos reducido las emisiones a la mitad.",
+     "note": "will have + participle.",
+     "gap": "reduced",
+     "id": "w69-by-2030-we-ll"
+    },
+    {
+     "en": "By the end of the year, I'll have finished my degree.",
+     "es": "Para fin de año habré terminado mi carrera.",
+     "note": "By + time.",
+     "gap": "finished",
+     "id": "w69-by-the-end-of"
+    },
+    {
+     "en": "Will you have finished the report by Friday?",
+     "es": "¿Habrás terminado el reporte para el viernes?",
+     "note": "Question.",
+     "gap": "report",
+     "id": "w69-will-you-have-finished"
+    },
+    {
+     "en": "By then, the project will have ended.",
+     "es": "Para entonces el proyecto habrá terminado.",
+     "note": "By then.",
+     "gap": "ended",
+     "id": "w69-by-then-the-project"
+    },
+    {
+     "en": "In May, I'll have been studying English for two years.",
+     "es": "En mayo llevaré dos años estudiando inglés.",
+     "note": "Future perfect continuous.",
+     "gap": "studying",
+     "id": "w69-in-may-i-ll"
+    },
+    {
+     "en": "We won't have arrived by noon.",
+     "es": "No habremos llegado para el mediodía.",
+     "note": "Negative.",
+     "gap": "arrived",
+     "id": "w69-we-won-t-have"
+    }
+   ],
+   "tip": {
+    "title": "Future perfect",
+    "body": [
+     "will have + participle: completed before a future moment. Usually with by."
+    ],
+    "examples": [
+     {
+      "en": "By six, I'll have left.",
+      "es": "Para las seis ya me habré ido."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Goals",
+    "setting": "Mike asks about your goals.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "What will you have achieved by next May?",
+      "es": "¿Qué habrás logrado para el próximo mayo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "By then, I'll have finished my degree and passed B2.",
+      "es": "Para entonces habré terminado la carrera y aprobado el B2.",
+      "choices": [
+       {
+        "en": "By then, I'll have finished my degree and passed B2.",
+        "ok": true,
+        "why": "Future perfect."
+       },
+       {
+        "en": "By then, I'll finish my degree.",
+        "ok": false,
+        "why": "I'll have finished."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Impressive!",
+      "es": "¡Impresionante!"
+     },
+     {
+      "who": "Mafe",
+      "en": "And I'll have been studying English for over two years.",
+      "es": "Y llevaré más de dos años estudiando inglés.",
+      "choices": [
+       {
+        "en": "And I'll have been studying English for over two years.",
+        "ok": true,
+        "why": "Future perfect continuous."
+       },
+       {
+        "en": "I'll be studying English for two years.",
+        "ok": false,
+        "why": "I'll have been studying."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w69l2"
+  },
+  {
+   "title": "Making predictions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It's likely that prices will rise.",
+     "es": "Es probable que los precios suban.",
+     "note": "likely.",
+     "gap": "likely",
+     "id": "w69-it-s-likely-that"
+    },
+    {
+     "en": "Robots are bound to replace some jobs.",
+     "es": "Es seguro que los robots reemplazarán algunos trabajos.",
+     "note": "be bound to = sure.",
+     "gap": "bound",
+     "id": "w69-robots-are-bound-to"
+    },
+    {
+     "en": "There's a good chance it'll work.",
+     "es": "Hay buena probabilidad de que funcione.",
+     "note": "a good chance.",
+     "gap": "chance",
+     "id": "w69-there-s-a-good"
+    },
+    {
+     "en": "I doubt it will happen soon.",
+     "es": "Dudo que pase pronto.",
+     "note": "I doubt.",
+     "gap": "doubt",
+     "id": "w69-i-doubt-it-will"
+    },
+    {
+     "en": "It's unlikely to change.",
+     "es": "Es poco probable que cambie.",
+     "note": "unlikely to.",
+     "gap": "unlikely",
+     "id": "w69-it-s-unlikely-to"
+    },
+    {
+     "en": "Only time will tell.",
+     "es": "Solo el tiempo lo dirá.",
+     "note": "Saying.",
+     "gap": "tell",
+     "id": "w69-only-time-will-tell"
+    }
+   ],
+   "tip": {
+    "title": "Degrees of certainty",
+    "body": [
+     "certain: bound to, will definitely. likely: probably, a good chance. unlikely: I doubt, unlikely to."
+    ],
+    "examples": [
+     {
+      "en": "She's bound to win.",
+      "es": "Seguro gana."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Predictions panel",
+    "setting": "A journalist asks.",
+    "lines": [
+     {
+      "who": "Journalist",
+      "en": "Will accidents disappear thanks to AI?",
+      "es": "¿Los accidentes desaparecerán gracias a la IA?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's unlikely. But there's a good chance they'll go down.",
+      "es": "Es poco probable. Pero hay buena probabilidad de que bajen.",
+      "choices": [
+       {
+        "en": "It's unlikely. But there's a good chance they'll go down.",
+        "ok": true,
+        "why": "Hedged."
+       },
+       {
+        "en": "It's unlikely. But there's a good chance they go down.",
+        "ok": false,
+        "why": "they'll go down."
+       }
+      ]
+     },
+     {
+      "who": "Journalist",
+      "en": "When?",
+      "es": "¿Cuándo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Only time will tell.",
+      "es": "Solo el tiempo lo dirá.",
+      "choices": [
+       {
+        "en": "Only time will tell.",
+        "ok": true,
+        "why": "Saying."
+       },
+       {
+        "en": "Only the time will say.",
+        "ok": false,
+        "why": "Only time will tell."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w69l3"
+  },
+  {
+   "title": "Trends in safety",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Wearable devices are becoming more common.",
+     "es": "Los dispositivos portátiles son cada vez más comunes.",
+     "note": "becoming.",
+     "gap": "Wearable",
+     "id": "w69-wearable-devices-are-becoming"
+    },
+    {
+     "en": "Mental health is getting more attention.",
+     "es": "La salud mental está recibiendo más atención.",
+     "note": "get attention.",
+     "gap": "Mental",
+     "id": "w69-mental-health-is-getting"
+    },
+    {
+     "en": "Companies are focusing on prevention.",
+     "es": "Las empresas se enfocan en la prevención.",
+     "note": "focus on.",
+     "gap": "prevention",
+     "id": "w69-companies-are-focusing-on"
+    },
+    {
+     "en": "The trend is toward zero accidents.",
+     "es": "La tendencia es hacia cero accidentes.",
+     "note": "trend toward.",
+     "gap": "toward",
+     "id": "w69-the-trend-is-toward"
+    },
+    {
+     "en": "Data will drive most decisions.",
+     "es": "Los datos guiarán la mayoría de decisiones.",
+     "note": "drive = guiar.",
+     "gap": "drive",
+     "id": "w69-data-will-drive-most"
+    },
+    {
+     "en": "We need to stay ahead of the curve.",
+     "es": "Necesitamos estar a la vanguardia.",
+     "note": "ahead of the curve.",
+     "gap": "curve",
+     "id": "w69-we-need-to-stay"
+    }
+   ],
+   "tip": {
+    "title": "Ahead of the curve",
+    "body": [
+     "stay ahead of the curve = anticiparse a las tendencias."
+    ],
+    "examples": [
+     {
+      "en": "We're ahead of the curve.",
+      "es": "Estamos a la vanguardia."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Strategy meeting",
+    "setting": "The Director asks about trends.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "What are the trends in safety?",
+      "es": "¿Cuáles son las tendencias en seguridad?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Wearable devices are becoming more common, and mental health is getting more attention.",
+      "es": "Los dispositivos portátiles son más comunes y la salud mental recibe más atención.",
+      "choices": [
+       {
+        "en": "Wearable devices are becoming more common, and mental health is getting more attention.",
+        "ok": true,
+        "why": "Trends."
+       },
+       {
+        "en": "Wearable devices are becoming more commons.",
+        "ok": false,
+        "why": "more common."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "What should we do?",
+      "es": "¿Qué hacemos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We need to stay ahead of the curve. Data will drive most decisions.",
+      "es": "Debemos anticiparnos. Los datos guiarán las decisiones.",
+      "choices": [
+       {
+        "en": "We need to stay ahead of the curve. Data will drive most decisions.",
+        "ok": true,
+        "why": "Strategy."
+       },
+       {
+        "en": "We need to stay in front of the curve.",
+        "ok": false,
+        "why": "ahead of the curve."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w69l4"
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "id": "w68",
+ "title": "Cities and housing",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "City life",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "There's too much traffic.",
+     "es": "Hay demasiado tráfico.",
+     "note": "too much + uncountable.",
+     "gap": "traffic",
+     "id": "w68-there-s-too-much"
+    },
+    {
+     "en": "There are too many cars.",
+     "es": "Hay demasiados carros.",
+     "note": "too many + countable.",
+     "gap": "many",
+     "id": "w68-there-are-too-many"
+    },
+    {
+     "en": "There aren't enough parks.",
+     "es": "No hay suficientes parques.",
+     "note": "enough.",
+     "gap": "enough",
+     "id": "w68-there-aren-t-enough"
+    },
+    {
+     "en": "Public transport is reliable.",
+     "es": "El transporte público es confiable.",
+     "note": "reliable.",
+     "gap": "transport",
+     "id": "w68-public-transport-is-reliable"
+    },
+    {
+     "en": "Rent is incredibly expensive.",
+     "es": "El arriendo es carísimo.",
+     "note": "rent.",
+     "gap": "Rent",
+     "id": "w68-rent-is-incredibly-expensive"
+    },
+    {
+     "en": "There's always something to do.",
+     "es": "Siempre hay algo que hacer.",
+     "note": "Positive.",
+     "gap": "something",
+     "id": "w68-there-s-always-something"
+    }
+   ],
+   "tip": {
+    "title": "Quantifiers",
+    "body": [
+     "too much/little + uncountable. too many/few + countable. enough + both."
+    ],
+    "examples": [
+     {
+      "en": "There's little space.",
+      "es": "Hay poco espacio."
+     },
+     {
+      "en": "There are few options.",
+      "es": "Hay pocas opciones."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Bogotá vs London",
+    "setting": "Oliver compares cities.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "What's Bogotá like?",
+      "es": "¿Cómo es Bogotá?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There's too much traffic and there aren't enough parks.",
+      "es": "Hay demasiado tráfico y no hay suficientes parques.",
+      "choices": [
+       {
+        "en": "There's too much traffic and there aren't enough parks.",
+        "ok": true,
+        "why": "Quantifiers."
+       },
+       {
+        "en": "There's too many traffic.",
+        "ok": false,
+        "why": "too much traffic."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Anything good?",
+      "es": "¿Algo bueno?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Of course! There's always something to do.",
+      "es": "¡Claro! Siempre hay algo que hacer.",
+      "choices": [
+       {
+        "en": "Of course! There's always something to do.",
+        "ok": true,
+        "why": "Positive."
+       },
+       {
+        "en": "There's always something for do.",
+        "ok": false,
+        "why": "something to do."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w68l1"
+  },
+  {
+   "title": "So and such",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The view is so beautiful.",
+     "es": "La vista es tan hermosa.",
+     "note": "so + adjective.",
+     "gap": "beautiful",
+     "id": "w68-the-view-is-so"
+    },
+    {
+     "en": "It's such a beautiful view.",
+     "es": "Es una vista tan hermosa.",
+     "note": "such a + adjective + noun.",
+     "gap": "such",
+     "id": "w68-it-s-such-a"
+    },
+    {
+     "en": "It was so noisy that I couldn't sleep.",
+     "es": "Había tanto ruido que no pude dormir.",
+     "note": "so... that.",
+     "gap": "noisy",
+     "id": "w68-it-was-so-noisy"
+    },
+    {
+     "en": "They're such friendly neighbors.",
+     "es": "Son vecinos tan amables.",
+     "note": "such + plural.",
+     "gap": "neighbors",
+     "id": "w68-they-re-such-friendly"
+    },
+    {
+     "en": "There were so many people!",
+     "es": "¡Había tanta gente!",
+     "note": "so many.",
+     "gap": "people",
+     "id": "w68-there-were-so-many"
+    },
+    {
+     "en": "It's such a shame.",
+     "es": "Es una lástima.",
+     "note": "Expression.",
+     "gap": "shame",
+     "id": "w68-it-s-such-ax"
+    }
+   ],
+   "tip": {
+    "title": "So vs such",
+    "body": [
+     "so + adjective: so nice. such (a) + adjective + noun: such a nice day."
+    ],
+    "examples": [
+     {
+      "en": "She's so kind. She's such a kind person.",
+      "es": "Es tan amable."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "New apartment",
+    "setting": "Priya visits your apartment.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Wow, the view!",
+      "es": "¡Wow, la vista!"
+     },
+     {
+      "who": "Mafe",
+      "en": "I know! It's such a beautiful view.",
+      "es": "¡Lo sé! Es una vista tan hermosa.",
+      "choices": [
+       {
+        "en": "I know! It's such a beautiful view.",
+        "ok": true,
+        "why": "such a."
+       },
+       {
+        "en": "It's so a beautiful view.",
+        "ok": false,
+        "why": "such a beautiful view."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "And the neighbors?",
+      "es": "¿Y los vecinos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "They're so friendly, but the street is so noisy that I can't sleep.",
+      "es": "Son muy amables, pero la calle es tan ruidosa que no puedo dormir.",
+      "choices": [
+       {
+        "en": "They're so friendly, but the street is so noisy that I can't sleep.",
+        "ok": true,
+        "why": "so... that."
+       },
+       {
+        "en": "The street is such noisy that...",
+        "ok": false,
+        "why": "so noisy that."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Such a shame!",
+      "es": "¡Qué lástima!"
+     }
+    ]
+   },
+   "id": "w68l2"
+  },
+  {
+   "title": "Housing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I rent a two-bedroom apartment.",
+     "es": "Arriendo un apartamento de dos habitaciones.",
+     "note": "rent.",
+     "gap": "bedroom",
+     "id": "w68-i-rent-a-two"
+    },
+    {
+     "en": "We're saving up to buy a house.",
+     "es": "Estamos ahorrando para comprar casa.",
+     "note": "save up.",
+     "gap": "saving",
+     "id": "w68-we-re-saving-up"
+    },
+    {
+     "en": "It's close to public transport.",
+     "es": "Está cerca del transporte público.",
+     "note": "close to.",
+     "gap": "close",
+     "id": "w68-it-s-close-to"
+    },
+    {
+     "en": "The neighborhood is quiet and safe.",
+     "es": "El barrio es tranquilo y seguro.",
+     "note": "neighborhood.",
+     "gap": "neighborhood",
+     "id": "w68-the-neighborhood-is-quiet"
+    },
+    {
+     "en": "The landlord fixed the leak.",
+     "es": "El dueño arregló la gotera.",
+     "note": "landlord.",
+     "gap": "landlord",
+     "id": "w68-the-landlord-fixed-the"
+    },
+    {
+     "en": "I'd love a place with a garden.",
+     "es": "Me encantaría un lugar con jardín.",
+     "note": "Wish.",
+     "gap": "garden",
+     "id": "w68-i-d-love-a"
+    }
+   ],
+   "tip": {
+    "title": "Close to / far from",
+    "body": [
+     "close to = near. far from. It's within walking distance."
+    ],
+    "examples": [
+     {
+      "en": "It's far from work.",
+      "es": "Queda lejos del trabajo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Looking for a home",
+    "setting": "You talk to a real estate agent.",
+    "lines": [
+     {
+      "who": "Agent",
+      "en": "What are you looking for?",
+      "es": "¿Qué busca?"
+     },
+     {
+      "who": "Mafe",
+      "en": "A two-bedroom apartment close to public transport.",
+      "es": "Un apartamento de dos habitaciones cerca del transporte público.",
+      "choices": [
+       {
+        "en": "A two-bedroom apartment close to public transport.",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "A two-bedrooms apartment close of transport.",
+        "ok": false,
+        "why": "two-bedroom... close to."
+       }
+      ]
+     },
+     {
+      "who": "Agent",
+      "en": "Quiet neighborhood?",
+      "es": "¿Barrio tranquilo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, quiet and safe. And I'd love a place with a garden.",
+      "es": "Sí, tranquilo y seguro. Y me encantaría con jardín.",
+      "choices": [
+       {
+        "en": "Yes, quiet and safe. And I'd love a place with a garden.",
+        "ok": true,
+        "why": "Wish."
+       },
+       {
+        "en": "And I'd love a place with garden.",
+        "ok": false,
+        "why": "with a garden."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w68l3"
+  },
+  {
+   "title": "Urban safety",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The streets are well lit at night.",
+     "es": "Las calles están bien iluminadas de noche.",
+     "note": "well lit.",
+     "gap": "lit",
+     "id": "w68-the-streets-are-well"
+    },
+    {
+     "en": "There are speed bumps near schools.",
+     "es": "Hay reductores de velocidad cerca de colegios.",
+     "note": "speed bumps.",
+     "gap": "bumps",
+     "id": "w68-there-are-speed-bumps"
+    },
+    {
+     "en": "Cyclists need separate lanes.",
+     "es": "Los ciclistas necesitan carriles separados.",
+     "note": "lanes.",
+     "gap": "lanes",
+     "id": "w68-cyclists-need-separate-lanes"
+    },
+    {
+     "en": "Buildings must meet earthquake standards.",
+     "es": "Los edificios deben cumplir normas sismorresistentes.",
+     "note": "meet standards.",
+     "gap": "standards",
+     "id": "w68-buildings-must-meet-earthquake"
+    },
+    {
+     "en": "Few people know the evacuation routes.",
+     "es": "Pocas personas conocen las rutas de evacuación.",
+     "note": "few = not many.",
+     "gap": "routes",
+     "id": "w68-few-people-know-the"
+    },
+    {
+     "en": "Cities should be designed for people, not cars.",
+     "es": "Las ciudades deberían diseñarse para personas, no carros.",
+     "note": "Modal passive.",
+     "gap": "designed",
+     "id": "w68-cities-should-be-designed"
+    }
+   ],
+   "tip": {
+    "title": "Few vs a few",
+    "body": [
+     "few = casi ninguno (negative). a few = algunos (positive)."
+    ],
+    "examples": [
+     {
+      "en": "I have a few friends here.",
+      "es": "Tengo algunos amigos aquí."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "City council meeting",
+    "setting": "You give your expert opinion.",
+    "lines": [
+     {
+      "who": "Council",
+      "en": "Is our city safe?",
+      "es": "¿Nuestra ciudad es segura?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Not enough. Few people know the evacuation routes, and cyclists need separate lanes.",
+      "es": "No lo suficiente. Pocos conocen las rutas de evacuación y los ciclistas necesitan carriles.",
+      "choices": [
+       {
+        "en": "Not enough. Few people know the evacuation routes, and cyclists need separate lanes.",
+        "ok": true,
+        "why": "few."
+       },
+       {
+        "en": "A few people know the routes.",
+        "ok": false,
+        "why": "few (negative meaning)."
+       }
+      ]
+     },
+     {
+      "who": "Council",
+      "en": "Your main recommendation?",
+      "es": "¿Su recomendación principal?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Cities should be designed for people, not cars.",
+      "es": "Las ciudades deberían diseñarse para personas, no carros.",
+      "choices": [
+       {
+        "en": "Cities should be designed for people, not cars.",
+        "ok": true,
+        "why": "Modal passive."
+       },
+       {
+        "en": "Cities should design for people.",
+        "ok": false,
+        "why": "should be designed."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w68l4"
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "id": "w63",
+ "title": "Environment and sustainability",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Environmental problems",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Climate change affects all of us.",
+     "es": "El cambio climático nos afecta a todos.",
+     "note": "affect.",
+     "gap": "Climate",
+     "id": "w63-climate-change-affects-all"
+    },
+    {
+     "en": "Air pollution is a serious problem in cities.",
+     "es": "La contaminación del aire es un problema serio en las ciudades.",
+     "note": "pollution.",
+     "gap": "pollution",
+     "id": "w63-air-pollution-is-a"
+    },
+    {
+     "en": "We produce too much plastic waste.",
+     "es": "Producimos demasiados residuos plásticos.",
+     "note": "waste.",
+     "gap": "waste",
+     "id": "w63-we-produce-too-much"
+    },
+    {
+     "en": "Forests are being destroyed.",
+     "es": "Se están destruyendo los bosques.",
+     "note": "Present continuous passive.",
+     "gap": "destroyed",
+     "id": "w63-forests-are-being-destroyed"
+    },
+    {
+     "en": "Water is becoming scarce.",
+     "es": "El agua se está volviendo escasa.",
+     "note": "scarce.",
+     "gap": "scarce",
+     "id": "w63-water-is-becoming-scarce"
+    },
+    {
+     "en": "The situation is getting worse.",
+     "es": "La situación está empeorando.",
+     "note": "get worse.",
+     "gap": "worse",
+     "id": "w63-the-situation-is-getting"
+    }
+   ],
+   "tip": {
+    "title": "Present continuous passive",
+    "body": [
+     "is/are being + participle: Trees are being cut. The road is being repaired."
+    ],
+    "examples": [
+     {
+      "en": "The plant is being cleaned.",
+      "es": "Están limpiando la planta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Environmental report",
+    "setting": "The Director asks about the river.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "What's happening with the river?",
+      "es": "¿Qué pasa con el río?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's being polluted by the old factory. The situation is getting worse.",
+      "es": "Lo está contaminando la fábrica vieja. La situación está empeorando.",
+      "choices": [
+       {
+        "en": "It's being polluted by the old factory. The situation is getting worse.",
+        "ok": true,
+        "why": "Present continuous passive."
+       },
+       {
+        "en": "It's polluting by the old factory.",
+        "ok": false,
+        "why": "It's being polluted."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "What can we do?",
+      "es": "¿Qué podemos hacer?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We need to report it and reduce our own waste.",
+      "es": "Hay que reportarlo y reducir nuestros residuos.",
+      "choices": [
+       {
+        "en": "We need to report it and reduce our own waste.",
+        "ok": true,
+        "why": "Action."
+       },
+       {
+        "en": "We need report it.",
+        "ok": false,
+        "why": "need to report."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w63l1"
+  },
+  {
+   "title": "Solutions with modals",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Waste should be separated at the source.",
+     "es": "Los residuos deben separarse en la fuente.",
+     "note": "Modal passive.",
+     "gap": "separated",
+     "id": "w63-waste-should-be-separated"
+    },
+    {
+     "en": "Energy can be saved by turning off lights.",
+     "es": "Se puede ahorrar energía apagando luces.",
+     "note": "by + -ing.",
+     "gap": "saved",
+     "id": "w63-energy-can-be-saved"
+    },
+    {
+     "en": "More trees must be planted.",
+     "es": "Hay que sembrar más árboles.",
+     "note": "must be.",
+     "gap": "planted",
+     "id": "w63-more-trees-must-be"
+    },
+    {
+     "en": "Plastic bags could be replaced with cloth ones.",
+     "es": "Las bolsas plásticas podrían reemplazarse por de tela.",
+     "note": "could be.",
+     "gap": "replaced",
+     "id": "w63-plastic-bags-could-be"
+    },
+    {
+     "en": "Chemicals must not be poured down the drain.",
+     "es": "No se deben echar químicos al desagüe.",
+     "note": "must not be.",
+     "gap": "poured",
+     "id": "w63-chemicals-must-not-be"
+    },
+    {
+     "en": "Everything that can be reused should be reused.",
+     "es": "Todo lo que se pueda reutilizar debe reutilizarse.",
+     "note": "Rule.",
+     "gap": "reused",
+     "id": "w63-everything-that-can-be"
+    }
+   ],
+   "tip": {
+    "title": "Modal passive",
+    "body": [
+     "modal + be + participle: should be done, can be saved, must not be poured."
+    ],
+    "examples": [
+     {
+      "en": "It can be recycled.",
+      "es": "Se puede reciclar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Green plan",
+    "setting": "You present an environmental plan.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "What's the plan?",
+      "es": "¿Cuál es el plan?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Waste should be separated at the source, and chemicals must not be poured down the drain.",
+      "es": "Los residuos se deben separar en la fuente y no se deben echar químicos al desagüe.",
+      "choices": [
+       {
+        "en": "Waste should be separated at the source, and chemicals must not be poured down the drain.",
+        "ok": true,
+        "why": "Modal passive."
+       },
+       {
+        "en": "Waste should separate at the source.",
+        "ok": false,
+        "why": "should be separated."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "And energy?",
+      "es": "¿Y la energía?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Energy can be saved by turning off machines at night.",
+      "es": "Se ahorra energía apagando las máquinas de noche.",
+      "choices": [
+       {
+        "en": "Energy can be saved by turning off machines at night.",
+        "ok": true,
+        "why": "by + -ing."
+       },
+       {
+        "en": "Energy can be saved by turn off machines.",
+        "ok": false,
+        "why": "by turning off."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w63l2"
+  },
+  {
+   "title": "Cause and effect",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Burning fuel leads to air pollution.",
+     "es": "Quemar combustible lleva a la contaminación del aire.",
+     "note": "lead to.",
+     "gap": "leads",
+     "id": "w63-burning-fuel-leads-to"
+    },
+    {
+     "en": "Floods are caused by heavy rain and deforestation.",
+     "es": "Las inundaciones son causadas por lluvia y deforestación.",
+     "note": "caused by.",
+     "gap": "Floods",
+     "id": "w63-floods-are-caused-by"
+    },
+    {
+     "en": "Because of the drought, crops failed.",
+     "es": "Por la sequía, las cosechas fallaron.",
+     "note": "because of + noun.",
+     "gap": "drought",
+     "id": "w63-because-of-the-drought"
+    },
+    {
+     "en": "As a result, prices went up.",
+     "es": "Como resultado, los precios subieron.",
+     "note": "As a result.",
+     "gap": "prices",
+     "id": "w63-as-a-result-prices"
+    },
+    {
+     "en": "This could have serious consequences.",
+     "es": "Esto podría tener consecuencias graves.",
+     "note": "consequences.",
+     "gap": "consequences",
+     "id": "w63-this-could-have-serious"
+    },
+    {
+     "en": "Small changes can make a big difference.",
+     "es": "Pequeños cambios pueden hacer una gran diferencia.",
+     "note": "make a difference.",
+     "gap": "difference",
+     "id": "w63-small-changes-can-make"
+    }
+   ],
+   "tip": {
+    "title": "Because vs because of",
+    "body": [
+     "because + clause: because it rained. because of + noun: because of the rain."
+    ],
+    "examples": [
+     {
+      "en": "We stopped because of the storm.",
+      "es": "Paramos por la tormenta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Why the flood?",
+    "setting": "A worker asks about the flood.",
+    "lines": [
+     {
+      "who": "Worker",
+      "en": "Why did the warehouse flood?",
+      "es": "¿Por qué se inundó la bodega?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Because of the heavy rain. The drains were blocked.",
+      "es": "Por la lluvia fuerte. Los desagües estaban tapados.",
+      "choices": [
+       {
+        "en": "Because of the heavy rain. The drains were blocked.",
+        "ok": true,
+        "why": "because of + noun."
+       },
+       {
+        "en": "Because the heavy rain.",
+        "ok": false,
+        "why": "Because of the heavy rain."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Will it happen again?",
+      "es": "¿Volverá a pasar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It could, so we'll clean them every month. Small changes make a big difference.",
+      "es": "Podría, así que los limpiaremos cada mes. Pequeños cambios hacen gran diferencia.",
+      "choices": [
+       {
+        "en": "It could, so we'll clean them every month. Small changes make a big difference.",
+        "ok": true,
+        "why": "Prevention."
+       },
+       {
+        "en": "Small changes do a big difference.",
+        "ok": false,
+        "why": "make a difference."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w63l3"
+  },
+  {
+   "title": "Personal commitment",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've started cycling to work.",
+     "es": "Empecé a ir en bicicleta al trabajo.",
+     "note": "Present perfect.",
+     "gap": "cycling",
+     "id": "w63-i-ve-started-cycling"
+    },
+    {
+     "en": "I try to buy local products.",
+     "es": "Trato de comprar productos locales.",
+     "note": "try to.",
+     "gap": "local",
+     "id": "w63-i-try-to-buy"
+    },
+    {
+     "en": "I've cut down on meat.",
+     "es": "He reducido el consumo de carne.",
+     "note": "cut down on.",
+     "gap": "cut",
+     "id": "w63-i-ve-cut-down"
+    },
+    {
+     "en": "I always carry a reusable bottle.",
+     "es": "Siempre llevo una botella reutilizable.",
+     "note": "reusable.",
+     "gap": "reusable",
+     "id": "w63-i-always-carry-a"
+    },
+    {
+     "en": "Every little bit helps.",
+     "es": "Todo suma.",
+     "note": "Saying.",
+     "gap": "helps",
+     "id": "w63-every-little-bit-helps"
+    },
+    {
+     "en": "We owe it to future generations.",
+     "es": "Se lo debemos a las futuras generaciones.",
+     "note": "owe.",
+     "gap": "generations",
+     "id": "w63-we-owe-it-to"
+    }
+   ],
+   "tip": {
+    "title": "Cut down on",
+    "body": [
+     "cut down on = reducir el consumo de: cut down on sugar, plastic, coffee."
+    ],
+    "examples": [
+     {
+      "en": "I'm cutting down on coffee.",
+      "es": "Estoy tomando menos café."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Green habits",
+    "setting": "Priya asks about your habits.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Do you do anything for the environment?",
+      "es": "¿Haces algo por el medio ambiente?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I've started cycling to work and I've cut down on plastic.",
+      "es": "Empecé a ir en bici y reduje el plástico.",
+      "choices": [
+       {
+        "en": "I've started cycling to work and I've cut down on plastic.",
+        "ok": true,
+        "why": "Present perfect."
+       },
+       {
+        "en": "I started to cycling and I cut down plastic.",
+        "ok": false,
+        "why": "I've started cycling... cut down on."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Does it really help?",
+      "es": "¿Sí sirve?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Every little bit helps. We owe it to future generations.",
+      "es": "Todo suma. Se lo debemos a las futuras generaciones.",
+      "choices": [
+       {
+        "en": "Every little bit helps. We owe it to future generations.",
+        "ok": true,
+        "why": "Conviction."
+       },
+       {
+        "en": "Every little bit help.",
+        "ok": false,
+        "why": "helps."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w63l4"
+  }
+ ]
+}

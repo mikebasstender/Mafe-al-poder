@@ -1,0 +1,451 @@
+{
+ "id": "w70",
+ "title": "Review: argue a position",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Building an argument",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "My main argument is that prevention saves money.",
+     "es": "Mi argumento principal es que la prevención ahorra dinero.",
+     "note": "Claim.",
+     "gap": "argument",
+     "id": "w70-my-main-argument-is"
+    },
+    {
+     "en": "Research shows that trained workers have fewer accidents.",
+     "es": "Los estudios muestran que los trabajadores capacitados tienen menos accidentes.",
+     "note": "Evidence.",
+     "gap": "Research",
+     "id": "w70-research-shows-that-trained"
+    },
+    {
+     "en": "Take our plant, for example.",
+     "es": "Tomemos nuestra planta como ejemplo.",
+     "note": "Example.",
+     "gap": "example",
+     "id": "w70-take-our-plant-for"
+    },
+    {
+     "en": "Some people argue that it's too expensive.",
+     "es": "Algunos argumentan que es muy caro.",
+     "note": "Counterargument.",
+     "gap": "argue",
+     "id": "w70-some-people-argue-that"
+    },
+    {
+     "en": "However, the cost of an accident is much higher.",
+     "es": "Sin embargo, el costo de un accidente es mucho mayor.",
+     "note": "Rebuttal.",
+     "gap": "However",
+     "id": "w70-however-the-cost-of"
+    },
+    {
+     "en": "That's why I firmly believe we should invest.",
+     "es": "Por eso creo firmemente que debemos invertir.",
+     "note": "Conclusion.",
+     "gap": "firmly",
+     "id": "w70-that-s-why-i"
+    }
+   ],
+   "tip": {
+    "title": "Argument structure",
+    "body": [
+     "Claim → evidence → example → counterargument → rebuttal → conclusion."
+    ],
+    "examples": [
+     {
+      "en": "Some people argue... However...",
+      "es": "Algunos argumentan... Sin embargo..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The board",
+    "setting": "You defend a budget.",
+    "lines": [
+     {
+      "who": "Board",
+      "en": "Why should we invest in training?",
+      "es": "¿Por qué invertir en capacitación?"
+     },
+     {
+      "who": "Mafe",
+      "en": "My main argument is that prevention saves money. Research shows that trained workers have fewer accidents.",
+      "es": "Mi argumento principal es que la prevención ahorra. Los estudios muestran que los capacitados tienen menos accidentes.",
+      "choices": [
+       {
+        "en": "My main argument is that prevention saves money. Research shows that trained workers have fewer accidents.",
+        "ok": true,
+        "why": "Claim + evidence."
+       },
+       {
+        "en": "Research show that trained workers have less accidents.",
+        "ok": false,
+        "why": "shows... fewer."
+       }
+      ]
+     },
+     {
+      "who": "Board",
+      "en": "It's expensive.",
+      "es": "Es caro."
+     },
+     {
+      "who": "Mafe",
+      "en": "Some people argue that, however the cost of an accident is much higher.",
+      "es": "Algunos dicen eso; sin embargo, un accidente cuesta mucho más.",
+      "choices": [
+       {
+        "en": "Some people argue that, however the cost of an accident is much higher.",
+        "ok": true,
+        "why": "Rebuttal."
+       },
+       {
+        "en": "Some people argue that, but however...",
+        "ok": false,
+        "why": "Only one: however."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w70l1"
+  },
+  {
+   "title": "Review: opinions and conditionals",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "If I were in charge, I'd change the schedule.",
+     "es": "Si yo estuviera a cargo, cambiaría el horario.",
+     "note": "Second conditional.",
+     "gap": "charge",
+     "id": "w70-if-i-were-in"
+    },
+    {
+     "en": "If we had acted sooner, we'd have avoided it.",
+     "es": "Si hubiéramos actuado antes, lo habríamos evitado.",
+     "note": "Third conditional.",
+     "gap": "sooner",
+     "id": "w70-if-we-had-acted"
+    },
+    {
+     "en": "I see your point, but I see it differently.",
+     "es": "Entiendo tu punto, pero lo veo distinto.",
+     "note": "Polite disagreement.",
+     "gap": "differently",
+     "id": "w70-i-see-your-point"
+    },
+    {
+     "en": "To some extent, you're right.",
+     "es": "Hasta cierto punto tienes razón.",
+     "note": "Partial agreement.",
+     "gap": "extent",
+     "id": "w70-to-some-extent-you"
+    },
+    {
+     "en": "We should have listened to the workers.",
+     "es": "Debimos escuchar a los trabajadores.",
+     "note": "should have.",
+     "gap": "listened",
+     "id": "w70-we-should-have-listened"
+    },
+    {
+     "en": "The more we invest, the safer we'll be.",
+     "es": "Entre más invirtamos, más seguros estaremos.",
+     "note": "The more..., the...",
+     "gap": "safer",
+     "id": "w70-the-more-we-invest"
+    }
+   ],
+   "tip": {
+    "title": "Block review",
+    "body": [
+     "Opinions, hedging, conditionals 2-3, modal perfects, comparatives."
+    ],
+    "examples": [
+     {
+      "en": "To some extent.",
+      "es": "Hasta cierto punto."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Heated discussion",
+    "setting": "Ray disagrees with you.",
+    "lines": [
+     {
+      "who": "Ray",
+      "en": "The old system was fine.",
+      "es": "El sistema viejo estaba bien."
+     },
+     {
+      "who": "Mafe",
+      "en": "To some extent, you're right. But if we had acted sooner, we'd have avoided the accident.",
+      "es": "Hasta cierto punto tienes razón. Pero si hubiéramos actuado antes, habríamos evitado el accidente.",
+      "choices": [
+       {
+        "en": "To some extent, you're right. But if we had acted sooner, we'd have avoided the accident.",
+        "ok": true,
+        "why": "Third conditional."
+       },
+       {
+        "en": "If we acted sooner, we avoided the accident.",
+        "ok": false,
+        "why": "had acted... would have avoided."
+       }
+      ]
+     },
+     {
+      "who": "Ray",
+      "en": "Maybe.",
+      "es": "Tal vez."
+     },
+     {
+      "who": "Mafe",
+      "en": "The more we invest, the safer we'll be.",
+      "es": "Entre más invirtamos, más seguros estaremos.",
+      "choices": [
+       {
+        "en": "The more we invest, the safer we'll be.",
+        "ok": true,
+        "why": "Comparative."
+       },
+       {
+        "en": "More we invest, more safe we'll be.",
+        "ok": false,
+        "why": "The more..., the safer."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w70l2"
+  },
+  {
+   "title": "Review: society topics",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Technology is a double-edged sword.",
+     "es": "La tecnología es un arma de doble filo.",
+     "note": "Idiom.",
+     "gap": "Technology",
+     "id": "w70-technology-is-a-double"
+    },
+    {
+     "en": "Forests are being destroyed at an alarming rate.",
+     "es": "Los bosques se destruyen a un ritmo alarmante.",
+     "note": "Passive.",
+     "gap": "alarming",
+     "id": "w70-forests-are-being-destroyed"
+    },
+    {
+     "en": "I find it hard to disconnect.",
+     "es": "Me cuesta desconectarme.",
+     "note": "find it hard.",
+     "gap": "disconnect",
+     "id": "w70-i-find-it-hard"
+    },
+    {
+     "en": "It's never too late to learn.",
+     "es": "Nunca es tarde para aprender.",
+     "note": "Saying.",
+     "gap": "never",
+     "id": "w70-it-s-never-too"
+    },
+    {
+     "en": "It takes courage to do the right thing.",
+     "es": "Hacer lo correcto requiere valor.",
+     "note": "It takes.",
+     "gap": "courage",
+     "id": "w70-it-takes-courage-to"
+    },
+    {
+     "en": "By 2030, things will have changed a lot.",
+     "es": "Para 2030 las cosas habrán cambiado mucho.",
+     "note": "Future perfect.",
+     "gap": "changed",
+     "id": "w70-by-2030-things-will"
+    }
+   ],
+   "tip": {
+    "title": "Topic vocabulary",
+    "body": [
+     "technology, environment, stress, education, ethics, cities, the future."
+    ],
+    "examples": [
+     {
+      "en": "It's a hot topic.",
+      "es": "Es un tema candente."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Dinner debate",
+    "setting": "Oliver asks big questions.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Is the world getting better?",
+      "es": "¿El mundo está mejorando?"
+     },
+     {
+      "who": "Mafe",
+      "en": "In some ways. But forests are being destroyed at an alarming rate.",
+      "es": "En algunos aspectos. Pero los bosques se destruyen a un ritmo alarmante.",
+      "choices": [
+       {
+        "en": "In some ways. But forests are being destroyed at an alarming rate.",
+        "ok": true,
+        "why": "Passive."
+       },
+       {
+        "en": "Forests are destroying at an alarming rate.",
+        "ok": false,
+        "why": "are being destroyed."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "And the future?",
+      "es": "¿Y el futuro?"
+     },
+     {
+      "who": "Mafe",
+      "en": "By 2030, things will have changed a lot. I'm hopeful.",
+      "es": "Para 2030 todo habrá cambiado mucho. Tengo esperanza.",
+      "choices": [
+       {
+        "en": "By 2030, things will have changed a lot. I'm hopeful.",
+        "ok": true,
+        "why": "Future perfect."
+       },
+       {
+        "en": "By 2030, things will change a lot.",
+        "ok": false,
+        "why": "will have changed."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w70l3"
+  },
+  {
+   "title": "Oral check: defend your view",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me start by saying that...",
+     "es": "Déjame empezar diciendo que...",
+     "note": "Opening.",
+     "gap": "saying",
+     "id": "w70-let-me-start-by"
+    },
+    {
+     "en": "There are two sides to this issue.",
+     "es": "Este tema tiene dos caras.",
+     "note": "Balance.",
+     "gap": "sides",
+     "id": "w70-there-are-two-sides"
+    },
+    {
+     "en": "Personally, I'm in favor of it.",
+     "es": "Personalmente, estoy a favor.",
+     "note": "in favor of.",
+     "gap": "favor",
+     "id": "w70-personally-i-m-in"
+    },
+    {
+     "en": "I'm against it for two reasons.",
+     "es": "Estoy en contra por dos razones.",
+     "note": "against.",
+     "gap": "against",
+     "id": "w70-i-m-against-it"
+    },
+    {
+     "en": "Having said that, I understand the other side.",
+     "es": "Dicho esto, entiendo la otra postura.",
+     "note": "Having said that.",
+     "gap": "said",
+     "id": "w70-having-said-that-i"
+    },
+    {
+     "en": "All in all, the answer is yes.",
+     "es": "En general, la respuesta es sí.",
+     "note": "All in all.",
+     "gap": "All",
+     "id": "w70-all-in-all-the"
+    }
+   ],
+   "tip": {
+    "title": "Taking a side",
+    "body": [
+     "I'm in favor of / against... Having said that... All in all..."
+    ],
+    "examples": [
+     {
+      "en": "I'm in favor of remote work.",
+      "es": "Estoy a favor del trabajo remoto."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Oral check with Mike",
+    "setting": "Mike gives a topic: Should companies monitor workers?",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Should companies monitor workers with cameras?",
+      "es": "¿Las empresas deberían vigilar a los trabajadores con cámaras?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There are two sides to this issue. Personally, I'm against it for two reasons.",
+      "es": "Este tema tiene dos caras. Personalmente, estoy en contra por dos razones.",
+      "choices": [
+       {
+        "en": "There are two sides to this issue. Personally, I'm against it for two reasons.",
+        "ok": true,
+        "why": "Position."
+       },
+       {
+        "en": "Personally, I'm in against for two reasons.",
+        "ok": false,
+        "why": "I'm against it."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Go on.",
+      "es": "Sigue."
+     },
+     {
+      "who": "Mafe",
+      "en": "It destroys trust and people hide problems. Having said that, I understand the other side.",
+      "es": "Destruye la confianza y la gente esconde problemas. Dicho esto, entiendo la otra postura.",
+      "choices": [
+       {
+        "en": "It destroys trust and people hide problems. Having said that, I understand the other side.",
+        "ok": true,
+        "why": "Reasons + balance."
+       },
+       {
+        "en": "Having say that, I understand.",
+        "ok": false,
+        "why": "Having said that."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w70l4"
+  }
+ ]
+}
