@@ -29,7 +29,7 @@ async function load(onProgress) {
 }
 
 // Blob grabado (mp4/webm) -> Float32Array mono a 16 kHz
-async function toPCM(blob) {
+export async function toPCM(blob) {
   const buf = await blob.arrayBuffer();
   const AC = window.AudioContext || window.webkitAudioContext;
   const ctx = new AC();

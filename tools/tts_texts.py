@@ -29,4 +29,7 @@ for a in t['assignments']:
     for h in a.get('hint',[]): other.add(norm(h))
 for g in json.load(open(R+'content/songs.json')):
     for v in g['vocab']+g['expressions']: other.add(norm(v['en']))
+vz=json.load(open(R+'content/visual.json'))
+for w in vz['words']: phr.add(norm(w['en'])); other.add(norm(w['ex']))
+for sc in vz['scenes']: other.add(norm(sc['title']))
 other-=phr

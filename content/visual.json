@@ -1,0 +1,749 @@
+{
+"words": [
+{
+"id": "water",
+"en": "water",
+"es": "agua",
+"ex": "Drink some water before you go.",
+"kind": "object"
+},
+{
+"id": "food",
+"en": "food",
+"es": "comida",
+"ex": "We have food for three days.",
+"kind": "object"
+},
+{
+"id": "apple",
+"en": "apple",
+"es": "manzana",
+"ex": "I found an apple in the kitchen.",
+"kind": "object"
+},
+{
+"id": "bread",
+"en": "bread",
+"es": "pan",
+"ex": "The bread is old, but we can eat it.",
+"kind": "object"
+},
+{
+"id": "flashlight",
+"en": "flashlight",
+"es": "linterna",
+"ex": "Turn on the flashlight. It's dark.",
+"kind": "object"
+},
+{
+"id": "battery",
+"en": "battery",
+"es": "batería, pila",
+"ex": "The radio needs a new battery.",
+"kind": "object"
+},
+{
+"id": "radio",
+"en": "radio",
+"es": "radio",
+"ex": "Listen! Someone is talking on the radio.",
+"kind": "object"
+},
+{
+"id": "map",
+"en": "map",
+"es": "mapa",
+"ex": "Look at the map. The safe zone is north.",
+"kind": "object"
+},
+{
+"id": "key",
+"en": "key",
+"es": "llave",
+"ex": "Where is the key to the truck?",
+"kind": "object"
+},
+{
+"id": "door",
+"en": "door",
+"es": "puerta",
+"ex": "Lock the door, please.",
+"kind": "object"
+},
+{
+"id": "window",
+"en": "window",
+"es": "ventana",
+"ex": "Don't open the window!",
+"kind": "object"
+},
+{
+"id": "stairs",
+"en": "stairs",
+"es": "escaleras",
+"ex": "Go up the stairs. Quickly!",
+"kind": "object"
+},
+{
+"id": "house",
+"en": "house",
+"es": "casa",
+"ex": "This house looks safe.",
+"kind": "object"
+},
+{
+"id": "car",
+"en": "car",
+"es": "carro",
+"ex": "The car has no gas.",
+"kind": "object"
+},
+{
+"id": "bike",
+"en": "bike",
+"es": "bicicleta",
+"ex": "A bike is quiet. Zombies can't hear it.",
+"kind": "object"
+},
+{
+"id": "phone",
+"en": "phone",
+"es": "celular",
+"ex": "My phone has no signal.",
+"kind": "object"
+},
+{
+"id": "backpack",
+"en": "backpack",
+"es": "mochila",
+"ex": "Put the water in your backpack.",
+"kind": "object"
+},
+{
+"id": "rope",
+"en": "rope",
+"es": "cuerda",
+"ex": "We need a rope to climb down.",
+"kind": "object"
+},
+{
+"id": "fire",
+"en": "fire",
+"es": "fuego",
+"ex": "Make a small fire. It's cold.",
+"kind": "object"
+},
+{
+"id": "candle",
+"en": "candle",
+"es": "vela",
+"ex": "Light a candle. The power is off.",
+"kind": "object"
+},
+{
+"id": "medicine",
+"en": "medicine",
+"es": "medicina",
+"ex": "Sam needs medicine now.",
+"kind": "object"
+},
+{
+"id": "bandage",
+"en": "bandage",
+"es": "venda, curita",
+"ex": "Put a bandage on your arm.",
+"kind": "object"
+},
+{
+"id": "clock",
+"en": "clock",
+"es": "reloj",
+"ex": "Look at the clock. It's almost night.",
+"kind": "object"
+},
+{
+"id": "book",
+"en": "book",
+"es": "libro",
+"ex": "I read a book every night.",
+"kind": "object"
+},
+{
+"id": "chair",
+"en": "chair",
+"es": "silla",
+"ex": "Put a chair against the door.",
+"kind": "object"
+},
+{
+"id": "table",
+"en": "table",
+"es": "mesa",
+"ex": "The map is on the table.",
+"kind": "object"
+},
+{
+"id": "bed",
+"en": "bed",
+"es": "cama",
+"ex": "There is only one bed.",
+"kind": "object"
+},
+{
+"id": "blanket",
+"en": "blanket",
+"es": "cobija",
+"ex": "Take a blanket. It's cold tonight.",
+"kind": "object"
+},
+{
+"id": "shoes",
+"en": "shoes",
+"es": "zapatos",
+"ex": "Good shoes help you run.",
+"kind": "object"
+},
+{
+"id": "jacket",
+"en": "jacket",
+"es": "chaqueta",
+"ex": "Wear your jacket. It's raining.",
+"kind": "object"
+},
+{
+"id": "hat",
+"en": "hat",
+"es": "gorro, sombrero",
+"ex": "Your hat protects you from the sun.",
+"kind": "object"
+},
+{
+"id": "glasses",
+"en": "glasses",
+"es": "gafas",
+"ex": "I can't see without my glasses.",
+"kind": "object"
+},
+{
+"id": "dog",
+"en": "dog",
+"es": "perro",
+"ex": "The dog hears the zombies first.",
+"kind": "object"
+},
+{
+"id": "cat",
+"en": "cat",
+"es": "gato",
+"ex": "There's a cat on the roof.",
+"kind": "object"
+},
+{
+"id": "tree",
+"en": "tree",
+"es": "árbol",
+"ex": "Climb the tree!",
+"kind": "object"
+},
+{
+"id": "sun",
+"en": "sun",
+"es": "sol",
+"ex": "The sun is going down.",
+"kind": "object"
+},
+{
+"id": "moon",
+"en": "moon",
+"es": "luna",
+"ex": "The moon is very bright tonight.",
+"kind": "object"
+},
+{
+"id": "rain",
+"en": "rain",
+"es": "lluvia",
+"ex": "The rain hides our noise.",
+"kind": "object"
+},
+{
+"id": "ladder",
+"en": "ladder",
+"es": "escalera de mano",
+"ex": "Use the ladder to get on the roof.",
+"kind": "object"
+},
+{
+"id": "hammer",
+"en": "hammer",
+"es": "martillo",
+"ex": "Give me the hammer.",
+"kind": "object"
+},
+{
+"id": "box",
+"en": "box",
+"es": "caja",
+"ex": "The box is full of food.",
+"kind": "object"
+},
+{
+"id": "zombie",
+"en": "zombie",
+"es": "zombi",
+"ex": "A zombie is at the door!",
+"kind": "object"
+},
+{
+"id": "run",
+"en": "run",
+"es": "correr",
+"ex": "Run! They're coming!",
+"kind": "action"
+},
+{
+"id": "walk",
+"en": "walk",
+"es": "caminar",
+"ex": "Walk slowly and stay together.",
+"kind": "action"
+},
+{
+"id": "hide",
+"en": "hide",
+"es": "esconderse",
+"ex": "Hide behind the car!",
+"kind": "action"
+},
+{
+"id": "jump",
+"en": "jump",
+"es": "saltar",
+"ex": "Jump over the fence!",
+"kind": "action"
+},
+{
+"id": "climb",
+"en": "climb",
+"es": "trepar, subir",
+"ex": "Climb the ladder. Fast!",
+"kind": "action"
+},
+{
+"id": "sleep",
+"en": "sleep",
+"es": "dormir",
+"ex": "Sleep now. I'll keep watch.",
+"kind": "action"
+},
+{
+"id": "eat",
+"en": "eat",
+"es": "comer",
+"ex": "Eat something. You need energy.",
+"kind": "action"
+},
+{
+"id": "drink",
+"en": "drink",
+"es": "beber",
+"ex": "Drink some water.",
+"kind": "action"
+},
+{
+"id": "look",
+"en": "look",
+"es": "mirar",
+"ex": "Look! There's a light over there.",
+"kind": "action"
+},
+{
+"id": "listen",
+"en": "listen",
+"es": "escuchar",
+"ex": "Listen. Do you hear that?",
+"kind": "action"
+},
+{
+"id": "shout",
+"en": "shout",
+"es": "gritar",
+"ex": "Don't shout! They can hear you.",
+"kind": "action"
+},
+{
+"id": "quiet",
+"en": "quiet",
+"es": "silencio",
+"ex": "Be quiet!",
+"kind": "action"
+},
+{
+"id": "open",
+"en": "open",
+"es": "abrir",
+"ex": "Open the door slowly.",
+"kind": "action"
+},
+{
+"id": "close",
+"en": "close",
+"es": "cerrar",
+"ex": "Close the door behind you.",
+"kind": "action"
+},
+{
+"id": "push",
+"en": "push",
+"es": "empujar",
+"ex": "Push the door! Harder!",
+"kind": "action"
+},
+{
+"id": "pull",
+"en": "pull",
+"es": "jalar",
+"ex": "Pull the rope!",
+"kind": "action"
+},
+{
+"id": "carry",
+"en": "carry",
+"es": "cargar, llevar",
+"ex": "Can you carry this box?",
+"kind": "action"
+},
+{
+"id": "throw",
+"en": "throw",
+"es": "lanzar",
+"ex": "Throw me the key!",
+"kind": "action"
+},
+{
+"id": "wait",
+"en": "wait",
+"es": "esperar",
+"ex": "Wait! Don't move.",
+"kind": "action"
+},
+{
+"id": "call",
+"en": "call",
+"es": "llamar",
+"ex": "Call the safe zone on the radio.",
+"kind": "action"
+},
+{
+"id": "write",
+"en": "write",
+"es": "escribir",
+"ex": "Write a message on the wall.",
+"kind": "action"
+},
+{
+"id": "read",
+"en": "read",
+"es": "leer",
+"ex": "Read the sign. What does it say?",
+"kind": "action"
+},
+{
+"id": "cook",
+"en": "cook",
+"es": "cocinar",
+"ex": "Let's cook some rice.",
+"kind": "action"
+},
+{
+"id": "wash",
+"en": "wash",
+"es": "lavar",
+"ex": "Wash your hands.",
+"kind": "action"
+},
+{
+"id": "help",
+"en": "help",
+"es": "ayudar",
+"ex": "Help! Over here!",
+"kind": "action"
+},
+{
+"id": "think",
+"en": "think",
+"es": "pensar",
+"ex": "Think. Where is the exit?",
+"kind": "action"
+},
+{
+"id": "cry",
+"en": "cry",
+"es": "llorar",
+"ex": "It's OK to cry.",
+"kind": "action"
+},
+{
+"id": "laugh",
+"en": "laugh",
+"es": "reír",
+"ex": "We laughed for the first time in days.",
+"kind": "action"
+},
+{
+"id": "point",
+"en": "point",
+"es": "señalar",
+"ex": "Point to the exit.",
+"kind": "action"
+}
+],
+"scenes": [
+{
+"id": "safehouse",
+"title": "The safe house",
+"es": "La casa segura",
+"bg": "room",
+"items": [
+[
+"door",
+40,
+150,
+80
+],
+[
+"window",
+170,
+40,
+70
+],
+[
+"bed",
+250,
+170,
+90
+],
+[
+"table",
+130,
+190,
+80
+],
+[
+"chair",
+80,
+200,
+56
+],
+[
+"candle",
+150,
+150,
+36
+],
+[
+"radio",
+250,
+110,
+50
+],
+[
+"backpack",
+320,
+120,
+48
+],
+[
+"clock",
+95,
+40,
+44
+],
+[
+"blanket",
+320,
+190,
+50
+],
+[
+"book",
+130,
+155,
+30
+],
+[
+"water",
+190,
+150,
+34
+]
+]
+},
+{
+"id": "street",
+"title": "The street at night",
+"es": "La calle de noche",
+"bg": "street",
+"items": [
+[
+"moon",
+290,
+20,
+50
+],
+[
+"house",
+30,
+70,
+90
+],
+[
+"tree",
+140,
+70,
+80
+],
+[
+"car",
+220,
+180,
+100
+],
+[
+"bike",
+120,
+200,
+70
+],
+[
+"dog",
+40,
+215,
+56
+],
+[
+"ladder",
+330,
+90,
+60
+],
+[
+"zombie",
+300,
+170,
+70
+],
+[
+"cat",
+60,
+60,
+40
+],
+[
+"rain",
+190,
+20,
+56
+]
+]
+},
+{
+"id": "store",
+"title": "The supply store",
+"es": "La tienda de provisiones",
+"bg": "store",
+"items": [
+[
+"food",
+30,
+50,
+48
+],
+[
+"water",
+90,
+50,
+44
+],
+[
+"bread",
+150,
+52,
+50
+],
+[
+"apple",
+215,
+55,
+44
+],
+[
+"medicine",
+280,
+50,
+46
+],
+[
+"bandage",
+30,
+140,
+50
+],
+[
+"battery",
+100,
+145,
+48
+],
+[
+"flashlight",
+165,
+140,
+56
+],
+[
+"map",
+235,
+140,
+52
+],
+[
+"rope",
+300,
+138,
+48
+],
+[
+"shoes",
+40,
+225,
+56
+],
+[
+"jacket",
+120,
+215,
+60
+],
+[
+"hat",
+200,
+225,
+52
+],
+[
+"glasses",
+270,
+228,
+54
+],
+[
+"phone",
+335,
+215,
+40
+]
+]
+}
+]
+}

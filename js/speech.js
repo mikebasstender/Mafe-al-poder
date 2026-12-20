@@ -41,6 +41,19 @@ export const usesHuman = () => !get().settings.voice;
 let ending = null;
 const done = () => { document.body.classList.remove('speaking'); const f = ending; ending = null; f?.(); };
 
+// URL del audio humano de una frase (o null si no existe)
+export function audioUrl(text, lang) {
+  const L = lang || get().settings.accent, v = HUMAN[L] || HUMAN['en-US'];
+  text = String(text || '').trim().replace(/\s+/g, ' ');
+  if (!audioIdx?.[v]) return null;
+  const key = audioKey(v + '|' + text);
+  return audioIdx[v].has(key) ? `audio/${v}/${key}.mp3` : null;
+}
+
+// Estado del audio humano en curso (para subtítulos)
+export const nowPlaying = () => ({ t: player.currentTime, d: player.duration || 0, on: !player.paused && !!player.src });
+export const pauseAudio = () => { player.pause(); try { speechSynthesis.cancel(); } catch {} };
+
 export function speak(text, { lang, rate } = {}) {
   const s = get().settings;
   try { speechSynthesis?.cancel(); } catch {}

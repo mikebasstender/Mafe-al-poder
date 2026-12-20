@@ -84,6 +84,19 @@ export function toggleNote(p, src = '') {
   save(); return !!nb[p.id];
 }
 
+// Tarjetas visuales: repaso a 1, 3 y 7 días (luego 14 y 30)
+const VIS_DAYS = [0, 1, 3, 7, 14, 30];
+export const vis = () => get().vis || {};
+export function gradeVis(id, ok) {
+  const s = get(), v = s.vis || (s.vis = {}), it = v[id] || (v[id] = { box: 0, due: today(), seen: 0 });
+  it.seen++; it.box = ok ? Math.min(it.box + 1, VIS_DAYS.length - 1) : 0;
+  it.due = addDays(today(), VIS_DAYS[it.box] || 1);
+  const d = day(); ok ? d.right++ : d.wrong++;
+  save();
+}
+
+export function setNoteDraw(id, img) { const n = notes()[id]; if (n) { n.draw = img; save(); } }
+
 export const exportData = () => btoa(unescape(encodeURIComponent(JSON.stringify(get()))));
 export function importData(text) {
   const data = JSON.parse(decodeURIComponent(escape(atob(text.trim()))));

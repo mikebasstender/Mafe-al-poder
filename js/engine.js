@@ -2,8 +2,9 @@
 import * as store from './store.js';
 import * as voice from './speech.js';
 import * as asr from './asr.js';
+import { intonation } from './say.js';
 
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+import { esc } from './util.js';
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const words = s => s.replace(/[.,!?]/g, '').split(/\s+/).filter(Boolean);
 const same = (a, b) => words(a).join(' ').toLowerCase() === words(b).join(' ').toLowerCase();
@@ -241,7 +242,7 @@ const EX = {
       const tooShort = Date.now() - t0 < 600;
       mine = await voice.stopRecording(); delete rb.dataset.on; rb.textContent = HOLD; cb.disabled = !mine;
       if (tooShort) { heard.textContent = 'Mantén el botón presionado mientras hablas y suéltalo al terminar.'; return; }
-      if (mine) { el.querySelector('.review')?.remove(); review(mine); heard.textContent = 'Comparando: primero el modelo, luego tú.'; await voice.speak(p.en); await voice.playBlob(mine); heard.textContent = ''; }
+      if (mine) { el.querySelector('.review')?.remove(); review(mine); curve(mine); heard.textContent = 'Comparando: primero el modelo, luego tú.'; await voice.speak(p.en); await voice.playBlob(mine); heard.textContent = ''; }
     };
     rb.onpointerdown = e => {
       if (rb.disabled) return; e.preventDefault(); held = true; t0 = Date.now();
@@ -257,6 +258,15 @@ const EX = {
     rb.onpointerup = rb.onpointercancel = () => { release(); };
     rb.oncontextmenu = e => e.preventDefault();
     cb.onclick = async () => { await voice.speak(p.en); await voice.playBlob(mine); };
+    // Curva de entonación: la del modelo (gris) contra la suya (naranja)
+    async function curve(blob) {
+      const url = voice.audioUrl(p.en); if (!url) return;
+      let fig = el.querySelector('.tone');
+      if (!fig) { fig = document.createElement('figure'); fig.className = 'tone';
+        fig.innerHTML = `<canvas width="${Math.round(320 * devicePixelRatio)}" height="${Math.round(90 * devicePixelRatio)}"></canvas><figcaption><span class="k m"></span>Modelo <span class="k y"></span>Tú: sigue la forma de la línea gris</figcaption>`;
+        el.querySelector('.rec').append(fig); }
+      try { if (!await intonation(url, blob, fig.querySelector('canvas'))) fig.remove(); } catch (e) { console.warn(e); fig.remove(); }
+    }
     // Revisión automática: el reconocedor del app transcribe la grabación y da el puntaje
     async function review(blob) {
       if (!asr.asrSupported()) return;
