@@ -1,0 +1,451 @@
+{
+ "id": "w39",
+ "title": "Describing people and places",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "What does she look like?",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "She's tall with long curly hair.",
+     "es": "Es alta y tiene el pelo largo y rizado.",
+     "note": "Appearance.",
+     "gap": "curly",
+     "id": "w39-she-s-tall-with"
+    },
+    {
+     "en": "He's in his forties.",
+     "es": "Tiene unos cuarenta y pico.",
+     "note": "in his forties.",
+     "gap": "forties",
+     "id": "w39-he-s-in-his"
+    },
+    {
+     "en": "She's got bright green eyes.",
+     "es": "Tiene ojos verdes brillantes.",
+     "note": "have got.",
+     "gap": "bright",
+     "id": "w39-she-s-got-bright"
+    },
+    {
+     "en": "He has a beard and glasses.",
+     "es": "Tiene barba y gafas.",
+     "note": "beard.",
+     "gap": "beard",
+     "id": "w39-he-has-a-beard"
+    },
+    {
+     "en": "She looks like her mother.",
+     "es": "Se parece a su mamá.",
+     "note": "look like = parecerse físicamente.",
+     "gap": "looks",
+     "id": "w39-she-looks-like-her"
+    },
+    {
+     "en": "He's medium height and slim.",
+     "es": "Es de estatura media y delgado.",
+     "note": "slim.",
+     "gap": "slim",
+     "id": "w39-he-s-medium-height"
+    }
+   ],
+   "tip": {
+    "title": "Look like vs be like",
+    "body": [
+     "What does she look like? = físico. What is she like? = personalidad."
+    ],
+    "examples": [
+     {
+      "en": "What's your boss like?",
+      "es": "¿Cómo es tu jefe (personalidad)?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Meeting a visitor",
+    "setting": "You must pick up a visitor at the airport.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Can you pick up Dr. Lee? I can't go.",
+      "es": "¿Puedes recoger a la doctora Lee? No puedo ir."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sure. What does she look like?",
+      "es": "Claro. ¿Cómo es físicamente?",
+      "choices": [
+       {
+        "en": "Sure. What does she look like?",
+        "ok": true,
+        "why": "look like."
+       },
+       {
+        "en": "Sure. How is she?",
+        "ok": false,
+        "why": "What does she look like?"
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "She's tall with long curly hair. She's in her fifties.",
+      "es": "Es alta, de pelo largo y rizado. Tiene cincuenta y pico."
+     },
+     {
+      "who": "Mafe",
+      "en": "Got it. And what's she like?",
+      "es": "Entendido. ¿Y cómo es de personalidad?",
+      "choices": [
+       {
+        "en": "Got it. And what's she like?",
+        "ok": true,
+        "why": "be like."
+       },
+       {
+        "en": "And how does she like?",
+        "ok": false,
+        "why": "What's she like?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w39l1"
+  },
+  {
+   "title": "Personality",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "She's very easygoing.",
+     "es": "Es muy relajada.",
+     "note": "easygoing = tranquila.",
+     "gap": "easygoing",
+     "id": "w39-she-s-very-easygoing"
+    },
+    {
+     "en": "He's a bit bossy.",
+     "es": "Es un poco mandón.",
+     "note": "bossy.",
+     "gap": "bossy",
+     "id": "w39-he-s-a-bit"
+    },
+    {
+     "en": "She's hardworking and reliable.",
+     "es": "Es trabajadora y confiable.",
+     "note": "reliable.",
+     "gap": "reliable",
+     "id": "w39-she-s-hardworking-and"
+    },
+    {
+     "en": "He's quite shy at first.",
+     "es": "Es bastante tímido al principio.",
+     "note": "quite = bastante.",
+     "gap": "shy",
+     "id": "w39-he-s-quite-shy"
+    },
+    {
+     "en": "She has a great sense of humor.",
+     "es": "Tiene un gran sentido del humor.",
+     "note": "sense of humor.",
+     "gap": "humor",
+     "id": "w39-she-has-a-great"
+    },
+    {
+     "en": "He can be stubborn sometimes.",
+     "es": "A veces puede ser terco.",
+     "note": "can be.",
+     "gap": "stubborn",
+     "id": "w39-he-can-be-stubborn"
+    }
+   ],
+   "tip": {
+    "title": "Softening criticism",
+    "body": [
+     "a bit / quite / can be: He's a bit bossy. She can be stubborn."
+    ],
+    "examples": [
+     {
+      "en": "He's a bit impatient.",
+      "es": "Es un poco impaciente."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Describing your team",
+    "setting": "Oliver asks about your team.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "What's your team like?",
+      "es": "¿Cómo es tu equipo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Priya is hardworking and reliable. Tom has a great sense of humor.",
+      "es": "Priya es trabajadora y confiable. Tom tiene gran sentido del humor.",
+      "choices": [
+       {
+        "en": "Priya is hardworking and reliable. Tom has a great sense of humor.",
+        "ok": true,
+        "why": "Personality."
+       },
+       {
+        "en": "Priya is very work hard.",
+        "ok": false,
+        "why": "hardworking."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "And Ray?",
+      "es": "¿Y Ray?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He's a bit stubborn sometimes, but he's a good person.",
+      "es": "A veces es un poco terco, pero es buena persona.",
+      "choices": [
+       {
+        "en": "He's a bit stubborn sometimes, but he's a good person.",
+        "ok": true,
+        "why": "Soft criticism."
+       },
+       {
+        "en": "He's stubborn very much.",
+        "ok": false,
+        "why": "a bit stubborn."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w39l2"
+  },
+  {
+   "title": "Describing places",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It's a lively neighborhood.",
+     "es": "Es un barrio animado.",
+     "note": "lively.",
+     "gap": "lively",
+     "id": "w39-it-s-a-lively"
+    },
+    {
+     "en": "The streets are narrow and crowded.",
+     "es": "Las calles son estrechas y llenas de gente.",
+     "note": "narrow / crowded.",
+     "gap": "narrow",
+     "id": "w39-the-streets-are-narrow"
+    },
+    {
+     "en": "There's a beautiful view of the mountains.",
+     "es": "Hay una vista hermosa de las montañas.",
+     "note": "view of.",
+     "gap": "view",
+     "id": "w39-there-s-a-beautiful"
+    },
+    {
+     "en": "It's surrounded by green hills.",
+     "es": "Está rodeado de colinas verdes.",
+     "note": "surrounded by.",
+     "gap": "surrounded",
+     "id": "w39-it-s-surrounded-by"
+    },
+    {
+     "en": "It used to be an industrial area.",
+     "es": "Antes era una zona industrial.",
+     "note": "used to.",
+     "gap": "industrial",
+     "id": "w39-it-used-to-be"
+    },
+    {
+     "en": "It's the kind of place you never forget.",
+     "es": "Es el tipo de lugar que nunca olvidas.",
+     "note": "Relative clause.",
+     "gap": "forget",
+     "id": "w39-it-s-the-kind"
+    }
+   ],
+   "tip": {
+    "title": "Adjective order",
+    "body": [
+     "opinion → size → age → color → origin → material: a beautiful old white Spanish house."
+    ],
+    "examples": [
+     {
+      "en": "a lovely small wooden table",
+      "es": "una mesa de madera pequeña y bonita"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Your hometown",
+    "setting": "Oliver asks about your city.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "What's your hometown like?",
+      "es": "¿Cómo es tu ciudad natal?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's a small town surrounded by green hills.",
+      "es": "Es un pueblo pequeño rodeado de colinas verdes.",
+      "choices": [
+       {
+        "en": "It's a small town surrounded by green hills.",
+        "ok": true,
+        "why": "surrounded by."
+       },
+       {
+        "en": "It's a town surrounded of green hills.",
+        "ok": false,
+        "why": "surrounded by."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Sounds beautiful.",
+      "es": "Suena hermoso."
+     },
+     {
+      "who": "Mafe",
+      "en": "It is. There's a beautiful view of the mountains.",
+      "es": "Lo es. Hay una vista hermosa de las montañas.",
+      "choices": [
+       {
+        "en": "It is. There's a beautiful view of the mountains.",
+        "ok": true,
+        "why": "view of."
+       },
+       {
+        "en": "There's a beautiful view to the mountains.",
+        "ok": false,
+        "why": "view of."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w39l3"
+  },
+  {
+   "title": "Describing a workplace",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The plant is huge and very noisy.",
+     "es": "La planta es enorme y muy ruidosa.",
+     "note": "noisy.",
+     "gap": "noisy",
+     "id": "w39-the-plant-is-huge"
+    },
+    {
+     "en": "The lighting is poor in the corridors.",
+     "es": "La iluminación es mala en los pasillos.",
+     "note": "lighting.",
+     "gap": "lighting",
+     "id": "w39-the-lighting-is-poor"
+    },
+    {
+     "en": "It's well organized and spotless.",
+     "es": "Está bien organizado e impecable.",
+     "note": "spotless.",
+     "gap": "spotless",
+     "id": "w39-it-s-well-organized"
+    },
+    {
+     "en": "The ventilation could be better.",
+     "es": "La ventilación podría ser mejor.",
+     "note": "Soft criticism.",
+     "gap": "ventilation",
+     "id": "w39-the-ventilation-could-be"
+    },
+    {
+     "en": "It feels cramped.",
+     "es": "Se siente apretado.",
+     "note": "cramped.",
+     "gap": "cramped",
+     "id": "w39-it-feels-cramped"
+    },
+    {
+     "en": "It's much safer than it used to be.",
+     "es": "Es mucho más seguro que antes.",
+     "note": "Comparative + used to.",
+     "gap": "safer",
+     "id": "w39-it-s-much-safer"
+    }
+   ],
+   "tip": {
+    "title": "Much + comparative",
+    "body": [
+     "much / a lot / a bit + comparative: much safer, a bit bigger."
+    ],
+    "examples": [
+     {
+      "en": "It's a lot cleaner now.",
+      "es": "Ahora está mucho más limpio."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Inspection summary",
+    "setting": "The Director asks about a plant.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "What's the new plant like?",
+      "es": "¿Cómo es la planta nueva?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's huge and well organized, but the lighting is poor in the corridors.",
+      "es": "Es enorme y organizada, pero la iluminación es mala en los pasillos.",
+      "choices": [
+       {
+        "en": "It's huge and well organized, but the lighting is poor in the corridors.",
+        "ok": true,
+        "why": "Balanced."
+       },
+       {
+        "en": "It's huge and organize, but the light is bad.",
+        "ok": false,
+        "why": "well organized / lighting is poor."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Compared to last year?",
+      "es": "¿Comparada con el año pasado?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's much safer than it used to be.",
+      "es": "Es mucho más segura que antes.",
+      "choices": [
+       {
+        "en": "It's much safer than it used to be.",
+        "ok": true,
+        "why": "much + comparative."
+       },
+       {
+        "en": "It's more safer than before.",
+        "ok": false,
+        "why": "much safer."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w39l4"
+  }
+ ]
+}

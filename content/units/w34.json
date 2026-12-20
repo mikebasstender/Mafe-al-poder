@@ -1,0 +1,451 @@
+{
+ "id": "w34",
+ "title": "Accidents and emergencies",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "What happened?",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "A worker slipped on the wet floor.",
+     "es": "Un trabajador se resbaló en el piso mojado.",
+     "note": "slip.",
+     "gap": "slipped",
+     "id": "w34-a-worker-slipped-on"
+    },
+    {
+     "en": "He fell from a ladder.",
+     "es": "Se cayó de una escalera.",
+     "note": "fall → fell.",
+     "gap": "fell",
+     "id": "w34-he-fell-from-a"
+    },
+    {
+     "en": "She cut her hand on a sharp edge.",
+     "es": "Se cortó la mano con un borde filoso.",
+     "note": "cut (irregular).",
+     "gap": "sharp",
+     "id": "w34-she-cut-her-hand"
+    },
+    {
+     "en": "The box fell on his foot.",
+     "es": "La caja le cayó en el pie.",
+     "note": "Accident.",
+     "gap": "foot",
+     "id": "w34-the-box-fell-on"
+    },
+    {
+     "en": "He tripped over a cable.",
+     "es": "Se tropezó con un cable.",
+     "note": "trip over.",
+     "gap": "tripped",
+     "id": "w34-he-tripped-over-a"
+    },
+    {
+     "en": "Luckily, it wasn't serious.",
+     "es": "Por suerte no fue grave.",
+     "note": "Luckily.",
+     "gap": "serious",
+     "id": "w34-luckily-it-wasn-t"
+    }
+   ],
+   "tip": {
+    "title": "Accident verbs",
+    "body": [
+     "slip (resbalar), trip (tropezar), fall (caer), cut, burn, hit (golpear)."
+    ],
+    "examples": [
+     {
+      "en": "She burned her arm.",
+      "es": "Se quemó el brazo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Accident report",
+    "setting": "A supervisor calls you.",
+    "lines": [
+     {
+      "who": "Supervisor",
+      "en": "There's been an accident in the warehouse.",
+      "es": "Hubo un accidente en la bodega."
+     },
+     {
+      "who": "Mafe",
+      "en": "What happened? Is anyone hurt?",
+      "es": "¿Qué pasó? ¿Hay alguien herido?",
+      "choices": [
+       {
+        "en": "What happened? Is anyone hurt?",
+        "ok": true,
+        "why": "Priority questions."
+       },
+       {
+        "en": "What did happen?",
+        "ok": false,
+        "why": "What happened?"
+       }
+      ]
+     },
+     {
+      "who": "Supervisor",
+      "en": "A worker tripped over a cable and fell.",
+      "es": "Un trabajador se tropezó con un cable y se cayó."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm on my way. Don't move him.",
+      "es": "Voy en camino. No lo muevan.",
+      "choices": [
+       {
+        "en": "I'm on my way. Don't move him.",
+        "ok": true,
+        "why": "Action."
+       },
+       {
+        "en": "I'm in my way.",
+        "ok": false,
+        "why": "on my way."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w34l1"
+  },
+  {
+   "title": "Emergency calls",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I need an ambulance.",
+     "es": "Necesito una ambulancia.",
+     "note": "Direct.",
+     "gap": "ambulance",
+     "id": "w34-i-need-an-ambulance"
+    },
+    {
+     "en": "There's been a fire in building B.",
+     "es": "Hubo un incendio en el edificio B.",
+     "note": "There's been = ha habido.",
+     "gap": "fire",
+     "id": "w34-there-s-been-a"
+    },
+    {
+     "en": "He's unconscious but breathing.",
+     "es": "Está inconsciente pero respira.",
+     "note": "Key information.",
+     "gap": "breathing",
+     "id": "w34-he-s-unconscious-but"
+    },
+    {
+     "en": "The address is 45 North Street.",
+     "es": "La dirección es calle 45 norte.",
+     "note": "Give location.",
+     "gap": "address",
+     "id": "w34-the-address-is-45"
+    },
+    {
+     "en": "Please hurry!",
+     "es": "¡Por favor, apúrense!",
+     "note": "Urgent.",
+     "gap": "hurry",
+     "id": "w34-please-hurry"
+    },
+    {
+     "en": "Stay on the line.",
+     "es": "No cuelgue.",
+     "note": "Operator phrase.",
+     "gap": "line",
+     "id": "w34-stay-on-the-line"
+    }
+   ],
+   "tip": {
+    "title": "Emergency call order",
+    "body": [
+     "What happened → Where → How many people → Their condition."
+    ],
+    "examples": [
+     {
+      "en": "Two people are injured.",
+      "es": "Hay dos personas heridas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Emergency call",
+    "setting": "You call emergency services.",
+    "lines": [
+     {
+      "who": "Operator",
+      "en": "Emergency services. What's your emergency?",
+      "es": "Servicio de emergencias. ¿Cuál es su emergencia?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There's been an accident. A man fell from a ladder. I need an ambulance.",
+      "es": "Hubo un accidente. Un hombre se cayó de una escalera. Necesito una ambulancia.",
+      "choices": [
+       {
+        "en": "There's been an accident. A man fell from a ladder. I need an ambulance.",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "Accident! Ambulance! Help!",
+        "ok": false,
+        "why": "Give details calmly."
+       }
+      ]
+     },
+     {
+      "who": "Operator",
+      "en": "Is he breathing?",
+      "es": "¿Respira?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, he's unconscious but breathing. The address is 45 North Street.",
+      "es": "Sí, está inconsciente pero respira. La dirección es calle 45 norte.",
+      "choices": [
+       {
+        "en": "Yes, he's unconscious but breathing. The address is 45 North Street.",
+        "ok": true,
+        "why": "Key info."
+       },
+       {
+        "en": "Yes, he breathes but he's unconscient.",
+        "ok": false,
+        "why": "unconscious."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w34l2"
+  },
+  {
+   "title": "Passive in reports",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The worker was taken to hospital.",
+     "es": "El trabajador fue llevado al hospital.",
+     "note": "Past passive.",
+     "gap": "taken",
+     "id": "w34-the-worker-was-taken"
+    },
+    {
+     "en": "The area was closed immediately.",
+     "es": "El área se cerró de inmediato.",
+     "note": "Passive.",
+     "gap": "closed",
+     "id": "w34-the-area-was-closed"
+    },
+    {
+     "en": "Nobody was injured.",
+     "es": "Nadie resultó herido.",
+     "note": "Passive.",
+     "gap": "injured",
+     "id": "w34-nobody-was-injured"
+    },
+    {
+     "en": "The machine was switched off.",
+     "es": "La máquina se apagó.",
+     "note": "switch off.",
+     "gap": "switched",
+     "id": "w34-the-machine-was-switched"
+    },
+    {
+     "en": "The incident was reported at 10:15.",
+     "es": "El incidente se reportó a las 10:15.",
+     "note": "Time.",
+     "gap": "reported",
+     "id": "w34-the-incident-was-reported"
+    },
+    {
+     "en": "Witnesses were interviewed.",
+     "es": "Se entrevistó a los testigos.",
+     "note": "witness = testigo.",
+     "gap": "Witnesses",
+     "id": "w34-witnesses-were-interviewed"
+    }
+   ],
+   "tip": {
+    "title": "Past passive",
+    "body": [
+     "was/were + participle: The area was closed. The workers were evacuated."
+    ],
+    "examples": [
+     {
+      "en": "The fire was put out quickly.",
+      "es": "El fuego se apagó rápido."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Report to the Director",
+    "setting": "The Director asks for an update.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "What did you do after the accident?",
+      "es": "¿Qué hicieron después del accidente?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The area was closed immediately and the worker was taken to hospital.",
+      "es": "El área se cerró de inmediato y el trabajador fue llevado al hospital.",
+      "choices": [
+       {
+        "en": "The area was closed immediately and the worker was taken to hospital.",
+        "ok": true,
+        "why": "Passive."
+       },
+       {
+        "en": "The area closed and the worker took to hospital.",
+        "ok": false,
+        "why": "was closed / was taken."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Were there witnesses?",
+      "es": "¿Hubo testigos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, two witnesses were interviewed.",
+      "es": "Sí, se entrevistó a dos testigos.",
+      "choices": [
+       {
+        "en": "Yes, two witnesses were interviewed.",
+        "ok": true,
+        "why": "Passive."
+       },
+       {
+        "en": "Yes, we interviewed to two witnesses.",
+        "ok": false,
+        "why": "two witnesses were interviewed."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w34l3"
+  },
+  {
+   "title": "First aid",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Call for help first.",
+     "es": "Primero pide ayuda.",
+     "note": "First step.",
+     "gap": "help",
+     "id": "w34-call-for-help-first"
+    },
+    {
+     "en": "Don't move the injured person.",
+     "es": "No muevas a la persona herida.",
+     "note": "Rule.",
+     "gap": "injured",
+     "id": "w34-don-t-move-the"
+    },
+    {
+     "en": "Apply pressure to the wound.",
+     "es": "Presiona la herida.",
+     "note": "wound = herida.",
+     "gap": "pressure",
+     "id": "w34-apply-pressure-to-the"
+    },
+    {
+     "en": "Keep him warm and calm.",
+     "es": "Mantenlo abrigado y tranquilo.",
+     "note": "keep + adjective.",
+     "gap": "warm",
+     "id": "w34-keep-him-warm-and"
+    },
+    {
+     "en": "Check if she's breathing.",
+     "es": "Revisa si está respirando.",
+     "note": "check if.",
+     "gap": "breathing",
+     "id": "w34-check-if-she-s"
+    },
+    {
+     "en": "Wait until the paramedics arrive.",
+     "es": "Espera hasta que lleguen los paramédicos.",
+     "note": "until + present.",
+     "gap": "paramedics",
+     "id": "w34-wait-until-the-paramedics"
+    }
+   ],
+   "tip": {
+    "title": "Keep + adjective",
+    "body": [
+     "Keep calm. Keep him warm. Keep the area clear."
+    ],
+    "examples": [
+     {
+      "en": "Keep the door closed.",
+      "es": "Mantén la puerta cerrada."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "First aid training",
+    "setting": "You train new staff.",
+    "lines": [
+     {
+      "who": "Trainee",
+      "en": "What should we do first?",
+      "es": "¿Qué debemos hacer primero?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Call for help first. Then check if the person is breathing.",
+      "es": "Primero pidan ayuda. Luego revisen si la persona respira.",
+      "choices": [
+       {
+        "en": "Call for help first. Then check if the person is breathing.",
+        "ok": true,
+        "why": "Sequence."
+       },
+       {
+        "en": "Call help first. Then check if the person breath.",
+        "ok": false,
+        "why": "Call for help... is breathing."
+       }
+      ]
+     },
+     {
+      "who": "Trainee",
+      "en": "And if there's blood?",
+      "es": "¿Y si hay sangre?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Apply pressure to the wound and keep the person calm.",
+      "es": "Presionen la herida y mantengan tranquila a la persona.",
+      "choices": [
+       {
+        "en": "Apply pressure to the wound and keep the person calm.",
+        "ok": true,
+        "why": "Instructions."
+       },
+       {
+        "en": "Apply pressure in the wound.",
+        "ok": false,
+        "why": "to the wound."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w34l4"
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "id": "w37",
+ "title": "Books and reading",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Talking about books",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm reading a thriller at the moment.",
+     "es": "En este momento estoy leyendo un thriller.",
+     "note": "at the moment.",
+     "gap": "thriller",
+     "id": "w37-i-m-reading-a"
+    },
+    {
+     "en": "It's written by a Colombian author.",
+     "es": "Lo escribió un autor colombiano.",
+     "note": "Passive: written by.",
+     "gap": "written",
+     "id": "w37-it-s-written-by"
+    },
+    {
+     "en": "I couldn't put it down.",
+     "es": "No lo podía soltar.",
+     "note": "Very gripping.",
+     "gap": "down",
+     "id": "w37-i-couldn-t-put"
+    },
+    {
+     "en": "It's based on a true story.",
+     "es": "Está basado en una historia real.",
+     "note": "based on.",
+     "gap": "based",
+     "id": "w37-it-s-based-on"
+    },
+    {
+     "en": "The book is better than the movie.",
+     "es": "El libro es mejor que la película.",
+     "note": "Comparative.",
+     "gap": "better",
+     "id": "w37-the-book-is-better"
+    },
+    {
+     "en": "I read before going to sleep.",
+     "es": "Leo antes de dormir.",
+     "note": "before + -ing.",
+     "gap": "sleep",
+     "id": "w37-i-read-before-going"
+    }
+   ],
+   "tip": {
+    "title": "Before / after + -ing",
+    "body": [
+     "Before going to sleep. After finishing the book."
+    ],
+    "examples": [
+     {
+      "en": "After reading it, I cried.",
+      "es": "Después de leerlo, lloré."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Book club",
+    "setting": "Priya invites you to a book club.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "What are you reading?",
+      "es": "¿Qué estás leyendo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "A thriller. It's based on a true story. I couldn't put it down.",
+      "es": "Un thriller. Está basado en una historia real. No lo podía soltar.",
+      "choices": [
+       {
+        "en": "A thriller. It's based on a true story. I couldn't put it down.",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "A thriller. Is based in a true story.",
+        "ok": false,
+        "why": "It's based on."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Who's it by?",
+      "es": "¿De quién es?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's written by a Colombian author.",
+      "es": "Lo escribió un autor colombiano.",
+      "choices": [
+       {
+        "en": "It's written by a Colombian author.",
+        "ok": true,
+        "why": "Passive."
+       },
+       {
+        "en": "It's wrote by a Colombian author.",
+        "ok": false,
+        "why": "written."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w37l1"
+  },
+  {
+   "title": "Relative clauses",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The author who wrote it is from Medellín.",
+     "es": "El autor que lo escribió es de Medellín.",
+     "note": "who = people.",
+     "gap": "who",
+     "id": "w37-the-author-who-wrote"
+    },
+    {
+     "en": "It's a book which changed my life.",
+     "es": "Es un libro que cambió mi vida.",
+     "note": "which = things.",
+     "gap": "which",
+     "id": "w37-it-s-a-book"
+    },
+    {
+     "en": "The character that I like most is the detective.",
+     "es": "El personaje que más me gusta es el detective.",
+     "note": "that = people or things.",
+     "gap": "that",
+     "id": "w37-the-character-that-i"
+    },
+    {
+     "en": "That's the place where the story happens.",
+     "es": "Ese es el lugar donde pasa la historia.",
+     "note": "where = places.",
+     "gap": "where",
+     "id": "w37-that-s-the-place"
+    },
+    {
+     "en": "It's the series everyone is talking about.",
+     "es": "Es la serie de la que todos hablan.",
+     "note": "Object relative: no pronoun needed.",
+     "gap": "everyone",
+     "id": "w37-it-s-the-series"
+    },
+    {
+     "en": "She's the woman whose book won the prize.",
+     "es": "Es la mujer cuyo libro ganó el premio.",
+     "note": "whose = possession.",
+     "gap": "whose",
+     "id": "w37-she-s-the-woman"
+    }
+   ],
+   "tip": {
+    "title": "Who, which, that, where, whose",
+    "body": [
+     "who: people. which: things. that: both. where: places. whose: possession."
+    ],
+    "examples": [
+     {
+      "en": "The man who called is my boss.",
+      "es": "El hombre que llamó es mi jefe."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Recommending",
+    "setting": "Tom wants a book.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Can you recommend a book?",
+      "es": "¿Me recomiendas un libro?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, a book which changed my life. The author who wrote it is a doctor.",
+      "es": "Sí, un libro que cambió mi vida. El autor que lo escribió es médico.",
+      "choices": [
+       {
+        "en": "Yes, a book which changed my life. The author who wrote it is a doctor.",
+        "ok": true,
+        "why": "which / who."
+       },
+       {
+        "en": "A book who changed my life.",
+        "ok": false,
+        "why": "which (thing)."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "What's it about?",
+      "es": "¿De qué trata?"
+     },
+     {
+      "who": "Mafe",
+      "en": "A woman whose city is attacked by a virus.",
+      "es": "Una mujer cuya ciudad es atacada por un virus.",
+      "choices": [
+       {
+        "en": "A woman whose city is attacked by a virus.",
+        "ok": true,
+        "why": "whose."
+       },
+       {
+        "en": "A woman who her city...",
+        "ok": false,
+        "why": "whose city."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w37l2"
+  },
+  {
+   "title": "Reading habits",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I prefer paper books to e-books.",
+     "es": "Prefiero los libros de papel a los digitales.",
+     "note": "prefer X to Y.",
+     "gap": "prefer",
+     "id": "w37-i-prefer-paper-books"
+    },
+    {
+     "en": "I usually read on the bus.",
+     "es": "Normalmente leo en el bus.",
+     "note": "Habit.",
+     "gap": "bus",
+     "id": "w37-i-usually-read-on"
+    },
+    {
+     "en": "I try to read twenty pages a day.",
+     "es": "Intento leer veinte páginas al día.",
+     "note": "try to.",
+     "gap": "pages",
+     "id": "w37-i-try-to-read"
+    },
+    {
+     "en": "Audiobooks are great for listening practice.",
+     "es": "Los audiolibros son geniales para practicar escucha.",
+     "note": "Tip.",
+     "gap": "Audiobooks",
+     "id": "w37-audiobooks-are-great-for"
+    },
+    {
+     "en": "I look up words I don't know.",
+     "es": "Busco las palabras que no conozco.",
+     "note": "look up = buscar en el diccionario.",
+     "gap": "look",
+     "id": "w37-i-look-up-words"
+    },
+    {
+     "en": "Reading in English is getting easier.",
+     "es": "Leer en inglés se está volviendo más fácil.",
+     "note": "get + comparative.",
+     "gap": "easier",
+     "id": "w37-reading-in-english-is"
+    }
+   ],
+   "tip": {
+    "title": "Look up",
+    "body": [
+     "look up a word = buscarla. Look it up! (object in the middle)"
+    ],
+    "examples": [
+     {
+      "en": "I looked it up.",
+      "es": "Lo busqué."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Study habits",
+    "setting": "Mike asks how you read.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "How do you read in English?",
+      "es": "¿Cómo lees en inglés?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I try to read twenty pages a day and I look up words I don't know.",
+      "es": "Intento leer veinte páginas al día y busco las palabras que no conozco.",
+      "choices": [
+       {
+        "en": "I try to read twenty pages a day and I look up words I don't know.",
+        "ok": true,
+        "why": "Habits."
+       },
+       {
+        "en": "I try read twenty pages.",
+        "ok": false,
+        "why": "try to read."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Paper or phone?",
+      "es": "¿Papel o celular?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I prefer paper books to e-books.",
+      "es": "Prefiero libros de papel a los digitales.",
+      "choices": [
+       {
+        "en": "I prefer paper books to e-books.",
+        "ok": true,
+        "why": "prefer to."
+       },
+       {
+        "en": "I prefer paper books than e-books.",
+        "ok": false,
+        "why": "prefer X to Y."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w37l3"
+  },
+  {
+   "title": "Reviewing a book",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The story is set in the future.",
+     "es": "La historia se desarrolla en el futuro.",
+     "note": "be set in.",
+     "gap": "set",
+     "id": "w37-the-story-is-set"
+    },
+    {
+     "en": "The main character is a nurse.",
+     "es": "La protagonista es una enfermera.",
+     "note": "main character.",
+     "gap": "nurse",
+     "id": "w37-the-main-character-is"
+    },
+    {
+     "en": "The ending took me by surprise.",
+     "es": "El final me tomó por sorpresa.",
+     "note": "take by surprise.",
+     "gap": "surprise",
+     "id": "w37-the-ending-took-me"
+    },
+    {
+     "en": "The first chapters are a bit slow.",
+     "es": "Los primeros capítulos son un poco lentos.",
+     "note": "Critique.",
+     "gap": "chapters",
+     "id": "w37-the-first-chapters-are"
+    },
+    {
+     "en": "It's beautifully written.",
+     "es": "Está muy bien escrito.",
+     "note": "Adverb + participle.",
+     "gap": "beautifully",
+     "id": "w37-it-s-beautifully-written"
+    },
+    {
+     "en": "I'd give it four stars out of five.",
+     "es": "Le daría cuatro estrellas de cinco.",
+     "note": "Rating.",
+     "gap": "stars",
+     "id": "w37-i-d-give-it"
+    }
+   ],
+   "tip": {
+    "title": "Set in",
+    "body": [
+     "The story is set in Bogotá / in the 1990s / in the future."
+    ],
+    "examples": [
+     {
+      "en": "The movie is set in London.",
+      "es": "La película ocurre en Londres."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Book review",
+    "setting": "The book club asks for your review.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "So, what did you think?",
+      "es": "¿Y qué te pareció?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's set in the future and it's beautifully written.",
+      "es": "Se desarrolla en el futuro y está muy bien escrito.",
+      "choices": [
+       {
+        "en": "It's set in the future and it's beautifully written.",
+        "ok": true,
+        "why": "Review."
+       },
+       {
+        "en": "It's set on the future.",
+        "ok": false,
+        "why": "set in the future."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Any negatives?",
+      "es": "¿Algo negativo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The first chapters are a bit slow, but I'd give it four stars out of five.",
+      "es": "Los primeros capítulos son lentos, pero le daría cuatro estrellas de cinco.",
+      "choices": [
+       {
+        "en": "The first chapters are a bit slow, but I'd give it four stars out of five.",
+        "ok": true,
+        "why": "Balanced."
+       },
+       {
+        "en": "I'd give it four stars of five.",
+        "ok": false,
+        "why": "out of five."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w37l4"
+  }
+ ]
+}

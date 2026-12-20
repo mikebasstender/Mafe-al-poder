@@ -1,0 +1,451 @@
+{
+ "id": "w38",
+ "title": "Music and concerts",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Music taste",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm a huge fan of country music.",
+     "es": "Soy súper fan de la música country.",
+     "note": "huge fan.",
+     "gap": "fan",
+     "id": "w38-i-m-a-huge"
+    },
+    {
+     "en": "What kind of music are you into?",
+     "es": "¿Qué tipo de música te gusta?",
+     "note": "be into.",
+     "gap": "kind",
+     "id": "w38-what-kind-of-music"
+    },
+    {
+     "en": "I can't stand reggaeton.",
+     "es": "No soporto el reguetón.",
+     "note": "can't stand = odiar.",
+     "gap": "stand",
+     "id": "w38-i-can-t-stand"
+    },
+    {
+     "en": "This song always cheers me up.",
+     "es": "Esta canción siempre me alegra.",
+     "note": "cheer up.",
+     "gap": "cheers",
+     "id": "w38-this-song-always-cheers"
+    },
+    {
+     "en": "Her voice gives me goosebumps.",
+     "es": "Su voz me pone la piel de gallina.",
+     "note": "goosebumps.",
+     "gap": "goosebumps",
+     "id": "w38-her-voice-gives-me"
+    },
+    {
+     "en": "I listen to music while I work.",
+     "es": "Escucho música mientras trabajo.",
+     "note": "listen to.",
+     "gap": "listen",
+     "id": "w38-i-listen-to-music"
+    }
+   ],
+   "tip": {
+    "title": "Listen to",
+    "body": [
+     "listen to + music/someone (always with to). hear = oír sin intención."
+    ],
+    "examples": [
+     {
+      "en": "I'm listening to Adele.",
+      "es": "Estoy escuchando a Adele."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Playlist talk",
+    "setting": "Tom sees your headphones.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "What are you listening to?",
+      "es": "¿Qué escuchas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Luke Combs. I'm a huge fan of country music.",
+      "es": "Luke Combs. Soy súper fan del country.",
+      "choices": [
+       {
+        "en": "Luke Combs. I'm a huge fan of country music.",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "Luke Combs. I'm a big fanatic of country.",
+        "ok": false,
+        "why": "a huge fan of."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Really? I can't stand country!",
+      "es": "¿En serio? ¡No soporto el country!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Ha! This song always cheers me up.",
+      "es": "¡Ja! Esta canción siempre me alegra.",
+      "choices": [
+       {
+        "en": "Ha! This song always cheers me up.",
+        "ok": true,
+        "why": "cheer up."
+       },
+       {
+        "en": "This song always cheers up me.",
+        "ok": false,
+        "why": "cheers me up."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w38l1"
+  },
+  {
+   "title": "Present perfect continuous",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've been listening to this album all week.",
+     "es": "He estado escuchando este álbum toda la semana.",
+     "note": "have been + -ing: activity up to now.",
+     "gap": "album",
+     "id": "w38-i-ve-been-listening"
+    },
+    {
+     "en": "She's been singing since she was a child.",
+     "es": "Canta desde que era niña.",
+     "note": "since.",
+     "gap": "singing",
+     "id": "w38-she-s-been-singing"
+    },
+    {
+     "en": "How long have you been playing the guitar?",
+     "es": "¿Hace cuánto tocas guitarra?",
+     "note": "How long.",
+     "gap": "guitar",
+     "id": "w38-how-long-have-you"
+    },
+    {
+     "en": "I've been learning the lyrics.",
+     "es": "He estado aprendiendo la letra.",
+     "note": "lyrics = letra.",
+     "gap": "lyrics",
+     "id": "w38-i-ve-been-learning"
+    },
+    {
+     "en": "They've been touring for two years.",
+     "es": "Llevan dos años de gira.",
+     "note": "tour.",
+     "gap": "touring",
+     "id": "w38-they-ve-been-touring"
+    },
+    {
+     "en": "I've been waiting for this concert for months!",
+     "es": "¡Llevo meses esperando este concierto!",
+     "note": "Excitement.",
+     "gap": "waiting",
+     "id": "w38-i-ve-been-waiting"
+    }
+   ],
+   "tip": {
+    "title": "Present perfect continuous",
+    "body": [
+     "have/has been + -ing: an activity that started in the past and continues: I've been waiting for an hour."
+    ],
+    "examples": [
+     {
+      "en": "It's been raining all day.",
+      "es": "Ha llovido todo el día."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Concert tickets",
+    "setting": "Priya has news.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "I got tickets for the concert!",
+      "es": "¡Conseguí boletas para el concierto!"
+     },
+     {
+      "who": "Mafe",
+      "en": "No way! I've been waiting for this concert for months!",
+      "es": "¡No puede ser! ¡Llevo meses esperando este concierto!",
+      "choices": [
+       {
+        "en": "No way! I've been waiting for this concert for months!",
+        "ok": true,
+        "why": "Present perfect continuous."
+       },
+       {
+        "en": "I'm waiting this concert since months!",
+        "ok": false,
+        "why": "I've been waiting... for months."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "How long have you been listening to them?",
+      "es": "¿Hace cuánto los escuchas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I've been listening to them since high school.",
+      "es": "Los escucho desde el colegio.",
+      "choices": [
+       {
+        "en": "I've been listening to them since high school.",
+        "ok": true,
+        "why": "since."
+       },
+       {
+        "en": "I listen to them since high school.",
+        "ok": false,
+        "why": "I've been listening... since."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w38l2"
+  },
+  {
+   "title": "At a concert",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The crowd went wild.",
+     "es": "El público enloqueció.",
+     "note": "crowd.",
+     "gap": "crowd",
+     "id": "w38-the-crowd-went-wild"
+    },
+    {
+     "en": "They opened with my favorite song.",
+     "es": "Abrieron con mi canción favorita.",
+     "note": "open with.",
+     "gap": "opened",
+     "id": "w38-they-opened-with-my"
+    },
+    {
+     "en": "We sang along to every song.",
+     "es": "Cantamos todas las canciones.",
+     "note": "sing along.",
+     "gap": "along",
+     "id": "w38-we-sang-along-to"
+    },
+    {
+     "en": "The sound was incredible.",
+     "es": "El sonido era increíble.",
+     "note": "Opinion.",
+     "gap": "sound",
+     "id": "w38-the-sound-was-incredible"
+    },
+    {
+     "en": "We were standing right at the front.",
+     "es": "Estábamos parados justo adelante.",
+     "note": "at the front.",
+     "gap": "front",
+     "id": "w38-we-were-standing-right"
+    },
+    {
+     "en": "I lost my voice from screaming.",
+     "es": "Me quedé sin voz de tanto gritar.",
+     "note": "from + -ing.",
+     "gap": "voice",
+     "id": "w38-i-lost-my-voice"
+    }
+   ],
+   "tip": {
+    "title": "Sing along",
+    "body": [
+     "sing along = cantar con el artista. The whole crowd sang along."
+    ],
+    "examples": [
+     {
+      "en": "Everyone sang along.",
+      "es": "Todos cantaron."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The day after",
+    "setting": "Tom asks about the concert.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "How was the concert?",
+      "es": "¿Qué tal el concierto?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Amazing! They opened with my favorite song and the crowd went wild.",
+      "es": "¡Increíble! Abrieron con mi canción favorita y el público enloqueció.",
+      "choices": [
+       {
+        "en": "Amazing! They opened with my favorite song and the crowd went wild.",
+        "ok": true,
+        "why": "Past narrative."
+       },
+       {
+        "en": "They opened by my favorite song.",
+        "ok": false,
+        "why": "opened with."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "You sound tired.",
+      "es": "Suenas cansada."
+     },
+     {
+      "who": "Mafe",
+      "en": "I lost my voice from screaming!",
+      "es": "¡Me quedé sin voz de tanto gritar!",
+      "choices": [
+       {
+        "en": "I lost my voice from screaming!",
+        "ok": true,
+        "why": "from + -ing."
+       },
+       {
+        "en": "I lost my voice for scream.",
+        "ok": false,
+        "why": "from screaming."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w38l3"
+  },
+  {
+   "title": "Songs that teach",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What is this song about?",
+     "es": "¿De qué trata esta canción?",
+     "note": "Topic.",
+     "gap": "about",
+     "id": "w38-what-is-this-song"
+    },
+    {
+     "en": "It's about losing someone you love.",
+     "es": "Trata de perder a alguien que amas.",
+     "note": "about + -ing.",
+     "gap": "losing",
+     "id": "w38-it-s-about-losing"
+    },
+    {
+     "en": "The chorus is really catchy.",
+     "es": "El coro es muy pegajoso.",
+     "note": "catchy.",
+     "gap": "catchy",
+     "id": "w38-the-chorus-is-really"
+    },
+    {
+     "en": "I learned a lot of words from songs.",
+     "es": "Aprendí muchas palabras con canciones.",
+     "note": "Learning tip.",
+     "gap": "learned",
+     "id": "w38-i-learned-a-lot"
+    },
+    {
+     "en": "I didn't understand the lyrics at first.",
+     "es": "Al principio no entendía la letra.",
+     "note": "at first.",
+     "gap": "lyrics",
+     "id": "w38-i-didn-t-understand"
+    },
+    {
+     "en": "Now I can sing it without reading.",
+     "es": "Ahora la puedo cantar sin leer.",
+     "note": "without + -ing.",
+     "gap": "without",
+     "id": "w38-now-i-can-sing"
+    }
+   ],
+   "tip": {
+    "title": "Learning with songs",
+    "body": [
+     "Listen → read the lyrics on a licensed app → sing along → sing without reading."
+    ],
+    "examples": [
+     {
+      "en": "The chorus is catchy.",
+      "es": "El coro es pegajoso."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Song class",
+    "setting": "Mike talks about songs.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "What's 'Someone Like You' about?",
+      "es": "¿De qué trata 'Someone Like You'?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's about losing someone you love.",
+      "es": "Trata de perder a alguien que amas.",
+      "choices": [
+       {
+        "en": "It's about losing someone you love.",
+        "ok": true,
+        "why": "about + -ing."
+       },
+       {
+        "en": "It treats about lose someone.",
+        "ok": false,
+        "why": "It's about losing."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Can you sing it?",
+      "es": "¿La puedes cantar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes! At first I didn't understand the lyrics, but now I can sing it without reading.",
+      "es": "¡Sí! Al principio no entendía la letra, pero ahora la canto sin leer.",
+      "choices": [
+       {
+        "en": "Yes! At first I didn't understand the lyrics, but now I can sing it without reading.",
+        "ok": true,
+        "why": "Progress."
+       },
+       {
+        "en": "Now I can sing it without read.",
+        "ok": false,
+        "why": "without reading."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w38l4"
+  }
+ ]
+}

@@ -83,7 +83,15 @@
    "goal": "Contar historias en pasado y hablar de series y películas.",
    "units": [
     "u23",
-    "u24"
+    "w32",
+    "w33",
+    "w34",
+    "w35",
+    "u24",
+    "w37",
+    "w38",
+    "w39",
+    "w40"
    ]
   },
   {
@@ -373,6 +381,46 @@
    "week": 30,
    "title": "Review: settling in",
    "file": "content/units/w30.json"
+  },
+  "w32": {
+   "week": 32,
+   "title": "Childhood memories",
+   "file": "content/units/w32.json"
+  },
+  "w33": {
+   "week": 33,
+   "title": "Life events and biography",
+   "file": "content/units/w33.json"
+  },
+  "w34": {
+   "week": 34,
+   "title": "Accidents and emergencies",
+   "file": "content/units/w34.json"
+  },
+  "w35": {
+   "week": 35,
+   "title": "News and current events",
+   "file": "content/units/w35.json"
+  },
+  "w37": {
+   "week": 37,
+   "title": "Books and reading",
+   "file": "content/units/w37.json"
+  },
+  "w38": {
+   "week": 38,
+   "title": "Music and concerts",
+   "file": "content/units/w38.json"
+  },
+  "w39": {
+   "week": 39,
+   "title": "Describing people and places",
+   "file": "content/units/w39.json"
+  },
+  "w40": {
+   "week": 40,
+   "title": "Review: storytelling",
+   "file": "content/units/w40.json"
   }
  },
  "extras": {

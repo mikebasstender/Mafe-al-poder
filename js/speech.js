@@ -28,6 +28,9 @@ const HUMAN = { 'en-US': 'af_heart', 'en-GB': 'bf_emma' };
 let audioIdx = null;
 fetch('audio/index.json').then(r => r.json()).then(j => { audioIdx = Object.fromEntries(Object.entries(j).map(([k, v]) => [k, new Set(v)])); }).catch(() => {});
 const player = new Audio(); player.preload = 'auto';
+// iOS solo deja sonar audio después de un toque: el primer toque desbloquea el reproductor con un silencio corto.
+const unlock = () => { document.removeEventListener('pointerdown', unlock, true); if (!player.src) { player.src = 'audio/silence.mp3'; player.play().catch(() => {}); } };
+document.addEventListener('pointerdown', unlock, true);
 const enc = new TextEncoder();
 export function audioKey(s) {
   const b = enc.encode(s); let out = '';
@@ -44,8 +47,8 @@ export function speak(text, { lang, rate } = {}) {
   player.pause(); done();
   text = String(text || '').trim().replace(/\s+/g, ' ');
   if (!text) return Promise.resolve();
-  const L = lang || s.accent, v = HUMAN[L];
-  if (v && (usesHuman() || lang) && audioIdx?.[v]) {
+  const L = lang || s.accent, v = HUMAN[L] || (!lang && HUMAN['en-US']);
+  if (v && audioIdx?.[v]) {
     const key = audioKey(v + '|' + text);
     if (audioIdx[v].has(key)) return new Promise(res => {
       ending = res; player.src = `audio/${v}/${key}.mp3`; player.playbackRate = rate ? Math.max(.5, rate / .9) : 1;

@@ -1,0 +1,451 @@
+{
+ "id": "w40",
+ "title": "Review: storytelling",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Review: past tenses",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I was walking home when it started to rain.",
+     "es": "Caminaba a casa cuando empezó a llover.",
+     "note": "Past continuous + past simple.",
+     "gap": "walking",
+     "id": "w40-i-was-walking-home"
+    },
+    {
+     "en": "By the time I arrived, the meeting had finished.",
+     "es": "Para cuando llegué, la reunión había terminado.",
+     "note": "Past perfect.",
+     "gap": "finished",
+     "id": "w40-by-the-time-i"
+    },
+    {
+     "en": "I used to hate public speaking.",
+     "es": "Antes odiaba hablar en público.",
+     "note": "used to.",
+     "gap": "hate",
+     "id": "w40-i-used-to-hate"
+    },
+    {
+     "en": "I've given ten presentations this year.",
+     "es": "He dado diez presentaciones este año.",
+     "note": "Present perfect.",
+     "gap": "given",
+     "id": "w40-i-ve-given-ten"
+    },
+    {
+     "en": "She said she had seen the report.",
+     "es": "Dijo que había visto el reporte.",
+     "note": "Reported past perfect.",
+     "gap": "seen",
+     "id": "w40-she-said-she-had"
+    },
+    {
+     "en": "The fire was put out in ten minutes.",
+     "es": "El fuego se apagó en diez minutos.",
+     "note": "Past passive.",
+     "gap": "put",
+     "id": "w40-the-fire-was-put"
+    }
+   ],
+   "tip": {
+    "title": "Block review",
+    "body": [
+     "Past continuous, past perfect, used to, present perfect, passive and reported speech."
+    ],
+    "examples": [
+     {
+      "en": "I had never seen anything like it.",
+      "es": "Nunca había visto algo así."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Retell the incident",
+    "setting": "Mike asks you to tell a story.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Tell me about a difficult day at work.",
+      "es": "Cuéntame de un día difícil en el trabajo."
+     },
+     {
+      "who": "Mafe",
+      "en": "I was checking the warehouse when the alarm went off.",
+      "es": "Estaba revisando la bodega cuando sonó la alarma.",
+      "choices": [
+       {
+        "en": "I was checking the warehouse when the alarm went off.",
+        "ok": true,
+        "why": "Past continuous + past simple."
+       },
+       {
+        "en": "I checked the warehouse when the alarm was going off.",
+        "ok": false,
+        "why": "I was checking... went off."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "What happened next?",
+      "es": "¿Qué pasó después?"
+     },
+     {
+      "who": "Mafe",
+      "en": "By the time the firefighters arrived, we had evacuated everyone.",
+      "es": "Para cuando llegaron los bomberos, habíamos evacuado a todos.",
+      "choices": [
+       {
+        "en": "By the time the firefighters arrived, we had evacuated everyone.",
+        "ok": true,
+        "why": "Past perfect."
+       },
+       {
+        "en": "By the time the firefighters arrived, we evacuated everyone.",
+        "ok": false,
+        "why": "had evacuated."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w40l1"
+  },
+  {
+   "title": "Review: describing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "He's tall, in his thirties, with short dark hair.",
+     "es": "Es alto, de treinta y pico, de pelo corto oscuro.",
+     "note": "Description.",
+     "gap": "thirties",
+     "id": "w40-he-s-tall-in"
+    },
+    {
+     "en": "She's the kind of person who never gives up.",
+     "es": "Es el tipo de persona que nunca se rinde.",
+     "note": "who + give up.",
+     "gap": "gives",
+     "id": "w40-she-s-the-kind"
+    },
+    {
+     "en": "It was the scariest night of my life.",
+     "es": "Fue la noche más aterradora de mi vida.",
+     "note": "Superlative.",
+     "gap": "scariest",
+     "id": "w40-it-was-the-scariest"
+    },
+    {
+     "en": "The story is set in a small mountain town.",
+     "es": "La historia ocurre en un pueblo de montaña.",
+     "note": "set in.",
+     "gap": "set",
+     "id": "w40-the-story-is-set"
+    },
+    {
+     "en": "The ending was really moving.",
+     "es": "El final fue muy conmovedor.",
+     "note": "moving = emotional.",
+     "gap": "moving",
+     "id": "w40-the-ending-was-really"
+    },
+    {
+     "en": "It reminded me of my grandmother.",
+     "es": "Me recordó a mi abuela.",
+     "note": "remind of.",
+     "gap": "reminded",
+     "id": "w40-it-reminded-me-of"
+    }
+   ],
+   "tip": {
+    "title": "Make it vivid",
+    "body": [
+     "Use adjectives, superlatives and feelings: It was the scariest... I felt..."
+    ],
+    "examples": [
+     {
+      "en": "I'll never forget it.",
+      "es": "Nunca lo olvidaré."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Favorite person",
+    "setting": "Priya asks about someone important.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Who's the most important person in your life?",
+      "es": "¿Quién es la persona más importante en tu vida?"
+     },
+     {
+      "who": "Mafe",
+      "en": "My grandmother. She was the kind of person who never gave up.",
+      "es": "Mi abuela. Era el tipo de persona que nunca se rendía.",
+      "choices": [
+       {
+        "en": "My grandmother. She was the kind of person who never gave up.",
+        "ok": true,
+        "why": "Relative clause."
+       },
+       {
+        "en": "She was the kind of person which never gave up.",
+        "ok": false,
+        "why": "who (person)."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "What was she like?",
+      "es": "¿Cómo era?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Funny and strong. She used to tell us amazing stories.",
+      "es": "Divertida y fuerte. Nos contaba historias increíbles.",
+      "choices": [
+       {
+        "en": "Funny and strong. She used to tell us amazing stories.",
+        "ok": true,
+        "why": "used to."
+       },
+       {
+        "en": "She use to tell us stories.",
+        "ok": false,
+        "why": "used to."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w40l2"
+  },
+  {
+   "title": "Review: reporting",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The supervisor told me the area was safe.",
+     "es": "El supervisor me dijo que el área era segura.",
+     "note": "told + backshift.",
+     "gap": "supervisor",
+     "id": "w40-the-supervisor-told-me"
+    },
+    {
+     "en": "He asked me where I had been.",
+     "es": "Me preguntó dónde había estado.",
+     "note": "Reported question.",
+     "gap": "been",
+     "id": "w40-he-asked-me-where"
+    },
+    {
+     "en": "According to witnesses, the driver was speeding.",
+     "es": "Según testigos, el conductor iba muy rápido.",
+     "note": "According to.",
+     "gap": "speeding",
+     "id": "w40-according-to-witnesses-the"
+    },
+    {
+     "en": "Two workers were injured.",
+     "es": "Dos trabajadores resultaron heridos.",
+     "note": "Passive.",
+     "gap": "injured",
+     "id": "w40-two-workers-were-injured"
+    },
+    {
+     "en": "Apparently, it was a mechanical failure.",
+     "es": "Al parecer fue una falla mecánica.",
+     "note": "Apparently.",
+     "gap": "failure",
+     "id": "w40-apparently-it-was-a"
+    },
+    {
+     "en": "The investigation is still going on.",
+     "es": "La investigación sigue en curso.",
+     "note": "go on = continuar.",
+     "gap": "investigation",
+     "id": "w40-the-investigation-is-still"
+    }
+   ],
+   "tip": {
+    "title": "Reporting facts",
+    "body": [
+     "According to... / Apparently... / He said that... / It was reported that..."
+    ],
+    "examples": [
+     {
+      "en": "It was reported at nine.",
+      "es": "Se reportó a las nueve."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Briefing the Director",
+    "setting": "You summarize an incident.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "What do we know?",
+      "es": "¿Qué sabemos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "According to witnesses, the driver was speeding. Two workers were injured.",
+      "es": "Según testigos, el conductor iba rápido. Dos trabajadores resultaron heridos.",
+      "choices": [
+       {
+        "en": "According to witnesses, the driver was speeding. Two workers were injured.",
+        "ok": true,
+        "why": "Facts."
+       },
+       {
+        "en": "According witnesses, the driver speeded.",
+        "ok": false,
+        "why": "According to... was speeding."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "What did the driver say?",
+      "es": "¿Qué dijo el conductor?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He told me the brakes had failed. The investigation is still going on.",
+      "es": "Me dijo que los frenos habían fallado. La investigación sigue en curso.",
+      "choices": [
+       {
+        "en": "He told me the brakes had failed. The investigation is still going on.",
+        "ok": true,
+        "why": "Reported speech."
+       },
+       {
+        "en": "He told me the brakes failed and the investigation still goes.",
+        "ok": false,
+        "why": "had failed / is still going on."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w40l3"
+  },
+  {
+   "title": "Oral check: a story",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me tell you about the day I...",
+     "es": "Déjame contarte del día en que...",
+     "note": "Story opener.",
+     "gap": "day",
+     "id": "w40-let-me-tell-you"
+    },
+    {
+     "en": "It was a cold Monday morning.",
+     "es": "Era un lunes frío en la mañana.",
+     "note": "Setting.",
+     "gap": "cold",
+     "id": "w40-it-was-a-cold"
+    },
+    {
+     "en": "Out of nowhere, a man appeared.",
+     "es": "De la nada apareció un hombre.",
+     "note": "Out of nowhere.",
+     "gap": "nowhere",
+     "id": "w40-out-of-nowhere-a"
+    },
+    {
+     "en": "I had no idea what to do.",
+     "es": "No tenía idea de qué hacer.",
+     "note": "no idea.",
+     "gap": "idea",
+     "id": "w40-i-had-no-idea"
+    },
+    {
+     "en": "In the end, everything turned out fine.",
+     "es": "Al final todo salió bien.",
+     "note": "turn out = resultar.",
+     "gap": "turned",
+     "id": "w40-in-the-end-everything"
+    },
+    {
+     "en": "I learned a valuable lesson that day.",
+     "es": "Ese día aprendí una lección valiosa.",
+     "note": "Closing.",
+     "gap": "lesson",
+     "id": "w40-i-learned-a-valuable"
+    }
+   ],
+   "tip": {
+    "title": "Story shape",
+    "body": [
+     "Setting → problem → what you did → how it ended → lesson."
+    ],
+    "examples": [
+     {
+      "en": "It turned out fine.",
+      "es": "Salió bien."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Oral check with Mike",
+    "setting": "Mike evaluates the block.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Tell me a story with a lesson.",
+      "es": "Cuéntame una historia con una lección."
+     },
+     {
+      "who": "Mafe",
+      "en": "It was a cold Monday morning. Out of nowhere, the power went out.",
+      "es": "Era un lunes frío. De la nada se fue la luz.",
+      "choices": [
+       {
+        "en": "It was a cold Monday morning. Out of nowhere, the power went out.",
+        "ok": true,
+        "why": "Setting + problem."
+       },
+       {
+        "en": "Was a cold Monday. From nowhere the power went out.",
+        "ok": false,
+        "why": "It was... Out of nowhere."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And then?",
+      "es": "¿Y luego?"
+     },
+     {
+      "who": "Mafe",
+      "en": "In the end, everything turned out fine. I learned a valuable lesson that day.",
+      "es": "Al final todo salió bien. Ese día aprendí una lección valiosa.",
+      "choices": [
+       {
+        "en": "In the end, everything turned out fine. I learned a valuable lesson that day.",
+        "ok": true,
+        "why": "Ending."
+       },
+       {
+        "en": "In the end, everything turned fine out.",
+        "ok": false,
+        "why": "turned out fine."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w40l4"
+  }
+ ]
+}

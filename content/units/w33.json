@@ -1,0 +1,456 @@
+{
+ "id": "w33",
+ "title": "Life events and biography",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Big moments",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I was born in 1991.",
+     "es": "Nací en 1991.",
+     "note": "be born (passive).",
+     "gap": "born",
+     "id": "w33-i-was-born-in"
+    },
+    {
+     "en": "I graduated from university in 2014.",
+     "es": "Me gradué de la universidad en 2014.",
+     "note": "graduate from.",
+     "gap": "graduated",
+     "id": "w33-i-graduated-from-university"
+    },
+    {
+     "en": "I got my first job at twenty-two.",
+     "es": "Conseguí mi primer trabajo a los veintidós.",
+     "note": "get a job.",
+     "gap": "job",
+     "id": "w33-i-got-my-first"
+    },
+    {
+     "en": "I moved to Bogotá ten years ago.",
+     "es": "Me mudé a Bogotá hace diez años.",
+     "note": "ago.",
+     "gap": "moved",
+     "id": "w33-i-moved-to-bogot"
+    },
+    {
+     "en": "I started studying engineering last year.",
+     "es": "Empecé a estudiar ingeniería el año pasado.",
+     "note": "start + -ing.",
+     "gap": "engineering",
+     "id": "w33-i-started-studying-engineering"
+    },
+    {
+     "en": "It was a turning point in my life.",
+     "es": "Fue un punto de quiebre en mi vida.",
+     "note": "turning point.",
+     "gap": "turning",
+     "id": "w33-it-was-a-turning"
+    }
+   ],
+   "tip": {
+    "title": "Past simple with dates",
+    "body": [
+     "in + year (in 2014), ago (ten years ago), at + age (at 22)."
+    ],
+    "examples": [
+     {
+      "en": "I moved here five years ago.",
+      "es": "Me mudé aquí hace cinco años."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Getting to know you",
+    "setting": "Oliver asks about your life.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Where were you born?",
+      "es": "¿Dónde naciste?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I was born in Colombia. I moved to Bogotá ten years ago.",
+      "es": "Nací en Colombia. Me mudé a Bogotá hace diez años.",
+      "choices": [
+       {
+        "en": "I was born in Colombia. I moved to Bogotá ten years ago.",
+        "ok": true,
+        "why": "was born / ago."
+       },
+       {
+        "en": "I born in Colombia. I moved before ten years.",
+        "ok": false,
+        "why": "I was born... ten years ago."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "And your career?",
+      "es": "¿Y tu carrera?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I got my first job at twenty-two. It was a turning point.",
+      "es": "Conseguí mi primer trabajo a los veintidós. Fue un punto de quiebre.",
+      "choices": [
+       {
+        "en": "I got my first job at twenty-two. It was a turning point.",
+        "ok": true,
+        "why": "Biography."
+       },
+       {
+        "en": "I got my first job with twenty-two.",
+        "ok": false,
+        "why": "at twenty-two."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w33l1"
+  },
+  {
+   "title": "Past simple or present perfect?",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've lived in three different cities.",
+     "es": "He vivido en tres ciudades diferentes.",
+     "note": "Present perfect: life experience, no time.",
+     "gap": "lived",
+     "id": "w33-i-ve-lived-in"
+    },
+    {
+     "en": "I lived in Cali in 2015.",
+     "es": "Viví en Cali en 2015.",
+     "note": "Past simple: specific time.",
+     "gap": "Cali",
+     "id": "w33-i-lived-in-cali"
+    },
+    {
+     "en": "Have you ever changed careers?",
+     "es": "¿Alguna vez has cambiado de carrera?",
+     "note": "ever.",
+     "gap": "changed",
+     "id": "w33-have-you-ever-changed"
+    },
+    {
+     "en": "I changed careers when I was thirty.",
+     "es": "Cambié de carrera a los treinta.",
+     "note": "when + past.",
+     "gap": "careers",
+     "id": "w33-i-changed-careers-when"
+    },
+    {
+     "en": "I've just finished a course.",
+     "es": "Acabo de terminar un curso.",
+     "note": "just.",
+     "gap": "just",
+     "id": "w33-i-ve-just-finished"
+    },
+    {
+     "en": "I haven't decided yet.",
+     "es": "Aún no he decidido.",
+     "note": "yet.",
+     "gap": "decided",
+     "id": "w33-i-haven-t-decided"
+    }
+   ],
+   "tip": {
+    "title": "Finished time vs unfinished time",
+    "body": [
+     "Past simple: yesterday, in 2015, last year, when I was...",
+     "Present perfect: ever, never, just, already, yet, so far."
+    ],
+    "examples": [
+     {
+      "en": "I've been to Mexico twice.",
+      "es": "He ido a México dos veces."
+     },
+     {
+      "en": "I went there in 2019.",
+      "es": "Fui allá en 2019."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Interview practice",
+    "setting": "Mike plays an interviewer.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Have you ever worked abroad?",
+      "es": "¿Has trabajado en el exterior?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No, I haven't, but I've traveled for work many times.",
+      "es": "No, pero he viajado por trabajo muchas veces.",
+      "choices": [
+       {
+        "en": "No, I haven't, but I've traveled for work many times.",
+        "ok": true,
+        "why": "Present perfect."
+       },
+       {
+        "en": "No, I didn't, but I traveled many times.",
+        "ok": false,
+        "why": "No, I haven't... I've traveled."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "When did you start in safety?",
+      "es": "¿Cuándo empezaste en seguridad?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I started in 2016.",
+      "es": "Empecé en 2016.",
+      "choices": [
+       {
+        "en": "I started in 2016.",
+        "ok": true,
+        "why": "Past simple + year."
+       },
+       {
+        "en": "I've started in 2016.",
+        "ok": false,
+        "why": "With a year: past simple."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w33l2"
+  },
+  {
+   "title": "Biographies",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "She was raised by her grandparents.",
+     "es": "La criaron sus abuelos.",
+     "note": "be raised by.",
+     "gap": "raised",
+     "id": "w33-she-was-raised-by"
+    },
+    {
+     "en": "He became famous after his first book.",
+     "es": "Se hizo famoso después de su primer libro.",
+     "note": "become → became.",
+     "gap": "became",
+     "id": "w33-he-became-famous-after"
+    },
+    {
+     "en": "She went on to found her own company.",
+     "es": "Después fundó su propia empresa.",
+     "note": "go on to = después hacer.",
+     "gap": "found",
+     "id": "w33-she-went-on-to"
+    },
+    {
+     "en": "He spent most of his life in Spain.",
+     "es": "Pasó la mayor parte de su vida en España.",
+     "note": "spend time.",
+     "gap": "spent",
+     "id": "w33-he-spent-most-of"
+    },
+    {
+     "en": "She passed away in 2010.",
+     "es": "Falleció en 2010.",
+     "note": "pass away = morir (formal).",
+     "gap": "passed",
+     "id": "w33-she-passed-away-in"
+    },
+    {
+     "en": "He is best known for his songs.",
+     "es": "Es más conocido por sus canciones.",
+     "note": "best known for.",
+     "gap": "known",
+     "id": "w33-he-is-best-known"
+    }
+   ],
+   "tip": {
+    "title": "Biography verbs",
+    "body": [
+     "be born, grow up, be raised by, study, become, go on to, pass away."
+    ],
+    "examples": [
+     {
+      "en": "He grew up in London.",
+      "es": "Creció en Londres."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Talking about Adele",
+    "setting": "You and Tom talk about singers.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "What do you know about Adele?",
+      "es": "¿Qué sabes de Adele?"
+     },
+     {
+      "who": "Mafe",
+      "en": "She grew up in London and became famous very young.",
+      "es": "Creció en Londres y se hizo famosa muy joven.",
+      "choices": [
+       {
+        "en": "She grew up in London and became famous very young.",
+        "ok": true,
+        "why": "Biography."
+       },
+       {
+        "en": "She growed up in London.",
+        "ok": false,
+        "why": "grew up."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "What's she best known for?",
+      "es": "¿Por qué es más conocida?"
+     },
+     {
+      "who": "Mafe",
+      "en": "She's best known for her powerful voice.",
+      "es": "Es más conocida por su voz potente.",
+      "choices": [
+       {
+        "en": "She's best known for her powerful voice.",
+        "ok": true,
+        "why": "best known for."
+       },
+       {
+        "en": "She's best known by her voice.",
+        "ok": false,
+        "why": "known for."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w33l3"
+  },
+  {
+   "title": "Your timeline",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Before that, I worked in sales.",
+     "es": "Antes de eso trabajé en ventas.",
+     "note": "Before that.",
+     "gap": "Before",
+     "id": "w33-before-that-i-worked"
+    },
+    {
+     "en": "After that, I decided to change.",
+     "es": "Después de eso decidí cambiar.",
+     "note": "After that.",
+     "gap": "After",
+     "id": "w33-after-that-i-decided"
+    },
+    {
+     "en": "At the time, I didn't speak English.",
+     "es": "En ese momento no hablaba inglés.",
+     "note": "At the time.",
+     "gap": "time",
+     "id": "w33-at-the-time-i"
+    },
+    {
+     "en": "Since then, I've learned a lot.",
+     "es": "Desde entonces he aprendido mucho.",
+     "note": "Since then.",
+     "gap": "Since",
+     "id": "w33-since-then-i-ve"
+    },
+    {
+     "en": "Two years later, I got promoted.",
+     "es": "Dos años después me ascendieron.",
+     "note": "later.",
+     "gap": "promoted",
+     "id": "w33-two-years-later-i"
+    },
+    {
+     "en": "Looking back, I'm proud of my journey.",
+     "es": "Mirando atrás, estoy orgullosa de mi camino.",
+     "note": "Looking back.",
+     "gap": "proud",
+     "id": "w33-looking-back-i-m"
+    }
+   ],
+   "tip": {
+    "title": "Time connectors",
+    "body": [
+     "Before that, after that, at the time, two years later, since then."
+    ],
+    "examples": [
+     {
+      "en": "Since then, everything has changed.",
+      "es": "Desde entonces todo ha cambiado."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Your story in 60 seconds",
+    "setting": "Mike asks for your timeline.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Tell me your story in one minute.",
+      "es": "Cuéntame tu historia en un minuto."
+     },
+     {
+      "who": "Mafe",
+      "en": "I worked in sales. After that, I decided to study safety.",
+      "es": "Trabajé en ventas. Después decidí estudiar seguridad.",
+      "choices": [
+       {
+        "en": "I worked in sales. After that, I decided to study safety.",
+        "ok": true,
+        "why": "Connectors."
+       },
+       {
+        "en": "I worked in sales. After, I decide study safety.",
+        "ok": false,
+        "why": "After that, I decided to study."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And now?",
+      "es": "¿Y ahora?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Two years later, I got promoted. Since then, I've learned a lot.",
+      "es": "Dos años después me ascendieron. Desde entonces he aprendido mucho.",
+      "choices": [
+       {
+        "en": "Two years later, I got promoted. Since then, I've learned a lot.",
+        "ok": true,
+        "why": "Timeline."
+       },
+       {
+        "en": "Since then, I learned a lot.",
+        "ok": false,
+        "why": "I've learned."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w33l4"
+  }
+ ]
+}

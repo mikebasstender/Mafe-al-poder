@@ -1,5 +1,5 @@
 // Funciona sin internet: primero intenta la red (para recibir actualizaciones) y si falla usa la copia guardada.
-const CACHE = 'mafe-v11';
+const CACHE = 'mafe-v12';
 const CORE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/engine.js', 'js/store.js', 'js/speech.js', 'js/art.js', 'content/course.json', 'content/songs.json', 'content/teacher.json', 'content/units/u1.json', 'content/units/u2.json', 'manifest.webmanifest', 'icons/icon.svg'];
 
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });

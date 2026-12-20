@@ -1,0 +1,457 @@
+{
+ "id": "w35",
+ "title": "News and current events",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Reading the news",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Did you see the news this morning?",
+     "es": "¿Viste las noticias esta mañana?",
+     "note": "news is singular.",
+     "gap": "news",
+     "id": "w35-did-you-see-the"
+    },
+    {
+     "en": "According to the report, prices went up.",
+     "es": "Según el reporte, los precios subieron.",
+     "note": "According to.",
+     "gap": "According",
+     "id": "w35-according-to-the-report"
+    },
+    {
+     "en": "The headline says there's a strike.",
+     "es": "El titular dice que hay una huelga.",
+     "note": "headline.",
+     "gap": "headline",
+     "id": "w35-the-headline-says-there"
+    },
+    {
+     "en": "It's breaking news.",
+     "es": "Es noticia de última hora.",
+     "note": "breaking news.",
+     "gap": "breaking",
+     "id": "w35-it-s-breaking-news"
+    },
+    {
+     "en": "I read it online.",
+     "es": "Lo leí en internet.",
+     "note": "online.",
+     "gap": "online",
+     "id": "w35-i-read-it-online"
+    },
+    {
+     "en": "Is that true or fake news?",
+     "es": "¿Es verdad o es noticia falsa?",
+     "note": "fake news.",
+     "gap": "fake",
+     "id": "w35-is-that-true-or"
+    }
+   ],
+   "tip": {
+    "title": "News is singular",
+    "body": [
+     "The news is good. (no: the news are)"
+    ],
+    "examples": [
+     {
+      "en": "The news is terrible.",
+      "es": "La noticia es terrible."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Morning news",
+    "setting": "Tom shows you his phone.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Did you see the news? There's a strike at the port.",
+      "es": "¿Viste las noticias? Hay huelga en el puerto."
+     },
+     {
+      "who": "Mafe",
+      "en": "No! According to what?",
+      "es": "¡No! ¿Según qué?",
+      "choices": [
+       {
+        "en": "No! According to what?",
+        "ok": true,
+        "why": "Ask source."
+       },
+       {
+        "en": "No! What says?",
+        "ok": false,
+        "why": "According to what?"
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "The headline says it starts tomorrow.",
+      "es": "El titular dice que empieza mañana."
+     },
+     {
+      "who": "Mafe",
+      "en": "The news is bad for our suppliers.",
+      "es": "La noticia es mala para nuestros proveedores.",
+      "choices": [
+       {
+        "en": "The news is bad for our suppliers.",
+        "ok": true,
+        "why": "Singular."
+       },
+       {
+        "en": "The news are bad.",
+        "ok": false,
+        "why": "The news is."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w35l1"
+  },
+  {
+   "title": "Reported speech: said and told",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "He said he was tired.",
+     "es": "Dijo que estaba cansado.",
+     "note": "said + (that) + past.",
+     "gap": "said",
+     "id": "w35-he-said-he-was"
+    },
+    {
+     "en": "She told me she would call.",
+     "es": "Me dijo que llamaría.",
+     "note": "told + person.",
+     "gap": "told",
+     "id": "w35-she-told-me-she"
+    },
+    {
+     "en": "They said the road was closed.",
+     "es": "Dijeron que la vía estaba cerrada.",
+     "note": "Backshift.",
+     "gap": "closed",
+     "id": "w35-they-said-the-road"
+    },
+    {
+     "en": "The minister said that prices would fall.",
+     "es": "El ministro dijo que los precios bajarían.",
+     "note": "will → would.",
+     "gap": "fall",
+     "id": "w35-the-minister-said-that"
+    },
+    {
+     "en": "He told us not to worry.",
+     "es": "Nos dijo que no nos preocupáramos.",
+     "note": "told + not to.",
+     "gap": "worry",
+     "id": "w35-he-told-us-not"
+    },
+    {
+     "en": "She asked if I was ready.",
+     "es": "Preguntó si yo estaba lista.",
+     "note": "Reported question.",
+     "gap": "asked",
+     "id": "w35-she-asked-if-i"
+    }
+   ],
+   "tip": {
+    "title": "Say vs tell",
+    "body": [
+     "say something: He said (that)...",
+     "tell someone something: He told me (that)..."
+    ],
+    "examples": [
+     {
+      "en": "She told me the truth.",
+      "es": "Me dijo la verdad."
+     },
+     {
+      "en": "She said it was late.",
+      "es": "Dijo que era tarde."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "What did he say?",
+    "setting": "Priya missed the call.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "What did the supplier say?",
+      "es": "¿Qué dijo el proveedor?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He said the trucks were delayed. He told me not to worry.",
+      "es": "Dijo que los camiones estaban retrasados. Me dijo que no me preocupara.",
+      "choices": [
+       {
+        "en": "He said the trucks were delayed. He told me not to worry.",
+        "ok": true,
+        "why": "Reported speech."
+       },
+       {
+        "en": "He said me the trucks are delayed.",
+        "ok": false,
+        "why": "He told me / He said the trucks were..."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "When will they arrive?",
+      "es": "¿Cuándo llegan?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He said they would arrive on Friday.",
+      "es": "Dijo que llegarían el viernes.",
+      "choices": [
+       {
+        "en": "He said they would arrive on Friday.",
+        "ok": true,
+        "why": "will → would."
+       },
+       {
+        "en": "He said they will arrive.",
+        "ok": false,
+        "why": "they would arrive."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w35l2"
+  },
+  {
+   "title": "Discussing the news",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Have you heard about the new law?",
+     "es": "¿Has oído de la nueva ley?",
+     "note": "hear about.",
+     "gap": "heard",
+     "id": "w35-have-you-heard-about"
+    },
+    {
+     "en": "Apparently, it starts next month.",
+     "es": "Al parecer empieza el próximo mes.",
+     "note": "Apparently = al parecer.",
+     "gap": "Apparently",
+     "id": "w35-apparently-it-starts-next"
+    },
+    {
+     "en": "It affects all construction companies.",
+     "es": "Afecta a todas las constructoras.",
+     "note": "affect (verb).",
+     "gap": "affects",
+     "id": "w35-it-affects-all-construction"
+    },
+    {
+     "en": "It's a step in the right direction.",
+     "es": "Es un paso en la dirección correcta.",
+     "note": "Opinion.",
+     "gap": "direction",
+     "id": "w35-it-s-a-step"
+    },
+    {
+     "en": "I'm not sure it will work.",
+     "es": "No estoy segura de que funcione.",
+     "note": "Doubt.",
+     "gap": "work",
+     "id": "w35-i-m-not-sure"
+    },
+    {
+     "en": "We'll have to wait and see.",
+     "es": "Habrá que esperar a ver.",
+     "note": "wait and see.",
+     "gap": "wait",
+     "id": "w35-we-ll-have-to"
+    }
+   ],
+   "tip": {
+    "title": "Affect vs effect",
+    "body": [
+     "affect is a verb: It affects us. effect is a noun: It has an effect on us."
+    ],
+    "examples": [
+     {
+      "en": "The rain affected the work.",
+      "es": "La lluvia afectó el trabajo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "New regulation",
+    "setting": "Oliver calls from London.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Have you heard about the new safety law?",
+      "es": "¿Has oído de la nueva ley de seguridad?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. Apparently, it affects all construction companies.",
+      "es": "Sí. Al parecer afecta a todas las constructoras.",
+      "choices": [
+       {
+        "en": "Yes. Apparently, it affects all construction companies.",
+        "ok": true,
+        "why": "affect (verb)."
+       },
+       {
+        "en": "Yes. Apparently, it effects all companies.",
+        "ok": false,
+        "why": "affects (verb)."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Is it good?",
+      "es": "¿Es buena?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's a step in the right direction, but we'll have to wait and see.",
+      "es": "Es un paso en la dirección correcta, pero habrá que esperar.",
+      "choices": [
+       {
+        "en": "It's a step in the right direction, but we'll have to wait and see.",
+        "ok": true,
+        "why": "Balanced."
+       },
+       {
+        "en": "It's a step in the correct direction.",
+        "ok": false,
+        "why": "the right direction."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w35l3"
+  },
+  {
+   "title": "Sharing news at work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Guess what? We passed the audit!",
+     "es": "¿Adivina qué? ¡Pasamos la auditoría!",
+     "note": "Guess what?",
+     "gap": "Guess",
+     "id": "w35-guess-what-we-passed"
+    },
+    {
+     "en": "I've got some good news.",
+     "es": "Tengo buenas noticias.",
+     "note": "Announcement.",
+     "gap": "good",
+     "id": "w35-i-ve-got-some"
+    },
+    {
+     "en": "I'm afraid I have some bad news.",
+     "es": "Me temo que tengo malas noticias.",
+     "note": "Soft bad news.",
+     "gap": "bad",
+     "id": "w35-i-m-afraid-i"
+    },
+    {
+     "en": "Did you hear that Ray is leaving?",
+     "es": "¿Supiste que Ray se va?",
+     "note": "hear that.",
+     "gap": "leaving",
+     "id": "w35-did-you-hear-that"
+    },
+    {
+     "en": "It's official.",
+     "es": "Es oficial.",
+     "note": "Confirmation.",
+     "gap": "official",
+     "id": "w35-it-s-official"
+    },
+    {
+     "en": "Keep it to yourself for now.",
+     "es": "No lo cuentes por ahora.",
+     "note": "Keep it secret.",
+     "gap": "yourself",
+     "id": "w35-keep-it-to-yourself"
+    }
+   ],
+   "tip": {
+    "title": "Announcing news",
+    "body": [
+     "Good: Guess what? I've got good news!",
+     "Bad: I'm afraid I have some bad news."
+    ],
+    "examples": [
+     {
+      "en": "I've got some news.",
+      "es": "Tengo noticias."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Team meeting",
+    "setting": "You announce the audit result.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "So? How was the audit?",
+      "es": "¿Y? ¿Cómo salió la auditoría?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Guess what? We passed! It's official.",
+      "es": "¿Adivina qué? ¡Pasamos! Es oficial.",
+      "choices": [
+       {
+        "en": "Guess what? We passed! It's official.",
+        "ok": true,
+        "why": "Good news."
+       },
+       {
+        "en": "Guess what? We passed! Is official.",
+        "ok": false,
+        "why": "It's official."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Amazing!",
+      "es": "¡Increíble!"
+     },
+     {
+      "who": "Mafe",
+      "en": "And I've got more good news, but keep it to yourself for now.",
+      "es": "Y tengo más buenas noticias, pero no lo cuentes por ahora.",
+      "choices": [
+       {
+        "en": "And I've got more good news, but keep it to yourself for now.",
+        "ok": true,
+        "why": "Secret."
+       },
+       {
+        "en": "Keep it for you.",
+        "ok": false,
+        "why": "Keep it to yourself."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w35l4"
+  }
+ ]
+}

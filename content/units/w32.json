@@ -1,0 +1,461 @@
+{
+ "id": "w32",
+ "title": "Childhood memories",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Used to",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I used to live in a small town.",
+     "es": "Antes vivía en un pueblo pequeño.",
+     "note": "used to = past habit or state.",
+     "gap": "used",
+     "id": "w32-i-used-to-live"
+    },
+    {
+     "en": "We used to play in the street.",
+     "es": "Jugábamos en la calle.",
+     "note": "Past habit.",
+     "gap": "play",
+     "id": "w32-we-used-to-play"
+    },
+    {
+     "en": "I didn't use to like vegetables.",
+     "es": "Antes no me gustaban las verduras.",
+     "note": "Negative: didn't use to.",
+     "gap": "use",
+     "id": "w32-i-didn-t-use"
+    },
+    {
+     "en": "Did you use to have a pet?",
+     "es": "¿Tenías mascota?",
+     "note": "Question: did you use to.",
+     "gap": "pet",
+     "id": "w32-did-you-use-to"
+    },
+    {
+     "en": "My grandmother used to tell us stories.",
+     "es": "Mi abuela nos contaba historias.",
+     "note": "Family memory.",
+     "gap": "stories",
+     "id": "w32-my-grandmother-used-to"
+    },
+    {
+     "en": "Everything used to be cheaper.",
+     "es": "Todo era más barato antes.",
+     "note": "Past state.",
+     "gap": "cheaper",
+     "id": "w32-everything-used-to-be"
+    }
+   ],
+   "tip": {
+    "title": "Used to",
+    "body": [
+     "used to + verb = algo que hacías antes y ya no.",
+     "Negative and question: didn't use to / Did you use to (without d)."
+    ],
+    "examples": [
+     {
+      "en": "I used to be shy.",
+      "es": "Antes era tímida."
+     },
+     {
+      "en": "Did you use to play sports?",
+      "es": "¿Hacías deporte?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Coffee memories",
+    "setting": "Priya asks about your childhood.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Where did you grow up?",
+      "es": "¿Dónde creciste?"
+     },
+     {
+      "who": "Mafe",
+      "en": "In a small town. We used to play in the street every afternoon.",
+      "es": "En un pueblo pequeño. Jugábamos en la calle todas las tardes.",
+      "choices": [
+       {
+        "en": "In a small town. We used to play in the street every afternoon.",
+        "ok": true,
+        "why": "used to."
+       },
+       {
+        "en": "We use to played in the street.",
+        "ok": false,
+        "why": "used to play."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Did you use to have a pet?",
+      "es": "¿Tenías mascota?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, a dog called Lucas. I didn't use to like cats.",
+      "es": "Sí, un perro llamado Lucas. No me gustaban los gatos.",
+      "choices": [
+       {
+        "en": "Yes, a dog called Lucas. I didn't use to like cats.",
+        "ok": true,
+        "why": "didn't use to."
+       },
+       {
+        "en": "I didn't used to like cats.",
+        "ok": false,
+        "why": "didn't use to."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w32l1"
+  },
+  {
+   "title": "Would for repeated actions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Every summer we would visit my aunt.",
+     "es": "Cada verano visitábamos a mi tía.",
+     "note": "would = repeated past action (not states).",
+     "gap": "visit",
+     "id": "w32-every-summer-we-would"
+    },
+    {
+     "en": "My dad would wake us up at six.",
+     "es": "Mi papá nos despertaba a las seis.",
+     "note": "Repeated.",
+     "gap": "wake",
+     "id": "w32-my-dad-would-wake"
+    },
+    {
+     "en": "We would sing in the car.",
+     "es": "Cantábamos en el carro.",
+     "note": "Nostalgic.",
+     "gap": "sing",
+     "id": "w32-we-would-sing-in"
+    },
+    {
+     "en": "On Sundays we would eat at Grandma's.",
+     "es": "Los domingos comíamos donde la abuela.",
+     "note": "Grandma's = la casa de la abuela.",
+     "gap": "eat",
+     "id": "w32-on-sundays-we-would"
+    },
+    {
+     "en": "I remember the smell of her kitchen.",
+     "es": "Recuerdo el olor de su cocina.",
+     "note": "remember + noun.",
+     "gap": "smell",
+     "id": "w32-i-remember-the-smell"
+    },
+    {
+     "en": "Those were the days!",
+     "es": "¡Qué tiempos aquellos!",
+     "note": "Nostalgia.",
+     "gap": "days",
+     "id": "w32-those-were-the-days"
+    }
+   ],
+   "tip": {
+    "title": "Would vs used to",
+    "body": [
+     "Both for repeated actions: We would / used to swim.",
+     "Only used to for states: I used to have long hair (not would have)."
+    ],
+    "examples": [
+     {
+      "en": "I used to have a bike.",
+      "es": "Antes tenía una bicicleta."
+     },
+     {
+      "en": "We would ride every day.",
+      "es": "Montábamos todos los días."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Family stories",
+    "setting": "Oliver tells you about England.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "What did you do in the holidays?",
+      "es": "¿Qué hacían en vacaciones?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Every summer we would visit my aunt in the countryside.",
+      "es": "Cada verano visitábamos a mi tía en el campo.",
+      "choices": [
+       {
+        "en": "Every summer we would visit my aunt in the countryside.",
+        "ok": true,
+        "why": "would."
+       },
+       {
+        "en": "Every summer we will visit my aunt.",
+        "ok": false,
+        "why": "would (past), not will."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Sounds lovely.",
+      "es": "Suena precioso."
+     },
+     {
+      "who": "Mafe",
+      "en": "It was. We would sing in the car all the way. Those were the days!",
+      "es": "Lo era. Cantábamos todo el camino. ¡Qué tiempos!",
+      "choices": [
+       {
+        "en": "It was. We would sing in the car all the way. Those were the days!",
+        "ok": true,
+        "why": "Nostalgia."
+       },
+       {
+        "en": "We would to sing.",
+        "ok": false,
+        "why": "would sing."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w32l2"
+  },
+  {
+   "title": "School days",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "My favorite subject was math.",
+     "es": "Mi materia favorita era matemáticas.",
+     "note": "subject = materia.",
+     "gap": "subject",
+     "id": "w32-my-favorite-subject-was"
+    },
+    {
+     "en": "I was good at drawing.",
+     "es": "Era buena para dibujar.",
+     "note": "good at + -ing.",
+     "gap": "good",
+     "id": "w32-i-was-good-at"
+    },
+    {
+     "en": "I wasn't very good at sports.",
+     "es": "No era muy buena en deportes.",
+     "note": "Negative.",
+     "gap": "sports",
+     "id": "w32-i-wasn-t-very"
+    },
+    {
+     "en": "I had a strict teacher.",
+     "es": "Tenía un profesor estricto.",
+     "note": "strict.",
+     "gap": "strict",
+     "id": "w32-i-had-a-strict"
+    },
+    {
+     "en": "I got into trouble once.",
+     "es": "Una vez me metí en problemas.",
+     "note": "get into trouble.",
+     "gap": "trouble",
+     "id": "w32-i-got-into-trouble"
+    },
+    {
+     "en": "I wanted to be a doctor when I grew up.",
+     "es": "Quería ser médica cuando fuera grande.",
+     "note": "grow up.",
+     "gap": "grew",
+     "id": "w32-i-wanted-to-be"
+    }
+   ],
+   "tip": {
+    "title": "Good at",
+    "body": [
+     "good at / bad at + noun or -ing: I'm good at math. I'm bad at cooking."
+    ],
+    "examples": [
+     {
+      "en": "She's good at languages.",
+      "es": "Es buena para los idiomas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Teacher talk",
+    "setting": "Mike asks about school.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "What were you good at in school?",
+      "es": "¿En qué eras buena en el colegio?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I was good at drawing, but I wasn't very good at sports.",
+      "es": "Era buena dibujando, pero no muy buena en deportes.",
+      "choices": [
+       {
+        "en": "I was good at drawing, but I wasn't very good at sports.",
+        "ok": true,
+        "why": "good at."
+       },
+       {
+        "en": "I was good in drawing.",
+        "ok": false,
+        "why": "good at."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "What did you want to be?",
+      "es": "¿Qué querías ser?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I wanted to be a doctor when I grew up.",
+      "es": "Quería ser médica de grande.",
+      "choices": [
+       {
+        "en": "I wanted to be a doctor when I grew up.",
+        "ok": true,
+        "why": "Past."
+       },
+       {
+        "en": "I wanted be a doctor when I grow up.",
+        "ok": false,
+        "why": "wanted to be / grew up."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w32l3"
+  },
+  {
+   "title": "Then and now",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm not as shy as I used to be.",
+     "es": "No soy tan tímida como antes.",
+     "note": "not as... as.",
+     "gap": "shy",
+     "id": "w32-i-m-not-as"
+    },
+    {
+     "en": "Life was simpler back then.",
+     "es": "La vida era más simple en ese entonces.",
+     "note": "back then.",
+     "gap": "simpler",
+     "id": "w32-life-was-simpler-back"
+    },
+    {
+     "en": "Nowadays everyone has a phone.",
+     "es": "Hoy en día todos tienen celular.",
+     "note": "nowadays.",
+     "gap": "Nowadays",
+     "id": "w32-nowadays-everyone-has-a"
+    },
+    {
+     "en": "I've changed a lot since then.",
+     "es": "He cambiado mucho desde entonces.",
+     "note": "Present perfect + since.",
+     "gap": "changed",
+     "id": "w32-i-ve-changed-a"
+    },
+    {
+     "en": "I still keep in touch with my best friend.",
+     "es": "Todavía sigo en contacto con mi mejor amiga.",
+     "note": "still.",
+     "gap": "still",
+     "id": "w32-i-still-keep-in"
+    },
+    {
+     "en": "I wish I had kept my old photos.",
+     "es": "Ojalá hubiera guardado mis fotos viejas.",
+     "note": "wish + past perfect.",
+     "gap": "photos",
+     "id": "w32-i-wish-i-had"
+    }
+   ],
+   "tip": {
+    "title": "Not as... as",
+    "body": [
+     "Compare past and present: I'm not as patient as I used to be."
+    ],
+    "examples": [
+     {
+      "en": "It's not as easy as it looks.",
+      "es": "No es tan fácil como parece."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Old photos",
+    "setting": "Priya sees an old photo.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Is this you? You look so different!",
+      "es": "¿Eres tú? ¡Te ves tan diferente!"
+     },
+     {
+      "who": "Mafe",
+      "en": "I know! I'm not as shy as I used to be.",
+      "es": "¡Lo sé! No soy tan tímida como antes.",
+      "choices": [
+       {
+        "en": "I know! I'm not as shy as I used to be.",
+        "ok": true,
+        "why": "not as... as."
+       },
+       {
+        "en": "I'm not so shy like before.",
+        "ok": false,
+        "why": "not as shy as I used to be."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Do you still see those friends?",
+      "es": "¿Todavía ves a esas amigas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I still keep in touch with my best friend. I've changed a lot since then.",
+      "es": "Sigo en contacto con mi mejor amiga. He cambiado mucho desde entonces.",
+      "choices": [
+       {
+        "en": "I still keep in touch with my best friend. I've changed a lot since then.",
+        "ok": true,
+        "why": "still + present perfect."
+       },
+       {
+        "en": "I changed a lot since then.",
+        "ok": false,
+        "why": "I've changed."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w32l4"
+  }
+ ]
+}
