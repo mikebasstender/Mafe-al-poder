@@ -1,0 +1,451 @@
+{
+ "id": "w83",
+ "title": "Humor and sarcasm",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Understanding jokes",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I didn't get the joke.",
+     "es": "No entendí el chiste.",
+     "note": "get = understand.",
+     "gap": "joke",
+     "id": "w83-i-didn-t-get"
+    },
+    {
+     "en": "He was just kidding.",
+     "es": "Solo estaba bromeando.",
+     "note": "kid = joke.",
+     "gap": "kidding",
+     "id": "w83-he-was-just-kidding"
+    },
+    {
+     "en": "Are you pulling my leg?",
+     "es": "¿Me estás tomando el pelo?",
+     "note": "Idiom.",
+     "gap": "leg",
+     "id": "w83-are-you-pulling-my"
+    },
+    {
+     "en": "That's hilarious!",
+     "es": "¡Eso es comiquísimo!",
+     "note": "hilarious.",
+     "gap": "hilarious",
+     "id": "w83-that-s-hilarious"
+    },
+    {
+     "en": "It's an inside joke.",
+     "es": "Es un chiste interno.",
+     "note": "inside joke.",
+     "gap": "inside",
+     "id": "w83-it-s-an-inside"
+    },
+    {
+     "en": "I laughed my head off.",
+     "es": "Me morí de la risa.",
+     "note": "laugh your head off.",
+     "gap": "laughed",
+     "id": "w83-i-laughed-my-head"
+    }
+   ],
+   "tip": {
+    "title": "Get it",
+    "body": [
+     "Did you get it? = ¿Entendiste (el chiste)?"
+    ],
+    "examples": [
+     {
+      "en": "I don't get it.",
+      "es": "No lo entiendo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Coffee break joke",
+    "setting": "Oliver tells a joke.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "...and that's why the safety officer never plays hide and seek. Good luck hiding when you always wear a vest!",
+      "es": "...y por eso la oficial de seguridad nunca juega a las escondidas. ¡Suerte escondiéndose con chaleco!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Ha! That's hilarious!",
+      "es": "¡Ja! ¡Qué chistoso!",
+      "choices": [
+       {
+        "en": "Ha! That's hilarious!",
+        "ok": true,
+        "why": "Reaction."
+       },
+       {
+        "en": "Ha! That's hilarous!",
+        "ok": false,
+        "why": "hilarious."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "I didn't get it.",
+      "es": "No lo entendí."
+     },
+     {
+      "who": "Mafe",
+      "en": "The vest is reflective, Tom! Are you pulling my leg?",
+      "es": "¡El chaleco es reflectivo, Tom! ¿Me estás tomando el pelo?",
+      "choices": [
+       {
+        "en": "The vest is reflective, Tom! Are you pulling my leg?",
+        "ok": true,
+        "why": "Idiom."
+       },
+       {
+        "en": "Are you pulling my foot?",
+        "ok": false,
+        "why": "pulling my leg."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w83l1"
+  },
+  {
+   "title": "Sarcasm",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Oh great, another meeting.",
+     "es": "Ay qué bien, otra reunión.",
+     "note": "Sarcasm: means the opposite.",
+     "gap": "another",
+     "id": "w83-oh-great-another-meeting"
+    },
+    {
+     "en": "Well, that went well.",
+     "es": "Bueno, eso salió de maravilla.",
+     "note": "Sarcasm after a failure.",
+     "gap": "went",
+     "id": "w83-well-that-went-well"
+    },
+    {
+     "en": "Thanks a lot!",
+     "es": "¡Muchas gracias, eh!",
+     "note": "Can be sarcastic.",
+     "gap": "lot",
+     "id": "w83-thanks-a-lot"
+    },
+    {
+     "en": "Was that sarcasm?",
+     "es": "¿Eso fue sarcasmo?",
+     "note": "Check.",
+     "gap": "sarcasm",
+     "id": "w83-was-that-sarcasm"
+    },
+    {
+     "en": "I'm being serious.",
+     "es": "Lo digo en serio.",
+     "note": "Clarify.",
+     "gap": "serious",
+     "id": "w83-i-m-being-serious"
+    },
+    {
+     "en": "Tone of voice changes everything.",
+     "es": "El tono de voz lo cambia todo.",
+     "note": "Listening tip.",
+     "gap": "Tone",
+     "id": "w83-tone-of-voice-changes"
+    }
+   ],
+   "tip": {
+    "title": "Detecting sarcasm",
+    "body": [
+     "Positive words + flat or exaggerated tone + a bad situation = sarcasm."
+    ],
+    "examples": [
+     {
+      "en": "Oh, perfect. It's raining.",
+      "es": "Ay, perfecto. Está lloviendo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Printer broken",
+    "setting": "The printer breaks again.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Oh great, the printer is broken again.",
+      "es": "Ay qué bien, la impresora otra vez dañada."
+     },
+     {
+      "who": "Mafe",
+      "en": "Was that sarcasm?",
+      "es": "¿Eso fue sarcasmo?",
+      "choices": [
+       {
+        "en": "Was that sarcasm?",
+        "ok": true,
+        "why": "Check."
+       },
+       {
+        "en": "Is that a sarcasm?",
+        "ok": false,
+        "why": "Was that sarcasm?"
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Of course! I'm not being serious.",
+      "es": "¡Claro! No lo digo en serio."
+     },
+     {
+      "who": "Mafe",
+      "en": "Ha! Tone of voice changes everything.",
+      "es": "¡Ja! El tono de voz lo cambia todo.",
+      "choices": [
+       {
+        "en": "Ha! Tone of voice changes everything.",
+        "ok": true,
+        "why": "Insight."
+       },
+       {
+        "en": "The tone of the voice change everything.",
+        "ok": false,
+        "why": "changes."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w83l2"
+  },
+  {
+   "title": "Understatement and exaggeration",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It's a bit chilly.",
+     "es": "Hace un poquito de frío.",
+     "note": "Understatement for very cold.",
+     "gap": "chilly",
+     "id": "w83-it-s-a-bit"
+    },
+    {
+     "en": "Not bad at all.",
+     "es": "Nada mal.",
+     "note": "Means good.",
+     "gap": "bad",
+     "id": "w83-not-bad-at-all"
+    },
+    {
+     "en": "I'm starving!",
+     "es": "¡Me muero de hambre!",
+     "note": "Exaggeration.",
+     "gap": "starving",
+     "id": "w83-i-m-starving"
+    },
+    {
+     "en": "I've told you a million times.",
+     "es": "Te lo he dicho mil veces.",
+     "note": "Exaggeration.",
+     "gap": "million",
+     "id": "w83-i-ve-told-you"
+    },
+    {
+     "en": "It weighs a ton.",
+     "es": "Pesa una tonelada.",
+     "note": "Exaggeration.",
+     "gap": "ton",
+     "id": "w83-it-weighs-a-ton"
+    },
+    {
+     "en": "It wasn't the best idea.",
+     "es": "No fue la mejor idea.",
+     "note": "Understatement for bad.",
+     "gap": "idea",
+     "id": "w83-it-wasn-t-the"
+    }
+   ],
+   "tip": {
+    "title": "British understatement",
+    "body": [
+     "'Not bad' = good. 'A bit of a problem' = a serious problem."
+    ],
+    "examples": [
+     {
+      "en": "It's a bit of a problem.",
+      "es": "Es un problemita (es grave)."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "In London in winter",
+    "setting": "Oliver picks you up.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "It's a bit chilly today.",
+      "es": "Hace un poquito de frío hoy."
+     },
+     {
+      "who": "Mafe",
+      "en": "A bit? It's freezing! I'm starving too.",
+      "es": "¿Un poquito? ¡Está helando! Y me muero de hambre.",
+      "choices": [
+       {
+        "en": "A bit? It's freezing! I'm starving too.",
+        "ok": true,
+        "why": "Exaggeration."
+       },
+       {
+        "en": "A bit? It's freezed!",
+        "ok": false,
+        "why": "It's freezing."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "There's a pub nearby. Not bad at all.",
+      "es": "Hay un pub cerca. Nada mal."
+     },
+     {
+      "who": "Mafe",
+      "en": "'Not bad' means it's good, right?",
+      "es": "'Nada mal' significa que es bueno, ¿cierto?",
+      "choices": [
+       {
+        "en": "'Not bad' means it's good, right?",
+        "ok": true,
+        "why": "Understanding."
+       },
+       {
+        "en": "'Not bad' means it's bad, right?",
+        "ok": false,
+        "why": "It means good."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w83l3"
+  },
+  {
+   "title": "Humor at work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "A bit of humor breaks the ice.",
+     "es": "Un poco de humor rompe el hielo.",
+     "note": "break the ice.",
+     "gap": "ice",
+     "id": "w83-a-bit-of-humor"
+    },
+    {
+     "en": "Never joke about safety rules.",
+     "es": "Nunca bromees con las reglas de seguridad.",
+     "note": "joke about.",
+     "gap": "joke",
+     "id": "w83-never-joke-about-safety"
+    },
+    {
+     "en": "Laughing at yourself shows confidence.",
+     "es": "Reírte de ti misma muestra seguridad.",
+     "note": "laugh at.",
+     "gap": "Laughing",
+     "id": "w83-laughing-at-yourself-shows"
+    },
+    {
+     "en": "Read the room before joking.",
+     "es": "Lee el ambiente antes de bromear.",
+     "note": "read the room.",
+     "gap": "room",
+     "id": "w83-read-the-room-before"
+    },
+    {
+     "en": "Some jokes don't translate well.",
+     "es": "Algunos chistes no se traducen bien.",
+     "note": "Culture.",
+     "gap": "translate",
+     "id": "w83-some-jokes-don-t"
+    },
+    {
+     "en": "She has a dry sense of humor.",
+     "es": "Tiene un humor seco.",
+     "note": "dry humor.",
+     "gap": "dry",
+     "id": "w83-she-has-a-dry"
+    }
+   ],
+   "tip": {
+    "title": "Read the room",
+    "body": [
+     "read the room = percibir el ambiente antes de hablar."
+    ],
+    "examples": [
+     {
+      "en": "He didn't read the room.",
+      "es": "No leyó el ambiente."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Advice to a new trainer",
+    "setting": "A trainer asks about jokes.",
+    "lines": [
+     {
+      "who": "Trainer",
+      "en": "Should I tell jokes in training?",
+      "es": "¿Debería contar chistes en las capacitaciones?"
+     },
+     {
+      "who": "Mafe",
+      "en": "A bit of humor breaks the ice, but read the room first.",
+      "es": "Un poco de humor rompe el hielo, pero lee el ambiente primero.",
+      "choices": [
+       {
+        "en": "A bit of humor breaks the ice, but read the room first.",
+        "ok": true,
+        "why": "Advice."
+       },
+       {
+        "en": "A bit of humor breaks the ice, but read the room before.",
+        "ok": false,
+        "why": "read the room first."
+       }
+      ]
+     },
+     {
+      "who": "Trainer",
+      "en": "Any limits?",
+      "es": "¿Algún límite?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Never joke about safety rules. And laughing at yourself shows confidence.",
+      "es": "Nunca bromees con las reglas. Y reírte de ti mismo muestra seguridad.",
+      "choices": [
+       {
+        "en": "Never joke about safety rules. And laughing at yourself shows confidence.",
+        "ok": true,
+        "why": "Limits."
+       },
+       {
+        "en": "Never joke with safety rules.",
+        "ok": false,
+        "why": "joke about."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w83l4"
+  }
+ ]
+}

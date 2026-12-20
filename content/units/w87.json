@@ -1,0 +1,451 @@
+{
+ "id": "w87",
+ "title": "Reporting conversations",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Reporting verbs",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "He promised to send it today.",
+     "es": "Prometió enviarlo hoy.",
+     "note": "promise + to.",
+     "gap": "promised",
+     "id": "w87-he-promised-to-send"
+    },
+    {
+     "en": "She refused to sign the form.",
+     "es": "Se negó a firmar el formulario.",
+     "note": "refuse + to.",
+     "gap": "refused",
+     "id": "w87-she-refused-to-sign"
+    },
+    {
+     "en": "They admitted making a mistake.",
+     "es": "Admitieron haber cometido un error.",
+     "note": "admit + -ing.",
+     "gap": "admitted",
+     "id": "w87-they-admitted-making-a"
+    },
+    {
+     "en": "He suggested taking a break.",
+     "es": "Sugirió tomar un descanso.",
+     "note": "suggest + -ing.",
+     "gap": "suggested",
+     "id": "w87-he-suggested-taking-a"
+    },
+    {
+     "en": "She warned us not to touch the wires.",
+     "es": "Nos advirtió que no tocáramos los cables.",
+     "note": "warn + not to.",
+     "gap": "warned",
+     "id": "w87-she-warned-us-not"
+    },
+    {
+     "en": "He apologized for being late.",
+     "es": "Se disculpó por llegar tarde.",
+     "note": "apologize for + -ing.",
+     "gap": "apologized",
+     "id": "w87-he-apologized-for-being"
+    }
+   ],
+   "tip": {
+    "title": "Reporting verbs",
+    "body": [
+     "+ to: promise, refuse, agree, offer. + -ing: admit, deny, suggest. + object + to: warn, tell, ask, advise."
+    ],
+    "examples": [
+     {
+      "en": "He denied taking it.",
+      "es": "Negó haberlo tomado."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "What happened at the meeting?",
+    "setting": "The Director missed the meeting.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "What did the contractor say?",
+      "es": "¿Qué dijo el contratista?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He admitted making a mistake and promised to fix it today.",
+      "es": "Admitió el error y prometió arreglarlo hoy.",
+      "choices": [
+       {
+        "en": "He admitted making a mistake and promised to fix it today.",
+        "ok": true,
+        "why": "Reporting verbs."
+       },
+       {
+        "en": "He admitted to make a mistake.",
+        "ok": false,
+        "why": "admitted making."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "And the workers?",
+      "es": "¿Y los trabajadores?"
+     },
+     {
+      "who": "Mafe",
+      "en": "One refused to sign the form. I warned him not to start without it.",
+      "es": "Uno se negó a firmar. Le advertí que no empezara sin él.",
+      "choices": [
+       {
+        "en": "One refused to sign the form. I warned him not to start without it.",
+        "ok": true,
+        "why": "Reporting verbs."
+       },
+       {
+        "en": "One refused signing the form.",
+        "ok": false,
+        "why": "refused to sign."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w87l1"
+  },
+  {
+   "title": "Reported questions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "She asked me where I worked.",
+     "es": "Me preguntó dónde trabajaba.",
+     "note": "No inversion.",
+     "gap": "worked",
+     "id": "w87-she-asked-me-where"
+    },
+    {
+     "en": "He wanted to know if I was available.",
+     "es": "Quería saber si yo estaba disponible.",
+     "note": "if for yes/no.",
+     "gap": "available",
+     "id": "w87-he-wanted-to-know"
+    },
+    {
+     "en": "They asked whether we had finished.",
+     "es": "Preguntaron si habíamos terminado.",
+     "note": "whether = if.",
+     "gap": "whether",
+     "id": "w87-they-asked-whether-we"
+    },
+    {
+     "en": "The auditor asked how often we trained staff.",
+     "es": "El auditor preguntó cada cuánto capacitábamos.",
+     "note": "how often.",
+     "gap": "often",
+     "id": "w87-the-auditor-asked-how"
+    },
+    {
+     "en": "She asked me what time it was.",
+     "es": "Me preguntó qué hora era.",
+     "note": "Word order.",
+     "gap": "time",
+     "id": "w87-she-asked-me-what"
+    },
+    {
+     "en": "I wondered why nobody had called.",
+     "es": "Me preguntaba por qué nadie había llamado.",
+     "note": "wonder.",
+     "gap": "wondered",
+     "id": "w87-i-wondered-why-nobody"
+    }
+   ],
+   "tip": {
+    "title": "Reported questions",
+    "body": [
+     "'Where do you work?' → She asked where I worked. (statement order, no do)"
+    ],
+    "examples": [
+     {
+      "en": "He asked if I was OK.",
+      "es": "Preguntó si estaba bien."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Interview debrief",
+    "setting": "Priya asks about your interview.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "What did they ask you?",
+      "es": "¿Qué te preguntaron?"
+     },
+     {
+      "who": "Mafe",
+      "en": "They asked me why I wanted the job and how I handled stress.",
+      "es": "Me preguntaron por qué quería el trabajo y cómo manejaba el estrés.",
+      "choices": [
+       {
+        "en": "They asked me why I wanted the job and how I handled stress.",
+        "ok": true,
+        "why": "Reported questions."
+       },
+       {
+        "en": "They asked me why did I want the job.",
+        "ok": false,
+        "why": "why I wanted."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Anything else?",
+      "es": "¿Algo más?"
+     },
+     {
+      "who": "Mafe",
+      "en": "They wanted to know if I could travel.",
+      "es": "Querían saber si podía viajar.",
+      "choices": [
+       {
+        "en": "They wanted to know if I could travel.",
+        "ok": true,
+        "why": "if."
+       },
+       {
+        "en": "They wanted to know can I travel.",
+        "ok": false,
+        "why": "if I could travel."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w87l2"
+  },
+  {
+   "title": "Reporting with nuance",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "According to him, it wasn't his fault.",
+     "es": "Según él, no fue su culpa.",
+     "note": "Distance.",
+     "gap": "fault",
+     "id": "w87-according-to-him-it"
+    },
+    {
+     "en": "She claimed that she had checked it.",
+     "es": "Afirmó que lo había revisado.",
+     "note": "claim = say without proof.",
+     "gap": "claimed",
+     "id": "w87-she-claimed-that-she"
+    },
+    {
+     "en": "He insisted on paying.",
+     "es": "Insistió en pagar.",
+     "note": "insist on + -ing.",
+     "gap": "insisted",
+     "id": "w87-he-insisted-on-paying"
+    },
+    {
+     "en": "They pointed out that the exit was blocked.",
+     "es": "Señalaron que la salida estaba bloqueada.",
+     "note": "point out.",
+     "gap": "pointed",
+     "id": "w87-they-pointed-out-that"
+    },
+    {
+     "en": "She mentioned that she'd be late.",
+     "es": "Mencionó que llegaría tarde.",
+     "note": "mention.",
+     "gap": "mentioned",
+     "id": "w87-she-mentioned-that-she"
+    },
+    {
+     "en": "He hinted that changes were coming.",
+     "es": "Insinuó que venían cambios.",
+     "note": "hint.",
+     "gap": "hinted",
+     "id": "w87-he-hinted-that-changes"
+    }
+   ],
+   "tip": {
+    "title": "Claim vs say",
+    "body": [
+     "claim shows doubt: He claimed he was at home (maybe not true)."
+    ],
+    "examples": [
+     {
+      "en": "She claims she never got the email.",
+      "es": "Dice que nunca recibió el correo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Investigation summary",
+    "setting": "You report to the Director.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "What did the supervisor say?",
+      "es": "¿Qué dijo el supervisor?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He claimed that he had checked the area. According to him, it wasn't his fault.",
+      "es": "Afirmó que había revisado el área. Según él, no fue su culpa.",
+      "choices": [
+       {
+        "en": "He claimed that he had checked the area. According to him, it wasn't his fault.",
+        "ok": true,
+        "why": "Nuance."
+       },
+       {
+        "en": "He claimed that he checks the area.",
+        "ok": false,
+        "why": "had checked."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "And the workers?",
+      "es": "¿Y los trabajadores?"
+     },
+     {
+      "who": "Mafe",
+      "en": "They pointed out that the exit was blocked.",
+      "es": "Señalaron que la salida estaba bloqueada.",
+      "choices": [
+       {
+        "en": "They pointed out that the exit was blocked.",
+        "ok": true,
+        "why": "point out."
+       },
+       {
+        "en": "They pointed that the exit was blocked.",
+        "ok": false,
+        "why": "pointed out."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w87l3"
+  },
+  {
+   "title": "Telling what people said",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "So she goes, 'No way!'",
+     "es": "Y ella va y dice: '¡Ni loca!'",
+     "note": "Informal: goes = says.",
+     "gap": "goes",
+     "id": "w87-so-she-goes-no"
+    },
+    {
+     "en": "And I was like, 'Seriously?'",
+     "es": "Y yo como: '¿En serio?'",
+     "note": "Informal: be like.",
+     "gap": "like",
+     "id": "w87-and-i-was-like"
+    },
+    {
+     "en": "He told me, word for word...",
+     "es": "Me dijo, palabra por palabra...",
+     "note": "Exact.",
+     "gap": "word",
+     "id": "w87-he-told-me-word"
+    },
+    {
+     "en": "Long story short, we got the contract.",
+     "es": "Resumiendo, conseguimos el contrato.",
+     "note": "Summary.",
+     "gap": "short",
+     "id": "w87-long-story-short-we"
+    },
+    {
+     "en": "To cut a long story short...",
+     "es": "Para no hacer el cuento largo...",
+     "note": "Summary.",
+     "gap": "cut",
+     "id": "w87-to-cut-a-long"
+    },
+    {
+     "en": "You won't believe what he said.",
+     "es": "No vas a creer lo que dijo.",
+     "note": "Hook.",
+     "gap": "believe",
+     "id": "w87-you-won-t-believe"
+    }
+   ],
+   "tip": {
+    "title": "Informal reporting",
+    "body": [
+     "In casual stories: She goes... / I was like... (only in informal speech)."
+    ],
+    "examples": [
+     {
+      "en": "And he was like, 'What?'",
+      "es": "Y él como: '¿Qué?'"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Gossip at lunch",
+    "setting": "Priya has a story.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "You won't believe what the CEO said.",
+      "es": "No vas a creer lo que dijo el gerente."
+     },
+     {
+      "who": "Mafe",
+      "en": "Tell me!",
+      "es": "¡Cuéntame!",
+      "choices": [
+       {
+        "en": "Tell me!",
+        "ok": true,
+        "why": "Interest."
+       },
+       {
+        "en": "Say me!",
+        "ok": false,
+        "why": "Tell me!"
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "So he goes, 'Mafe is the best Head of Safety we've ever had.'",
+      "es": "Y va y dice: 'Mafe es la mejor jefa de seguridad que hemos tenido.'"
+     },
+     {
+      "who": "Mafe",
+      "en": "No way! And I was like, 'Seriously?' Long story short, I'm happy!",
+      "es": "¡No puede ser! Y yo como: '¿En serio?' Resumiendo, ¡estoy feliz!",
+      "choices": [
+       {
+        "en": "No way! And I was like, 'Seriously?' Long story short, I'm happy!",
+        "ok": true,
+        "why": "Informal."
+       },
+       {
+        "en": "No way! Short long story, I'm happy!",
+        "ok": false,
+        "why": "Long story short."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w87l4"
+  }
+ ]
+}

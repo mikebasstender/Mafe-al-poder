@@ -1,0 +1,450 @@
+{
+ "id": "w85",
+ "title": "Pronunciation and connected speech",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Word stress",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "PHOtograph, phoTOgrapher, photoGRAPHic.",
+     "es": "Fotografía, fotógrafo, fotográfico.",
+     "note": "Stress moves.",
+     "id": "w85-photograph-photographer-photographic"
+    },
+    {
+     "en": "I'd like to reCORD the meeting.",
+     "es": "Quisiera grabar la reunión.",
+     "note": "Verb: reCORD.",
+     "gap": "meeting",
+     "id": "w85-i-d-like-to"
+    },
+    {
+     "en": "We keep a RECord of every incident.",
+     "es": "Llevamos registro de cada incidente.",
+     "note": "Noun: RECord.",
+     "gap": "incident",
+     "id": "w85-we-keep-a-record"
+    },
+    {
+     "en": "The COMfortable chair is mine.",
+     "es": "La silla cómoda es mía.",
+     "note": "COMF-ta-ble: 3 syllables.",
+     "gap": "chair",
+     "id": "w85-the-comfortable-chair-is"
+    },
+    {
+     "en": "It's a VEGetable.",
+     "es": "Es una verdura.",
+     "note": "VEG-ta-ble.",
+     "gap": "VEGetable",
+     "id": "w85-it-s-a-vegetable"
+    },
+    {
+     "en": "Wednesday has two syllables.",
+     "es": "Wednesday tiene dos sílabas.",
+     "note": "WENZ-day.",
+     "gap": "Wednesday",
+     "id": "w85-wednesday-has-two-syllables"
+    }
+   ],
+   "tip": {
+    "title": "Noun vs verb stress",
+    "body": [
+     "Nouns: REcord, PREsent, OBject. Verbs: reCORD, preSENT, obJECT."
+    ],
+    "examples": [
+     {
+      "en": "I want to preSENT my PREsent.",
+      "es": "Quiero presentar mi regalo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Pronunciation class",
+    "setting": "Mike corrects you.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Say: Llevamos registro.",
+      "es": "Di: Llevamos registro."
+     },
+     {
+      "who": "Mafe",
+      "en": "We keep a RECord.",
+      "es": "Llevamos registro.",
+      "choices": [
+       {
+        "en": "We keep a RECord.",
+        "ok": true,
+        "why": "Noun stress."
+       },
+       {
+        "en": "We keep a reCORD.",
+        "ok": false,
+        "why": "Noun: RECord."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Now: Vamos a grabar.",
+      "es": "Ahora: Vamos a grabar."
+     },
+     {
+      "who": "Mafe",
+      "en": "We're going to reCORD.",
+      "es": "Vamos a grabar.",
+      "choices": [
+       {
+        "en": "We're going to reCORD.",
+        "ok": true,
+        "why": "Verb stress."
+       },
+       {
+        "en": "We're going to RECord.",
+        "ok": false,
+        "why": "Verb: reCORD."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w85l1"
+  },
+  {
+   "title": "Linking sounds",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Turn it off.",
+     "es": "Apágalo.",
+     "note": "Sounds like 'tur-ni-toff'.",
+     "gap": "Turn",
+     "id": "w85-turn-it-off"
+    },
+    {
+     "en": "Pick it up.",
+     "es": "Recógelo.",
+     "note": "Sounds like 'pi-ki-tup'.",
+     "gap": "Pick",
+     "id": "w85-pick-it-up"
+    },
+    {
+     "en": "Not at all.",
+     "es": "Para nada.",
+     "note": "Sounds like 'no-ta-tall'.",
+     "gap": "all",
+     "id": "w85-not-at-all"
+    },
+    {
+     "en": "An apple a day.",
+     "es": "Una manzana al día.",
+     "note": "Linking a vowel.",
+     "gap": "apple",
+     "id": "w85-an-apple-a-day"
+    },
+    {
+     "en": "What are you doing?",
+     "es": "¿Qué estás haciendo?",
+     "note": "Sounds like 'wha-da-ya'.",
+     "gap": "doing",
+     "id": "w85-what-are-you-doing"
+    },
+    {
+     "en": "Check it out.",
+     "es": "Míralo.",
+     "note": "Sounds like 'che-ki-tout'.",
+     "gap": "Check",
+     "id": "w85-check-it-out"
+    }
+   ],
+   "tip": {
+    "title": "Consonant + vowel linking",
+    "body": [
+     "When a word ends in a consonant and the next starts with a vowel, link them: turn_it_off."
+    ],
+    "examples": [
+     {
+      "en": "Look at it.",
+      "es": "Míralo (loo-ka-tit)."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Listening drill",
+    "setting": "Mike says phrases fast.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Turnitoff.",
+      "es": "Apágalo."
+     },
+     {
+      "who": "Mafe",
+      "en": "Turn it off! I can hear it now.",
+      "es": "¡Apágalo! Ya lo escucho.",
+      "choices": [
+       {
+        "en": "Turn it off! I can hear it now.",
+        "ok": true,
+        "why": "Linking."
+       },
+       {
+        "en": "Turn it of!",
+        "ok": false,
+        "why": "off (double f)."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Notatall.",
+      "es": "Para nada."
+     },
+     {
+      "who": "Mafe",
+      "en": "Not at all.",
+      "es": "Para nada.",
+      "choices": [
+       {
+        "en": "Not at all.",
+        "ok": true,
+        "why": "Linking."
+       },
+       {
+        "en": "Not a tall.",
+        "ok": false,
+        "why": "Not at all."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w85l2"
+  },
+  {
+   "title": "Weak forms",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I want to go.",
+     "es": "Quiero ir.",
+     "note": "to sounds like 'tuh'.",
+     "gap": "want",
+     "id": "w85-i-want-to-go"
+    },
+    {
+     "en": "A cup of tea.",
+     "es": "Una taza de té.",
+     "note": "of sounds like 'uh'.",
+     "gap": "cup",
+     "id": "w85-a-cup-of-tea"
+    },
+    {
+     "en": "Fish and chips.",
+     "es": "Pescado con papas.",
+     "note": "and sounds like 'n'.",
+     "gap": "chips",
+     "id": "w85-fish-and-chips"
+    },
+    {
+     "en": "I can swim.",
+     "es": "Sé nadar.",
+     "note": "can = 'kn' (weak). can't = strong.",
+     "gap": "swim",
+     "id": "w85-i-can-swim"
+    },
+    {
+     "en": "Where are you from?",
+     "es": "¿De dónde eres?",
+     "note": "are, from: weak.",
+     "gap": "from",
+     "id": "w85-where-are-you-from"
+    },
+    {
+     "en": "Was it good? Yes, it was!",
+     "es": "¿Estuvo bueno? ¡Sí!",
+     "note": "was: weak in questions, strong at the end.",
+     "gap": "good",
+     "id": "w85-was-it-good-yes"
+    }
+   ],
+   "tip": {
+    "title": "Can vs can't",
+    "body": [
+     "I can (kn) swim: weak and short. I CAN'T swim: strong and long. Listen to the stress!"
+    ],
+    "examples": [
+     {
+      "en": "I can come. / I can't come.",
+      "es": "Puedo venir. / No puedo venir."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Can or can't?",
+    "setting": "A confusing phone call.",
+    "lines": [
+     {
+      "who": "Supplier",
+      "en": "We cn deliver on Friday.",
+      "es": "Podemos entregar el viernes."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, did you say you can or you can't?",
+      "es": "Perdón, ¿dijo que sí o que no pueden?",
+      "choices": [
+       {
+        "en": "Sorry, did you say you can or you can't?",
+        "ok": true,
+        "why": "Check."
+       },
+       {
+        "en": "Sorry, did you say can or cannot?",
+        "ok": false,
+        "why": "you can or you can't."
+       }
+      ]
+     },
+     {
+      "who": "Supplier",
+      "en": "We CAN. Yes.",
+      "es": "Sí podemos."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great, thanks!",
+      "es": "¡Perfecto, gracias!",
+      "choices": [
+       {
+        "en": "Great, thanks!",
+        "ok": true,
+        "why": "Close."
+       },
+       {
+        "en": "Great, thank!",
+        "ok": false,
+        "why": "thanks."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w85l3"
+  },
+  {
+   "title": "Difficult sounds",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Think about the three things.",
+     "es": "Piensa en las tres cosas.",
+     "note": "th: tongue between teeth.",
+     "gap": "three",
+     "id": "w85-think-about-the-three"
+    },
+    {
+     "en": "This is very important.",
+     "es": "Esto es muy importante.",
+     "note": "v: teeth on lip (not b).",
+     "gap": "very",
+     "id": "w85-this-is-very-important"
+    },
+    {
+     "en": "Ship or sheep?",
+     "es": "¿Barco u oveja?",
+     "note": "Short i vs long ee.",
+     "gap": "sheep",
+     "id": "w85-ship-or-sheep"
+    },
+    {
+     "en": "She sells shoes.",
+     "es": "Ella vende zapatos.",
+     "note": "sh vs s.",
+     "gap": "shoes",
+     "id": "w85-she-sells-shoes"
+    },
+    {
+     "en": "I live in a village.",
+     "es": "Vivo en un pueblo.",
+     "note": "live (short i).",
+     "gap": "village",
+     "id": "w85-i-live-in-a"
+    },
+    {
+     "en": "Yellow jacket.",
+     "es": "Chaqueta amarilla.",
+     "note": "y vs j.",
+     "gap": "jacket",
+     "id": "w85-yellow-jacket"
+    }
+   ],
+   "tip": {
+    "title": "Spanish speakers' sounds",
+    "body": [
+     "th (think), v vs b, short i (ship) vs long ee (sheep), sh, j vs y. Exaggerate them when you practice."
+    ],
+    "examples": [
+     {
+      "en": "Thank you very much.",
+      "es": "Muchas gracias."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Tongue twister",
+    "setting": "Mike gives a challenge.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Say: three thin thieves.",
+      "es": "Di: tres ladrones delgados."
+     },
+     {
+      "who": "Mafe",
+      "en": "Three thin thieves.",
+      "es": "Tres ladrones delgados.",
+      "choices": [
+       {
+        "en": "Three thin thieves.",
+        "ok": true,
+        "why": "th sound."
+       },
+       {
+        "en": "Tree tin tieves.",
+        "ok": false,
+        "why": "Tongue between teeth: th."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Now: very good.",
+      "es": "Ahora: muy bien."
+     },
+     {
+      "who": "Mafe",
+      "en": "Very good.",
+      "es": "Muy bien.",
+      "choices": [
+       {
+        "en": "Very good.",
+        "ok": true,
+        "why": "v sound."
+       },
+       {
+        "en": "Bery good.",
+        "ok": false,
+        "why": "v: teeth on lip."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w85l4"
+  }
+ ]
+}

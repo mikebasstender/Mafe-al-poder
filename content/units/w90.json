@@ -1,0 +1,451 @@
+{
+ "id": "w90",
+ "title": "Review: fluency",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Review: natural English",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We've made a lot of progress.",
+     "es": "Hemos avanzado mucho.",
+     "note": "Collocation.",
+     "gap": "progress",
+     "id": "w90-we-ve-made-a"
+    },
+    {
+     "en": "Let's have a look.",
+     "es": "Echemos un vistazo.",
+     "note": "Collocation.",
+     "gap": "look",
+     "id": "w90-let-s-have-a"
+    },
+    {
+     "en": "Not bad at all!",
+     "es": "¡Nada mal!",
+     "note": "Understatement.",
+     "gap": "bad",
+     "id": "w90-not-bad-at-all"
+    },
+    {
+     "en": "I'm over the moon.",
+     "es": "Estoy feliz de la vida.",
+     "note": "Idiom.",
+     "gap": "moon",
+     "id": "w90-i-m-over-the"
+    },
+    {
+     "en": "I couldn't help laughing.",
+     "es": "No pude evitar reírme.",
+     "note": "can't help.",
+     "gap": "laughing",
+     "id": "w90-i-couldn-t-help"
+    },
+    {
+     "en": "Long story short, it worked.",
+     "es": "Resumiendo, funcionó.",
+     "note": "Informal.",
+     "gap": "worked",
+     "id": "w90-long-story-short-it"
+    }
+   ],
+   "tip": {
+    "title": "Block review",
+    "body": [
+     "Collocations, humor, emotions, pronunciation, reporting, emphasis, anecdotes."
+    ],
+    "examples": [
+     {
+      "en": "I'm over the moon!",
+      "es": "¡Estoy feliz!"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Quick chat",
+    "setting": "Priya asks about your week.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "How was your week?",
+      "es": "¿Cómo estuvo tu semana?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Not bad at all! We've made a lot of progress with the audit.",
+      "es": "¡Nada mal! Avanzamos mucho con la auditoría.",
+      "choices": [
+       {
+        "en": "Not bad at all! We've made a lot of progress with the audit.",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "Not bad at all! We've done a lot of progress.",
+        "ok": false,
+        "why": "made progress."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "And the results?",
+      "es": "¿Y los resultados?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Long story short, we passed. I'm over the moon!",
+      "es": "Resumiendo, aprobamos. ¡Estoy feliz!",
+      "choices": [
+       {
+        "en": "Long story short, we passed. I'm over the moon!",
+        "ok": true,
+        "why": "Idiom."
+       },
+       {
+        "en": "Long story short, we passed. I'm over the sky!",
+        "ok": false,
+        "why": "over the moon."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w90l1"
+  },
+  {
+   "title": "Review: reporting and emphasis",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "She promised to call back.",
+     "es": "Prometió devolver la llamada.",
+     "note": "Reporting verb.",
+     "gap": "promised",
+     "id": "w90-she-promised-to-call"
+    },
+    {
+     "en": "He asked me if I was free.",
+     "es": "Me preguntó si estaba libre.",
+     "note": "Reported question.",
+     "gap": "free",
+     "id": "w90-he-asked-me-if"
+    },
+    {
+     "en": "What I really need is a holiday.",
+     "es": "Lo que de verdad necesito son vacaciones.",
+     "note": "Cleft.",
+     "gap": "holiday",
+     "id": "w90-what-i-really-need"
+    },
+    {
+     "en": "I did finish the report!",
+     "es": "¡Sí terminé el reporte!",
+     "note": "Emphatic do.",
+     "gap": "finish",
+     "id": "w90-i-did-finish-the"
+    },
+    {
+     "en": "It was Tom who solved it.",
+     "es": "Fue Tom quien lo resolvió.",
+     "note": "Cleft.",
+     "gap": "solved",
+     "id": "w90-it-was-tom-who"
+    },
+    {
+     "en": "Under no circumstances should you skip this.",
+     "es": "Bajo ninguna circunstancia se salten esto.",
+     "note": "Inversion.",
+     "gap": "skip",
+     "id": "w90-under-no-circumstances-should"
+    }
+   ],
+   "tip": {
+    "title": "Mixed review",
+    "body": [
+     "Report accurately, then add emphasis where it matters."
+    ],
+    "examples": [
+     {
+      "en": "What matters is safety.",
+      "es": "Lo que importa es la seguridad."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Who did it?",
+    "setting": "The Director asks.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Who solved the gas problem?",
+      "es": "¿Quién resolvió el problema del gas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It was Tom who solved it. He suggested changing the sensors.",
+      "es": "Fue Tom. Sugirió cambiar los sensores.",
+      "choices": [
+       {
+        "en": "It was Tom who solved it. He suggested changing the sensors.",
+        "ok": true,
+        "why": "Cleft + reporting."
+       },
+       {
+        "en": "It was Tom who solved it. He suggested to change the sensors.",
+        "ok": false,
+        "why": "suggested changing."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Impressive.",
+      "es": "Impresionante."
+     },
+     {
+      "who": "Mafe",
+      "en": "What I really appreciate is his attitude.",
+      "es": "Lo que de verdad valoro es su actitud.",
+      "choices": [
+       {
+        "en": "What I really appreciate is his attitude.",
+        "ok": true,
+        "why": "Cleft."
+       },
+       {
+        "en": "What I really appreciate it is his attitude.",
+        "ok": false,
+        "why": "What I really appreciate is."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w90l2"
+  },
+  {
+   "title": "Review: pronunciation",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Thank you very much.",
+     "es": "Muchas gracias.",
+     "note": "th + v.",
+     "gap": "Thank",
+     "id": "w90-thank-you-very-much"
+    },
+    {
+     "en": "I can't come on Wednesday.",
+     "es": "No puedo ir el miércoles.",
+     "note": "can't stressed; Wednesday 2 syllables.",
+     "gap": "Wednesday",
+     "id": "w90-i-can-t-come"
+    },
+    {
+     "en": "Turn it off, please.",
+     "es": "Apágalo, por favor.",
+     "note": "Linking.",
+     "gap": "please",
+     "id": "w90-turn-it-off-please"
+    },
+    {
+     "en": "I want to record the presentation.",
+     "es": "Quiero grabar la presentación.",
+     "note": "reCORD (verb).",
+     "gap": "presentation",
+     "id": "w90-i-want-to-record"
+    },
+    {
+     "en": "It's a comfortable chair.",
+     "es": "Es una silla cómoda.",
+     "note": "COMF-ta-ble.",
+     "gap": "comfortable",
+     "id": "w90-it-s-a-comfortable"
+    },
+    {
+     "en": "She sells sea shells.",
+     "es": "Ella vende conchas.",
+     "note": "s vs sh.",
+     "gap": "shells",
+     "id": "w90-she-sells-sea-shells"
+    }
+   ],
+   "tip": {
+    "title": "Pronunciation check",
+    "body": [
+     "Record yourself and compare with the model. Focus on stress, linking and difficult sounds."
+    ],
+    "examples": [
+     {
+      "en": "Practice makes progress.",
+      "es": "La práctica hace progresar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Pronunciation check",
+    "setting": "Mike listens carefully.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Say: No puedo ir el miércoles.",
+      "es": "Di: No puedo ir el miércoles."
+     },
+     {
+      "who": "Mafe",
+      "en": "I can't come on Wednesday.",
+      "es": "No puedo ir el miércoles.",
+      "choices": [
+       {
+        "en": "I can't come on Wednesday.",
+        "ok": true,
+        "why": "Stress can't."
+       },
+       {
+        "en": "I can come on Wed-nes-day.",
+        "ok": false,
+        "why": "CAN'T stressed; WENZ-day."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Perfect. Now: Es una silla cómoda.",
+      "es": "Perfecto. Ahora: Es una silla cómoda."
+     },
+     {
+      "who": "Mafe",
+      "en": "It's a comfortable chair.",
+      "es": "Es una silla cómoda.",
+      "choices": [
+       {
+        "en": "It's a comfortable chair.",
+        "ok": true,
+        "why": "COMF-ta-ble."
+       },
+       {
+        "en": "It's a com-for-TA-ble chair.",
+        "ok": false,
+        "why": "COMF-ta-ble."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w90l3"
+  },
+  {
+   "title": "Oral check: tell an anecdote",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "You'll never guess what happened last week.",
+     "es": "Nunca adivinarás qué pasó la semana pasada.",
+     "note": "Hook.",
+     "gap": "week",
+     "id": "w90-you-ll-never-guess"
+    },
+    {
+     "en": "I'd been working all day when the phone rang.",
+     "es": "Llevaba todo el día trabajando cuando sonó el teléfono.",
+     "note": "Narrative.",
+     "gap": "rang",
+     "id": "w90-i-d-been-working"
+    },
+    {
+     "en": "I couldn't believe my ears.",
+     "es": "No podía creer lo que oía.",
+     "note": "Reaction.",
+     "gap": "ears",
+     "id": "w90-i-couldn-t-believe"
+    },
+    {
+     "en": "It turned out to be good news.",
+     "es": "Resultó ser una buena noticia.",
+     "note": "Twist.",
+     "gap": "turned",
+     "id": "w90-it-turned-out-to"
+    },
+    {
+     "en": "I was absolutely thrilled.",
+     "es": "Estaba felicísima.",
+     "note": "Emotion.",
+     "gap": "thrilled",
+     "id": "w90-i-was-absolutely-thrilled"
+    },
+    {
+     "en": "And that's the story of how I got promoted.",
+     "es": "Y esa es la historia de cómo me ascendieron.",
+     "note": "Close.",
+     "gap": "promoted",
+     "id": "w90-and-that-s-the"
+    }
+   ],
+   "tip": {
+    "title": "Anecdote checklist",
+    "body": [
+     "Hook → scene → narrative tenses → suspense → twist → feelings → close."
+    ],
+    "examples": [
+     {
+      "en": "And that's the story.",
+      "es": "Y esa es la historia."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Oral check with Mike",
+    "setting": "Mike asks for an anecdote.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Tell me something surprising that happened to you.",
+      "es": "Cuéntame algo sorprendente que te pasó."
+     },
+     {
+      "who": "Mafe",
+      "en": "You'll never guess. I'd been working all day when the phone rang.",
+      "es": "Nunca lo adivinarás. Llevaba todo el día trabajando cuando sonó el teléfono.",
+      "choices": [
+       {
+        "en": "You'll never guess. I'd been working all day when the phone rang.",
+        "ok": true,
+        "why": "Hook + narrative."
+       },
+       {
+        "en": "I was working all day when the phone was ringing.",
+        "ok": false,
+        "why": "I'd been working... rang."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Who was it?",
+      "es": "¿Quién era?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The Director. It turned out to be good news: I got promoted! I was absolutely thrilled.",
+      "es": "El director. ¡Resultó ser buena noticia: me ascendieron! Estaba felicísima.",
+      "choices": [
+       {
+        "en": "The Director. It turned out to be good news: I got promoted! I was absolutely thrilled.",
+        "ok": true,
+        "why": "Twist + emotion."
+       },
+       {
+        "en": "It turned out to be a good new.",
+        "ok": false,
+        "why": "good news."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w90l4"
+  }
+ ]
+}

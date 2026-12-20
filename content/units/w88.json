@@ -1,0 +1,446 @@
+{
+ "id": "w88",
+ "title": "Emphasis",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Cleft sentences",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What I need is more time.",
+     "es": "Lo que necesito es más tiempo.",
+     "note": "What + clause + is.",
+     "gap": "need",
+     "id": "w88-what-i-need-is"
+    },
+    {
+     "en": "What worries me is the budget.",
+     "es": "Lo que me preocupa es el presupuesto.",
+     "note": "Emphasis.",
+     "gap": "worries",
+     "id": "w88-what-worries-me-is"
+    },
+    {
+     "en": "It was Priya who found the error.",
+     "es": "Fue Priya quien encontró el error.",
+     "note": "It was... who...",
+     "gap": "found",
+     "id": "w88-it-was-priya-who"
+    },
+    {
+     "en": "It's the training that makes the difference.",
+     "es": "Es la capacitación la que hace la diferencia.",
+     "note": "It's... that...",
+     "gap": "training",
+     "id": "w88-it-s-the-training"
+    },
+    {
+     "en": "What happened was that the alarm failed.",
+     "es": "Lo que pasó fue que la alarma falló.",
+     "note": "What happened was.",
+     "gap": "happened",
+     "id": "w88-what-happened-was-that"
+    },
+    {
+     "en": "All I want is a quiet weekend.",
+     "es": "Lo único que quiero es un fin de semana tranquilo.",
+     "note": "All I want is.",
+     "gap": "All",
+     "id": "w88-all-i-want-is"
+    }
+   ],
+   "tip": {
+    "title": "Cleft sentences",
+    "body": [
+     "Focus on one part: What I need is... / It was X who... / All I want is..."
+    ],
+    "examples": [
+     {
+      "en": "What I love is your energy.",
+      "es": "Lo que me encanta es tu energía."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Who found it?",
+    "setting": "The Director congratulates you.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Great job finding the error, Mafe.",
+      "es": "Buen trabajo encontrando el error, Mafe."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks, but it was Priya who found it.",
+      "es": "Gracias, pero fue Priya quien lo encontró.",
+      "choices": [
+       {
+        "en": "Thanks, but it was Priya who found it.",
+        "ok": true,
+        "why": "Cleft."
+       },
+       {
+        "en": "Thanks, but was Priya who found it.",
+        "ok": false,
+        "why": "it was Priya who."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "What do you need now?",
+      "es": "¿Qué necesitas ahora?"
+     },
+     {
+      "who": "Mafe",
+      "en": "What I need is more time for the audit.",
+      "es": "Lo que necesito es más tiempo para la auditoría.",
+      "choices": [
+       {
+        "en": "What I need is more time for the audit.",
+        "ok": true,
+        "why": "Cleft."
+       },
+       {
+        "en": "What I need it's more time.",
+        "ok": false,
+        "why": "What I need is."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w88l1"
+  },
+  {
+   "title": "Emphatic do",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I do understand your point.",
+     "es": "De verdad entiendo tu punto.",
+     "note": "do + verb = emphasis.",
+     "gap": "understand",
+     "id": "w88-i-do-understand-your"
+    },
+    {
+     "en": "She did call; you were busy.",
+     "es": "Sí llamó; estabas ocupado.",
+     "note": "did = contradiction.",
+     "gap": "call",
+     "id": "w88-she-did-call-you"
+    },
+    {
+     "en": "I do apologize.",
+     "es": "De verdad me disculpo.",
+     "note": "Formal emphasis.",
+     "gap": "apologize",
+     "id": "w88-i-do-apologize"
+    },
+    {
+     "en": "We do need to talk.",
+     "es": "Sí tenemos que hablar.",
+     "note": "Emphasis.",
+     "gap": "talk",
+     "id": "w88-we-do-need-to"
+    },
+    {
+     "en": "You do look tired.",
+     "es": "Sí que te ves cansada.",
+     "note": "Emphasis.",
+     "gap": "tired",
+     "id": "w88-you-do-look-tired"
+    },
+    {
+     "en": "He does care about his team.",
+     "es": "Sí le importa su equipo.",
+     "note": "does + verb.",
+     "gap": "care",
+     "id": "w88-he-does-care-about"
+    }
+   ],
+   "tip": {
+    "title": "Emphatic do",
+    "body": [
+     "Add do/does/did before the verb (stressed) to insist or contradict: I DID send it!"
+    ],
+    "examples": [
+     {
+      "en": "I did send it!",
+      "es": "¡Sí lo envié!"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Missing email",
+    "setting": "Tom says you didn't send the report.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "You didn't send the report.",
+      "es": "No enviaste el reporte."
+     },
+     {
+      "who": "Mafe",
+      "en": "I did send it! Check your spam folder.",
+      "es": "¡Sí lo envié! Revisa el spam.",
+      "choices": [
+       {
+        "en": "I did send it! Check your spam folder.",
+        "ok": true,
+        "why": "Emphatic did."
+       },
+       {
+        "en": "I sent did it!",
+        "ok": false,
+        "why": "I did send it."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Oh, here it is. Sorry.",
+      "es": "Ah, aquí está. Perdón."
+     },
+     {
+      "who": "Mafe",
+      "en": "No problem. I do understand; it happens.",
+      "es": "Tranquilo. De verdad entiendo; pasa.",
+      "choices": [
+       {
+        "en": "No problem. I do understand; it happens.",
+        "ok": true,
+        "why": "Emphatic do."
+       },
+       {
+        "en": "No problem. I do understanding.",
+        "ok": false,
+        "why": "I do understand."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w88l2"
+  },
+  {
+   "title": "Intensifiers",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It's absolutely essential.",
+     "es": "Es absolutamente esencial.",
+     "note": "absolutely + strong adjective.",
+     "gap": "essential",
+     "id": "w88-it-s-absolutely-essential"
+    },
+    {
+     "en": "I'm completely exhausted.",
+     "es": "Estoy completamente agotada.",
+     "note": "completely.",
+     "gap": "exhausted",
+     "id": "w88-i-m-completely-exhausted"
+    },
+    {
+     "en": "That's utterly ridiculous.",
+     "es": "Eso es totalmente ridículo.",
+     "note": "utterly.",
+     "gap": "ridiculous",
+     "id": "w88-that-s-utterly-ridiculous"
+    },
+    {
+     "en": "It's really, really important.",
+     "es": "Es muy, muy importante.",
+     "note": "Spoken emphasis.",
+     "gap": "important",
+     "id": "w88-it-s-really-really"
+    },
+    {
+     "en": "By no means is this easy.",
+     "es": "De ninguna manera es fácil.",
+     "note": "Negative inversion.",
+     "gap": "means",
+     "id": "w88-by-no-means-is"
+    },
+    {
+     "en": "Under no circumstances should you enter.",
+     "es": "Bajo ninguna circunstancia deben entrar.",
+     "note": "Inversion for rules.",
+     "gap": "circumstances",
+     "id": "w88-under-no-circumstances-should"
+    }
+   ],
+   "tip": {
+    "title": "Negative inversion",
+    "body": [
+     "Formal emphasis: Under no circumstances should you... / Never have I seen... / Not only did we..."
+    ],
+    "examples": [
+     {
+      "en": "Never have I seen such a mess.",
+      "es": "Nunca había visto tal desorden."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Strict warning",
+    "setting": "You warn contractors.",
+    "lines": [
+     {
+      "who": "Contractor",
+      "en": "Can we enter the tank?",
+      "es": "¿Podemos entrar al tanque?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Under no circumstances should you enter without a permit. It's absolutely essential.",
+      "es": "Bajo ninguna circunstancia entren sin permiso. Es absolutamente esencial.",
+      "choices": [
+       {
+        "en": "Under no circumstances should you enter without a permit. It's absolutely essential.",
+        "ok": true,
+        "why": "Inversion."
+       },
+       {
+        "en": "Under no circumstances you should enter.",
+        "ok": false,
+        "why": "should you enter (inversion)."
+       }
+      ]
+     },
+     {
+      "who": "Contractor",
+      "en": "Understood.",
+      "es": "Entendido."
+     },
+     {
+      "who": "Mafe",
+      "en": "Never have I seen an accident like the last one. Stay safe.",
+      "es": "Nunca había visto un accidente como el último. Cuídense.",
+      "choices": [
+       {
+        "en": "Never have I seen an accident like the last one. Stay safe.",
+        "ok": true,
+        "why": "Inversion."
+       },
+       {
+        "en": "Never I have seen...",
+        "ok": false,
+        "why": "Never have I seen."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w88l3"
+  },
+  {
+   "title": "Emphasis in speaking",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I said TUESDAY, not Thursday.",
+     "es": "Dije MARTES, no jueves.",
+     "note": "Contrastive stress.",
+     "gap": "TUESDAY",
+     "id": "w88-i-said-tuesday-not"
+    },
+    {
+     "en": "This is the most important point.",
+     "es": "Este es el punto más importante.",
+     "note": "Signal.",
+     "gap": "point",
+     "id": "w88-this-is-the-most"
+    },
+    {
+     "en": "Let me stress this.",
+     "es": "Déjenme recalcar esto.",
+     "note": "stress = emphasize.",
+     "gap": "stress",
+     "id": "w88-let-me-stress-this"
+    },
+    {
+     "en": "I can't emphasize this enough.",
+     "es": "No puedo recalcar esto lo suficiente.",
+     "note": "Emphasis.",
+     "gap": "emphasize",
+     "id": "w88-i-can-t-emphasize"
+    },
+    {
+     "en": "If you remember one thing, remember this.",
+     "es": "Si recuerdan una cosa, recuerden esta.",
+     "note": "Memorable.",
+     "gap": "remember",
+     "id": "w88-if-you-remember-one"
+    },
+    {
+     "en": "Pause before the key word.",
+     "es": "Haz una pausa antes de la palabra clave.",
+     "note": "Technique.",
+     "gap": "Pause",
+     "id": "w88-pause-before-the-key"
+    }
+   ],
+   "tip": {
+    "title": "Contrastive stress",
+    "body": [
+     "Stress the word you want to correct: I wanted the BLUE one (not the red one)."
+    ],
+    "examples": [
+     {
+      "en": "I said FIFTEEN, not fifty.",
+      "es": "Dije QUINCE, no cincuenta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Closing a training",
+    "setting": "You finish a safety talk.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "If you remember one thing, remember this: stop the work if it's unsafe.",
+      "es": "Si recuerdan una cosa, recuerden esta: paren el trabajo si es inseguro.",
+      "choices": [
+       {
+        "en": "If you remember one thing, remember this: stop the work if it's unsafe.",
+        "ok": true,
+        "why": "Emphasis."
+       },
+       {
+        "en": "If you remember one thing, remember that: stop.",
+        "ok": false,
+        "why": "remember this."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Even if the boss says no?",
+      "es": "¿Aunque el jefe diga que no?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Even then. I can't emphasize this enough.",
+      "es": "Incluso así. No puedo recalcarlo lo suficiente.",
+      "choices": [
+       {
+        "en": "Even then. I can't emphasize this enough.",
+        "ok": true,
+        "why": "Emphasis."
+       },
+       {
+        "en": "I can't emphasize enough this.",
+        "ok": false,
+        "why": "emphasize this enough."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w88l4"
+  }
+ ]
+}

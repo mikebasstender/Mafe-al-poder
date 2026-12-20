@@ -178,7 +178,15 @@
    "goal": "Inglés natural: modismos, phrasal verbs y respuestas largas.",
    "units": [
     "u33",
-    "u34"
+    "w82",
+    "w83",
+    "w84",
+    "w85",
+    "u34",
+    "w87",
+    "w88",
+    "w89",
+    "w90"
    ]
   },
   {
@@ -613,6 +621,46 @@
    "week": 80,
    "title": "Review: leadership",
    "file": "content/units/w80.json"
+  },
+  "w82": {
+   "week": 82,
+   "title": "Collocations",
+   "file": "content/units/w82.json"
+  },
+  "w83": {
+   "week": 83,
+   "title": "Humor and sarcasm",
+   "file": "content/units/w83.json"
+  },
+  "w84": {
+   "week": 84,
+   "title": "Emotions in depth",
+   "file": "content/units/w84.json"
+  },
+  "w85": {
+   "week": 85,
+   "title": "Pronunciation and connected speech",
+   "file": "content/units/w85.json"
+  },
+  "w87": {
+   "week": 87,
+   "title": "Reporting conversations",
+   "file": "content/units/w87.json"
+  },
+  "w88": {
+   "week": 88,
+   "title": "Emphasis",
+   "file": "content/units/w88.json"
+  },
+  "w89": {
+   "week": 89,
+   "title": "Anecdotes",
+   "file": "content/units/w89.json"
+  },
+  "w90": {
+   "week": 90,
+   "title": "Review: fluency",
+   "file": "content/units/w90.json"
   }
  },
  "extras": {

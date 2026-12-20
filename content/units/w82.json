@@ -1,0 +1,453 @@
+{
+ "id": "w82",
+ "title": "Collocations",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Make and do",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We need to make a decision today.",
+     "es": "Tenemos que tomar una decisión hoy.",
+     "note": "make a decision.",
+     "gap": "make",
+     "id": "w82-we-need-to-make"
+    },
+    {
+     "en": "She made a good impression.",
+     "es": "Causó una buena impresión.",
+     "note": "make an impression.",
+     "gap": "impression",
+     "id": "w82-she-made-a-good"
+    },
+    {
+     "en": "I'll do my best.",
+     "es": "Haré lo mejor que pueda.",
+     "note": "do your best.",
+     "gap": "best",
+     "id": "w82-i-ll-do-my"
+    },
+    {
+     "en": "Could you do me a favor?",
+     "es": "¿Me harías un favor?",
+     "note": "do a favor.",
+     "gap": "favor",
+     "id": "w82-could-you-do-me"
+    },
+    {
+     "en": "We've made a lot of progress.",
+     "es": "Hemos avanzado mucho.",
+     "note": "make progress.",
+     "gap": "progress",
+     "id": "w82-we-ve-made-a"
+    },
+    {
+     "en": "I'm doing research on fatigue.",
+     "es": "Estoy investigando sobre la fatiga.",
+     "note": "do research.",
+     "gap": "research",
+     "id": "w82-i-m-doing-research"
+    }
+   ],
+   "tip": {
+    "title": "Make vs do",
+    "body": [
+     "make: a decision, a mistake, progress, an effort, money, a call.",
+     "do: your best, a favor, research, homework, business, damage."
+    ],
+    "examples": [
+     {
+      "en": "The storm did a lot of damage.",
+      "es": "La tormenta causó mucho daño."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Monday catch-up",
+    "setting": "Priya asks about the project.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "How's the project?",
+      "es": "¿Cómo va el proyecto?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We've made a lot of progress, but we need to make a decision today.",
+      "es": "Hemos avanzado mucho, pero debemos tomar una decisión hoy.",
+      "choices": [
+       {
+        "en": "We've made a lot of progress, but we need to make a decision today.",
+        "ok": true,
+        "why": "Collocations."
+       },
+       {
+        "en": "We've done a lot of progress.",
+        "ok": false,
+        "why": "made progress."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Can I help?",
+      "es": "¿Puedo ayudar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, could you do me a favor? Call the supplier.",
+      "es": "Sí, ¿me haces un favor? Llama al proveedor.",
+      "choices": [
+       {
+        "en": "Yes, could you do me a favor? Call the supplier.",
+        "ok": true,
+        "why": "do a favor."
+       },
+       {
+        "en": "Could you make me a favor?",
+        "ok": false,
+        "why": "do me a favor."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w82l1"
+  },
+  {
+   "title": "Take and have",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let's take a break.",
+     "es": "Tomemos un descanso.",
+     "note": "take a break.",
+     "gap": "break",
+     "id": "w82-let-s-take-a"
+    },
+    {
+     "en": "It takes time to build trust.",
+     "es": "Construir confianza toma tiempo.",
+     "note": "take time.",
+     "gap": "trust",
+     "id": "w82-it-takes-time-to"
+    },
+    {
+     "en": "Take your time.",
+     "es": "Tómate tu tiempo.",
+     "note": "take your time.",
+     "gap": "Take",
+     "id": "w82-take-your-time"
+    },
+    {
+     "en": "Let's have a look at the data.",
+     "es": "Echemos un vistazo a los datos.",
+     "note": "have a look.",
+     "gap": "look",
+     "id": "w82-let-s-have-a"
+    },
+    {
+     "en": "I had a word with the supervisor.",
+     "es": "Hablé un momento con el supervisor.",
+     "note": "have a word.",
+     "gap": "word",
+     "id": "w82-i-had-a-word"
+    },
+    {
+     "en": "Take responsibility for your actions.",
+     "es": "Asume la responsabilidad de tus actos.",
+     "note": "take responsibility.",
+     "gap": "responsibility",
+     "id": "w82-take-responsibility-for-your"
+    }
+   ],
+   "tip": {
+    "title": "Take and have",
+    "body": [
+     "take: a break, time, a risk, part, notes, responsibility, place.",
+     "have: a look, a word, a chat, a go, a meeting."
+    ],
+    "examples": [
+     {
+      "en": "Let's have a go.",
+      "es": "Intentémoslo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Data review",
+    "setting": "Tom brings numbers.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "I have the monthly numbers.",
+      "es": "Tengo las cifras del mes."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great. Let's have a look at the data.",
+      "es": "Genial. Echemos un vistazo a los datos.",
+      "choices": [
+       {
+        "en": "Great. Let's have a look at the data.",
+        "ok": true,
+        "why": "have a look."
+       },
+       {
+        "en": "Let's take a look of the data.",
+        "ok": false,
+        "why": "have a look at."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "There's a problem with the night shift.",
+      "es": "Hay un problema con el turno noche."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'll have a word with the supervisor. And let's take a break first.",
+      "es": "Hablaré con el supervisor. Y tomemos un descanso primero.",
+      "choices": [
+       {
+        "en": "I'll have a word with the supervisor. And let's take a break first.",
+        "ok": true,
+        "why": "Collocations."
+       },
+       {
+        "en": "I'll have a talk word with the supervisor.",
+        "ok": false,
+        "why": "have a word with."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w82l2"
+  },
+  {
+   "title": "Adjective + noun",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It was a heavy rain.",
+     "es": "Fue una lluvia fuerte.",
+     "note": "heavy rain (not strong rain).",
+     "gap": "heavy",
+     "id": "w82-it-was-a-heavy"
+    },
+    {
+     "en": "There was heavy traffic this morning.",
+     "es": "Había mucho tráfico esta mañana.",
+     "note": "heavy traffic.",
+     "gap": "traffic",
+     "id": "w82-there-was-heavy-traffic"
+    },
+    {
+     "en": "She's a close friend.",
+     "es": "Es una amiga cercana.",
+     "note": "close friend.",
+     "gap": "close",
+     "id": "w82-she-s-a-close"
+    },
+    {
+     "en": "It's a common mistake.",
+     "es": "Es un error común.",
+     "note": "common mistake.",
+     "gap": "mistake",
+     "id": "w82-it-s-a-common"
+    },
+    {
+     "en": "We had a narrow escape.",
+     "es": "Nos salvamos por poco.",
+     "note": "narrow escape.",
+     "gap": "narrow",
+     "id": "w82-we-had-a-narrow"
+    },
+    {
+     "en": "It's a high priority.",
+     "es": "Es una alta prioridad.",
+     "note": "high priority.",
+     "gap": "priority",
+     "id": "w82-it-s-a-high"
+    }
+   ],
+   "tip": {
+    "title": "Natural pairs",
+    "body": [
+     "heavy rain/traffic, strong coffee/wind, close friend, high risk, deep sleep."
+    ],
+    "examples": [
+     {
+      "en": "strong coffee",
+      "es": "café cargado"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Late again",
+    "setting": "Tom arrives late.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Sorry! The rain was so strong.",
+      "es": "¡Perdón! La lluvia estaba muy fuerte."
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, the rain was heavy and there was heavy traffic.",
+      "es": "Sí, la lluvia fue fuerte y había mucho tráfico.",
+      "choices": [
+       {
+        "en": "Yes, the rain was heavy and there was heavy traffic.",
+        "ok": true,
+        "why": "Collocation."
+       },
+       {
+        "en": "Yes, the rain was strong and there was a lot of strong traffic.",
+        "ok": false,
+        "why": "heavy rain / heavy traffic."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "I almost had an accident.",
+      "es": "Casi tengo un accidente."
+     },
+     {
+      "who": "Mafe",
+      "en": "Wow, a narrow escape!",
+      "es": "¡Uf, te salvaste por poco!",
+      "choices": [
+       {
+        "en": "Wow, a narrow escape!",
+        "ok": true,
+        "why": "Collocation."
+       },
+       {
+        "en": "Wow, a thin escape!",
+        "ok": false,
+        "why": "narrow escape."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w82l3"
+  },
+  {
+   "title": "Verb + noun at work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We need to meet the deadline.",
+     "es": "Tenemos que cumplir el plazo.",
+     "note": "meet a deadline.",
+     "gap": "meet",
+     "id": "w82-we-need-to-meet"
+    },
+    {
+     "en": "He broke the rules.",
+     "es": "Rompió las reglas.",
+     "note": "break the rules.",
+     "gap": "broke",
+     "id": "w82-he-broke-the-rules"
+    },
+    {
+     "en": "Let's raise the issue at the meeting.",
+     "es": "Planteemos el tema en la reunión.",
+     "note": "raise an issue.",
+     "gap": "raise",
+     "id": "w82-let-s-raise-the"
+    },
+    {
+     "en": "We have to follow the procedure.",
+     "es": "Tenemos que seguir el procedimiento.",
+     "note": "follow a procedure.",
+     "gap": "follow",
+     "id": "w82-we-have-to-follow"
+    },
+    {
+     "en": "She gave a presentation to the board.",
+     "es": "Hizo una presentación a la junta.",
+     "note": "give a presentation.",
+     "gap": "gave",
+     "id": "w82-she-gave-a-presentation"
+    },
+    {
+     "en": "He paid attention to every detail.",
+     "es": "Prestó atención a cada detalle.",
+     "note": "pay attention.",
+     "gap": "attention",
+     "id": "w82-he-paid-attention-to"
+    }
+   ],
+   "tip": {
+    "title": "Work collocations",
+    "body": [
+     "meet a deadline, raise an issue, follow a procedure, give a presentation, pay attention, run a meeting."
+    ],
+    "examples": [
+     {
+      "en": "Who's running the meeting?",
+      "es": "¿Quién dirige la reunión?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Performance talk",
+    "setting": "You review a supervisor's work.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "How is the new supervisor?",
+      "es": "¿Cómo va el nuevo supervisor?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Excellent. He always meets the deadlines and pays attention to every detail.",
+      "es": "Excelente. Siempre cumple los plazos y presta atención a cada detalle.",
+      "choices": [
+       {
+        "en": "Excellent. He always meets the deadlines and pays attention to every detail.",
+        "ok": true,
+        "why": "Collocations."
+       },
+       {
+        "en": "He always complies the deadlines and puts attention.",
+        "ok": false,
+        "why": "meets deadlines... pays attention."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Any issues?",
+      "es": "¿Algún problema?"
+     },
+     {
+      "who": "Mafe",
+      "en": "None. And he gave a great presentation to the board.",
+      "es": "Ninguno. E hizo una gran presentación a la junta.",
+      "choices": [
+       {
+        "en": "None. And he gave a great presentation to the board.",
+        "ok": true,
+        "why": "give a presentation."
+       },
+       {
+        "en": "And he made a great presentation.",
+        "ok": false,
+        "why": "gave a presentation."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w82l4"
+  }
+ ]
+}

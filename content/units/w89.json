@@ -1,0 +1,451 @@
+{
+ "id": "w89",
+ "title": "Anecdotes",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Hooking the listener",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "You'll never guess what happened to me.",
+     "es": "Nunca adivinarás lo que me pasó.",
+     "note": "Hook.",
+     "gap": "guess",
+     "id": "w89-you-ll-never-guess"
+    },
+    {
+     "en": "Funny story, actually.",
+     "es": "Es una historia chistosa, la verdad.",
+     "note": "Hook.",
+     "gap": "Funny",
+     "id": "w89-funny-story-actually"
+    },
+    {
+     "en": "Did I ever tell you about the time I got lost in London?",
+     "es": "¿Te conté de la vez que me perdí en Londres?",
+     "note": "Hook.",
+     "gap": "lost",
+     "id": "w89-did-i-ever-tell"
+    },
+    {
+     "en": "This is going to sound crazy, but...",
+     "es": "Esto va a sonar loco, pero...",
+     "note": "Hook.",
+     "gap": "crazy",
+     "id": "w89-this-is-going-to"
+    },
+    {
+     "en": "So, picture this.",
+     "es": "Imagínate esto.",
+     "note": "Set the scene.",
+     "gap": "picture",
+     "id": "w89-so-picture-this"
+    },
+    {
+     "en": "It was one of those days.",
+     "es": "Fue uno de esos días.",
+     "note": "Set the mood.",
+     "gap": "those",
+     "id": "w89-it-was-one-of"
+    }
+   ],
+   "tip": {
+    "title": "Hooks",
+    "body": [
+     "Start with a hook so people want to listen: You'll never guess... / Picture this..."
+    ],
+    "examples": [
+     {
+      "en": "Picture this: midnight, no lights.",
+      "es": "Imagínate: medianoche, sin luz."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Dinner story",
+    "setting": "Friends at dinner.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Any travel stories?",
+      "es": "¿Historias de viaje?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Did I ever tell you about the time I got lost in London?",
+      "es": "¿Te conté de la vez que me perdí en Londres?",
+      "choices": [
+       {
+        "en": "Did I ever tell you about the time I got lost in London?",
+        "ok": true,
+        "why": "Hook."
+       },
+       {
+        "en": "Did I ever tell you about the time I lost in London?",
+        "ok": false,
+        "why": "I got lost."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "No! Tell me.",
+      "es": "¡No! Cuéntame."
+     },
+     {
+      "who": "Mafe",
+      "en": "So, picture this: midnight, rain, and my phone was dead.",
+      "es": "Imagínate: medianoche, lluvia y el celular muerto.",
+      "choices": [
+       {
+        "en": "So, picture this: midnight, rain, and my phone was dead.",
+        "ok": true,
+        "why": "Scene."
+       },
+       {
+        "en": "So, imagine this: midnight, rain, my phone was death.",
+        "ok": false,
+        "why": "dead (adjective)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w89l1"
+  },
+  {
+   "title": "Narrative tenses mixed",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I was walking down the street when I realized I'd lost my wallet.",
+     "es": "Caminaba por la calle cuando me di cuenta de que había perdido la billetera.",
+     "note": "Past continuous + past simple + past perfect.",
+     "gap": "wallet",
+     "id": "w89-i-was-walking-down"
+    },
+    {
+     "en": "I'd been waiting for an hour when the bus finally came.",
+     "es": "Llevaba una hora esperando cuando por fin llegó el bus.",
+     "note": "Past perfect continuous.",
+     "gap": "finally",
+     "id": "w89-i-d-been-waiting"
+    },
+    {
+     "en": "A man came up to me and asked if I needed help.",
+     "es": "Un hombre se me acercó y me preguntó si necesitaba ayuda.",
+     "note": "come up to.",
+     "gap": "came",
+     "id": "w89-a-man-came-up"
+    },
+    {
+     "en": "It turned out he was a police officer.",
+     "es": "Resultó que era policía.",
+     "note": "turn out.",
+     "gap": "turned",
+     "id": "w89-it-turned-out-he"
+    },
+    {
+     "en": "By the time I got home, it was three a.m.",
+     "es": "Para cuando llegué a casa, eran las tres de la mañana.",
+     "note": "By the time.",
+     "gap": "home",
+     "id": "w89-by-the-time-i"
+    },
+    {
+     "en": "I'd never been so happy to see my bed.",
+     "es": "Nunca había estado tan feliz de ver mi cama.",
+     "note": "Past perfect.",
+     "gap": "bed",
+     "id": "w89-i-d-never-been"
+    }
+   ],
+   "tip": {
+    "title": "Narrative tenses",
+    "body": [
+     "Past simple: main events. Past continuous: background. Past perfect: earlier events. Past perfect continuous: duration before."
+    ],
+    "examples": [
+     {
+      "en": "I'd been driving for hours.",
+      "es": "Llevaba horas manejando."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The lost wallet",
+    "setting": "You continue the story.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "And then?",
+      "es": "¿Y luego?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I was walking down the street when I realized I'd lost my wallet.",
+      "es": "Caminaba por la calle cuando me di cuenta de que había perdido la billetera.",
+      "choices": [
+       {
+        "en": "I was walking down the street when I realized I'd lost my wallet.",
+        "ok": true,
+        "why": "Narrative tenses."
+       },
+       {
+        "en": "I walked down the street when I realized I lost my wallet.",
+        "ok": false,
+        "why": "was walking... had lost."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Oh no!",
+      "es": "¡Ay no!"
+     },
+     {
+      "who": "Mafe",
+      "en": "A man came up to me. It turned out he was a police officer.",
+      "es": "Un hombre se me acercó. Resultó que era policía.",
+      "choices": [
+       {
+        "en": "A man came up to me. It turned out he was a police officer.",
+        "ok": true,
+        "why": "turn out."
+       },
+       {
+        "en": "It turned that he was a police.",
+        "ok": false,
+        "why": "It turned out he was a police officer."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w89l2"
+  },
+  {
+   "title": "Building suspense",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "And then, out of nowhere...",
+     "es": "Y entonces, de la nada...",
+     "note": "Suspense.",
+     "gap": "nowhere",
+     "id": "w89-and-then-out-of"
+    },
+    {
+     "en": "I couldn't believe my eyes.",
+     "es": "No podía creer lo que veía.",
+     "note": "Reaction.",
+     "gap": "eyes",
+     "id": "w89-i-couldn-t-believe"
+    },
+    {
+     "en": "My heart was pounding.",
+     "es": "El corazón me latía a mil.",
+     "note": "pound.",
+     "gap": "pounding",
+     "id": "w89-my-heart-was-pounding"
+    },
+    {
+     "en": "Everything went silent.",
+     "es": "Todo quedó en silencio.",
+     "note": "Atmosphere.",
+     "gap": "silent",
+     "id": "w89-everything-went-silent"
+    },
+    {
+     "en": "Just when I thought it was over...",
+     "es": "Justo cuando pensé que había terminado...",
+     "note": "Twist.",
+     "gap": "thought",
+     "id": "w89-just-when-i-thought"
+    },
+    {
+     "en": "You could have heard a pin drop.",
+     "es": "Se podía oír caer un alfiler.",
+     "note": "Idiom: total silence.",
+     "gap": "pin",
+     "id": "w89-you-could-have-heard"
+    }
+   ],
+   "tip": {
+    "title": "Suspense devices",
+    "body": [
+     "Short sentences, pauses, sensory details, a twist: Just when I thought..."
+    ],
+    "examples": [
+     {
+      "en": "My hands were shaking.",
+      "es": "Me temblaban las manos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Day Zero story",
+    "setting": "You tell your team about the outbreak.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "What was the worst moment?",
+      "es": "¿Cuál fue el peor momento?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The lights went out. Everything went silent. My heart was pounding.",
+      "es": "Se fue la luz. Todo quedó en silencio. El corazón me latía a mil.",
+      "choices": [
+       {
+        "en": "The lights went out. Everything went silent. My heart was pounding.",
+        "ok": true,
+        "why": "Suspense."
+       },
+       {
+        "en": "The lights went off. Everything was silenced.",
+        "ok": false,
+        "why": "went out... went silent."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "And then?",
+      "es": "¿Y luego?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Just when I thought it was over, the garage door opened.",
+      "es": "Justo cuando pensé que había terminado, se abrió la puerta del garaje.",
+      "choices": [
+       {
+        "en": "Just when I thought it was over, the garage door opened.",
+        "ok": true,
+        "why": "Twist."
+       },
+       {
+        "en": "Just when I thought it was over, the garage door was opening.",
+        "ok": false,
+        "why": "opened."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w89l3"
+  },
+  {
+   "title": "Ending an anecdote",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Anyway, that's how I met my best friend.",
+     "es": "En fin, así conocí a mi mejor amiga.",
+     "note": "Close.",
+     "gap": "met",
+     "id": "w89-anyway-that-s-how"
+    },
+    {
+     "en": "Looking back, it was hilarious.",
+     "es": "Mirándolo ahora, fue comiquísimo.",
+     "note": "Reflection.",
+     "gap": "hilarious",
+     "id": "w89-looking-back-it-was"
+    },
+    {
+     "en": "Lesson learned!",
+     "es": "¡Lección aprendida!",
+     "note": "Moral.",
+     "gap": "learned",
+     "id": "w89-lesson-learned"
+    },
+    {
+     "en": "I'll never do that again.",
+     "es": "Nunca volveré a hacer eso.",
+     "note": "Resolution.",
+     "gap": "again",
+     "id": "w89-i-ll-never-do"
+    },
+    {
+     "en": "Now I always carry a spare charger.",
+     "es": "Ahora siempre llevo un cargador extra.",
+     "note": "Consequence.",
+     "gap": "spare",
+     "id": "w89-now-i-always-carry"
+    },
+    {
+     "en": "What about you? Has that ever happened to you?",
+     "es": "¿Y tú? ¿Te ha pasado?",
+     "note": "Pass the turn.",
+     "gap": "happened",
+     "id": "w89-what-about-you-has"
+    }
+   ],
+   "tip": {
+    "title": "Pass the turn",
+    "body": [
+     "End your story by inviting the other person: What about you?"
+    ],
+    "examples": [
+     {
+      "en": "Has that ever happened to you?",
+      "es": "¿Te ha pasado algo así?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "End of the story",
+    "setting": "You finish the London story.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "What a night!",
+      "es": "¡Qué noche!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Looking back, it was hilarious. Lesson learned: now I always carry a spare charger.",
+      "es": "Mirándolo ahora, fue chistoso. Lección: siempre llevo un cargador extra.",
+      "choices": [
+       {
+        "en": "Looking back, it was hilarious. Lesson learned: now I always carry a spare charger.",
+        "ok": true,
+        "why": "Close."
+       },
+       {
+        "en": "Looking back, it was hilarous.",
+        "ok": false,
+        "why": "hilarious."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Ha!",
+      "es": "¡Ja!"
+     },
+     {
+      "who": "Mafe",
+      "en": "What about you? Has that ever happened to you?",
+      "es": "¿Y tú? ¿Te ha pasado?",
+      "choices": [
+       {
+        "en": "What about you? Has that ever happened to you?",
+        "ok": true,
+        "why": "Pass the turn."
+       },
+       {
+        "en": "And you? Did that ever happen you?",
+        "ok": false,
+        "why": "Has that ever happened to you?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w89l4"
+  }
+ ]
+}

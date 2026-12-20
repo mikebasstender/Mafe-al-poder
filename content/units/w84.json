@@ -1,0 +1,451 @@
+{
+ "id": "w84",
+ "title": "Emotions in depth",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Nuanced feelings",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm thrilled about the news.",
+     "es": "Estoy feliz con la noticia.",
+     "note": "thrilled = very happy.",
+     "gap": "thrilled",
+     "id": "w84-i-m-thrilled-about"
+    },
+    {
+     "en": "I was devastated when he left.",
+     "es": "Quedé devastada cuando se fue.",
+     "note": "devastated.",
+     "gap": "devastated",
+     "id": "w84-i-was-devastated-when"
+    },
+    {
+     "en": "I feel a bit overwhelmed.",
+     "es": "Me siento un poco abrumada.",
+     "note": "overwhelmed.",
+     "gap": "overwhelmed",
+     "id": "w84-i-feel-a-bit"
+    },
+    {
+     "en": "I'm relieved it's over.",
+     "es": "Estoy aliviada de que terminó.",
+     "note": "relieved.",
+     "gap": "relieved",
+     "id": "w84-i-m-relieved-it"
+    },
+    {
+     "en": "She was furious.",
+     "es": "Estaba furiosa.",
+     "note": "furious = very angry.",
+     "gap": "furious",
+     "id": "w84-she-was-furious"
+    },
+    {
+     "en": "I'm a little anxious about tomorrow.",
+     "es": "Estoy un poco ansiosa por mañana.",
+     "note": "anxious about.",
+     "gap": "anxious",
+     "id": "w84-i-m-a-little"
+    }
+   ],
+   "tip": {
+    "title": "Strong adjectives",
+    "body": [
+     "happy → thrilled, sad → devastated, angry → furious, tired → exhausted. Don't use very: absolutely thrilled."
+    ],
+    "examples": [
+     {
+      "en": "I'm absolutely exhausted.",
+      "es": "Estoy agotadísima."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Big news",
+    "setting": "You tell Priya.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "You look happy!",
+      "es": "¡Te ves feliz!"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm thrilled! I passed the exam. I'm so relieved it's over.",
+      "es": "¡Estoy feliz! Aprobé el examen. Qué alivio que terminó.",
+      "choices": [
+       {
+        "en": "I'm thrilled! I passed the exam. I'm so relieved it's over.",
+        "ok": true,
+        "why": "Strong adjectives."
+       },
+       {
+        "en": "I'm very thrilled!",
+        "ok": false,
+        "why": "thrilled (no very)."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Were you nervous?",
+      "es": "¿Estabas nerviosa?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I was a little anxious about the speaking part.",
+      "es": "Un poco ansiosa por la parte oral.",
+      "choices": [
+       {
+        "en": "I was a little anxious about the speaking part.",
+        "ok": true,
+        "why": "anxious about."
+       },
+       {
+        "en": "I was a little anxious for the speaking.",
+        "ok": false,
+        "why": "anxious about."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w84l1"
+  },
+  {
+   "title": "Talking about feelings",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It means a lot to me.",
+     "es": "Significa mucho para mí.",
+     "note": "mean a lot.",
+     "gap": "means",
+     "id": "w84-it-means-a-lot"
+    },
+    {
+     "en": "I couldn't help crying.",
+     "es": "No pude evitar llorar.",
+     "note": "can't help + -ing.",
+     "gap": "help",
+     "id": "w84-i-couldn-t-help"
+    },
+    {
+     "en": "It really got to me.",
+     "es": "Me afectó mucho.",
+     "note": "get to someone.",
+     "gap": "got",
+     "id": "w84-it-really-got-to"
+    },
+    {
+     "en": "I'm over the moon.",
+     "es": "Estoy en las nubes de felicidad.",
+     "note": "Idiom.",
+     "gap": "moon",
+     "id": "w84-i-m-over-the"
+    },
+    {
+     "en": "I've been feeling down lately.",
+     "es": "Últimamente me he sentido decaída.",
+     "note": "feel down.",
+     "gap": "down",
+     "id": "w84-i-ve-been-feeling"
+    },
+    {
+     "en": "It's OK not to be OK.",
+     "es": "Está bien no estar bien.",
+     "note": "Mental health.",
+     "gap": "OK",
+     "id": "w84-it-s-ok-not"
+    }
+   ],
+   "tip": {
+    "title": "Can't help + -ing",
+    "body": [
+     "can't help + -ing = no poder evitar: I can't help laughing."
+    ],
+    "examples": [
+     {
+      "en": "I couldn't help smiling.",
+      "es": "No pude evitar sonreír."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A hard week",
+    "setting": "Oliver calls.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "You sound different. Is everything OK?",
+      "es": "Suenas distinta. ¿Todo bien?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I've been feeling down lately. The accident report really got to me.",
+      "es": "Me he sentido decaída. El reporte del accidente me afectó mucho.",
+      "choices": [
+       {
+        "en": "I've been feeling down lately. The accident report really got to me.",
+        "ok": true,
+        "why": "Feelings."
+       },
+       {
+        "en": "I've been feeling down lately. The report really got me.",
+        "ok": false,
+        "why": "got to me."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "I'm sorry. It's OK not to be OK.",
+      "es": "Lo siento. Está bien no estar bien."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks. It means a lot to me.",
+      "es": "Gracias. Significa mucho para mí.",
+      "choices": [
+       {
+        "en": "Thanks. It means a lot to me.",
+        "ok": true,
+        "why": "Gratitude."
+       },
+       {
+        "en": "Thanks. It means a lot for me.",
+        "ok": false,
+        "why": "to me."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w84l2"
+  },
+  {
+   "title": "Empathy",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I can only imagine how you feel.",
+     "es": "Solo puedo imaginar cómo te sientes.",
+     "note": "Empathy.",
+     "gap": "imagine",
+     "id": "w84-i-can-only-imagine"
+    },
+    {
+     "en": "That must be really hard.",
+     "es": "Eso debe ser muy duro.",
+     "note": "must = deduction.",
+     "gap": "hard",
+     "id": "w84-that-must-be-really"
+    },
+    {
+     "en": "I'm here for you.",
+     "es": "Aquí estoy para ti.",
+     "note": "Support.",
+     "gap": "here",
+     "id": "w84-i-m-here-for"
+    },
+    {
+     "en": "Do you want to talk about it?",
+     "es": "¿Quieres hablar de eso?",
+     "note": "Offer.",
+     "gap": "talk",
+     "id": "w84-do-you-want-to"
+    },
+    {
+     "en": "You're not alone in this.",
+     "es": "No estás sola en esto.",
+     "note": "Support.",
+     "gap": "alone",
+     "id": "w84-you-re-not-alone"
+    },
+    {
+     "en": "Take all the time you need.",
+     "es": "Tómate todo el tiempo que necesites.",
+     "note": "Patience.",
+     "gap": "need",
+     "id": "w84-take-all-the-time"
+    }
+   ],
+   "tip": {
+    "title": "Avoid fixing",
+    "body": [
+     "When people share feelings, listen first. Don't rush to give solutions."
+    ],
+    "examples": [
+     {
+      "en": "I'm here if you need me.",
+      "es": "Aquí estoy si me necesitas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A worker's loss",
+    "setting": "A worker lost a family member.",
+    "lines": [
+     {
+      "who": "Worker",
+      "en": "My father passed away last week.",
+      "es": "Mi papá falleció la semana pasada."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm so sorry. I can only imagine how you feel.",
+      "es": "Lo siento mucho. Solo puedo imaginar cómo te sientes.",
+      "choices": [
+       {
+        "en": "I'm so sorry. I can only imagine how you feel.",
+        "ok": true,
+        "why": "Empathy."
+       },
+       {
+        "en": "I'm so sorry. Don't be sad, life continues.",
+        "ok": false,
+        "why": "Don't minimize feelings."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "It's been hard.",
+      "es": "Ha sido duro."
+     },
+     {
+      "who": "Mafe",
+      "en": "Take all the time you need. You're not alone in this.",
+      "es": "Tómate el tiempo que necesites. No estás solo en esto.",
+      "choices": [
+       {
+        "en": "Take all the time you need. You're not alone in this.",
+        "ok": true,
+        "why": "Support."
+       },
+       {
+        "en": "Take all the time what you need.",
+        "ok": false,
+        "why": "all the time you need."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w84l3"
+  },
+  {
+   "title": "Emotional intelligence at work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let's take a moment to calm down.",
+     "es": "Tomemos un momento para calmarnos.",
+     "note": "calm down.",
+     "gap": "calm",
+     "id": "w84-let-s-take-a"
+    },
+    {
+     "en": "I understand why you're upset.",
+     "es": "Entiendo por qué estás molesto.",
+     "note": "upset.",
+     "gap": "upset",
+     "id": "w84-i-understand-why-you"
+    },
+    {
+     "en": "Let's not take it personally.",
+     "es": "No lo tomemos personal.",
+     "note": "take personally.",
+     "gap": "personally",
+     "id": "w84-let-s-not-take"
+    },
+    {
+     "en": "Emotions are running high.",
+     "es": "Los ánimos están caldeados.",
+     "note": "Idiom.",
+     "gap": "running",
+     "id": "w84-emotions-are-running-high"
+    },
+    {
+     "en": "I lost my temper, and I apologize.",
+     "es": "Perdí la paciencia y me disculpo.",
+     "note": "lose your temper.",
+     "gap": "temper",
+     "id": "w84-i-lost-my-temper"
+    },
+    {
+     "en": "Let's sleep on it.",
+     "es": "Consultémoslo con la almohada.",
+     "note": "sleep on it = decide tomorrow.",
+     "gap": "sleep",
+     "id": "w84-let-s-sleep-on"
+    }
+   ],
+   "tip": {
+    "title": "Lose your temper",
+    "body": [
+     "lose your temper = perder la paciencia / enojarse."
+    ],
+    "examples": [
+     {
+      "en": "He never loses his temper.",
+      "es": "Nunca pierde la paciencia."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Tense meeting",
+    "setting": "Ray and Tom argue.",
+    "lines": [
+     {
+      "who": "Ray",
+      "en": "This is ridiculous!",
+      "es": "¡Esto es ridículo!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Emotions are running high. Let's take a moment to calm down.",
+      "es": "Los ánimos están caldeados. Tomemos un momento para calmarnos.",
+      "choices": [
+       {
+        "en": "Emotions are running high. Let's take a moment to calm down.",
+        "ok": true,
+        "why": "Calm."
+       },
+       {
+        "en": "Calm down everybody now!",
+        "ok": false,
+        "why": "Too aggressive."
+       }
+      ]
+     },
+     {
+      "who": "Ray",
+      "en": "Sorry, I lost my temper.",
+      "es": "Perdón, perdí la paciencia."
+     },
+     {
+      "who": "Mafe",
+      "en": "It's OK. Let's not take it personally. Let's sleep on it.",
+      "es": "Tranquilo. No lo tomemos personal. Lo pensamos mañana.",
+      "choices": [
+       {
+        "en": "It's OK. Let's not take it personally. Let's sleep on it.",
+        "ok": true,
+        "why": "Close."
+       },
+       {
+        "en": "Let's sleep over it.",
+        "ok": false,
+        "why": "sleep on it."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w84l4"
+  }
+ ]
+}
