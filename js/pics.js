@@ -85,7 +85,11 @@ const ACT = {
   point: fig({ h: [20, 14], s: [20, 22], p: [20, 40], le: [32, 22], lh: [44, 22], re: [14, 30], rh: [12, 38], lk: [16, 50], lf: [14, 58], rk: [24, 50], rf: [26, 58] }, `<path ${S} d="M50 22h8M54 18l4 4-4 4"/>`),
 };
 
+// Ilustraciones 3D de Fluent Emoji (Microsoft, licencia MIT) en img/pics; los SVG de abajo quedan de respaldo.
+const IMG = new Set('apple backpack bandage battery bed bike book box bread bucket call candle car cat chair climb clock cook cry dance dog door drink eat fire flashlight food glasses hammer hat help hide house jacket key ladder laugh lift listen lock look map medicine moon phone play point quiet radio rain read rope run shoes shout sleep socks sun swim tent think tree wait walk wash water window write zombie'.split(' '));
+export const picSrc = id => IMG.has(id) ? `img/pics/${id}.png` : null;
 export const pic = (id, size = 64) => {
+  if (IMG.has(id)) return `<img class="pic" src="img/pics/${id}.png" width="${size}" height="${size}" alt="" draggable="false">`;
   const b = OBJ[id] || ACT[id]; if (!b) return '';
   return `<svg class="pic" viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true">${b}</svg>`;
 };

@@ -78,13 +78,6 @@
 "kind": "object"
 },
 {
-"id": "stairs",
-"en": "stairs",
-"es": "escaleras",
-"ex": "Go up the stairs. Quickly!",
-"kind": "object"
-},
-{
 "id": "house",
 "en": "house",
 "es": "casa",
@@ -176,24 +169,10 @@
 "kind": "object"
 },
 {
-"id": "table",
-"en": "table",
-"es": "mesa",
-"ex": "The map is on the table.",
-"kind": "object"
-},
-{
 "id": "bed",
 "en": "bed",
 "es": "cama",
 "ex": "There is only one bed.",
-"kind": "object"
-},
-{
-"id": "blanket",
-"en": "blanket",
-"es": "cobija",
-"ex": "Take a blanket. It's cold tonight.",
 "kind": "object"
 },
 {
@@ -295,6 +274,27 @@
 "kind": "object"
 },
 {
+"id": "tent",
+"en": "tent",
+"es": "carpa",
+"ex": "We sleep in a tent tonight.",
+"kind": "object"
+},
+{
+"id": "bucket",
+"en": "bucket",
+"es": "balde",
+"ex": "Fill the bucket with rain water.",
+"kind": "object"
+},
+{
+"id": "socks",
+"en": "socks",
+"es": "medias",
+"ex": "Dry socks keep your feet warm.",
+"kind": "object"
+},
+{
 "id": "run",
 "en": "run",
 "es": "correr",
@@ -313,13 +313,6 @@
 "en": "hide",
 "es": "esconderse",
 "ex": "Hide behind the car!",
-"kind": "action"
-},
-{
-"id": "jump",
-"en": "jump",
-"es": "saltar",
-"ex": "Jump over the fence!",
 "kind": "action"
 },
 {
@@ -379,45 +372,10 @@
 "kind": "action"
 },
 {
-"id": "open",
-"en": "open",
-"es": "abrir",
-"ex": "Open the door slowly.",
-"kind": "action"
-},
-{
-"id": "close",
-"en": "close",
-"es": "cerrar",
-"ex": "Close the door behind you.",
-"kind": "action"
-},
-{
-"id": "push",
-"en": "push",
-"es": "empujar",
-"ex": "Push the door! Harder!",
-"kind": "action"
-},
-{
-"id": "pull",
-"en": "pull",
-"es": "jalar",
-"ex": "Pull the rope!",
-"kind": "action"
-},
-{
-"id": "carry",
-"en": "carry",
-"es": "cargar, llevar",
-"ex": "Can you carry this box?",
-"kind": "action"
-},
-{
-"id": "throw",
-"en": "throw",
-"es": "lanzar",
-"ex": "Throw me the key!",
+"id": "lock",
+"en": "lock",
+"es": "cerrar con llave",
+"ex": "Lock the door at night.",
 "kind": "action"
 },
 {
@@ -496,6 +454,34 @@
 "es": "señalar",
 "ex": "Point to the exit.",
 "kind": "action"
+},
+{
+"id": "dance",
+"en": "dance",
+"es": "bailar",
+"ex": "We dance to forget the zombies.",
+"kind": "action"
+},
+{
+"id": "swim",
+"en": "swim",
+"es": "nadar",
+"ex": "Swim to the other side of the river!",
+"kind": "action"
+},
+{
+"id": "lift",
+"en": "lift",
+"es": "levantar",
+"ex": "Lift the box with me.",
+"kind": "action"
+},
+{
+"id": "play",
+"en": "play",
+"es": "jugar",
+"ex": "The kids play in the safe zone.",
+"kind": "action"
 }
 ],
 "scenes": [
@@ -524,7 +510,7 @@
 90
 ],
 [
-"table",
+"bucket",
 130,
 190,
 80
@@ -560,7 +546,7 @@
 44
 ],
 [
-"blanket",
+"socks",
 320,
 190,
 50

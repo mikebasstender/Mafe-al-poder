@@ -1,7 +1,7 @@
 // Entrenamiento visual: tarjetas imagen + voz, gestos y escenas para encontrar y nombrar.
 import * as store from './store.js';
 import { speak } from './speech.js';
-import { pic } from './pics.js';
+import { pic, picSrc } from './pics.js';
 import { holdButton, review } from './say.js';
 import { esc } from './util.js';
 import { noteBtn } from './engine.js';
@@ -105,7 +105,7 @@ export async function visualScene(view, id) {
     <div class="pad" style="padding-top:0"><h2>${esc(sc.title)}</h2>
     <div class="seg" role="tablist"><button class="on" data-m="name">Toca y nombra</button><button data-m="find">Encuentra</button></div>
     <div class="scene"><svg viewBox="0 0 400 300" role="img" aria-label="${esc(sc.title)}">${BG[sc.bg] || ''}
-      ${sc.items.map(([k, x, y, s]) => `<g class="obj" data-k="${k}" transform="translate(${x} ${y})" tabindex="0" role="button" aria-label="Objeto"><rect class="hit" x="-6" y="-6" width="${s + 12}" height="${s + 12}" rx="10"/><g class="body" style="color:#f1efe9">${pic(k, s).replace('<svg ', `<svg x="0" y="0" style="color:#ece6d6" `)}</g><g class="tag" transform="translate(${s / 2} ${s + 4})"></g></g>`).join('')}
+      ${sc.items.map(([k, x, y, s]) => `<g class="obj" data-k="${k}" transform="translate(${x} ${y})" tabindex="0" role="button" aria-label="Objeto"><rect class="hit" x="-6" y="-6" width="${s + 12}" height="${s + 12}" rx="10"/><g class="body">${picSrc(k) ? `<image href="${picSrc(k)}" width="${s}" height="${s}"/>` : pic(k, s).replace('<svg ', '<svg x="0" y="0" style="color:#ece6d6" ')}</g><g class="tag" transform="translate(${s / 2} ${s + 4})"></g></g>`).join('')}
     </svg></div>
     <p class="ask" id="prompt"></p><p id="rv"></p>
     <button class="pri wide" id="hb" hidden></button>
