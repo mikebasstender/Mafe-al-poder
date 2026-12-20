@@ -1,0 +1,451 @@
+{
+ "id": "w59",
+ "title": "Exam strategies and nerves",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Managing nerves",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I always get nervous before exams.",
+     "es": "Siempre me pongo nerviosa antes de los exámenes.",
+     "note": "get nervous.",
+     "gap": "nervous",
+     "id": "w59-i-always-get-nervous"
+    },
+    {
+     "en": "Take a deep breath.",
+     "es": "Respira profundo.",
+     "note": "Calm.",
+     "gap": "breath",
+     "id": "w59-take-a-deep-breath"
+    },
+    {
+     "en": "You've prepared for this.",
+     "es": "Te has preparado para esto.",
+     "note": "Confidence.",
+     "gap": "prepared",
+     "id": "w59-you-ve-prepared-for"
+    },
+    {
+     "en": "It's normal to feel anxious.",
+     "es": "Es normal sentirse ansiosa.",
+     "note": "Normalize.",
+     "gap": "anxious",
+     "id": "w59-it-s-normal-to"
+    },
+    {
+     "en": "Focus on one question at a time.",
+     "es": "Concéntrate en una pregunta a la vez.",
+     "note": "Strategy.",
+     "gap": "time",
+     "id": "w59-focus-on-one-question"
+    },
+    {
+     "en": "Mistakes don't define you.",
+     "es": "Los errores no te definen.",
+     "note": "Mindset.",
+     "gap": "define",
+     "id": "w59-mistakes-don-t-define"
+    }
+   ],
+   "tip": {
+    "title": "Get + adjective",
+    "body": [
+     "get nervous, get tired, get angry, get better = ponerse / volverse."
+    ],
+    "examples": [
+     {
+      "en": "I'm getting better.",
+      "es": "Estoy mejorando."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The night before",
+    "setting": "Mike calls you.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "How are you feeling?",
+      "es": "¿Cómo te sientes?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I always get nervous before exams.",
+      "es": "Siempre me pongo nerviosa antes de los exámenes.",
+      "choices": [
+       {
+        "en": "I always get nervous before exams.",
+        "ok": true,
+        "why": "get nervous."
+       },
+       {
+        "en": "I always put nervous before exams.",
+        "ok": false,
+        "why": "get nervous."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "It's normal. Take a deep breath. You've prepared for this.",
+      "es": "Es normal. Respira profundo. Te has preparado para esto."
+     },
+     {
+      "who": "Mafe",
+      "en": "You're right. I'll focus on one question at a time.",
+      "es": "Tienes razón. Me concentraré en una pregunta a la vez.",
+      "choices": [
+       {
+        "en": "You're right. I'll focus on one question at a time.",
+        "ok": true,
+        "why": "Plan."
+       },
+       {
+        "en": "I'll focus in one question at time.",
+        "ok": false,
+        "why": "focus on... at a time."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w59l1"
+  },
+  {
+   "title": "Time management",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Read all the instructions carefully.",
+     "es": "Lee todas las instrucciones con cuidado.",
+     "note": "carefully.",
+     "gap": "carefully",
+     "id": "w59-read-all-the-instructions"
+    },
+    {
+     "en": "Don't spend too long on one question.",
+     "es": "No te demores mucho en una pregunta.",
+     "note": "spend too long.",
+     "gap": "spend",
+     "id": "w59-don-t-spend-too"
+    },
+    {
+     "en": "Leave five minutes to check your answers.",
+     "es": "Deja cinco minutos para revisar.",
+     "note": "Check.",
+     "gap": "Leave",
+     "id": "w59-leave-five-minutes-to"
+    },
+    {
+     "en": "Start with the easy questions.",
+     "es": "Empieza con las preguntas fáciles.",
+     "note": "Strategy.",
+     "gap": "easy",
+     "id": "w59-start-with-the-easy"
+    },
+    {
+     "en": "Never leave an answer blank.",
+     "es": "Nunca dejes una respuesta en blanco.",
+     "note": "blank.",
+     "gap": "blank",
+     "id": "w59-never-leave-an-answer"
+    },
+    {
+     "en": "Keep an eye on the clock.",
+     "es": "Vigila el reloj.",
+     "note": "keep an eye on.",
+     "gap": "clock",
+     "id": "w59-keep-an-eye-on"
+    }
+   ],
+   "tip": {
+    "title": "Spend time",
+    "body": [
+     "spend + time + on something / -ing: Don't spend long on it."
+    ],
+    "examples": [
+     {
+      "en": "I spent an hour on the essay.",
+      "es": "Me demoré una hora en el ensayo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam tips",
+    "setting": "Priya also has an exam.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Any tips for the exam?",
+      "es": "¿Algún consejo para el examen?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Don't spend too long on one question, and never leave an answer blank.",
+      "es": "No te demores mucho en una pregunta y nunca dejes respuestas en blanco.",
+      "choices": [
+       {
+        "en": "Don't spend too long on one question, and never leave an answer blank.",
+        "ok": true,
+        "why": "Advice."
+       },
+       {
+        "en": "Don't spend too much long in one question.",
+        "ok": false,
+        "why": "spend too long on."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "And at the end?",
+      "es": "¿Y al final?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Leave five minutes to check your answers.",
+      "es": "Deja cinco minutos para revisar.",
+      "choices": [
+       {
+        "en": "Leave five minutes to check your answers.",
+        "ok": true,
+        "why": "Advice."
+       },
+       {
+        "en": "Let five minutes to check.",
+        "ok": false,
+        "why": "Leave five minutes."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w59l2"
+  },
+  {
+   "title": "Multiple choice and reading",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Eliminate the wrong options first.",
+     "es": "Elimina primero las opciones incorrectas.",
+     "note": "Strategy.",
+     "gap": "Eliminate",
+     "id": "w59-eliminate-the-wrong-options"
+    },
+    {
+     "en": "Watch out for words like 'always' and 'never'.",
+     "es": "Ojo con palabras como 'siempre' y 'nunca'.",
+     "note": "Trap words.",
+     "gap": "Watch",
+     "id": "w59-watch-out-for-words"
+    },
+    {
+     "en": "Underline the key words in the question.",
+     "es": "Subraya las palabras clave de la pregunta.",
+     "note": "Underline.",
+     "gap": "Underline",
+     "id": "w59-underline-the-key-words"
+    },
+    {
+     "en": "The answer is usually paraphrased.",
+     "es": "La respuesta suele estar parafraseada.",
+     "note": "Paraphrase.",
+     "gap": "paraphrased",
+     "id": "w59-the-answer-is-usually"
+    },
+    {
+     "en": "Go with your first instinct.",
+     "es": "Ve con tu primer instinto.",
+     "note": "Instinct.",
+     "gap": "instinct",
+     "id": "w59-go-with-your-first"
+    },
+    {
+     "en": "If you're stuck, move on and come back later.",
+     "es": "Si te atascas, sigue y vuelve después.",
+     "note": "stuck.",
+     "gap": "stuck",
+     "id": "w59-if-you-re-stuck"
+    }
+   ],
+   "tip": {
+    "title": "Paraphrase in exams",
+    "body": [
+     "The text says 'cheap', the question says 'not expensive'. Look for the same idea, not the same word."
+    ],
+    "examples": [
+     {
+      "en": "'begin' = 'start'",
+      "es": "'empezar' = 'iniciar'"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Reading strategy",
+    "setting": "Mike checks your method.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "What if you don't know the answer?",
+      "es": "¿Y si no sabes la respuesta?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I eliminate the wrong options first. If I'm stuck, I move on and come back later.",
+      "es": "Elimino primero las incorrectas. Si me atasco, sigo y vuelvo después.",
+      "choices": [
+       {
+        "en": "I eliminate the wrong options first. If I'm stuck, I move on and come back later.",
+        "ok": true,
+        "why": "Strategy."
+       },
+       {
+        "en": "If I'm stucked, I move on.",
+        "ok": false,
+        "why": "If I'm stuck."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Trap words?",
+      "es": "¿Palabras trampa?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I watch out for words like 'always' and 'never'.",
+      "es": "Tengo cuidado con 'always' y 'never'.",
+      "choices": [
+       {
+        "en": "I watch out for words like 'always' and 'never'.",
+        "ok": true,
+        "why": "watch out for."
+       },
+       {
+        "en": "I watch out words like always.",
+        "ok": false,
+        "why": "watch out for."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w59l3"
+  },
+  {
+   "title": "Speaking exam tips",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Speak clearly and not too fast.",
+     "es": "Habla claro y no muy rápido.",
+     "note": "Advice.",
+     "gap": "clearly",
+     "id": "w59-speak-clearly-and-not"
+    },
+    {
+     "en": "Look at the examiner.",
+     "es": "Mira al examinador.",
+     "note": "Eye contact.",
+     "gap": "examiner",
+     "id": "w59-look-at-the-examiner"
+    },
+    {
+     "en": "If you make a mistake, correct yourself and continue.",
+     "es": "Si te equivocas, corrígete y sigue.",
+     "note": "Self-correction.",
+     "gap": "correct",
+     "id": "w59-if-you-make-a"
+    },
+    {
+     "en": "Ask if you don't understand the question.",
+     "es": "Pregunta si no entiendes la pregunta.",
+     "note": "Clarify.",
+     "gap": "understand",
+     "id": "w59-ask-if-you-don"
+    },
+    {
+     "en": "Show a range of vocabulary.",
+     "es": "Muestra variedad de vocabulario.",
+     "note": "range.",
+     "gap": "range",
+     "id": "w59-show-a-range-of"
+    },
+    {
+     "en": "Smile and enjoy it.",
+     "es": "Sonríe y disfrútalo.",
+     "note": "Attitude.",
+     "gap": "Smile",
+     "id": "w59-smile-and-enjoy-it"
+    }
+   ],
+   "tip": {
+    "title": "Self-correction",
+    "body": [
+     "Correcting yourself shows control: 'She go... sorry, she goes.'"
+    ],
+    "examples": [
+     {
+      "en": "Sorry, I mean...",
+      "es": "Perdón, quiero decir..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Mock speaking",
+    "setting": "Mike simulates the exam.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Where did you go last weekend?",
+      "es": "¿A dónde fuiste el fin de semana?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I go... sorry, I went to my aunt's house.",
+      "es": "Voy... perdón, fui a la casa de mi tía.",
+      "choices": [
+       {
+        "en": "I go... sorry, I went to my aunt's house.",
+        "ok": true,
+        "why": "Self-correct."
+       },
+       {
+        "en": "I go to my aunt house.",
+        "ok": false,
+        "why": "Correct yourself: I went."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Good recovery.",
+      "es": "Buena corrección."
+     },
+     {
+      "who": "Mafe",
+      "en": "Could you repeat the next question, please?",
+      "es": "¿Podría repetir la siguiente pregunta?",
+      "choices": [
+       {
+        "en": "Could you repeat the next question, please?",
+        "ok": true,
+        "why": "Ask."
+       },
+       {
+        "en": "Repeat the question.",
+        "ok": false,
+        "why": "Polite request."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w59l4"
+  }
+ ]
+}

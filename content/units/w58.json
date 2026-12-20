@@ -1,0 +1,451 @@
+{
+ "id": "w58",
+ "title": "Phrasal verbs for everyday life",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Daily routine",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I wake up at six and get up at six fifteen.",
+     "es": "Me despierto a las seis y me levanto a las seis y cuarto.",
+     "note": "wake up ≠ get up.",
+     "gap": "get",
+     "id": "w58-i-wake-up-at"
+    },
+    {
+     "en": "I usually turn off my alarm.",
+     "es": "Normalmente apago la alarma.",
+     "note": "turn off.",
+     "gap": "turn",
+     "id": "w58-i-usually-turn-off"
+    },
+    {
+     "en": "I put on my uniform.",
+     "es": "Me pongo el uniforme.",
+     "note": "put on.",
+     "gap": "put",
+     "id": "w58-i-put-on-my"
+    },
+    {
+     "en": "I pick up coffee on the way.",
+     "es": "Compro café en el camino.",
+     "note": "pick up = recoger/comprar.",
+     "gap": "pick",
+     "id": "w58-i-pick-up-coffee"
+    },
+    {
+     "en": "I take off my boots when I get home.",
+     "es": "Me quito las botas al llegar a casa.",
+     "note": "take off.",
+     "gap": "take",
+     "id": "w58-i-take-off-my"
+    },
+    {
+     "en": "I go to bed and fall asleep quickly.",
+     "es": "Me acuesto y me duermo rápido.",
+     "note": "fall asleep.",
+     "gap": "asleep",
+     "id": "w58-i-go-to-bed"
+    }
+   ],
+   "tip": {
+    "title": "Separable phrasal verbs",
+    "body": [
+     "Turn off the light = Turn the light off = Turn it off (pronoun always in the middle)."
+    ],
+    "examples": [
+     {
+      "en": "Put it on.",
+      "es": "Póntelo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Morning routine",
+    "setting": "Priya asks about your mornings.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Are you a morning person?",
+      "es": "¿Eres madrugadora?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. I wake up at six and get up right away.",
+      "es": "Sí. Me despierto a las seis y me levanto de una.",
+      "choices": [
+       {
+        "en": "Yes. I wake up at six and get up right away.",
+        "ok": true,
+        "why": "wake up / get up."
+       },
+       {
+        "en": "I wake up at six and I wake me up.",
+        "ok": false,
+        "why": "get up."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Wow. And your alarm?",
+      "es": "Wow. ¿Y la alarma?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I turn it off before it rings!",
+      "es": "¡La apago antes de que suene!",
+      "choices": [
+       {
+        "en": "I turn it off before it rings!",
+        "ok": true,
+        "why": "Pronoun in the middle."
+       },
+       {
+        "en": "I turn off it before it rings!",
+        "ok": false,
+        "why": "turn it off."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w58l1"
+  },
+  {
+   "title": "At work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Can you fill in this form?",
+     "es": "¿Puedes llenar este formulario?",
+     "note": "fill in/out.",
+     "gap": "fill",
+     "id": "w58-can-you-fill-in"
+    },
+    {
+     "en": "Let's set up a meeting.",
+     "es": "Organicemos una reunión.",
+     "note": "set up.",
+     "gap": "set",
+     "id": "w58-let-s-set-up"
+    },
+    {
+     "en": "We need to carry out an inspection.",
+     "es": "Necesitamos realizar una inspección.",
+     "note": "carry out = realizar.",
+     "gap": "carry",
+     "id": "w58-we-need-to-carry"
+    },
+    {
+     "en": "I'll look into it.",
+     "es": "Lo investigo.",
+     "note": "look into.",
+     "gap": "look",
+     "id": "w58-i-ll-look-into"
+    },
+    {
+     "en": "The meeting was put off until Friday.",
+     "es": "La reunión se aplazó al viernes.",
+     "note": "put off = postpone.",
+     "gap": "put",
+     "id": "w58-the-meeting-was-put"
+    },
+    {
+     "en": "Can you hand out the forms?",
+     "es": "¿Puedes repartir los formularios?",
+     "note": "hand out.",
+     "gap": "hand",
+     "id": "w58-can-you-hand-out"
+    }
+   ],
+   "tip": {
+    "title": "Work phrasal verbs",
+    "body": [
+     "fill in, set up, carry out, look into, put off, hand out, follow up."
+    ],
+    "examples": [
+     {
+      "en": "Carry out the plan.",
+      "es": "Ejecuta el plan."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Before the drill",
+    "setting": "You organize the drill.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "What do you need?",
+      "es": "¿Qué necesitas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Can you hand out the forms? Everyone must fill them in.",
+      "es": "¿Puedes repartir los formularios? Todos deben llenarlos.",
+      "choices": [
+       {
+        "en": "Can you hand out the forms? Everyone must fill them in.",
+        "ok": true,
+        "why": "Phrasal verbs."
+       },
+       {
+        "en": "Everyone must fill in them.",
+        "ok": false,
+        "why": "fill them in."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "When is the drill?",
+      "es": "¿Cuándo es el simulacro?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We'll carry it out on Friday.",
+      "es": "Lo realizamos el viernes.",
+      "choices": [
+       {
+        "en": "We'll carry it out on Friday.",
+        "ok": true,
+        "why": "carry out."
+       },
+       {
+        "en": "We'll carry out it on Friday.",
+        "ok": false,
+        "why": "carry it out."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w58l2"
+  },
+  {
+   "title": "Relationships",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We get along really well.",
+     "es": "Nos llevamos muy bien.",
+     "note": "get along.",
+     "gap": "along",
+     "id": "w58-we-get-along-really"
+    },
+    {
+     "en": "I look up to my mother.",
+     "es": "Admiro a mi mamá.",
+     "note": "look up to = admirar.",
+     "gap": "up",
+     "id": "w58-i-look-up-to"
+    },
+    {
+     "en": "They broke up last year.",
+     "es": "Terminaron el año pasado.",
+     "note": "break up.",
+     "gap": "broke",
+     "id": "w58-they-broke-up-last"
+    },
+    {
+     "en": "Don't let me down.",
+     "es": "No me decepciones.",
+     "note": "let down.",
+     "gap": "let",
+     "id": "w58-don-t-let-me"
+    },
+    {
+     "en": "I ran into an old friend.",
+     "es": "Me encontré con un viejo amigo.",
+     "note": "run into.",
+     "gap": "ran",
+     "id": "w58-i-ran-into-an"
+    },
+    {
+     "en": "She always cheers me up.",
+     "es": "Ella siempre me anima.",
+     "note": "cheer up.",
+     "gap": "cheers",
+     "id": "w58-she-always-cheers-me"
+    }
+   ],
+   "tip": {
+    "title": "Three-part phrasal verbs",
+    "body": [
+     "look up to, get along with, come up with, run out of."
+    ],
+    "examples": [
+     {
+      "en": "I get along with my boss.",
+      "es": "Me llevo bien con mi jefe."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "About your team",
+    "setting": "Oliver asks.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "How's your relationship with your team?",
+      "es": "¿Cómo es tu relación con tu equipo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We get along really well. Priya always cheers me up.",
+      "es": "Nos llevamos muy bien. Priya siempre me anima.",
+      "choices": [
+       {
+        "en": "We get along really well. Priya always cheers me up.",
+        "ok": true,
+        "why": "Phrasal verbs."
+       },
+       {
+        "en": "We get on along really well.",
+        "ok": false,
+        "why": "get along."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "And your boss?",
+      "es": "¿Y tu jefe?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I look up to her. She never lets us down.",
+      "es": "La admiro. Nunca nos decepciona.",
+      "choices": [
+       {
+        "en": "I look up to her. She never lets us down.",
+        "ok": true,
+        "why": "look up to."
+       },
+       {
+        "en": "I look up her.",
+        "ok": false,
+        "why": "look up to her."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w58l3"
+  },
+  {
+   "title": "Problems and solutions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We've run out of paper.",
+     "es": "Se nos acabó el papel.",
+     "note": "run out of.",
+     "gap": "run",
+     "id": "w58-we-ve-run-out"
+    },
+    {
+     "en": "The car broke down on the highway.",
+     "es": "El carro se varó en la autopista.",
+     "note": "break down.",
+     "gap": "broke",
+     "id": "w58-the-car-broke-down"
+    },
+    {
+     "en": "Let's figure it out together.",
+     "es": "Resolvámoslo juntos.",
+     "note": "figure out.",
+     "gap": "figure",
+     "id": "w58-let-s-figure-it"
+    },
+    {
+     "en": "Don't give up!",
+     "es": "¡No te rindas!",
+     "note": "give up.",
+     "gap": "give",
+     "id": "w58-don-t-give-up"
+    },
+    {
+     "en": "We came up with a great idea.",
+     "es": "Se nos ocurrió una gran idea.",
+     "note": "come up with.",
+     "gap": "came",
+     "id": "w58-we-came-up-with"
+    },
+    {
+     "en": "It turned out to be a small problem.",
+     "es": "Resultó ser un problema pequeño.",
+     "note": "turn out.",
+     "gap": "turned",
+     "id": "w58-it-turned-out-to"
+    }
+   ],
+   "tip": {
+    "title": "Learning phrasal verbs",
+    "body": [
+     "Learn them in a sentence, not alone. Group them by topic."
+    ],
+    "examples": [
+     {
+      "en": "The printer broke down.",
+      "es": "La impresora se dañó."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A bad day",
+    "setting": "Tom tells you about his day.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "My car broke down and we've run out of coffee!",
+      "es": "¡Se me varó el carro y se acabó el café!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Don't give up! We'll figure it out.",
+      "es": "¡No te rindas! Lo resolvemos.",
+      "choices": [
+       {
+        "en": "Don't give up! We'll figure it out.",
+        "ok": true,
+        "why": "Phrasal verbs."
+       },
+       {
+        "en": "Don't give it up! We'll figure out it.",
+        "ok": false,
+        "why": "figure it out."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Any ideas?",
+      "es": "¿Ideas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I came up with one: let's go to the café downstairs.",
+      "es": "Se me ocurrió una: vamos al café de abajo.",
+      "choices": [
+       {
+        "en": "I came up with one: let's go to the café downstairs.",
+        "ok": true,
+        "why": "come up with."
+       },
+       {
+        "en": "I came up one.",
+        "ok": false,
+        "why": "came up with one."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w58l4"
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "id": "w60",
+ "title": "B1 final review",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Grammar review A",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've been working here since 2023.",
+     "es": "Trabajo aquí desde 2023.",
+     "note": "Present perfect continuous + since.",
+     "gap": "since",
+     "id": "w60-i-ve-been-working"
+    },
+    {
+     "en": "When I arrived, the meeting had already started.",
+     "es": "Cuando llegué, la reunión ya había empezado.",
+     "note": "Past perfect.",
+     "gap": "already",
+     "id": "w60-when-i-arrived-the"
+    },
+    {
+     "en": "If I had more time, I'd travel more.",
+     "es": "Si tuviera más tiempo, viajaría más.",
+     "note": "Second conditional.",
+     "gap": "travel",
+     "id": "w60-if-i-had-more"
+    },
+    {
+     "en": "The report will be sent tomorrow.",
+     "es": "El reporte se enviará mañana.",
+     "note": "Future passive.",
+     "gap": "sent",
+     "id": "w60-the-report-will-be"
+    },
+    {
+     "en": "She told me she was busy.",
+     "es": "Me dijo que estaba ocupada.",
+     "note": "Reported speech.",
+     "gap": "busy",
+     "id": "w60-she-told-me-she"
+    },
+    {
+     "en": "Could you tell me where the exit is?",
+     "es": "¿Me podría decir dónde está la salida?",
+     "note": "Indirect question.",
+     "gap": "exit",
+     "id": "w60-could-you-tell-me"
+    }
+   ],
+   "tip": {
+    "title": "B1 grammar map",
+    "body": [
+     "Tenses, conditionals 1-2, passive, reported speech, indirect questions, modals."
+    ],
+    "examples": [
+     {
+      "en": "I can use all of them!",
+      "es": "¡Puedo usarlos todos!"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Grammar marathon",
+    "setting": "Mike asks rapid questions.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "How long have you worked here?",
+      "es": "¿Cuánto llevas trabajando aquí?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I've been working here since 2023.",
+      "es": "Trabajo aquí desde 2023.",
+      "choices": [
+       {
+        "en": "I've been working here since 2023.",
+        "ok": true,
+        "why": "Present perfect continuous."
+       },
+       {
+        "en": "I work here since 2023.",
+        "ok": false,
+        "why": "I've been working."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "What would you do with more time?",
+      "es": "¿Qué harías con más tiempo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "If I had more time, I'd travel more.",
+      "es": "Si tuviera más tiempo, viajaría más.",
+      "choices": [
+       {
+        "en": "If I had more time, I'd travel more.",
+        "ok": true,
+        "why": "Second conditional."
+       },
+       {
+        "en": "If I would have more time, I'd travel.",
+        "ok": false,
+        "why": "If I had."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w60l1"
+  },
+  {
+   "title": "Grammar review B",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "You should have told me.",
+     "es": "Me lo debiste haber dicho.",
+     "note": "Regret.",
+     "gap": "told",
+     "id": "w60-you-should-have-told"
+    },
+    {
+     "en": "I'm used to working under pressure.",
+     "es": "Estoy acostumbrada a trabajar bajo presión.",
+     "note": "be used to + -ing.",
+     "gap": "pressure",
+     "id": "w60-i-m-used-to"
+    },
+    {
+     "en": "The person who called was very polite.",
+     "es": "La persona que llamó fue muy amable.",
+     "note": "Relative clause.",
+     "gap": "polite",
+     "id": "w60-the-person-who-called"
+    },
+    {
+     "en": "I'd rather work in a team.",
+     "es": "Prefiero trabajar en equipo.",
+     "note": "I'd rather.",
+     "gap": "rather",
+     "id": "w60-i-d-rather-work"
+    },
+    {
+     "en": "Not only is it safe, but it's also cheap.",
+     "es": "No solo es seguro, sino también barato.",
+     "note": "Emphasis.",
+     "gap": "cheap",
+     "id": "w60-not-only-is-it"
+    },
+    {
+     "en": "I wish I spoke English when I was younger.",
+     "es": "Ojalá hubiera hablado inglés de más joven.",
+     "note": "wish.",
+     "gap": "younger",
+     "id": "w60-i-wish-i-spoke"
+    }
+   ],
+   "tip": {
+    "title": "Mixed B1+",
+    "body": [
+     "should have, be used to, relative clauses, I'd rather, wish."
+    ],
+    "examples": [
+     {
+      "en": "I'd rather stay.",
+      "es": "Prefiero quedarme."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Job interview review",
+    "setting": "Mike plays an HR manager.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Can you handle stress?",
+      "es": "¿Puede manejar el estrés?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I'm used to working under pressure.",
+      "es": "Sí, estoy acostumbrada a trabajar bajo presión.",
+      "choices": [
+       {
+        "en": "Yes, I'm used to working under pressure.",
+        "ok": true,
+        "why": "be used to."
+       },
+       {
+        "en": "Yes, I'm used to work under pressure.",
+        "ok": false,
+        "why": "used to working."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Team or alone?",
+      "es": "¿En equipo o sola?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'd rather work in a team.",
+      "es": "Prefiero en equipo.",
+      "choices": [
+       {
+        "en": "I'd rather work in a team.",
+        "ok": true,
+        "why": "I'd rather."
+       },
+       {
+        "en": "I'd rather to work in a team.",
+        "ok": false,
+        "why": "I'd rather work."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w60l2"
+  },
+  {
+   "title": "Vocabulary review",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Safety is our top priority.",
+     "es": "La seguridad es nuestra máxima prioridad.",
+     "note": "Work.",
+     "gap": "priority",
+     "id": "w60-safety-is-our-top"
+    },
+    {
+     "en": "We carried out a risk assessment.",
+     "es": "Realizamos una evaluación de riesgos.",
+     "note": "carry out.",
+     "gap": "assessment",
+     "id": "w60-we-carried-out-a"
+    },
+    {
+     "en": "The deadline has been extended.",
+     "es": "Se extendió la fecha límite.",
+     "note": "Passive.",
+     "gap": "extended",
+     "id": "w60-the-deadline-has-been"
+    },
+    {
+     "en": "I'm in charge of the training program.",
+     "es": "Estoy a cargo del programa de capacitación.",
+     "note": "in charge of.",
+     "gap": "charge",
+     "id": "w60-i-m-in-charge"
+    },
+    {
+     "en": "We need to raise awareness.",
+     "es": "Necesitamos crear conciencia.",
+     "note": "raise awareness.",
+     "gap": "awareness",
+     "id": "w60-we-need-to-raise"
+    },
+    {
+     "en": "Teamwork makes the dream work.",
+     "es": "El trabajo en equipo hace que los sueños se cumplan.",
+     "note": "Saying.",
+     "gap": "Teamwork",
+     "id": "w60-teamwork-makes-the-dream"
+    }
+   ],
+   "tip": {
+    "title": "Collocations",
+    "body": [
+     "carry out an assessment, raise awareness, meet a deadline, take responsibility."
+    ],
+    "examples": [
+     {
+      "en": "We met the deadline.",
+      "es": "Cumplimos el plazo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Elevator pitch",
+    "setting": "Oliver asks what you do.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "So what exactly do you do?",
+      "es": "¿Y qué haces exactamente?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm in charge of safety. We carry out risk assessments and raise awareness.",
+      "es": "Estoy a cargo de seguridad. Hacemos evaluaciones de riesgo y creamos conciencia.",
+      "choices": [
+       {
+        "en": "I'm in charge of safety. We carry out risk assessments and raise awareness.",
+        "ok": true,
+        "why": "Collocations."
+       },
+       {
+        "en": "I'm in charge for safety. We make risk assessments.",
+        "ok": false,
+        "why": "in charge of... carry out."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Sounds busy!",
+      "es": "¡Suena movido!"
+     },
+     {
+      "who": "Mafe",
+      "en": "It is, but teamwork makes the dream work.",
+      "es": "Lo es, pero el trabajo en equipo hace magia.",
+      "choices": [
+       {
+        "en": "It is, but teamwork makes the dream work.",
+        "ok": true,
+        "why": "Saying."
+       },
+       {
+        "en": "It is, but the teamwork makes the dream works.",
+        "ok": false,
+        "why": "teamwork makes the dream work."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w60l3"
+  },
+  {
+   "title": "Ready for B1",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I can understand the main points of clear speech.",
+     "es": "Entiendo las ideas principales de un habla clara.",
+     "note": "B1 can-do.",
+     "gap": "points",
+     "id": "w60-i-can-understand-the"
+    },
+    {
+     "en": "I can deal with most travel situations.",
+     "es": "Puedo manejar la mayoría de situaciones de viaje.",
+     "note": "B1 can-do.",
+     "gap": "travel",
+     "id": "w60-i-can-deal-with"
+    },
+    {
+     "en": "I can describe experiences and events.",
+     "es": "Puedo describir experiencias y eventos.",
+     "note": "B1 can-do.",
+     "gap": "describe",
+     "id": "w60-i-can-describe-experiences"
+    },
+    {
+     "en": "I can give reasons for my opinions.",
+     "es": "Puedo dar razones de mis opiniones.",
+     "note": "B1 can-do.",
+     "gap": "reasons",
+     "id": "w60-i-can-give-reasons"
+    },
+    {
+     "en": "I can write a simple connected text.",
+     "es": "Puedo escribir un texto sencillo y conectado.",
+     "note": "B1 can-do.",
+     "gap": "connected",
+     "id": "w60-i-can-write-a"
+    },
+    {
+     "en": "I'm ready to take the next step.",
+     "es": "Estoy lista para el siguiente paso.",
+     "note": "Confidence.",
+     "gap": "ready",
+     "id": "w60-i-m-ready-to"
+    }
+   ],
+   "tip": {
+    "title": "B1 can-do",
+    "body": [
+     "The Council of Europe B1: understand main points, handle travel, describe experiences, give reasons, write simple texts."
+    ],
+    "examples": [
+     {
+      "en": "I'm ready!",
+      "es": "¡Estoy lista!"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "B1 checkpoint",
+    "setting": "Mike closes the block.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Do you feel ready for B1?",
+      "es": "¿Te sientes lista para el B1?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. I can describe experiences and give reasons for my opinions.",
+      "es": "Sí. Puedo describir experiencias y dar razones de mis opiniones.",
+      "choices": [
+       {
+        "en": "Yes. I can describe experiences and give reasons for my opinions.",
+        "ok": true,
+        "why": "Can-do."
+       },
+       {
+        "en": "Yes. I can describe experiences and give reasons of my opinions.",
+        "ok": false,
+        "why": "reasons for."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "What's next?",
+      "es": "¿Qué sigue?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm ready to take the next step: B2!",
+      "es": "¡Estoy lista para el siguiente paso: B2!",
+      "choices": [
+       {
+        "en": "I'm ready to take the next step: B2!",
+        "ok": true,
+        "why": "Confident."
+       },
+       {
+        "en": "I'm ready to do the next step.",
+        "ok": false,
+        "why": "take the next step."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w60l4"
+  }
+ ]
+}

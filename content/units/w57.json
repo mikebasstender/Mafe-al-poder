@@ -1,0 +1,452 @@
+{
+ "id": "w57",
+ "title": "Common mistakes of Spanish speakers",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "False friends",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm embarrassed.",
+     "es": "Estoy avergonzada.",
+     "note": "embarrassed ≠ embarazada (pregnant).",
+     "gap": "embarrassed",
+     "id": "w57-i-m-embarrassed"
+    },
+    {
+     "en": "Actually, I agree.",
+     "es": "En realidad, estoy de acuerdo.",
+     "note": "actually = en realidad.",
+     "gap": "Actually",
+     "id": "w57-actually-i-agree"
+    },
+    {
+     "en": "The library is open until six.",
+     "es": "La biblioteca abre hasta las seis.",
+     "note": "library = biblioteca, bookstore = librería.",
+     "gap": "library",
+     "id": "w57-the-library-is-open"
+    },
+    {
+     "en": "I'm going to attend the conference.",
+     "es": "Voy a asistir a la conferencia.",
+     "note": "attend = asistir; assist = ayudar.",
+     "gap": "attend",
+     "id": "w57-i-m-going-to"
+    },
+    {
+     "en": "He's very sensible with money.",
+     "es": "Es muy sensato con el dinero.",
+     "note": "sensible = sensato; sensitive = sensible.",
+     "gap": "sensible",
+     "id": "w57-he-s-very-sensible"
+    },
+    {
+     "en": "I realized I was wrong.",
+     "es": "Me di cuenta de que estaba equivocada.",
+     "note": "realize = darse cuenta.",
+     "gap": "realized",
+     "id": "w57-i-realized-i-was"
+    }
+   ],
+   "tip": {
+    "title": "False friends",
+    "body": [
+     "embarrassed, actually, library, attend, sensible, realize, career (carrera profesional), carpet (alfombra)."
+    ],
+    "examples": [
+     {
+      "en": "She's pregnant.",
+      "es": "Está embarazada."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Oops!",
+    "setting": "You explain a mistake to Tom.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Why are you laughing?",
+      "es": "¿Por qué te ríes?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yesterday I told a client I was pregnant. I meant to say I was embarrassed!",
+      "es": "Ayer le dije a un cliente que estaba embarazada. ¡Quería decir avergonzada!",
+      "choices": [
+       {
+        "en": "Yesterday I told a client I was pregnant. I meant to say I was embarrassed!",
+        "ok": true,
+        "why": "False friend: embarrassed = avergonzada."
+       },
+       {
+        "en": "Yesterday I told a client I was embarrassed. I meant to say pregnant!",
+        "ok": false,
+        "why": "Reversed: embarrassed = avergonzada."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Ha! Actually, that's a classic mistake.",
+      "es": "¡Ja! En realidad, es un error clásico."
+     },
+     {
+      "who": "Mafe",
+      "en": "Good! I realized later.",
+      "es": "¡Qué bien! Me di cuenta después.",
+      "choices": [
+       {
+        "en": "Good! I realized later.",
+        "ok": true,
+        "why": "realize."
+       },
+       {
+        "en": "Good! I noticed of it later.",
+        "ok": false,
+        "why": "I realized later."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w57l1"
+  },
+  {
+   "title": "Preposition traps",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It depends on the weather.",
+     "es": "Depende del clima.",
+     "note": "depend on (not of).",
+     "gap": "depends",
+     "id": "w57-it-depends-on-the"
+    },
+    {
+     "en": "I'm married to a teacher.",
+     "es": "Estoy casada con un profesor.",
+     "note": "married to.",
+     "gap": "married",
+     "id": "w57-i-m-married-to"
+    },
+    {
+     "en": "I dreamed about you.",
+     "es": "Soñé contigo.",
+     "note": "dream about/of.",
+     "gap": "dreamed",
+     "id": "w57-i-dreamed-about-you"
+    },
+    {
+     "en": "She arrived at the office.",
+     "es": "Llegó a la oficina.",
+     "note": "arrive at/in (not to).",
+     "gap": "arrived",
+     "id": "w57-she-arrived-at-the"
+    },
+    {
+     "en": "I'm good at math.",
+     "es": "Soy buena en matemáticas.",
+     "note": "good at.",
+     "gap": "good",
+     "id": "w57-i-m-good-at"
+    },
+    {
+     "en": "It consists of three parts.",
+     "es": "Consta de tres partes.",
+     "note": "consist of.",
+     "gap": "consists",
+     "id": "w57-it-consists-of-three"
+    }
+   ],
+   "tip": {
+    "title": "Arrive",
+    "body": [
+     "arrive at a place (building), arrive in a city/country. Never arrive to."
+    ],
+    "examples": [
+     {
+      "en": "We arrived in London.",
+      "es": "Llegamos a Londres."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Correct me",
+    "setting": "Mike corrects you.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Correct: 'It depends of you.'",
+      "es": "Corrige: 'It depends of you.'"
+     },
+     {
+      "who": "Mafe",
+      "en": "It depends on you.",
+      "es": "Depende de ti.",
+      "choices": [
+       {
+        "en": "It depends on you.",
+        "ok": true,
+        "why": "depend on."
+       },
+       {
+        "en": "It depend of you.",
+        "ok": false,
+        "why": "depends on."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "'I arrived to Bogotá.'",
+      "es": "'I arrived to Bogotá.'"
+     },
+     {
+      "who": "Mafe",
+      "en": "I arrived in Bogotá.",
+      "es": "Llegué a Bogotá.",
+      "choices": [
+       {
+        "en": "I arrived in Bogotá.",
+        "ok": true,
+        "why": "arrive in."
+       },
+       {
+        "en": "I arrived at Bogotá.",
+        "ok": false,
+        "why": "arrive in + city."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w57l2"
+  },
+  {
+   "title": "Grammar traps",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "People are happy.",
+     "es": "La gente está feliz.",
+     "note": "people is plural.",
+     "gap": "People",
+     "id": "w57-people-are-happy"
+    },
+    {
+     "en": "I have twenty-five years of experience.",
+     "es": "Tengo veinticinco años de experiencia.",
+     "note": "Experience: have. Age: be.",
+     "gap": "experience",
+     "id": "w57-i-have-twenty-five"
+    },
+    {
+     "en": "She's thirty-six years old.",
+     "es": "Tiene treinta y seis años.",
+     "note": "Age with be.",
+     "gap": "old",
+     "id": "w57-she-s-thirty-six"
+    },
+    {
+     "en": "I don't know anything.",
+     "es": "No sé nada.",
+     "note": "No double negative.",
+     "gap": "anything",
+     "id": "w57-i-don-t-know"
+    },
+    {
+     "en": "The information is useful.",
+     "es": "La información es útil.",
+     "note": "Uncountable.",
+     "gap": "information",
+     "id": "w57-the-information-is-useful"
+    },
+    {
+     "en": "It's important to rest.",
+     "es": "Es importante descansar.",
+     "note": "Always a subject: It's...",
+     "gap": "important",
+     "id": "w57-it-s-important-to"
+    }
+   ],
+   "tip": {
+    "title": "Always a subject",
+    "body": [
+     "English needs a subject: It's raining. It's important. (not Is important)"
+    ],
+    "examples": [
+     {
+      "en": "It's late.",
+      "es": "Es tarde."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Quick fire",
+    "setting": "Mike tests you.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Say: Es importante descansar.",
+      "es": "Di: Es importante descansar."
+     },
+     {
+      "who": "Mafe",
+      "en": "It's important to rest.",
+      "es": "Es importante descansar.",
+      "choices": [
+       {
+        "en": "It's important to rest.",
+        "ok": true,
+        "why": "Subject it."
+       },
+       {
+        "en": "Is important rest.",
+        "ok": false,
+        "why": "It's important to rest."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Say: Ella tiene treinta y seis años.",
+      "es": "Di: Ella tiene treinta y seis años."
+     },
+     {
+      "who": "Mafe",
+      "en": "She's thirty-six years old.",
+      "es": "Tiene treinta y seis años.",
+      "choices": [
+       {
+        "en": "She's thirty-six years old.",
+        "ok": true,
+        "why": "Age with be."
+       },
+       {
+        "en": "She has thirty-six years.",
+        "ok": false,
+        "why": "She's thirty-six."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w57l3"
+  },
+  {
+   "title": "Word order",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I always drink coffee in the morning.",
+     "es": "Siempre tomo café en la mañana.",
+     "note": "Adverb before the main verb.",
+     "gap": "always",
+     "id": "w57-i-always-drink-coffee"
+    },
+    {
+     "en": "She speaks English very well.",
+     "es": "Habla inglés muy bien.",
+     "note": "Verb + object + adverb.",
+     "gap": "well",
+     "id": "w57-she-speaks-english-very"
+    },
+    {
+     "en": "A big red truck.",
+     "es": "Un camión rojo grande.",
+     "note": "Adjectives before nouns.",
+     "gap": "truck",
+     "id": "w57-a-big-red-truck"
+    },
+    {
+     "en": "Do you know where she is?",
+     "es": "¿Sabes dónde está?",
+     "note": "Indirect question.",
+     "gap": "know",
+     "id": "w57-do-you-know-where"
+    },
+    {
+     "en": "I have never been there.",
+     "es": "Nunca he estado allí.",
+     "note": "never between have and participle.",
+     "gap": "never",
+     "id": "w57-i-have-never-been"
+    },
+    {
+     "en": "Not only did we finish, we won.",
+     "es": "No solo terminamos, ganamos.",
+     "note": "Inversion (advanced).",
+     "gap": "only",
+     "id": "w57-not-only-did-we"
+    }
+   ],
+   "tip": {
+    "title": "Adverb position",
+    "body": [
+     "Frequency adverbs before the main verb: I usually go. After be: I'm usually late.",
+     "Don't split verb and object: She speaks English well (not speaks well English)."
+    ],
+    "examples": [
+     {
+      "en": "He often works late.",
+      "es": "Él trabaja tarde a menudo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Correct the order",
+    "setting": "Mike tests word order.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Correct: 'She speaks very well English.'",
+      "es": "Corrige: 'She speaks very well English.'"
+     },
+     {
+      "who": "Mafe",
+      "en": "She speaks English very well.",
+      "es": "Habla inglés muy bien.",
+      "choices": [
+       {
+        "en": "She speaks English very well.",
+        "ok": true,
+        "why": "Verb + object + adverb."
+       },
+       {
+        "en": "She very well speaks English.",
+        "ok": false,
+        "why": "speaks English very well."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "'I drink always coffee.'",
+      "es": "'I drink always coffee.'"
+     },
+     {
+      "who": "Mafe",
+      "en": "I always drink coffee.",
+      "es": "Siempre tomo café.",
+      "choices": [
+       {
+        "en": "I always drink coffee.",
+        "ok": true,
+        "why": "Adverb before verb."
+       },
+       {
+        "en": "Always I drink coffee.",
+        "ok": false,
+        "why": "I always drink."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w57l4"
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "id": "w54",
+ "title": "Listening to accents",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "American, British, Australian",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Americans say 'elevator', Brits say 'lift'.",
+     "es": "Los estadounidenses dicen 'elevator', los británicos 'lift'.",
+     "note": "Vocabulary differences.",
+     "gap": "lift",
+     "id": "w54-americans-say-elevator-brits"
+    },
+    {
+     "en": "In the UK, you queue. In the US, you stand in line.",
+     "es": "En el Reino Unido haces 'queue'. En EE. UU. haces fila.",
+     "note": "queue / line.",
+     "gap": "queue",
+     "id": "w54-in-the-uk-you"
+    },
+    {
+     "en": "Australians often say 'no worries'.",
+     "es": "Los australianos dicen mucho 'no worries'.",
+     "note": "Expression.",
+     "gap": "worries",
+     "id": "w54-australians-often-say-no"
+    },
+    {
+     "en": "The British accent drops the r at the end.",
+     "es": "El acento británico no pronuncia la r final.",
+     "note": "car → caa.",
+     "gap": "accent",
+     "id": "w54-the-british-accent-drops"
+    },
+    {
+     "en": "Americans pronounce t like a soft d in 'water'.",
+     "es": "Los estadounidenses pronuncian la t como d suave en 'water'.",
+     "note": "Flap t.",
+     "gap": "water",
+     "id": "w54-americans-pronounce-t-like"
+    },
+    {
+     "en": "Both are correct; just be consistent.",
+     "es": "Ambos son correctos; solo sé consistente.",
+     "note": "Advice.",
+     "gap": "consistent",
+     "id": "w54-both-are-correct-just"
+    }
+   ],
+   "tip": {
+    "title": "US vs UK",
+    "body": [
+     "elevator/lift, apartment/flat, truck/lorry, vacation/holiday, check/bill."
+    ],
+    "examples": [
+     {
+      "en": "Can I have the bill?",
+      "es": "¿Me trae la cuenta? (UK)"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Accent talk",
+    "setting": "Oliver (British) and Tom (American) argue.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Let's take the lift.",
+      "es": "Tomemos el ascensor."
+     },
+     {
+      "who": "Tom",
+      "en": "You mean the elevator!",
+      "es": "¡Querrás decir el 'elevator'!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Both are correct. Oliver is British and Tom is American.",
+      "es": "Ambos son correctos. Oliver es británico y Tom estadounidense.",
+      "choices": [
+       {
+        "en": "Both are correct. Oliver is British and Tom is American.",
+        "ok": true,
+        "why": "Neutral."
+       },
+       {
+        "en": "Both is correct.",
+        "ok": false,
+        "why": "Both are."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "No worries!",
+      "es": "¡Tranquilos!"
+     }
+    ]
+   },
+   "id": "w54l1"
+  },
+  {
+   "title": "Connected speech",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What do you want? sounds like 'Whaddaya want?'",
+     "es": "What do you want? suena como 'Whaddaya want?'",
+     "note": "Linking.",
+     "gap": "want",
+     "id": "w54-what-do-you-want"
+    },
+    {
+     "en": "I'm going to → I'm gonna.",
+     "es": "Voy a → 'gonna'.",
+     "note": "Reduction.",
+     "gap": "going",
+     "id": "w54-i-m-going-to"
+    },
+    {
+     "en": "I want to → I wanna.",
+     "es": "Quiero → 'wanna'.",
+     "note": "Reduction.",
+     "gap": "want",
+     "id": "w54-i-want-to-i"
+    },
+    {
+     "en": "Did you eat? sounds like 'Jeet?'",
+     "es": "¿Comiste? suena como 'Jeet?'",
+     "note": "Very fast speech.",
+     "gap": "eat",
+     "id": "w54-did-you-eat-sounds"
+    },
+    {
+     "en": "Let me → lemme.",
+     "es": "Déjame → 'lemme'.",
+     "note": "Reduction.",
+     "gap": "Let",
+     "id": "w54-let-me-lemme"
+    },
+    {
+     "en": "Understand it, but write the full form.",
+     "es": "Entiéndelo, pero escribe la forma completa.",
+     "note": "Writing rule.",
+     "gap": "full",
+     "id": "w54-understand-it-but-write"
+    }
+   ],
+   "tip": {
+    "title": "Reductions",
+    "body": [
+     "gonna, wanna, gotta, lemme, kinda: you'll hear them everywhere. Use full forms in writing."
+    ],
+    "examples": [
+     {
+      "en": "I've got to go → I gotta go.",
+      "es": "Me tengo que ir."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Fast speech",
+    "setting": "Tom speaks very fast.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Whaddaya wanna do tonight?",
+      "es": "¿Qué quieres hacer esta noche?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, could you say that again more slowly?",
+      "es": "Perdón, ¿lo puedes repetir más despacio?",
+      "choices": [
+       {
+        "en": "Sorry, could you say that again more slowly?",
+        "ok": true,
+        "why": "Ask."
+       },
+       {
+        "en": "Sorry, what? Repeat.",
+        "ok": false,
+        "why": "Polite request."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "What do you want to do tonight?",
+      "es": "¿Qué quieres hacer esta noche?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Ah! I'm going to stay home.",
+      "es": "¡Ah! Me voy a quedar en casa.",
+      "choices": [
+       {
+        "en": "Ah! I'm going to stay home.",
+        "ok": true,
+        "why": "Full form."
+       },
+       {
+        "en": "Ah! I'm gonna to stay home.",
+        "ok": false,
+        "why": "I'm going to / I'm gonna (no to)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w54l2"
+  },
+  {
+   "title": "Listening strategies",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Focus on the stressed words.",
+     "es": "Concéntrate en las palabras acentuadas.",
+     "note": "Content words.",
+     "gap": "stressed",
+     "id": "w54-focus-on-the-stressed"
+    },
+    {
+     "en": "Don't try to understand every word.",
+     "es": "No intentes entender cada palabra.",
+     "note": "Strategy.",
+     "gap": "every",
+     "id": "w54-don-t-try-to"
+    },
+    {
+     "en": "Predict what the speaker will say.",
+     "es": "Predice lo que dirá el hablante.",
+     "note": "Prediction.",
+     "gap": "Predict",
+     "id": "w54-predict-what-the-speaker"
+    },
+    {
+     "en": "Listen for numbers and names.",
+     "es": "Pon atención a números y nombres.",
+     "note": "Details.",
+     "gap": "numbers",
+     "id": "w54-listen-for-numbers-and"
+    },
+    {
+     "en": "Use the context to guess.",
+     "es": "Usa el contexto para adivinar.",
+     "note": "Context.",
+     "gap": "context",
+     "id": "w54-use-the-context-to"
+    },
+    {
+     "en": "Replay it as many times as you need.",
+     "es": "Repítelo cuantas veces necesites.",
+     "note": "Practice.",
+     "gap": "Replay",
+     "id": "w54-replay-it-as-many"
+    }
+   ],
+   "tip": {
+    "title": "Content words",
+    "body": [
+     "Speakers stress the important words: nouns, verbs, adjectives. Small words are weak."
+    ],
+    "examples": [
+     {
+      "en": "I NEED the REPORT by FRIDAY.",
+      "es": "Necesito el reporte para el viernes."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Listening class",
+    "setting": "Mike gives tips.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "What do you do when you don't understand?",
+      "es": "¿Qué haces cuando no entiendes?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I don't try to understand every word. I focus on the stressed words.",
+      "es": "No intento entender cada palabra. Me concentro en las palabras acentuadas.",
+      "choices": [
+       {
+        "en": "I don't try to understand every word. I focus on the stressed words.",
+        "ok": true,
+        "why": "Strategy."
+       },
+       {
+        "en": "I try to understand every words.",
+        "ok": false,
+        "why": "Don't try every word."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And numbers?",
+      "es": "¿Y los números?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I listen for numbers and names, and I use the context to guess.",
+      "es": "Pongo atención a números y nombres, y uso el contexto.",
+      "choices": [
+       {
+        "en": "I listen for numbers and names, and I use the context to guess.",
+        "ok": true,
+        "why": "Details."
+       },
+       {
+        "en": "I listen numbers and names.",
+        "ok": false,
+        "why": "listen for."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w54l3"
+  },
+  {
+   "title": "Asking for repetition",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Sorry, I didn't catch that.",
+     "es": "Perdón, no te entendí.",
+     "note": "catch = entender (oír).",
+     "gap": "catch",
+     "id": "w54-sorry-i-didn-t"
+    },
+    {
+     "en": "Could you speak up a little?",
+     "es": "¿Podrías hablar un poco más fuerte?",
+     "note": "speak up.",
+     "gap": "speak",
+     "id": "w54-could-you-speak-up"
+    },
+    {
+     "en": "Did you say fifteen or fifty?",
+     "es": "¿Dijiste quince o cincuenta?",
+     "note": "Check numbers.",
+     "gap": "fifteen",
+     "id": "w54-did-you-say-fifteen"
+    },
+    {
+     "en": "What does that word mean?",
+     "es": "¿Qué significa esa palabra?",
+     "note": "Meaning.",
+     "gap": "mean",
+     "id": "w54-what-does-that-word"
+    },
+    {
+     "en": "How do you spell that?",
+     "es": "¿Cómo se escribe?",
+     "note": "Spelling.",
+     "gap": "spell",
+     "id": "w54-how-do-you-spell"
+    },
+    {
+     "en": "So what you're saying is...",
+     "es": "Entonces lo que dices es...",
+     "note": "Paraphrase.",
+     "gap": "saying",
+     "id": "w54-so-what-you-re"
+    }
+   ],
+   "tip": {
+    "title": "Fifteen vs fifty",
+    "body": [
+     "-teen: stress at the end (fifTEEN). -ty: stress at the start (FIFty)."
+    ],
+    "examples": [
+     {
+      "en": "thirTEEN / THIRty",
+      "es": "trece / treinta"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Phone with Australia",
+    "setting": "A supplier in Sydney calls.",
+    "lines": [
+     {
+      "who": "Supplier",
+      "en": "We'll ship fifty units.",
+      "es": "Enviaremos cincuenta unidades."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, I didn't catch that. Did you say fifteen or fifty?",
+      "es": "Perdón, no te entendí. ¿Dijiste quince o cincuenta?",
+      "choices": [
+       {
+        "en": "Sorry, I didn't catch that. Did you say fifteen or fifty?",
+        "ok": true,
+        "why": "Check."
+       },
+       {
+        "en": "Sorry, I didn't take that.",
+        "ok": false,
+        "why": "catch."
+       }
+      ]
+     },
+     {
+      "who": "Supplier",
+      "en": "Fifty. Five-zero.",
+      "es": "Cincuenta. Cinco-cero."
+     },
+     {
+      "who": "Mafe",
+      "en": "So what you're saying is fifty units by Friday?",
+      "es": "¿Entonces cincuenta unidades para el viernes?",
+      "choices": [
+       {
+        "en": "So what you're saying is fifty units by Friday?",
+        "ok": true,
+        "why": "Paraphrase."
+       },
+       {
+        "en": "So what you say is fifty units?",
+        "ok": false,
+        "why": "So what you're saying is."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w54l4"
+  }
+ ]
+}

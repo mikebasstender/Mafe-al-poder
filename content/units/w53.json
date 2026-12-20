@@ -1,0 +1,452 @@
+{
+ "id": "w53",
+ "title": "Writing emails and short essays",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Informal vs formal emails",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Hi Tom, hope you're well.",
+     "es": "Hola Tom, espero que estés bien.",
+     "note": "Informal opening.",
+     "gap": "hope",
+     "id": "w53-hi-tom-hope-you"
+    },
+    {
+     "en": "Dear Ms. Smith,",
+     "es": "Estimada Sra. Smith:",
+     "note": "Formal opening.",
+     "gap": "Dear",
+     "id": "w53-dear-ms-smith"
+    },
+    {
+     "en": "Just a quick note to say thanks.",
+     "es": "Solo una nota rápida para dar las gracias.",
+     "note": "Informal.",
+     "gap": "quick",
+     "id": "w53-just-a-quick-note"
+    },
+    {
+     "en": "I am writing with regard to your request.",
+     "es": "Le escribo en relación con su solicitud.",
+     "note": "Formal.",
+     "gap": "regard",
+     "id": "w53-i-am-writing-with"
+    },
+    {
+     "en": "Talk soon!",
+     "es": "¡Hablamos pronto!",
+     "note": "Informal close.",
+     "gap": "soon",
+     "id": "w53-talk-soon"
+    },
+    {
+     "en": "Kind regards,",
+     "es": "Saludos cordiales,",
+     "note": "Formal/neutral close.",
+     "gap": "regards",
+     "id": "w53-kind-regards"
+    }
+   ],
+   "tip": {
+    "title": "Register",
+    "body": [
+     "Informal: Hi, thanks, get, Talk soon. Formal: Dear, I am writing, receive, Kind regards."
+    ],
+    "examples": [
+     {
+      "en": "Thanks for your email.",
+      "es": "Gracias por tu correo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Which email?",
+    "setting": "Priya asks for help.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "How do I start an email to the ministry?",
+      "es": "¿Cómo empiezo un correo al ministerio?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Dear Sir or Madam, I am writing with regard to the new regulation.",
+      "es": "Estimados señores, les escribo en relación con la nueva norma.",
+      "choices": [
+       {
+        "en": "Dear Sir or Madam, I am writing with regard to the new regulation.",
+        "ok": true,
+        "why": "Formal."
+       },
+       {
+        "en": "Hi guys! I write about the regulation.",
+        "ok": false,
+        "why": "Too informal."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "And to Tom?",
+      "es": "¿Y a Tom?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Just 'Hi Tom, hope you're well.'",
+      "es": "Solo 'Hola Tom, espero que estés bien.'",
+      "choices": [
+       {
+        "en": "Just 'Hi Tom, hope you're well.'",
+        "ok": true,
+        "why": "Informal."
+       },
+       {
+        "en": "Dear Mr. Tom, I am writing...",
+        "ok": false,
+        "why": "Too formal for a colleague."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w53l1"
+  },
+  {
+   "title": "Linking ideas",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Although it was expensive, it was worth it.",
+     "es": "Aunque fue caro, valió la pena.",
+     "note": "Although + clause.",
+     "gap": "Although",
+     "id": "w53-although-it-was-expensive"
+    },
+    {
+     "en": "Despite the rain, we finished on time.",
+     "es": "A pesar de la lluvia, terminamos a tiempo.",
+     "note": "Despite + noun.",
+     "gap": "Despite",
+     "id": "w53-despite-the-rain-we"
+    },
+    {
+     "en": "Moreover, the team was very motivated.",
+     "es": "Además, el equipo estaba muy motivado.",
+     "note": "Moreover.",
+     "gap": "Moreover",
+     "id": "w53-moreover-the-team-was"
+    },
+    {
+     "en": "Therefore, I recommend option A.",
+     "es": "Por lo tanto, recomiendo la opción A.",
+     "note": "Therefore.",
+     "gap": "Therefore",
+     "id": "w53-therefore-i-recommend-option"
+    },
+    {
+     "en": "For instance, we reduced paper by half.",
+     "es": "Por ejemplo, redujimos el papel a la mitad.",
+     "note": "For instance.",
+     "gap": "instance",
+     "id": "w53-for-instance-we-reduced"
+    },
+    {
+     "en": "Whereas plan A is cheap, plan B is faster.",
+     "es": "Mientras el plan A es barato, el B es más rápido.",
+     "note": "Whereas = contrast.",
+     "gap": "Whereas",
+     "id": "w53-whereas-plan-a-is"
+    }
+   ],
+   "tip": {
+    "title": "Although vs despite",
+    "body": [
+     "Although + subject + verb: Although it rained...",
+     "Despite + noun/-ing: Despite the rain... Despite raining..."
+    ],
+    "examples": [
+     {
+      "en": "Despite being tired, she kept going.",
+      "es": "A pesar del cansancio, siguió."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Edit my paragraph",
+    "setting": "Mike corrects your writing.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Connect: It rained. We finished on time.",
+      "es": "Une: Llovió. Terminamos a tiempo."
+     },
+     {
+      "who": "Mafe",
+      "en": "Despite the rain, we finished on time.",
+      "es": "A pesar de la lluvia, terminamos a tiempo.",
+      "choices": [
+       {
+        "en": "Despite the rain, we finished on time.",
+        "ok": true,
+        "why": "Despite + noun."
+       },
+       {
+        "en": "Despite it rained, we finished on time.",
+        "ok": false,
+        "why": "Despite + noun, or Although it rained."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Now with although.",
+      "es": "Ahora con although."
+     },
+     {
+      "who": "Mafe",
+      "en": "Although it rained, we finished on time.",
+      "es": "Aunque llovió, terminamos a tiempo.",
+      "choices": [
+       {
+        "en": "Although it rained, we finished on time.",
+        "ok": true,
+        "why": "Although + clause."
+       },
+       {
+        "en": "Although the rain, we finished.",
+        "ok": false,
+        "why": "Although + clause."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w53l2"
+  },
+  {
+   "title": "Short essays",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Nowadays, many people work from home.",
+     "es": "Hoy en día mucha gente trabaja desde casa.",
+     "note": "Essay opening.",
+     "gap": "Nowadays",
+     "id": "w53-nowadays-many-people-work"
+    },
+    {
+     "en": "There are several advantages to this.",
+     "es": "Esto tiene varias ventajas.",
+     "note": "advantages.",
+     "gap": "advantages",
+     "id": "w53-there-are-several-advantages"
+    },
+    {
+     "en": "On the other hand, there are some drawbacks.",
+     "es": "Por otro lado, hay algunas desventajas.",
+     "note": "Contrast.",
+     "gap": "drawbacks",
+     "id": "w53-on-the-other-hand"
+    },
+    {
+     "en": "In my view, the benefits are greater.",
+     "es": "En mi opinión, los beneficios son mayores.",
+     "note": "Opinion.",
+     "gap": "view",
+     "id": "w53-in-my-view-the"
+    },
+    {
+     "en": "To conclude, a balance is necessary.",
+     "es": "Para concluir, es necesario un equilibrio.",
+     "note": "Conclusion.",
+     "gap": "conclude",
+     "id": "w53-to-conclude-a-balance"
+    },
+    {
+     "en": "Each paragraph should have one main idea.",
+     "es": "Cada párrafo debe tener una idea principal.",
+     "note": "Writing tip.",
+     "gap": "paragraph",
+     "id": "w53-each-paragraph-should-have"
+    }
+   ],
+   "tip": {
+    "title": "Essay structure (B1)",
+    "body": [
+     "Intro (topic) → advantages → disadvantages → your opinion → conclusion. 120-180 words."
+    ],
+    "examples": [
+     {
+      "en": "In my view, ...",
+      "es": "En mi opinión, ..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Essay plan",
+    "setting": "Mike gives a topic.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Topic: working from home. How do you start?",
+      "es": "Tema: trabajar desde casa. ¿Cómo empiezas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Nowadays, many people work from home. There are several advantages to this.",
+      "es": "Hoy en día mucha gente trabaja desde casa. Esto tiene varias ventajas.",
+      "choices": [
+       {
+        "en": "Nowadays, many people work from home. There are several advantages to this.",
+        "ok": true,
+        "why": "Good start."
+       },
+       {
+        "en": "Nowadays, many people works from home.",
+        "ok": false,
+        "why": "people work."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And the end?",
+      "es": "¿Y el final?"
+     },
+     {
+      "who": "Mafe",
+      "en": "To conclude, a balance is necessary.",
+      "es": "Para concluir, se necesita un equilibrio.",
+      "choices": [
+       {
+        "en": "To conclude, a balance is necessary.",
+        "ok": true,
+        "why": "Conclusion."
+       },
+       {
+        "en": "For conclude, a balance is necessary.",
+        "ok": false,
+        "why": "To conclude."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w53l3"
+  },
+  {
+   "title": "Proofreading",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me read it again before sending.",
+     "es": "Déjame leerlo otra vez antes de enviarlo.",
+     "note": "Habit.",
+     "gap": "sending",
+     "id": "w53-let-me-read-it"
+    },
+    {
+     "en": "Check the verb tenses.",
+     "es": "Revisa los tiempos verbales.",
+     "note": "Checklist.",
+     "gap": "tenses",
+     "id": "w53-check-the-verb-tenses"
+    },
+    {
+     "en": "Don't forget the third person s.",
+     "es": "No olvides la s de tercera persona.",
+     "note": "He works.",
+     "gap": "forget",
+     "id": "w53-don-t-forget-the"
+    },
+    {
+     "en": "This sentence is too long.",
+     "es": "Esta oración es muy larga.",
+     "note": "Clarity.",
+     "gap": "sentence",
+     "id": "w53-this-sentence-is-too"
+    },
+    {
+     "en": "Avoid repeating the same word.",
+     "es": "Evita repetir la misma palabra.",
+     "note": "avoid + -ing.",
+     "gap": "repeating",
+     "id": "w53-avoid-repeating-the-same"
+    },
+    {
+     "en": "Is the tone right for the reader?",
+     "es": "¿El tono es adecuado para el lector?",
+     "note": "Register.",
+     "gap": "tone",
+     "id": "w53-is-the-tone-right"
+    }
+   ],
+   "tip": {
+    "title": "Proofreading checklist",
+    "body": [
+     "Tenses, third person s, articles (a/the), prepositions, register, length."
+    ],
+    "examples": [
+     {
+      "en": "He works, she goes, it costs.",
+      "es": "Él trabaja, ella va, cuesta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Before sending",
+    "setting": "Priya reviews your email.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Ready to send?",
+      "es": "¿Lista para enviar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Let me read it again before sending.",
+      "es": "Déjame leerlo otra vez antes de enviar.",
+      "choices": [
+       {
+        "en": "Let me read it again before sending.",
+        "ok": true,
+        "why": "before + -ing."
+       },
+       {
+        "en": "Let me read it again before send.",
+        "ok": false,
+        "why": "before sending."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Here: 'The supplier deliver on Monday.'",
+      "es": "Aquí: 'The supplier deliver on Monday.'"
+     },
+     {
+      "who": "Mafe",
+      "en": "Oops, I forgot the third person s. 'The supplier delivers.'",
+      "es": "Uy, olvidé la s. 'The supplier delivers.'",
+      "choices": [
+       {
+        "en": "Oops, I forgot the third person s. 'The supplier delivers.'",
+        "ok": true,
+        "why": "Self-correct."
+       },
+       {
+        "en": "Oops, 'The supplier delivered on Monday'.",
+        "ok": false,
+        "why": "delivers (present)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w53l4"
+  }
+ ]
+}

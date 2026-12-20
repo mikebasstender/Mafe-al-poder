@@ -1,0 +1,451 @@
+{
+ "id": "w55",
+ "title": "Speaking: the long turn",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Organizing your talk",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm going to talk about my favorite place.",
+     "es": "Voy a hablar de mi lugar favorito.",
+     "note": "Announce topic.",
+     "gap": "talk",
+     "id": "w55-i-m-going-to"
+    },
+    {
+     "en": "There are three reasons why I love it.",
+     "es": "Hay tres razones por las que me encanta.",
+     "note": "Structure.",
+     "gap": "reasons",
+     "id": "w55-there-are-three-reasons"
+    },
+    {
+     "en": "First of all, it's peaceful.",
+     "es": "Primero que todo, es tranquilo.",
+     "note": "First of all.",
+     "gap": "peaceful",
+     "id": "w55-first-of-all-it"
+    },
+    {
+     "en": "Another reason is the food.",
+     "es": "Otra razón es la comida.",
+     "note": "Another reason.",
+     "gap": "Another",
+     "id": "w55-another-reason-is-the"
+    },
+    {
+     "en": "Last but not least, the people.",
+     "es": "Por último, pero no menos importante, la gente.",
+     "note": "Last but not least.",
+     "gap": "least",
+     "id": "w55-last-but-not-least"
+    },
+    {
+     "en": "That's why it's so special to me.",
+     "es": "Por eso es tan especial para mí.",
+     "note": "That's why.",
+     "gap": "why",
+     "id": "w55-that-s-why-it"
+    }
+   ],
+   "tip": {
+    "title": "Long turn",
+    "body": [
+     "Speak 1-2 minutes: topic → 2-3 points with examples → conclusion."
+    ],
+    "examples": [
+     {
+      "en": "That's why I love it.",
+      "es": "Por eso me encanta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam long turn",
+    "setting": "The examiner gives a topic.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "Talk about a place you love.",
+      "es": "Hable de un lugar que ame."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm going to talk about my hometown. There are three reasons why I love it.",
+      "es": "Voy a hablar de mi pueblo. Hay tres razones por las que me encanta.",
+      "choices": [
+       {
+        "en": "I'm going to talk about my hometown. There are three reasons why I love it.",
+        "ok": true,
+        "why": "Structure."
+       },
+       {
+        "en": "I go to talk about my hometown.",
+        "ok": false,
+        "why": "I'm going to talk."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "Go on.",
+      "es": "Continúe."
+     },
+     {
+      "who": "Mafe",
+      "en": "First of all, it's peaceful. Another reason is the food.",
+      "es": "Primero, es tranquilo. Otra razón es la comida.",
+      "choices": [
+       {
+        "en": "First of all, it's peaceful. Another reason is the food.",
+        "ok": true,
+        "why": "Points."
+       },
+       {
+        "en": "First of all, is peaceful.",
+        "ok": false,
+        "why": "it's peaceful."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w55l1"
+  },
+  {
+   "title": "Adding details",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "For example, every Sunday there's a market.",
+     "es": "Por ejemplo, cada domingo hay un mercado.",
+     "note": "Example.",
+     "gap": "market",
+     "id": "w55-for-example-every-sunday"
+    },
+    {
+     "en": "What I like most is the atmosphere.",
+     "es": "Lo que más me gusta es el ambiente.",
+     "note": "Focus.",
+     "gap": "atmosphere",
+     "id": "w55-what-i-like-most"
+    },
+    {
+     "en": "It reminds me of my childhood.",
+     "es": "Me recuerda a mi infancia.",
+     "note": "Feeling.",
+     "gap": "childhood",
+     "id": "w55-it-reminds-me-of"
+    },
+    {
+     "en": "I'll never forget the first time I went there.",
+     "es": "Nunca olvidaré la primera vez que fui.",
+     "note": "Memory.",
+     "gap": "forget",
+     "id": "w55-i-ll-never-forget"
+    },
+    {
+     "en": "To give you an idea, it's very small.",
+     "es": "Para que te hagas una idea, es muy pequeño.",
+     "note": "Explain.",
+     "gap": "idea",
+     "id": "w55-to-give-you-an"
+    },
+    {
+     "en": "Not to mention the beautiful views.",
+     "es": "Sin mencionar las vistas hermosas.",
+     "note": "Add.",
+     "gap": "mention",
+     "id": "w55-not-to-mention-the"
+    }
+   ],
+   "tip": {
+    "title": "Adding detail",
+    "body": [
+     "For example... / What I like most is... / It reminds me of... / Not to mention..."
+    ],
+    "examples": [
+     {
+      "en": "Not to mention the price.",
+      "es": "Sin mencionar el precio."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Extend it",
+    "setting": "Mike asks for more detail.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Give me more detail.",
+      "es": "Dame más detalle."
+     },
+     {
+      "who": "Mafe",
+      "en": "What I like most is the atmosphere. For example, every Sunday there's a market.",
+      "es": "Lo que más me gusta es el ambiente. Por ejemplo, los domingos hay mercado.",
+      "choices": [
+       {
+        "en": "What I like most is the atmosphere. For example, every Sunday there's a market.",
+        "ok": true,
+        "why": "Detail."
+       },
+       {
+        "en": "What I like most it's the atmosphere.",
+        "ok": false,
+        "why": "What I like most is."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Good. Feelings?",
+      "es": "Bien. ¿Sentimientos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It reminds me of my childhood.",
+      "es": "Me recuerda a mi infancia.",
+      "choices": [
+       {
+        "en": "It reminds me of my childhood.",
+        "ok": true,
+        "why": "Feeling."
+       },
+       {
+        "en": "It remembers me my childhood.",
+        "ok": false,
+        "why": "reminds me of."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w55l2"
+  },
+  {
+   "title": "Keeping going",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me think for a moment.",
+     "es": "Déjame pensar un momento.",
+     "note": "Filler.",
+     "gap": "moment",
+     "id": "w55-let-me-think-for"
+    },
+    {
+     "en": "How can I put it?",
+     "es": "¿Cómo lo digo?",
+     "note": "Search.",
+     "gap": "put",
+     "id": "w55-how-can-i-put"
+    },
+    {
+     "en": "What I mean is...",
+     "es": "Lo que quiero decir es...",
+     "note": "Clarify.",
+     "gap": "mean",
+     "id": "w55-what-i-mean-is"
+    },
+    {
+     "en": "Anyway, as I was saying...",
+     "es": "En fin, como decía...",
+     "note": "Return.",
+     "gap": "saying",
+     "id": "w55-anyway-as-i-was"
+    },
+    {
+     "en": "I've lost my train of thought.",
+     "es": "Perdí el hilo.",
+     "note": "Idiom.",
+     "gap": "train",
+     "id": "w55-i-ve-lost-my"
+    },
+    {
+     "en": "Where was I?",
+     "es": "¿Dónde iba?",
+     "note": "Return.",
+     "gap": "Where",
+     "id": "w55-where-was-i"
+    }
+   ],
+   "tip": {
+    "title": "Never stop",
+    "body": [
+     "If you forget a word, describe it. If you lose the idea, say 'Where was I?' and continue."
+    ],
+    "examples": [
+     {
+      "en": "Anyway, where was I?",
+      "es": "En fin, ¿dónde iba?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Losing the thread",
+    "setting": "You forget what you were saying.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "Please continue.",
+      "es": "Por favor continúe."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, I've lost my train of thought. Where was I?",
+      "es": "Perdón, perdí el hilo. ¿Dónde iba?",
+      "choices": [
+       {
+        "en": "Sorry, I've lost my train of thought. Where was I?",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "Sorry, I lost my thinking.",
+        "ok": false,
+        "why": "lost my train of thought."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "The food.",
+      "es": "La comida."
+     },
+     {
+      "who": "Mafe",
+      "en": "Ah, yes. Anyway, as I was saying, the food is amazing.",
+      "es": "Ah sí. En fin, como decía, la comida es increíble.",
+      "choices": [
+       {
+        "en": "Ah, yes. Anyway, as I was saying, the food is amazing.",
+        "ok": true,
+        "why": "Return."
+       },
+       {
+        "en": "As I was say...",
+        "ok": false,
+        "why": "as I was saying."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w55l3"
+  },
+  {
+   "title": "Describing a photo in depth",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "In the foreground, there's a worker on a ladder.",
+     "es": "En primer plano hay un trabajador en una escalera.",
+     "note": "foreground.",
+     "gap": "foreground",
+     "id": "w55-in-the-foreground-there"
+    },
+    {
+     "en": "He doesn't seem to be wearing a harness.",
+     "es": "Parece que no lleva arnés.",
+     "note": "seem to be + -ing.",
+     "gap": "harness",
+     "id": "w55-he-doesn-t-seem"
+    },
+    {
+     "en": "It might be a construction site.",
+     "es": "Podría ser una obra.",
+     "note": "Speculation.",
+     "gap": "construction",
+     "id": "w55-it-might-be-a"
+    },
+    {
+     "en": "I'd say the weather is cold.",
+     "es": "Diría que hace frío.",
+     "note": "Speculation.",
+     "gap": "weather",
+     "id": "w55-i-d-say-the"
+    },
+    {
+     "en": "This is clearly a dangerous situation.",
+     "es": "Es claramente una situación peligrosa.",
+     "note": "Opinion.",
+     "gap": "dangerous",
+     "id": "w55-this-is-clearly-a"
+    },
+    {
+     "en": "If I were the supervisor, I would stop the work.",
+     "es": "Si yo fuera la supervisora, pararía el trabajo.",
+     "note": "Second conditional.",
+     "gap": "supervisor",
+     "id": "w55-if-i-were-the"
+    }
+   ],
+   "tip": {
+    "title": "Speculating",
+    "body": [
+     "It might be... / I'd say... / He seems to be... / It looks as if..."
+    ],
+    "examples": [
+     {
+      "en": "It looks as if it's raining.",
+      "es": "Parece que está lloviendo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Photo task",
+    "setting": "The examiner shows a construction photo.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "What can you see?",
+      "es": "¿Qué ve?"
+     },
+     {
+      "who": "Mafe",
+      "en": "In the foreground, there's a worker on a ladder. He doesn't seem to be wearing a harness.",
+      "es": "En primer plano hay un trabajador en una escalera. Parece que no lleva arnés.",
+      "choices": [
+       {
+        "en": "In the foreground, there's a worker on a ladder. He doesn't seem to be wearing a harness.",
+        "ok": true,
+        "why": "Description."
+       },
+       {
+        "en": "He doesn't seem to wear harness.",
+        "ok": false,
+        "why": "seem to be wearing a harness."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "What would you do?",
+      "es": "¿Qué haría?"
+     },
+     {
+      "who": "Mafe",
+      "en": "If I were the supervisor, I would stop the work.",
+      "es": "Si yo fuera la supervisora, pararía el trabajo.",
+      "choices": [
+       {
+        "en": "If I were the supervisor, I would stop the work.",
+        "ok": true,
+        "why": "Second conditional."
+       },
+       {
+        "en": "If I was the supervisor, I will stop the work.",
+        "ok": false,
+        "why": "If I were... I would."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w55l4"
+  }
+ ]
+}

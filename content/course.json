@@ -121,7 +121,15 @@
    "goal": "Repaso general y simulacro de examen B1.",
    "units": [
     "u27",
-    "u28"
+    "w52",
+    "w53",
+    "w54",
+    "w55",
+    "u28",
+    "w57",
+    "w58",
+    "w59",
+    "w60"
    ]
   },
   {
@@ -469,6 +477,46 @@
    "week": 50,
    "title": "Review: work like a pro",
    "file": "content/units/w50.json"
+  },
+  "w52": {
+   "week": 52,
+   "title": "Grammar clinic: questions",
+   "file": "content/units/w52.json"
+  },
+  "w53": {
+   "week": 53,
+   "title": "Writing emails and short essays",
+   "file": "content/units/w53.json"
+  },
+  "w54": {
+   "week": 54,
+   "title": "Listening to accents",
+   "file": "content/units/w54.json"
+  },
+  "w55": {
+   "week": 55,
+   "title": "Speaking: the long turn",
+   "file": "content/units/w55.json"
+  },
+  "w57": {
+   "week": 57,
+   "title": "Common mistakes of Spanish speakers",
+   "file": "content/units/w57.json"
+  },
+  "w58": {
+   "week": 58,
+   "title": "Phrasal verbs for everyday life",
+   "file": "content/units/w58.json"
+  },
+  "w59": {
+   "week": 59,
+   "title": "Exam strategies and nerves",
+   "file": "content/units/w59.json"
+  },
+  "w60": {
+   "week": 60,
+   "title": "B1 final review",
+   "file": "content/units/w60.json"
   }
  },
  "extras": {

@@ -1,0 +1,446 @@
+{
+ "id": "w52",
+ "title": "Grammar clinic: questions",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Subject and object questions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Who called you?",
+     "es": "¿Quién te llamó?",
+     "note": "Subject question: no did.",
+     "gap": "called",
+     "id": "w52-who-called-you"
+    },
+    {
+     "en": "Who did you call?",
+     "es": "¿A quién llamaste?",
+     "note": "Object question: with did.",
+     "gap": "did",
+     "id": "w52-who-did-you-call"
+    },
+    {
+     "en": "What happened at the plant?",
+     "es": "¿Qué pasó en la planta?",
+     "note": "Subject question.",
+     "gap": "happened",
+     "id": "w52-what-happened-at-the"
+    },
+    {
+     "en": "What did the inspector say?",
+     "es": "¿Qué dijo el inspector?",
+     "note": "Object question.",
+     "gap": "say",
+     "id": "w52-what-did-the-inspector"
+    },
+    {
+     "en": "Which team won the award?",
+     "es": "¿Qué equipo ganó el premio?",
+     "note": "Subject question.",
+     "gap": "won",
+     "id": "w52-which-team-won-the"
+    },
+    {
+     "en": "How many people came to the training?",
+     "es": "¿Cuántas personas vinieron a la capacitación?",
+     "note": "Subject question.",
+     "gap": "came",
+     "id": "w52-how-many-people-came"
+    }
+   ],
+   "tip": {
+    "title": "Subject questions",
+    "body": [
+     "If who/what is the subject, don't use do/did: Who broke it? (not Who did break it?)"
+    ],
+    "examples": [
+     {
+      "en": "Who wrote this report?",
+      "es": "¿Quién escribió este reporte?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Investigating",
+    "setting": "You ask about a broken machine.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "The machine is broken.",
+      "es": "La máquina está dañada."
+     },
+     {
+      "who": "Mafe",
+      "en": "What happened? Who used it last?",
+      "es": "¿Qué pasó? ¿Quién la usó de último?",
+      "choices": [
+       {
+        "en": "What happened? Who used it last?",
+        "ok": true,
+        "why": "Subject questions."
+       },
+       {
+        "en": "What did happen? Who did use it?",
+        "ok": false,
+        "why": "What happened? Who used it?"
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "The night shift.",
+      "es": "El turno de la noche."
+     },
+     {
+      "who": "Mafe",
+      "en": "And what did they say?",
+      "es": "¿Y qué dijeron?",
+      "choices": [
+       {
+        "en": "And what did they say?",
+        "ok": true,
+        "why": "Object question."
+       },
+       {
+        "en": "And what they said?",
+        "ok": false,
+        "why": "what did they say?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w52l1"
+  },
+  {
+   "title": "Indirect questions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Could you tell me where the lab is?",
+     "es": "¿Me podría decir dónde está el laboratorio?",
+     "note": "Indirect: no inversion.",
+     "gap": "where",
+     "id": "w52-could-you-tell-me"
+    },
+    {
+     "en": "Do you know what time it starts?",
+     "es": "¿Sabe a qué hora empieza?",
+     "note": "Indirect.",
+     "gap": "starts",
+     "id": "w52-do-you-know-what"
+    },
+    {
+     "en": "I wonder why they canceled the meeting.",
+     "es": "Me pregunto por qué cancelaron la reunión.",
+     "note": "I wonder.",
+     "gap": "wonder",
+     "id": "w52-i-wonder-why-they"
+    },
+    {
+     "en": "Can you tell me if the report is ready?",
+     "es": "¿Me puede decir si el reporte está listo?",
+     "note": "Yes/no → if.",
+     "gap": "if",
+     "id": "w52-can-you-tell-me"
+    },
+    {
+     "en": "Do you have any idea how long it takes?",
+     "es": "¿Tiene idea de cuánto se demora?",
+     "note": "Indirect.",
+     "gap": "idea",
+     "id": "w52-do-you-have-any"
+    },
+    {
+     "en": "I'd like to know who is responsible.",
+     "es": "Quisiera saber quién es responsable.",
+     "note": "Statement order.",
+     "gap": "know",
+     "id": "w52-i-d-like-to"
+    }
+   ],
+   "tip": {
+    "title": "Indirect questions",
+    "body": [
+     "Where is the lab? → Could you tell me where the lab is? (statement order, no do/does/did)"
+    ],
+    "examples": [
+     {
+      "en": "Do you know where he lives?",
+      "es": "¿Sabes dónde vive?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Reception",
+    "setting": "You ask a receptionist politely.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Excuse me, could you tell me where the training room is?",
+      "es": "Disculpe, ¿me podría decir dónde está la sala de capacitación?",
+      "choices": [
+       {
+        "en": "Excuse me, could you tell me where the training room is?",
+        "ok": true,
+        "why": "Indirect."
+       },
+       {
+        "en": "Could you tell me where is the training room?",
+        "ok": false,
+        "why": "where the training room is."
+       }
+      ]
+     },
+     {
+      "who": "Receptionist",
+      "en": "Second floor.",
+      "es": "Segundo piso."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks. Do you know what time the session starts?",
+      "es": "Gracias. ¿Sabe a qué hora empieza la sesión?",
+      "choices": [
+       {
+        "en": "Thanks. Do you know what time the session starts?",
+        "ok": true,
+        "why": "Indirect."
+       },
+       {
+        "en": "Do you know what time does the session start?",
+        "ok": false,
+        "why": "what time the session starts."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w52l2"
+  },
+  {
+   "title": "Question tags and short answers",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "You're coming, aren't you?",
+     "es": "Vienes, ¿cierto?",
+     "note": "Tag.",
+     "gap": "coming",
+     "id": "w52-you-re-coming-aren"
+    },
+    {
+     "en": "She didn't sign it, did she?",
+     "es": "No lo firmó, ¿verdad?",
+     "note": "Negative → positive tag.",
+     "gap": "sign",
+     "id": "w52-she-didn-t-sign"
+    },
+    {
+     "en": "Yes, I have.",
+     "es": "Sí.",
+     "note": "Short answer to Have you...?",
+     "gap": "have",
+     "id": "w52-yes-i-have"
+    },
+    {
+     "en": "No, she doesn't.",
+     "es": "No.",
+     "note": "Short answer.",
+     "gap": "doesn't",
+     "id": "w52-no-she-doesn-t"
+    },
+    {
+     "en": "I think so.",
+     "es": "Creo que sí.",
+     "note": "Natural answer.",
+     "gap": "think",
+     "id": "w52-i-think-so"
+    },
+    {
+     "en": "I hope not.",
+     "es": "Espero que no.",
+     "note": "Natural answer.",
+     "gap": "hope",
+     "id": "w52-i-hope-not"
+    }
+   ],
+   "tip": {
+    "title": "Short answers",
+    "body": [
+     "Repeat the auxiliary: Are you ready? Yes, I am. Did you go? No, I didn't."
+    ],
+    "examples": [
+     {
+      "en": "Can you swim? Yes, I can.",
+      "es": "¿Sabes nadar? Sí."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Quick check",
+    "setting": "Priya checks before the audit.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "You've read the report, haven't you?",
+      "es": "Ya leíste el reporte, ¿cierto?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I have.",
+      "es": "Sí.",
+      "choices": [
+       {
+        "en": "Yes, I have.",
+        "ok": true,
+        "why": "Short answer."
+       },
+       {
+        "en": "Yes, I read.",
+        "ok": false,
+        "why": "Yes, I have."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Will it rain tomorrow?",
+      "es": "¿Lloverá mañana?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I hope not!",
+      "es": "¡Espero que no!",
+      "choices": [
+       {
+        "en": "I hope not!",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "I hope no!",
+        "ok": false,
+        "why": "I hope not."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w52l3"
+  },
+  {
+   "title": "Questions in interviews",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What made you apply for this job?",
+     "es": "¿Qué te hizo postularte a este trabajo?",
+     "note": "Subject question.",
+     "gap": "apply",
+     "id": "w52-what-made-you-apply"
+    },
+    {
+     "en": "How would your colleagues describe you?",
+     "es": "¿Cómo te describirían tus colegas?",
+     "note": "would.",
+     "gap": "describe",
+     "id": "w52-how-would-your-colleagues"
+    },
+    {
+     "en": "What are you most proud of?",
+     "es": "¿De qué estás más orgullosa?",
+     "note": "Preposition at the end.",
+     "gap": "proud",
+     "id": "w52-what-are-you-most"
+    },
+    {
+     "en": "Have you ever had to deal with a crisis?",
+     "es": "¿Alguna vez tuviste que manejar una crisis?",
+     "note": "deal with.",
+     "gap": "deal",
+     "id": "w52-have-you-ever-had"
+    },
+    {
+     "en": "Is there anything you'd like to ask us?",
+     "es": "¿Hay algo que quieras preguntarnos?",
+     "note": "End of interview.",
+     "gap": "anything",
+     "id": "w52-is-there-anything-you"
+    },
+    {
+     "en": "Could you tell me what the next steps are?",
+     "es": "¿Me podría decir cuáles son los próximos pasos?",
+     "note": "Indirect.",
+     "gap": "next",
+     "id": "w52-could-you-tell-mex"
+    }
+   ],
+   "tip": {
+    "title": "Prepositions at the end",
+    "body": [
+     "What are you proud of? Who did you work with? What is it about?"
+    ],
+    "examples": [
+     {
+      "en": "Who do you report to?",
+      "es": "¿A quién le reportas?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Interview practice",
+    "setting": "Mike plays the interviewer.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "What made you apply for this job?",
+      "es": "¿Qué te hizo postularte?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I've always wanted to work internationally.",
+      "es": "Siempre he querido trabajar a nivel internacional.",
+      "choices": [
+       {
+        "en": "I've always wanted to work internationally.",
+        "ok": true,
+        "why": "Present perfect."
+       },
+       {
+        "en": "I always wanted work internationally.",
+        "ok": false,
+        "why": "I've always wanted to."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Is there anything you'd like to ask us?",
+      "es": "¿Algo que quieras preguntarnos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. Could you tell me what the next steps are?",
+      "es": "Sí. ¿Me podría decir cuáles son los próximos pasos?",
+      "choices": [
+       {
+        "en": "Yes. Could you tell me what the next steps are?",
+        "ok": true,
+        "why": "Indirect question."
+       },
+       {
+        "en": "Could you tell me what are the next steps?",
+        "ok": false,
+        "why": "what the next steps are."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w52l4"
+  }
+ ]
+}
