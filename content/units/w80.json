@@ -1,0 +1,451 @@
+{
+ "id": "w80",
+ "title": "Review: leadership",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Review: leading people",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What would you like to achieve this year?",
+     "es": "¿Qué te gustaría lograr este año?",
+     "note": "Coaching.",
+     "gap": "achieve",
+     "id": "w80-what-would-you-like"
+    },
+    {
+     "en": "I'd like you to lead the next audit.",
+     "es": "Me gustaría que lideraras la próxima auditoría.",
+     "note": "Delegating.",
+     "gap": "lead",
+     "id": "w80-i-d-like-you"
+    },
+    {
+     "en": "I've noticed that you've been quieter lately.",
+     "es": "He notado que has estado más callado.",
+     "note": "Feedback.",
+     "gap": "noticed",
+     "id": "w80-i-ve-noticed-that"
+    },
+    {
+     "en": "We're having the system upgraded.",
+     "es": "Estamos haciendo actualizar el sistema.",
+     "note": "Causative.",
+     "gap": "upgraded",
+     "id": "w80-we-re-having-the"
+    },
+    {
+     "en": "Change is hard, but we're in this together.",
+     "es": "El cambio es duro, pero estamos juntos.",
+     "note": "Change.",
+     "gap": "together",
+     "id": "w80-change-is-hard-but"
+    },
+    {
+     "en": "She came across as a natural leader.",
+     "es": "Dio la impresión de ser líder nata.",
+     "note": "come across as.",
+     "gap": "natural",
+     "id": "w80-she-came-across-as"
+    }
+   ],
+   "tip": {
+    "title": "Block review",
+    "body": [
+     "Coaching questions, feedback, delegating, causative, change language."
+    ],
+    "examples": [
+     {
+      "en": "I'd like you to try.",
+      "es": "Me gustaría que lo intentaras."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Leadership check-in",
+    "setting": "Priya asks about your style.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "How would you describe your leadership style?",
+      "es": "¿Cómo describirías tu estilo de liderazgo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I ask more than I tell. I'd like people to find their own answers.",
+      "es": "Pregunto más de lo que ordeno. Me gusta que la gente encuentre sus respuestas.",
+      "choices": [
+       {
+        "en": "I ask more than I tell. I'd like people to find their own answers.",
+        "ok": true,
+        "why": "Coaching style."
+       },
+       {
+        "en": "I'd like that people find their own answers.",
+        "ok": false,
+        "why": "I'd like people to find."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "And with change?",
+      "es": "¿Y con el cambio?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I explain why. Change is hard, but we're in this together.",
+      "es": "Explico el porqué. El cambio es duro, pero estamos juntos.",
+      "choices": [
+       {
+        "en": "I explain why. Change is hard, but we're in this together.",
+        "ok": true,
+        "why": "Change."
+       },
+       {
+        "en": "I explain why. Change is hardly.",
+        "ok": false,
+        "why": "hard (adjective)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w80l1"
+  },
+  {
+   "title": "Review: risk and crisis",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It's highly unlikely, but the impact would be severe.",
+     "es": "Es muy improbable, pero el impacto sería grave.",
+     "note": "Risk.",
+     "gap": "impact",
+     "id": "w80-it-s-highly-unlikely"
+    },
+    {
+     "en": "PPE is the last line of defense.",
+     "es": "El EPP es la última línea de defensa.",
+     "note": "Controls.",
+     "gap": "line",
+     "id": "w80-ppe-is-the-last"
+    },
+    {
+     "en": "It is believed that the leak started at night.",
+     "es": "Se cree que la fuga empezó de noche.",
+     "note": "Impersonal passive.",
+     "gap": "leak",
+     "id": "w80-it-is-believed-that"
+    },
+    {
+     "en": "Our priority is the safety of our people.",
+     "es": "Nuestra prioridad es la seguridad de nuestra gente.",
+     "note": "Crisis.",
+     "gap": "people",
+     "id": "w80-our-priority-is-the"
+    },
+    {
+     "en": "We are committed to full transparency.",
+     "es": "Estamos comprometidos con la transparencia total.",
+     "note": "Commitment.",
+     "gap": "transparency",
+     "id": "w80-we-are-committed-to"
+    },
+    {
+     "en": "Let me put this into perspective.",
+     "es": "Pongámoslo en perspectiva.",
+     "note": "Communication.",
+     "gap": "perspective",
+     "id": "w80-let-me-put-this"
+    }
+   ],
+   "tip": {
+    "title": "Risk and crisis review",
+    "body": [
+     "Probability, hierarchy of controls, impersonal passive, crisis statements."
+    ],
+    "examples": [
+     {
+      "en": "It is thought to be safe.",
+      "es": "Se cree que es seguro."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Crisis drill",
+    "setting": "Mike plays a journalist.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Was the leak your fault?",
+      "es": "¿La fuga fue culpa suya?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It is too early to speculate. It is believed that the leak started at night.",
+      "es": "Es muy pronto para especular. Se cree que la fuga empezó de noche.",
+      "choices": [
+       {
+        "en": "It is too early to speculate. It is believed that the leak started at night.",
+        "ok": true,
+        "why": "Careful."
+       },
+       {
+        "en": "Yes, it was the night shift's fault.",
+        "ok": false,
+        "why": "Don't speculate."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Is it dangerous?",
+      "es": "¿Es peligrosa?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Let me put this into perspective: the area is closed and nobody is at risk.",
+      "es": "Pongámoslo en perspectiva: el área está cerrada y nadie está en riesgo.",
+      "choices": [
+       {
+        "en": "Let me put this into perspective: the area is closed and nobody is at risk.",
+        "ok": true,
+        "why": "Calm."
+       },
+       {
+        "en": "Let me put this in perspective: area closed.",
+        "ok": false,
+        "why": "into perspective... the area is closed."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w80l2"
+  },
+  {
+   "title": "Review: culture and workshops",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Read between the lines.",
+     "es": "Lee entre líneas.",
+     "note": "Culture.",
+     "gap": "between",
+     "id": "w80-read-between-the-lines"
+    },
+    {
+     "en": "Sorry if that came across as rude.",
+     "es": "Perdón si sonó grosero.",
+     "note": "Repair.",
+     "gap": "across",
+     "id": "w80-sorry-if-that-came"
+    },
+    {
+     "en": "Let's find a time that works for everyone.",
+     "es": "Busquemos una hora que sirva a todos.",
+     "note": "Global teams.",
+     "gap": "works",
+     "id": "w80-let-s-find-a"
+    },
+    {
+     "en": "Get into pairs and discuss.",
+     "es": "Formen parejas y discutan.",
+     "note": "Workshop.",
+     "gap": "pairs",
+     "id": "w80-get-into-pairs-and"
+    },
+    {
+     "en": "Can we park that for later?",
+     "es": "¿Lo dejamos para después?",
+     "note": "Facilitation.",
+     "gap": "park",
+     "id": "w80-can-we-park-that"
+    },
+    {
+     "en": "What's your main takeaway?",
+     "es": "¿Cuál es tu principal aprendizaje?",
+     "note": "Close.",
+     "gap": "takeaway",
+     "id": "w80-what-s-your-main"
+    }
+   ],
+   "tip": {
+    "title": "Review",
+    "body": [
+     "Intercultural awareness and facilitation phrases."
+    ],
+    "examples": [
+     {
+      "en": "What's your takeaway?",
+      "es": "¿Qué te llevas?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Feedback on your workshop",
+    "setting": "Oliver attended your workshop.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Brilliant workshop, Mafe.",
+      "es": "Taller brillante, Mafe."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thank you! What's your main takeaway?",
+      "es": "¡Gracias! ¿Cuál es tu principal aprendizaje?",
+      "choices": [
+       {
+        "en": "Thank you! What's your main takeaway?",
+        "ok": true,
+        "why": "Ask."
+       },
+       {
+        "en": "Thank you! What did you take?",
+        "ok": false,
+        "why": "What's your main takeaway?"
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Parking questions for later. Very useful.",
+      "es": "Dejar preguntas para después. Muy útil."
+     },
+     {
+      "who": "Mafe",
+      "en": "I learned that from a German colleague. Meetings there start on the dot!",
+      "es": "Lo aprendí de un colega alemán. ¡Allá las reuniones empiezan en punto!",
+      "choices": [
+       {
+        "en": "I learned that from a German colleague. Meetings there start on the dot!",
+        "ok": true,
+        "why": "Culture."
+       },
+       {
+        "en": "Meetings there start at the dot!",
+        "ok": false,
+        "why": "on the dot."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w80l3"
+  },
+  {
+   "title": "Oral check: lead a meeting",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let's kick off.",
+     "es": "Arranquemos.",
+     "note": "kick off = start.",
+     "gap": "kick",
+     "id": "w80-let-s-kick-off"
+    },
+    {
+     "en": "Today we need to decide on two things.",
+     "es": "Hoy tenemos que decidir dos cosas.",
+     "note": "decide on.",
+     "gap": "decide",
+     "id": "w80-today-we-need-to"
+    },
+    {
+     "en": "I'd like everyone's input.",
+     "es": "Quisiera la opinión de todos.",
+     "note": "input.",
+     "gap": "input",
+     "id": "w80-i-d-like-everyone"
+    },
+    {
+     "en": "Let's weigh the options.",
+     "es": "Sopesemos las opciones.",
+     "note": "weigh.",
+     "gap": "weigh",
+     "id": "w80-let-s-weigh-the"
+    },
+    {
+     "en": "So we've agreed to go with plan B.",
+     "es": "Entonces acordamos ir con el plan B.",
+     "note": "Summary.",
+     "gap": "agreed",
+     "id": "w80-so-we-ve-agreed"
+    },
+    {
+     "en": "Thanks, everyone. Great meeting.",
+     "es": "Gracias a todos. Gran reunión.",
+     "note": "Close.",
+     "gap": "meeting",
+     "id": "w80-thanks-everyone-great-meeting"
+    }
+   ],
+   "tip": {
+    "title": "Leading a meeting",
+    "body": [
+     "Open → objective → input → decision → summary → thanks."
+    ],
+    "examples": [
+     {
+      "en": "Let's kick off.",
+      "es": "Arranquemos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Oral check with Mike",
+    "setting": "Mike evaluates you as a leader.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Lead a short meeting. Start.",
+      "es": "Dirige una reunión corta. Empieza."
+     },
+     {
+      "who": "Mafe",
+      "en": "Let's kick off. Today we need to decide on two things, and I'd like everyone's input.",
+      "es": "Arranquemos. Hoy decidimos dos cosas y quiero la opinión de todos.",
+      "choices": [
+       {
+        "en": "Let's kick off. Today we need to decide on two things, and I'd like everyone's input.",
+        "ok": true,
+        "why": "Leadership."
+       },
+       {
+        "en": "Let's kick on. Today we need decide two things.",
+        "ok": false,
+        "why": "kick off... decide on."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "We prefer plan B.",
+      "es": "Preferimos el plan B."
+     },
+     {
+      "who": "Mafe",
+      "en": "So we've agreed to go with plan B. Thanks, everyone. Great meeting.",
+      "es": "Entonces acordamos el plan B. Gracias a todos. Gran reunión.",
+      "choices": [
+       {
+        "en": "So we've agreed to go with plan B. Thanks, everyone. Great meeting.",
+        "ok": true,
+        "why": "Close."
+       },
+       {
+        "en": "So we agreed going with plan B.",
+        "ok": false,
+        "why": "agreed to go."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w80l4"
+  }
+ ]
+}

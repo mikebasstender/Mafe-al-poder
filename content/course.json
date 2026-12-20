@@ -159,7 +159,15 @@
    "goal": "Liderar, dar retroalimentación y escribir reportes formales.",
    "units": [
     "u31",
-    "u32"
+    "w72",
+    "w73",
+    "w74",
+    "w75",
+    "u32",
+    "w77",
+    "w78",
+    "w79",
+    "w80"
    ]
   },
   {
@@ -565,6 +573,46 @@
    "week": 70,
    "title": "Review: argue a position",
    "file": "content/units/w70.json"
+  },
+  "w72": {
+   "week": 72,
+   "title": "Coaching and mentoring",
+   "file": "content/units/w72.json"
+  },
+  "w73": {
+   "week": 73,
+   "title": "Managing change",
+   "file": "content/units/w73.json"
+  },
+  "w74": {
+   "week": 74,
+   "title": "Interviewing candidates",
+   "file": "content/units/w74.json"
+  },
+  "w75": {
+   "week": 75,
+   "title": "Risk assessment in depth",
+   "file": "content/units/w75.json"
+  },
+  "w77": {
+   "week": 77,
+   "title": "Crisis communication",
+   "file": "content/units/w77.json"
+  },
+  "w78": {
+   "week": 78,
+   "title": "Intercultural communication",
+   "file": "content/units/w78.json"
+  },
+  "w79": {
+   "week": 79,
+   "title": "Running a workshop",
+   "file": "content/units/w79.json"
+  },
+  "w80": {
+   "week": 80,
+   "title": "Review: leadership",
+   "file": "content/units/w80.json"
   }
  },
  "extras": {

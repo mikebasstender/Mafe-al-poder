@@ -1,0 +1,441 @@
+{
+ "id": "w79",
+ "title": "Running a workshop",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Opening a workshop",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Welcome, and thanks for being here.",
+     "es": "Bienvenidos y gracias por estar aquí.",
+     "note": "Welcome.",
+     "gap": "Welcome",
+     "id": "w79-welcome-and-thanks-for"
+    },
+    {
+     "en": "By the end of today, you'll be able to...",
+     "es": "Al final del día podrán...",
+     "note": "Objectives.",
+     "gap": "able",
+     "id": "w79-by-the-end-of"
+    },
+    {
+     "en": "Let's start with a quick icebreaker.",
+     "es": "Empecemos con una actividad rompehielo.",
+     "note": "icebreaker.",
+     "gap": "icebreaker",
+     "id": "w79-let-s-start-with"
+    },
+    {
+     "en": "Please put your phones on silent.",
+     "es": "Por favor pongan los celulares en silencio.",
+     "note": "Ground rules.",
+     "gap": "silent",
+     "id": "w79-please-put-your-phones"
+    },
+    {
+     "en": "There are no wrong answers here.",
+     "es": "Aquí no hay respuestas equivocadas.",
+     "note": "Safe space.",
+     "gap": "wrong",
+     "id": "w79-there-are-no-wrong"
+    },
+    {
+     "en": "We'll have a break at eleven.",
+     "es": "Tendremos un descanso a las once.",
+     "note": "Logistics.",
+     "gap": "break",
+     "id": "w79-we-ll-have-a"
+    }
+   ],
+   "tip": {
+    "title": "Objectives",
+    "body": [
+     "By the end of today, you'll be able to + verb. Clear objectives focus the group."
+    ],
+    "examples": [
+     {
+      "en": "You'll be able to use the extinguisher.",
+      "es": "Podrán usar el extintor."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Workshop start",
+    "setting": "Twenty supervisors are waiting.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Welcome. By the end of today, you'll be able to lead a safety meeting.",
+      "es": "Bienvenidos. Al final del día podrán dirigir una reunión de seguridad.",
+      "choices": [
+       {
+        "en": "Welcome. By the end of today, you'll be able to lead a safety meeting.",
+        "ok": true,
+        "why": "Objectives."
+       },
+       {
+        "en": "By the end of today, you'll can lead...",
+        "ok": false,
+        "why": "you'll be able to."
+       }
+      ]
+     },
+     {
+      "who": "Supervisor",
+      "en": "Will there be a test?",
+      "es": "¿Habrá examen?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No test. There are no wrong answers here. Let's start with a quick icebreaker.",
+      "es": "Sin examen. Aquí no hay respuestas equivocadas. Empecemos con un rompehielo.",
+      "choices": [
+       {
+        "en": "No test. There are no wrong answers here. Let's start with a quick icebreaker.",
+        "ok": true,
+        "why": "Safe space."
+       },
+       {
+        "en": "There are no bad answers.",
+        "ok": false,
+        "why": "no wrong answers."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w79l1"
+  },
+  {
+   "title": "Managing group work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Get into groups of four.",
+     "es": "Hagan grupos de cuatro.",
+     "note": "Instruction.",
+     "gap": "groups",
+     "id": "w79-get-into-groups-of"
+    },
+    {
+     "en": "You have ten minutes for this task.",
+     "es": "Tienen diez minutos para esta tarea.",
+     "note": "Time.",
+     "gap": "task",
+     "id": "w79-you-have-ten-minutes"
+    },
+    {
+     "en": "Choose someone to take notes.",
+     "es": "Elijan a alguien que tome notas.",
+     "note": "Roles.",
+     "gap": "Choose",
+     "id": "w79-choose-someone-to-take"
+    },
+    {
+     "en": "Two minutes left!",
+     "es": "¡Quedan dos minutos!",
+     "note": "Time warning.",
+     "gap": "left",
+     "id": "w79-two-minutes-left"
+    },
+    {
+     "en": "Let's hear from this group first.",
+     "es": "Escuchemos primero a este grupo.",
+     "note": "Report back.",
+     "gap": "hear",
+     "id": "w79-let-s-hear-from"
+    },
+    {
+     "en": "Great point. Who wants to add something?",
+     "es": "Buen punto. ¿Quién quiere agregar algo?",
+     "note": "Facilitate.",
+     "gap": "point",
+     "id": "w79-great-point-who-wants"
+    }
+   ],
+   "tip": {
+    "title": "Instructions for groups",
+    "body": [
+     "Group size → task → time → roles → output. Check: Is that clear?"
+    ],
+    "examples": [
+     {
+      "en": "Is that clear?",
+      "es": "¿Está claro?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Group activity",
+    "setting": "You set a task.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Get into groups of four. You have ten minutes to find three hazards in this photo.",
+      "es": "Hagan grupos de cuatro. Tienen diez minutos para encontrar tres peligros en esta foto.",
+      "choices": [
+       {
+        "en": "Get into groups of four. You have ten minutes to find three hazards in this photo.",
+        "ok": true,
+        "why": "Clear task."
+       },
+       {
+        "en": "Make groups of four persons.",
+        "ok": false,
+        "why": "Get into groups of four."
+       }
+      ]
+     },
+     {
+      "who": "Supervisor",
+      "en": "Do we write them down?",
+      "es": "¿Los escribimos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, choose someone to take notes.",
+      "es": "Sí, elijan a alguien que tome notas.",
+      "choices": [
+       {
+        "en": "Yes, choose someone to take notes.",
+        "ok": true,
+        "why": "Roles."
+       },
+       {
+        "en": "Yes, choose someone for take notes.",
+        "ok": false,
+        "why": "to take notes."
+       }
+      ]
+     },
+     {
+      "who": "Mafe",
+      "en": "Two minutes left!",
+      "es": "¡Quedan dos minutos!"
+     }
+    ]
+   },
+   "id": "w79l2"
+  },
+  {
+   "title": "Handling difficult participants",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Thanks for that. Let's hear from someone else.",
+     "es": "Gracias. Escuchemos a alguien más.",
+     "note": "Dominant participant.",
+     "gap": "else",
+     "id": "w79-thanks-for-that-let"
+    },
+    {
+     "en": "Can we park that question for later?",
+     "es": "¿Dejamos esa pregunta para después?",
+     "note": "park = postpone a topic.",
+     "gap": "park",
+     "id": "w79-can-we-park-that"
+    },
+    {
+     "en": "That's a fair challenge.",
+     "es": "Es un cuestionamiento válido.",
+     "note": "Respect.",
+     "gap": "fair",
+     "id": "w79-that-s-a-fair"
+    },
+    {
+     "en": "Let's stay focused on today's topic.",
+     "es": "Mantengámonos en el tema de hoy.",
+     "note": "Focus.",
+     "gap": "focused",
+     "id": "w79-let-s-stay-focused"
+    },
+    {
+     "en": "I'd love to hear your experience.",
+     "es": "Me encantaría escuchar tu experiencia.",
+     "note": "Engage quiet ones.",
+     "gap": "experience",
+     "id": "w79-i-d-love-to"
+    },
+    {
+     "en": "Let's agree to disagree.",
+     "es": "Aceptemos que no estamos de acuerdo.",
+     "note": "Close debate.",
+     "gap": "agree",
+     "id": "w79-let-s-agree-to"
+    }
+   ],
+   "tip": {
+    "title": "Parking lot",
+    "body": [
+     "Write off-topic questions on a 'parking lot' and answer them later."
+    ],
+    "examples": [
+     {
+      "en": "Let's park it.",
+      "es": "Dejémoslo para después."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A difficult participant",
+    "setting": "Ray keeps talking.",
+    "lines": [
+     {
+      "who": "Ray",
+      "en": "...and another thing about the budget...",
+      "es": "...y otra cosa del presupuesto..."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks, Ray. Can we park that question for later? Let's hear from someone else.",
+      "es": "Gracias, Ray. ¿Dejamos eso para después? Escuchemos a alguien más.",
+      "choices": [
+       {
+        "en": "Thanks, Ray. Can we park that question for later? Let's hear from someone else.",
+        "ok": true,
+        "why": "Polite control."
+       },
+       {
+        "en": "Ray, stop talking please.",
+        "ok": false,
+        "why": "Too direct."
+       }
+      ]
+     },
+     {
+      "who": "Ray",
+      "en": "Fine.",
+      "es": "Bueno."
+     },
+     {
+      "who": "Mafe",
+      "en": "Laura, I'd love to hear your experience.",
+      "es": "Laura, me encantaría escuchar tu experiencia.",
+      "choices": [
+       {
+        "en": "Laura, I'd love to hear your experience.",
+        "ok": true,
+        "why": "Engage."
+       },
+       {
+        "en": "Laura, I'd love to listen your experience.",
+        "ok": false,
+        "why": "hear your experience."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w79l3"
+  },
+  {
+   "title": "Closing a workshop",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let's recap what we've covered.",
+     "es": "Repasemos lo que vimos.",
+     "note": "Recap.",
+     "gap": "recap",
+     "id": "w79-let-s-recap-what"
+    },
+    {
+     "en": "What's one thing you'll take away?",
+     "es": "¿Qué se llevan de hoy?",
+     "note": "Takeaway.",
+     "gap": "away",
+     "id": "w79-what-s-one-thing"
+    },
+    {
+     "en": "Please fill in the feedback form.",
+     "es": "Por favor llenen el formulario de evaluación.",
+     "note": "Feedback.",
+     "gap": "form",
+     "id": "w79-please-fill-in-the"
+    },
+    {
+     "en": "The slides will be emailed to you.",
+     "es": "Les enviaremos las diapositivas por correo.",
+     "note": "Passive.",
+     "gap": "emailed",
+     "id": "w79-the-slides-will-be"
+    },
+    {
+     "en": "Put it into practice this week.",
+     "es": "Pónganlo en práctica esta semana.",
+     "note": "Action.",
+     "gap": "practice",
+     "id": "w79-put-it-into-practice"
+    },
+    {
+     "en": "It's been a pleasure working with you.",
+     "es": "Ha sido un placer trabajar con ustedes.",
+     "note": "Close.",
+     "gap": "pleasure",
+     "id": "w79-it-s-been-a"
+    }
+   ],
+   "tip": {
+    "title": "Take away",
+    "body": [
+     "take away (from) = llevarse una idea: My main takeaway is..."
+    ],
+    "examples": [
+     {
+      "en": "What did you take away?",
+      "es": "¿Qué te llevas?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "End of the day",
+    "setting": "You close the workshop.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Let's recap what we've covered. What's one thing you'll take away?",
+      "es": "Repasemos lo visto. ¿Qué se llevan de hoy?",
+      "choices": [
+       {
+        "en": "Let's recap what we've covered. What's one thing you'll take away?",
+        "ok": true,
+        "why": "Recap."
+       },
+       {
+        "en": "Let's recap what we covered it.",
+        "ok": false,
+        "why": "what we've covered."
+       }
+      ]
+     },
+     {
+      "who": "Supervisor",
+      "en": "How to run a five-minute safety talk.",
+      "es": "Cómo dar una charla de seguridad de cinco minutos."
+     },
+     {
+      "who": "Mafe",
+      "en": "Excellent. Put it into practice this week. The slides will be emailed to you.",
+      "es": "Excelente. Pónganlo en práctica esta semana. Les envío las diapositivas.",
+      "choices": [
+       {
+        "en": "Excellent. Put it into practice this week. The slides will be emailed to you.",
+        "ok": true,
+        "why": "Action."
+       },
+       {
+        "en": "Put it in practice.",
+        "ok": false,
+        "why": "into practice."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w79l4"
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "id": "w73",
+ "title": "Managing change",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Causative have/get",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We had the system upgraded last month.",
+     "es": "Hicimos actualizar el sistema el mes pasado.",
+     "note": "have something done.",
+     "gap": "upgraded",
+     "id": "w73-we-had-the-system"
+    },
+    {
+     "en": "I'm getting the machines inspected tomorrow.",
+     "es": "Mañana hago inspeccionar las máquinas.",
+     "note": "get something done.",
+     "gap": "inspected",
+     "id": "w73-i-m-getting-the"
+    },
+    {
+     "en": "We need to have the signs replaced.",
+     "es": "Tenemos que mandar a cambiar las señales.",
+     "note": "have + object + participle.",
+     "gap": "replaced",
+     "id": "w73-we-need-to-have"
+    },
+    {
+     "en": "She had her office redesigned.",
+     "es": "Mandó a rediseñar su oficina.",
+     "note": "Causative.",
+     "gap": "redesigned",
+     "id": "w73-she-had-her-office"
+    },
+    {
+     "en": "Can you get the documents translated?",
+     "es": "¿Puedes mandar a traducir los documentos?",
+     "note": "get + object + participle.",
+     "gap": "translated",
+     "id": "w73-can-you-get-the"
+    },
+    {
+     "en": "We'll have it fixed by Friday.",
+     "es": "Lo tendremos arreglado para el viernes.",
+     "note": "Causative future.",
+     "gap": "fixed",
+     "id": "w73-we-ll-have-it"
+    }
+   ],
+   "tip": {
+    "title": "Have/get something done",
+    "body": [
+     "Someone else does it for you: I had my car repaired. We got the walls painted."
+    ],
+    "examples": [
+     {
+      "en": "I had my hair cut.",
+      "es": "Me corté el pelo (en la peluquería)."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Facilities update",
+    "setting": "The Director asks about repairs.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Did you fix the alarm?",
+      "es": "¿Arreglaste la alarma?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We had it repaired yesterday, and I'm getting the extinguishers inspected tomorrow.",
+      "es": "La hicimos reparar ayer y mañana hago inspeccionar los extintores.",
+      "choices": [
+       {
+        "en": "We had it repaired yesterday, and I'm getting the extinguishers inspected tomorrow.",
+        "ok": true,
+        "why": "Causative."
+       },
+       {
+        "en": "We repaired it by a technician yesterday.",
+        "ok": false,
+        "why": "We had it repaired."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "And the signs?",
+      "es": "¿Y las señales?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We'll have them replaced by Friday.",
+      "es": "Las mandaremos a cambiar para el viernes.",
+      "choices": [
+       {
+        "en": "We'll have them replaced by Friday.",
+        "ok": true,
+        "why": "Causative future."
+       },
+       {
+        "en": "We'll have replaced them by Friday.",
+        "ok": false,
+        "why": "have them replaced."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w73l1"
+  },
+  {
+   "title": "Announcing change",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We're going to introduce a new system.",
+     "es": "Vamos a implementar un sistema nuevo.",
+     "note": "introduce.",
+     "gap": "introduce",
+     "id": "w73-we-re-going-to"
+    },
+    {
+     "en": "I know change can be difficult.",
+     "es": "Sé que el cambio puede ser difícil.",
+     "note": "Empathy.",
+     "gap": "change",
+     "id": "w73-i-know-change-can"
+    },
+    {
+     "en": "Here's why we're doing this.",
+     "es": "Esta es la razón por la que lo hacemos.",
+     "note": "Explain why.",
+     "gap": "why",
+     "id": "w73-here-s-why-we"
+    },
+    {
+     "en": "Nobody will lose their job.",
+     "es": "Nadie perderá su trabajo.",
+     "note": "Reassure.",
+     "gap": "lose",
+     "id": "w73-nobody-will-lose-their"
+    },
+    {
+     "en": "We'll support you every step of the way.",
+     "es": "Los apoyaremos en cada paso.",
+     "note": "Support.",
+     "gap": "support",
+     "id": "w73-we-ll-support-you"
+    },
+    {
+     "en": "Your feedback is welcome.",
+     "es": "Sus comentarios son bienvenidos.",
+     "note": "Open door.",
+     "gap": "feedback",
+     "id": "w73-your-feedback-is-welcome"
+    }
+   ],
+   "tip": {
+    "title": "Explain the why",
+    "body": [
+     "People accept change when they understand the reason: Here's why..."
+    ],
+    "examples": [
+     {
+      "en": "Here's why it matters.",
+      "es": "Por esto importa."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Team announcement",
+    "setting": "You announce a new digital system.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "We're going to introduce a new reporting system. I know change can be difficult.",
+      "es": "Vamos a implementar un nuevo sistema de reportes. Sé que el cambio puede ser difícil.",
+      "choices": [
+       {
+        "en": "We're going to introduce a new reporting system. I know change can be difficult.",
+        "ok": true,
+        "why": "Empathy."
+       },
+       {
+        "en": "We're going to implement a new system. Change is easy.",
+        "ok": false,
+        "why": "Acknowledge difficulty."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Will we lose our jobs?",
+      "es": "¿Perderemos el trabajo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No. Nobody will lose their job. We'll support you every step of the way.",
+      "es": "No. Nadie perderá su trabajo. Los apoyaremos en cada paso.",
+      "choices": [
+       {
+        "en": "No. Nobody will lose their job. We'll support you every step of the way.",
+        "ok": true,
+        "why": "Reassure."
+       },
+       {
+        "en": "No. Nobody won't lose their job.",
+        "ok": false,
+        "why": "Nobody will lose."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w73l2"
+  },
+  {
+   "title": "Resistance to change",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Some people are reluctant to change.",
+     "es": "Algunos son reacios al cambio.",
+     "note": "reluctant.",
+     "gap": "reluctant",
+     "id": "w73-some-people-are-reluctant"
+    },
+    {
+     "en": "We've always done it this way.",
+     "es": "Siempre lo hemos hecho así.",
+     "note": "Classic resistance.",
+     "gap": "always",
+     "id": "w73-we-ve-always-done"
+    },
+    {
+     "en": "What are your main concerns?",
+     "es": "¿Cuáles son tus principales preocupaciones?",
+     "note": "Listen.",
+     "gap": "concerns",
+     "id": "w73-what-are-your-main"
+    },
+    {
+     "en": "Let's try it for a month and see.",
+     "es": "Probemos un mes y vemos.",
+     "note": "Pilot.",
+     "gap": "month",
+     "id": "w73-let-s-try-it"
+    },
+    {
+     "en": "Early adopters can help the others.",
+     "es": "Los que adoptan primero pueden ayudar a los demás.",
+     "note": "Champions.",
+     "gap": "adopters",
+     "id": "w73-early-adopters-can-help"
+    },
+    {
+     "en": "Quick wins build confidence.",
+     "es": "Los logros rápidos generan confianza.",
+     "note": "Strategy.",
+     "gap": "wins",
+     "id": "w73-quick-wins-build-confidence"
+    }
+   ],
+   "tip": {
+    "title": "Reluctant to",
+    "body": [
+     "be reluctant to + verb = no querer hacer algo."
+    ],
+    "examples": [
+     {
+      "en": "He's reluctant to try.",
+      "es": "No quiere intentarlo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Ray resists",
+    "setting": "Ray doesn't want the new system.",
+    "lines": [
+     {
+      "who": "Ray",
+      "en": "We've always done it this way.",
+      "es": "Siempre lo hemos hecho así."
+     },
+     {
+      "who": "Mafe",
+      "en": "I understand. What are your main concerns?",
+      "es": "Entiendo. ¿Cuáles son tus principales preocupaciones?",
+      "choices": [
+       {
+        "en": "I understand. What are your main concerns?",
+        "ok": true,
+        "why": "Listen."
+       },
+       {
+        "en": "That's not an argument.",
+        "ok": false,
+        "why": "Listen first."
+       }
+      ]
+     },
+     {
+      "who": "Ray",
+      "en": "It's too complicated.",
+      "es": "Es muy complicado."
+     },
+     {
+      "who": "Mafe",
+      "en": "Let's try it for a month and see. Tom can help you.",
+      "es": "Probemos un mes y vemos. Tom te puede ayudar.",
+      "choices": [
+       {
+        "en": "Let's try it for a month and see. Tom can help you.",
+        "ok": true,
+        "why": "Pilot."
+       },
+       {
+        "en": "Let's try it during one month and we see.",
+        "ok": false,
+        "why": "for a month and see."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w73l3"
+  },
+  {
+   "title": "Reviewing change",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The transition went smoothly.",
+     "es": "La transición fue fluida.",
+     "note": "smoothly.",
+     "gap": "smoothly",
+     "id": "w73-the-transition-went-smoothly"
+    },
+    {
+     "en": "There were a few teething problems.",
+     "es": "Hubo algunos problemas iniciales.",
+     "note": "teething problems.",
+     "gap": "teething",
+     "id": "w73-there-were-a-few"
+    },
+    {
+     "en": "Adoption has been faster than expected.",
+     "es": "La adopción ha sido más rápida de lo esperado.",
+     "note": "than expected.",
+     "gap": "faster",
+     "id": "w73-adoption-has-been-faster"
+    },
+    {
+     "en": "We've learned a lot from the process.",
+     "es": "Hemos aprendido mucho del proceso.",
+     "note": "Learning.",
+     "gap": "learned",
+     "id": "w73-we-ve-learned-a"
+    },
+    {
+     "en": "Next time, we'll communicate earlier.",
+     "es": "La próxima vez comunicaremos antes.",
+     "note": "Lesson.",
+     "gap": "earlier",
+     "id": "w73-next-time-we-ll"
+    },
+    {
+     "en": "Overall, it was worth the effort.",
+     "es": "En general, valió el esfuerzo.",
+     "note": "worth.",
+     "gap": "effort",
+     "id": "w73-overall-it-was-worth"
+    }
+   ],
+   "tip": {
+    "title": "Teething problems",
+    "body": [
+     "teething problems = problemas iniciales normales de algo nuevo."
+    ],
+    "examples": [
+     {
+      "en": "Every new system has teething problems.",
+      "es": "Todo sistema nuevo tiene problemas iniciales."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Three months later",
+    "setting": "The Director asks about the change.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "How did the transition go?",
+      "es": "¿Cómo fue la transición?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It went smoothly. There were a few teething problems, but adoption has been faster than expected.",
+      "es": "Fluida. Hubo problemas iniciales, pero la adopción ha sido más rápida de lo esperado.",
+      "choices": [
+       {
+        "en": "It went smoothly. There were a few teething problems, but adoption has been faster than expected.",
+        "ok": true,
+        "why": "Review."
+       },
+       {
+        "en": "It went smooth.",
+        "ok": false,
+        "why": "smoothly (adverb)."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Lessons?",
+      "es": "¿Lecciones?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Next time, we'll communicate earlier. Overall, it was worth the effort.",
+      "es": "La próxima vez comunicaremos antes. En general, valió la pena.",
+      "choices": [
+       {
+        "en": "Next time, we'll communicate earlier. Overall, it was worth the effort.",
+        "ok": true,
+        "why": "Lesson."
+       },
+       {
+        "en": "Overall, it was worth of the effort.",
+        "ok": false,
+        "why": "worth the effort."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w73l4"
+  }
+ ]
+}

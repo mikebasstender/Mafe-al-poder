@@ -1,0 +1,451 @@
+{
+ "id": "w75",
+ "title": "Risk assessment in depth",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Probability language",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It's highly likely to happen.",
+     "es": "Es muy probable que pase.",
+     "note": "highly likely.",
+     "gap": "highly",
+     "id": "w75-it-s-highly-likely"
+    },
+    {
+     "en": "There's a slight chance of failure.",
+     "es": "Hay una ligera posibilidad de falla.",
+     "note": "slight chance.",
+     "gap": "slight",
+     "id": "w75-there-s-a-slight"
+    },
+    {
+     "en": "It's almost certain to occur.",
+     "es": "Es casi seguro que ocurra.",
+     "note": "certain.",
+     "gap": "certain",
+     "id": "w75-it-s-almost-certain"
+    },
+    {
+     "en": "The probability is low but not zero.",
+     "es": "La probabilidad es baja pero no cero.",
+     "note": "Precise.",
+     "gap": "probability",
+     "id": "w75-the-probability-is-low"
+    },
+    {
+     "en": "It could happen at any time.",
+     "es": "Podría pasar en cualquier momento.",
+     "note": "could.",
+     "gap": "time",
+     "id": "w75-it-could-happen-at"
+    },
+    {
+     "en": "It's extremely unlikely.",
+     "es": "Es extremadamente improbable.",
+     "note": "unlikely.",
+     "gap": "unlikely",
+     "id": "w75-it-s-extremely-unlikely"
+    }
+   ],
+   "tip": {
+    "title": "Likelihood scale",
+    "body": [
+     "certain > highly likely > likely > possible > unlikely > highly unlikely."
+    ],
+    "examples": [
+     {
+      "en": "It's unlikely but possible.",
+      "es": "Es improbable pero posible."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Risk matrix",
+    "setting": "Tom asks about a risk.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Will the crane fail?",
+      "es": "¿La grúa fallará?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's unlikely, but there's a slight chance of failure.",
+      "es": "Es improbable, pero hay una ligera posibilidad.",
+      "choices": [
+       {
+        "en": "It's unlikely, but there's a slight chance of failure.",
+        "ok": true,
+        "why": "Precise."
+       },
+       {
+        "en": "It's impossible.",
+        "ok": false,
+        "why": "Never say impossible in risk."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "And if it does?",
+      "es": "¿Y si falla?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The consequences would be severe, so the risk is high.",
+      "es": "Las consecuencias serían graves, así que el riesgo es alto.",
+      "choices": [
+       {
+        "en": "The consequences would be severe, so the risk is high.",
+        "ok": true,
+        "why": "Risk = probability × severity."
+       },
+       {
+        "en": "The consequences will be severe.",
+        "ok": false,
+        "why": "would be (hypothetical)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w75l1"
+  },
+  {
+   "title": "Hazards and controls",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "A hazard is anything that can cause harm.",
+     "es": "Un peligro es todo lo que puede causar daño.",
+     "note": "Definition.",
+     "gap": "hazard",
+     "id": "w75-a-hazard-is-anything"
+    },
+    {
+     "en": "The risk is the chance that harm will happen.",
+     "es": "El riesgo es la probabilidad de que ocurra el daño.",
+     "note": "Definition.",
+     "gap": "harm",
+     "id": "w75-the-risk-is-the"
+    },
+    {
+     "en": "Elimination is the most effective control.",
+     "es": "La eliminación es el control más efectivo.",
+     "note": "Hierarchy.",
+     "gap": "Elimination",
+     "id": "w75-elimination-is-the-most"
+    },
+    {
+     "en": "PPE is the last line of defense.",
+     "es": "El EPP es la última línea de defensa.",
+     "note": "Hierarchy.",
+     "gap": "defense",
+     "id": "w75-ppe-is-the-last"
+    },
+    {
+     "en": "We replaced the solvent with a safer one.",
+     "es": "Reemplazamos el solvente por uno más seguro.",
+     "note": "Substitution.",
+     "gap": "solvent",
+     "id": "w75-we-replaced-the-solvent"
+    },
+    {
+     "en": "Engineering controls reduce exposure.",
+     "es": "Los controles de ingeniería reducen la exposición.",
+     "note": "exposure.",
+     "gap": "exposure",
+     "id": "w75-engineering-controls-reduce-exposure"
+    }
+   ],
+   "tip": {
+    "title": "Hierarchy of controls",
+    "body": [
+     "elimination → substitution → engineering controls → administrative controls → PPE."
+    ],
+    "examples": [
+     {
+      "en": "PPE is the last option.",
+      "es": "El EPP es la última opción."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Training session",
+    "setting": "A trainee confuses terms.",
+    "lines": [
+     {
+      "who": "Trainee",
+      "en": "Hazard and risk are the same, right?",
+      "es": "Peligro y riesgo son lo mismo, ¿no?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No. A hazard is anything that can cause harm. The risk is the chance that harm will happen.",
+      "es": "No. Peligro es lo que puede causar daño. Riesgo es la probabilidad de que ocurra.",
+      "choices": [
+       {
+        "en": "No. A hazard is anything that can cause harm. The risk is the chance that harm will happen.",
+        "ok": true,
+        "why": "Definitions."
+       },
+       {
+        "en": "A hazard is the chance of harm.",
+        "ok": false,
+        "why": "That's risk, not hazard."
+       }
+      ]
+     },
+     {
+      "who": "Trainee",
+      "en": "And PPE?",
+      "es": "¿Y el EPP?"
+     },
+     {
+      "who": "Mafe",
+      "en": "PPE is the last line of defense. Elimination is the most effective control.",
+      "es": "El EPP es la última defensa. Eliminar es lo más efectivo.",
+      "choices": [
+       {
+        "en": "PPE is the last line of defense. Elimination is the most effective control.",
+        "ok": true,
+        "why": "Hierarchy."
+       },
+       {
+        "en": "PPE is the first line of defense.",
+        "ok": false,
+        "why": "last line."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w75l2"
+  },
+  {
+   "title": "Writing a risk assessment",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Who might be harmed and how?",
+     "es": "¿Quién podría salir lastimado y cómo?",
+     "note": "Key question.",
+     "gap": "harmed",
+     "id": "w75-who-might-be-harmed"
+    },
+    {
+     "en": "Existing controls are not sufficient.",
+     "es": "Los controles existentes no son suficientes.",
+     "note": "sufficient.",
+     "gap": "sufficient",
+     "id": "w75-existing-controls-are-not"
+    },
+    {
+     "en": "Further action is required.",
+     "es": "Se requieren acciones adicionales.",
+     "note": "Formal.",
+     "gap": "required",
+     "id": "w75-further-action-is-required"
+    },
+    {
+     "en": "The residual risk is acceptable.",
+     "es": "El riesgo residual es aceptable.",
+     "note": "residual.",
+     "gap": "residual",
+     "id": "w75-the-residual-risk-is"
+    },
+    {
+     "en": "This assessment will be reviewed annually.",
+     "es": "Esta evaluación se revisará anualmente.",
+     "note": "Passive.",
+     "gap": "annually",
+     "id": "w75-this-assessment-will-be"
+    },
+    {
+     "en": "Workers were consulted during the process.",
+     "es": "Se consultó a los trabajadores en el proceso.",
+     "note": "Passive.",
+     "gap": "consulted",
+     "id": "w75-workers-were-consulted-during"
+    }
+   ],
+   "tip": {
+    "title": "Formal risk language",
+    "body": [
+     "sufficient, required, residual, reviewed annually, consulted."
+    ],
+    "examples": [
+     {
+      "en": "Further action is required.",
+      "es": "Se requieren más acciones."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Reviewing a document",
+    "setting": "Priya drafted an assessment.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Is it ready?",
+      "es": "¿Está lista?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Almost. Existing controls are not sufficient, so further action is required.",
+      "es": "Casi. Los controles actuales no bastan, se requieren más acciones.",
+      "choices": [
+       {
+        "en": "Almost. Existing controls are not sufficient, so further action is required.",
+        "ok": true,
+        "why": "Formal."
+       },
+       {
+        "en": "Existing controls are not enough sufficient.",
+        "ok": false,
+        "why": "not sufficient."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Did we ask the workers?",
+      "es": "¿Preguntamos a los trabajadores?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. Write that workers were consulted during the process.",
+      "es": "Sí. Escribe que se consultó a los trabajadores.",
+      "choices": [
+       {
+        "en": "Yes. Write that workers were consulted during the process.",
+        "ok": true,
+        "why": "Passive."
+       },
+       {
+        "en": "Write that workers consulted.",
+        "ok": false,
+        "why": "were consulted."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w75l3"
+  },
+  {
+   "title": "Communicating risk",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me put this into perspective.",
+     "es": "Pongámoslo en perspectiva.",
+     "note": "Context.",
+     "gap": "perspective",
+     "id": "w75-let-me-put-this"
+    },
+    {
+     "en": "It's like crossing a busy street without looking.",
+     "es": "Es como cruzar una calle concurrida sin mirar.",
+     "note": "Analogy.",
+     "gap": "crossing",
+     "id": "w75-it-s-like-crossing"
+    },
+    {
+     "en": "One in a thousand workers could be affected.",
+     "es": "Uno de cada mil trabajadores podría verse afectado.",
+     "note": "Ratio.",
+     "gap": "thousand",
+     "id": "w75-one-in-a-thousand"
+    },
+    {
+     "en": "The cost of doing nothing is too high.",
+     "es": "El costo de no hacer nada es demasiado alto.",
+     "note": "Persuade.",
+     "gap": "nothing",
+     "id": "w75-the-cost-of-doing"
+    },
+    {
+     "en": "I'm not trying to scare you.",
+     "es": "No intento asustarlos.",
+     "note": "Tone.",
+     "gap": "scare",
+     "id": "w75-i-m-not-trying"
+    },
+    {
+     "en": "We can manage this risk together.",
+     "es": "Podemos gestionar este riesgo juntos.",
+     "note": "Empower.",
+     "gap": "manage",
+     "id": "w75-we-can-manage-this"
+    }
+   ],
+   "tip": {
+    "title": "Analogies",
+    "body": [
+     "Explain risk with everyday comparisons: It's like..."
+    ],
+    "examples": [
+     {
+      "en": "It's like driving without a seatbelt.",
+      "es": "Es como manejar sin cinturón."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Board briefing",
+    "setting": "The board doesn't see the risk.",
+    "lines": [
+     {
+      "who": "Board",
+      "en": "Is this risk really important?",
+      "es": "¿Este riesgo es realmente importante?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Let me put this into perspective. It's like crossing a busy street without looking.",
+      "es": "Pongámoslo en perspectiva. Es como cruzar una calle concurrida sin mirar.",
+      "choices": [
+       {
+        "en": "Let me put this into perspective. It's like crossing a busy street without looking.",
+        "ok": true,
+        "why": "Analogy."
+       },
+       {
+        "en": "Let me put this in a perspective.",
+        "ok": false,
+        "why": "into perspective."
+       }
+      ]
+     },
+     {
+      "who": "Board",
+      "en": "That bad?",
+      "es": "¿Así de grave?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm not trying to scare you, but the cost of doing nothing is too high.",
+      "es": "No intento asustarlos, pero no hacer nada cuesta demasiado.",
+      "choices": [
+       {
+        "en": "I'm not trying to scare you, but the cost of doing nothing is too high.",
+        "ok": true,
+        "why": "Persuade."
+       },
+       {
+        "en": "The cost of do nothing is too high.",
+        "ok": false,
+        "why": "doing nothing."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w75l4"
+  }
+ ]
+}

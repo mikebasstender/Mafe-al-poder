@@ -1,0 +1,446 @@
+{
+ "id": "w74",
+ "title": "Interviewing candidates",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Opening the interview",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Thanks for coming in today.",
+     "es": "Gracias por venir hoy.",
+     "note": "Welcome.",
+     "gap": "coming",
+     "id": "w74-thanks-for-coming-in"
+    },
+    {
+     "en": "Let me tell you a bit about the role.",
+     "es": "Déjame contarte un poco del cargo.",
+     "note": "role.",
+     "gap": "role",
+     "id": "w74-let-me-tell-you"
+    },
+    {
+     "en": "The interview will take about forty minutes.",
+     "es": "La entrevista durará unos cuarenta minutos.",
+     "note": "Structure.",
+     "gap": "interview",
+     "id": "w74-the-interview-will-take"
+    },
+    {
+     "en": "Tell me about yourself.",
+     "es": "Háblame de ti.",
+     "note": "Classic opener.",
+     "gap": "yourself",
+     "id": "w74-tell-me-about-yourself"
+    },
+    {
+     "en": "What attracted you to this position?",
+     "es": "¿Qué te atrajo de este cargo?",
+     "note": "Motivation.",
+     "gap": "attracted",
+     "id": "w74-what-attracted-you-to"
+    },
+    {
+     "en": "Feel free to ask questions at the end.",
+     "es": "Con confianza pregunta al final.",
+     "note": "Close structure.",
+     "gap": "end",
+     "id": "w74-feel-free-to-ask"
+    }
+   ],
+   "tip": {
+    "title": "Interviewer role",
+    "body": [
+     "Now you're on the other side: welcome, explain the role, structure, open questions."
+    ],
+    "examples": [
+     {
+      "en": "Let me tell you about the team.",
+      "es": "Te cuento del equipo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Hiring an inspector",
+    "setting": "A candidate arrives.",
+    "lines": [
+     {
+      "who": "Candidate",
+      "en": "Good morning.",
+      "es": "Buenos días."
+     },
+     {
+      "who": "Mafe",
+      "en": "Good morning. Thanks for coming in today. Let me tell you a bit about the role.",
+      "es": "Buenos días. Gracias por venir. Te cuento un poco del cargo.",
+      "choices": [
+       {
+        "en": "Good morning. Thanks for coming in today. Let me tell you a bit about the role.",
+        "ok": true,
+        "why": "Professional."
+       },
+       {
+        "en": "Good morning. Thanks for come.",
+        "ok": false,
+        "why": "Thanks for coming."
+       }
+      ]
+     },
+     {
+      "who": "Candidate",
+      "en": "Great.",
+      "es": "Perfecto."
+     },
+     {
+      "who": "Mafe",
+      "en": "So, what attracted you to this position?",
+      "es": "Entonces, ¿qué te atrajo de este cargo?",
+      "choices": [
+       {
+        "en": "So, what attracted you to this position?",
+        "ok": true,
+        "why": "Motivation question."
+       },
+       {
+        "en": "So, why do you want money?",
+        "ok": false,
+        "why": "Professional question."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w74l1"
+  },
+  {
+   "title": "Competency questions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Tell me about a time when you solved a problem.",
+     "es": "Cuéntame de una vez que resolviste un problema.",
+     "note": "Behavioral question.",
+     "gap": "solved",
+     "id": "w74-tell-me-about-a"
+    },
+    {
+     "en": "Give me an example of teamwork.",
+     "es": "Dame un ejemplo de trabajo en equipo.",
+     "note": "Example.",
+     "gap": "teamwork",
+     "id": "w74-give-me-an-example"
+    },
+    {
+     "en": "How did you handle the situation?",
+     "es": "¿Cómo manejaste la situación?",
+     "note": "handle.",
+     "gap": "handle",
+     "id": "w74-how-did-you-handle"
+    },
+    {
+     "en": "What was the result?",
+     "es": "¿Cuál fue el resultado?",
+     "note": "Result.",
+     "gap": "result",
+     "id": "w74-what-was-the-result"
+    },
+    {
+     "en": "What would you do differently?",
+     "es": "¿Qué harías diferente?",
+     "note": "Reflection.",
+     "gap": "differently",
+     "id": "w74-what-would-you-do"
+    },
+    {
+     "en": "Walk me through your decision.",
+     "es": "Explícame tu decisión paso a paso.",
+     "note": "walk through.",
+     "gap": "decision",
+     "id": "w74-walk-me-through-your"
+    }
+   ],
+   "tip": {
+    "title": "STAR",
+    "body": [
+     "Situation, Task, Action, Result. Good questions invite STAR answers."
+    ],
+    "examples": [
+     {
+      "en": "Tell me about a time when...",
+      "es": "Cuéntame de una vez que..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Behavioral interview",
+    "setting": "You ask the candidate.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Tell me about a time when you solved a safety problem.",
+      "es": "Cuéntame de una vez que resolviste un problema de seguridad.",
+      "choices": [
+       {
+        "en": "Tell me about a time when you solved a safety problem.",
+        "ok": true,
+        "why": "Behavioral."
+       },
+       {
+        "en": "Tell me about one time you solved...",
+        "ok": false,
+        "why": "Tell me about a time when."
+       }
+      ]
+     },
+     {
+      "who": "Candidate",
+      "en": "We had many falls in a warehouse.",
+      "es": "Teníamos muchas caídas en una bodega."
+     },
+     {
+      "who": "Mafe",
+      "en": "How did you handle the situation? And what was the result?",
+      "es": "¿Cómo lo manejaste? ¿Y cuál fue el resultado?",
+      "choices": [
+       {
+        "en": "How did you handle the situation? And what was the result?",
+        "ok": true,
+        "why": "Follow-up."
+       },
+       {
+        "en": "How did you handled the situation?",
+        "ok": false,
+        "why": "did you handle."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w74l2"
+  },
+  {
+   "title": "Follow-up questions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Could you be more specific?",
+     "es": "¿Podrías ser más específico?",
+     "note": "Dig deeper.",
+     "gap": "specific",
+     "id": "w74-could-you-be-more"
+    },
+    {
+     "en": "What was your role exactly?",
+     "es": "¿Cuál fue tu rol exactamente?",
+     "note": "Clarify.",
+     "gap": "exactly",
+     "id": "w74-what-was-your-role"
+    },
+    {
+     "en": "What did you learn from that?",
+     "es": "¿Qué aprendiste de eso?",
+     "note": "Learning.",
+     "gap": "learn",
+     "id": "w74-what-did-you-learn"
+    },
+    {
+     "en": "How did your team react?",
+     "es": "¿Cómo reaccionó tu equipo?",
+     "note": "Team.",
+     "gap": "react",
+     "id": "w74-how-did-your-team"
+    },
+    {
+     "en": "Interesting. Go on.",
+     "es": "Interesante. Continúa.",
+     "note": "Encourage.",
+     "gap": "Interesting",
+     "id": "w74-interesting-go-on"
+    },
+    {
+     "en": "Can you put a number on that?",
+     "es": "¿Le puedes poner una cifra?",
+     "note": "Quantify.",
+     "gap": "number",
+     "id": "w74-can-you-put-a"
+    }
+   ],
+   "tip": {
+    "title": "Dig deeper",
+    "body": [
+     "Candidates often say 'we'. Ask: What was your role exactly? Can you put a number on that?"
+    ],
+    "examples": [
+     {
+      "en": "By how much?",
+      "es": "¿En cuánto?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Digging deeper",
+    "setting": "The candidate is vague.",
+    "lines": [
+     {
+      "who": "Candidate",
+      "en": "We reduced accidents a lot.",
+      "es": "Redujimos mucho los accidentes."
+     },
+     {
+      "who": "Mafe",
+      "en": "Can you put a number on that? And what was your role exactly?",
+      "es": "¿Le puedes poner una cifra? ¿Y cuál fue tu rol exactamente?",
+      "choices": [
+       {
+        "en": "Can you put a number on that? And what was your role exactly?",
+        "ok": true,
+        "why": "Specific."
+       },
+       {
+        "en": "Can you put a number to that?",
+        "ok": false,
+        "why": "put a number on."
+       }
+      ]
+     },
+     {
+      "who": "Candidate",
+      "en": "Forty percent. I led the training.",
+      "es": "Cuarenta por ciento. Lideré la capacitación."
+     },
+     {
+      "who": "Mafe",
+      "en": "Interesting. What did you learn from that?",
+      "es": "Interesante. ¿Qué aprendiste?",
+      "choices": [
+       {
+        "en": "Interesting. What did you learn from that?",
+        "ok": true,
+        "why": "Learning."
+       },
+       {
+        "en": "Interesting. What did you learned?",
+        "ok": false,
+        "why": "did you learn."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w74l3"
+  },
+  {
+   "title": "Closing and evaluating",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Do you have any questions for us?",
+     "es": "¿Tienes preguntas para nosotros?",
+     "note": "Close.",
+     "gap": "questions",
+     "id": "w74-do-you-have-any"
+    },
+    {
+     "en": "We'll be in touch within a week.",
+     "es": "Te contactaremos en una semana.",
+     "note": "within.",
+     "gap": "touch",
+     "id": "w74-we-ll-be-in"
+    },
+    {
+     "en": "She came across as very confident.",
+     "es": "Dio la impresión de ser muy segura.",
+     "note": "come across as.",
+     "gap": "across",
+     "id": "w74-she-came-across-as"
+    },
+    {
+     "en": "He lacks experience in audits.",
+     "es": "Le falta experiencia en auditorías.",
+     "note": "lack.",
+     "gap": "lacks",
+     "id": "w74-he-lacks-experience-in"
+    },
+    {
+     "en": "She'd be a good fit for the team.",
+     "es": "Encajaría bien en el equipo.",
+     "note": "good fit.",
+     "gap": "fit",
+     "id": "w74-she-d-be-a"
+    },
+    {
+     "en": "Let's invite her for a second interview.",
+     "es": "Invitémosla a una segunda entrevista.",
+     "note": "Next step.",
+     "gap": "second",
+     "id": "w74-let-s-invite-her"
+    }
+   ],
+   "tip": {
+    "title": "Come across as",
+    "body": [
+     "come across as = dar la impresión de: He came across as nervous."
+    ],
+    "examples": [
+     {
+      "en": "She comes across as friendly.",
+      "es": "Parece amable."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "After the interview",
+    "setting": "You discuss with Priya.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "What did you think of her?",
+      "es": "¿Qué te pareció?"
+     },
+     {
+      "who": "Mafe",
+      "en": "She came across as very confident. She'd be a good fit for the team.",
+      "es": "Dio la impresión de ser muy segura. Encajaría bien en el equipo.",
+      "choices": [
+       {
+        "en": "She came across as very confident. She'd be a good fit for the team.",
+        "ok": true,
+        "why": "Evaluation."
+       },
+       {
+        "en": "She came across very confident.",
+        "ok": false,
+        "why": "came across as."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Any weaknesses?",
+      "es": "¿Debilidades?"
+     },
+     {
+      "who": "Mafe",
+      "en": "She lacks experience in audits, but let's invite her for a second interview.",
+      "es": "Le falta experiencia en auditorías, pero invitémosla a otra entrevista.",
+      "choices": [
+       {
+        "en": "She lacks experience in audits, but let's invite her for a second interview.",
+        "ok": true,
+        "why": "lack."
+       },
+       {
+        "en": "She lacks of experience.",
+        "ok": false,
+        "why": "lacks experience (no of)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w74l4"
+  }
+ ]
+}

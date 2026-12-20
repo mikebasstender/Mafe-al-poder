@@ -1,0 +1,451 @@
+{
+ "id": "w78",
+ "title": "Intercultural communication",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Directness",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "In some cultures, people are very direct.",
+     "es": "En algunas culturas la gente es muy directa.",
+     "note": "Culture.",
+     "gap": "direct",
+     "id": "w78-in-some-cultures-people"
+    },
+    {
+     "en": "Colombians tend to soften criticism.",
+     "es": "Los colombianos tienden a suavizar la crítica.",
+     "note": "tend to.",
+     "gap": "soften",
+     "id": "w78-colombians-tend-to-soften"
+    },
+    {
+     "en": "'That's interesting' may mean 'I disagree'.",
+     "es": "'Qué interesante' puede significar 'no estoy de acuerdo'.",
+     "note": "British understatement.",
+     "gap": "interesting",
+     "id": "w78-that-s-interesting-may"
+    },
+    {
+     "en": "A 'no' isn't always said directly.",
+     "es": "Un 'no' no siempre se dice directamente.",
+     "note": "Indirectness.",
+     "gap": "directly",
+     "id": "w78-a-no-isn-t"
+    },
+    {
+     "en": "Read between the lines.",
+     "es": "Lee entre líneas.",
+     "note": "Idiom.",
+     "gap": "lines",
+     "id": "w78-read-between-the-lines"
+    },
+    {
+     "en": "When in doubt, ask politely.",
+     "es": "Si tienes dudas, pregunta con amabilidad.",
+     "note": "Strategy.",
+     "gap": "doubt",
+     "id": "w78-when-in-doubt-ask"
+    }
+   ],
+   "tip": {
+    "title": "Understatement",
+    "body": [
+     "British English often softens: 'not bad' = good, 'a bit of a problem' = a big problem."
+    ],
+    "examples": [
+     {
+      "en": "It's not ideal.",
+      "es": "No es lo ideal (es un problema)."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Reading Oliver",
+    "setting": "Oliver comments on your plan.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "That's an interesting idea. Perhaps we could look at other options.",
+      "es": "Es una idea interesante. Quizás podríamos ver otras opciones."
+     },
+     {
+      "who": "Mafe",
+      "en": "I think he means he disagrees. I'll read between the lines.",
+      "es": "Creo que quiere decir que no está de acuerdo. Leeré entre líneas.",
+      "choices": [
+       {
+        "en": "I think he means he disagrees. I'll read between the lines.",
+        "ok": true,
+        "why": "Understatement."
+       },
+       {
+        "en": "He likes it a lot!",
+        "ok": false,
+        "why": "'Interesting' may mean no."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Ask him.",
+      "es": "Pregúntale."
+     },
+     {
+      "who": "Mafe",
+      "en": "Oliver, could you tell me what concerns you about the plan?",
+      "es": "Oliver, ¿me dices qué te preocupa del plan?",
+      "choices": [
+       {
+        "en": "Oliver, could you tell me what concerns you about the plan?",
+        "ok": true,
+        "why": "Ask politely."
+       },
+       {
+        "en": "Oliver, why you don't like the plan?",
+        "ok": false,
+        "why": "Polite indirect question."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w78l1"
+  },
+  {
+   "title": "Time and formality",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "In Germany, meetings start on the dot.",
+     "es": "En Alemania, las reuniones empiezan en punto.",
+     "note": "on the dot.",
+     "gap": "dot",
+     "id": "w78-in-germany-meetings-start"
+    },
+    {
+     "en": "Being five minutes late is considered rude.",
+     "es": "Llegar cinco minutos tarde se considera grosero.",
+     "note": "be considered.",
+     "gap": "rude",
+     "id": "w78-being-five-minutes-late"
+    },
+    {
+     "en": "Use titles until they invite you to use first names.",
+     "es": "Usa títulos hasta que te inviten a tutear.",
+     "note": "Formality.",
+     "gap": "titles",
+     "id": "w78-use-titles-until-they"
+    },
+    {
+     "en": "Small talk comes before business in Latin America.",
+     "es": "En Latinoamérica la charla va antes del negocio.",
+     "note": "Culture.",
+     "gap": "business",
+     "id": "w78-small-talk-comes-before"
+    },
+    {
+     "en": "In the US, people get straight to the point.",
+     "es": "En EE. UU. van directo al grano.",
+     "note": "straight to the point.",
+     "gap": "straight",
+     "id": "w78-in-the-us-people"
+    },
+    {
+     "en": "Neither way is better, just different.",
+     "es": "Ninguna forma es mejor, solo diferente.",
+     "note": "Neutral.",
+     "gap": "different",
+     "id": "w78-neither-way-is-better"
+    }
+   ],
+   "tip": {
+    "title": "Get to the point",
+    "body": [
+     "get (straight) to the point = ir al grano."
+    ],
+    "examples": [
+     {
+      "en": "Let's get to the point.",
+      "es": "Vamos al grano."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Advice for a trip",
+    "setting": "Tom is going to Germany.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Any tips for Germany?",
+      "es": "¿Consejos para Alemania?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Meetings start on the dot. Being five minutes late is considered rude.",
+      "es": "Las reuniones empiezan en punto. Llegar cinco minutos tarde es grosero.",
+      "choices": [
+       {
+        "en": "Meetings start on the dot. Being five minutes late is considered rude.",
+        "ok": true,
+        "why": "Culture."
+       },
+       {
+        "en": "Meetings start in the dot.",
+        "ok": false,
+        "why": "on the dot."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "And names?",
+      "es": "¿Y los nombres?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Use titles until they invite you to use first names.",
+      "es": "Usa títulos hasta que te inviten a tutear.",
+      "choices": [
+       {
+        "en": "Use titles until they invite you to use first names.",
+        "ok": true,
+        "why": "Formality."
+       },
+       {
+        "en": "Use titles until they will invite you.",
+        "ok": false,
+        "why": "until they invite."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w78l2"
+  },
+  {
+   "title": "Avoiding misunderstandings",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me make sure I understood correctly.",
+     "es": "Déjame asegurarme de que entendí bien.",
+     "note": "Check.",
+     "gap": "correctly",
+     "id": "w78-let-me-make-sure"
+    },
+    {
+     "en": "No offense intended.",
+     "es": "Sin ánimo de ofender.",
+     "note": "Soften.",
+     "gap": "offense",
+     "id": "w78-no-offense-intended"
+    },
+    {
+     "en": "I didn't mean it that way.",
+     "es": "No lo quise decir así.",
+     "note": "Repair.",
+     "gap": "mean",
+     "id": "w78-i-didn-t-mean"
+    },
+    {
+     "en": "Sorry if that came across as rude.",
+     "es": "Perdón si sonó grosero.",
+     "note": "come across.",
+     "gap": "rude",
+     "id": "w78-sorry-if-that-came"
+    },
+    {
+     "en": "Could you explain what that means here?",
+     "es": "¿Podrías explicar qué significa eso aquí?",
+     "note": "Ask culture.",
+     "gap": "explain",
+     "id": "w78-could-you-explain-what"
+    },
+    {
+     "en": "I appreciate you telling me.",
+     "es": "Te agradezco que me lo digas.",
+     "note": "appreciate + -ing.",
+     "gap": "appreciate",
+     "id": "w78-i-appreciate-you-telling"
+    }
+   ],
+   "tip": {
+    "title": "Appreciate",
+    "body": [
+     "appreciate + noun / -ing: I appreciate your help. I appreciate you telling me."
+    ],
+    "examples": [
+     {
+      "en": "I'd appreciate a reply.",
+      "es": "Agradecería una respuesta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A misunderstanding",
+    "setting": "Oliver seems upset.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Your email sounded a bit harsh.",
+      "es": "Tu correo sonó un poco duro."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry if that came across as rude. I didn't mean it that way.",
+      "es": "Perdón si sonó grosero. No lo quise decir así.",
+      "choices": [
+       {
+        "en": "Sorry if that came across as rude. I didn't mean it that way.",
+        "ok": true,
+        "why": "Repair."
+       },
+       {
+        "en": "Sorry if that came across rude.",
+        "ok": false,
+        "why": "came across as rude."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "No worries.",
+      "es": "Tranquila."
+     },
+     {
+      "who": "Mafe",
+      "en": "I appreciate you telling me.",
+      "es": "Te agradezco que me lo digas.",
+      "choices": [
+       {
+        "en": "I appreciate you telling me.",
+        "ok": true,
+        "why": "Gratitude."
+       },
+       {
+        "en": "I appreciate that you tell me.",
+        "ok": false,
+        "why": "I appreciate you telling me."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w78l3"
+  },
+  {
+   "title": "Working in global teams",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We're spread across four time zones.",
+     "es": "Estamos repartidos en cuatro husos horarios.",
+     "note": "time zones.",
+     "gap": "zones",
+     "id": "w78-we-re-spread-across"
+    },
+    {
+     "en": "Let's find a time that works for everyone.",
+     "es": "Busquemos una hora que les sirva a todos.",
+     "note": "works for.",
+     "gap": "everyone",
+     "id": "w78-let-s-find-a"
+    },
+    {
+     "en": "English is our common language.",
+     "es": "El inglés es nuestro idioma común.",
+     "note": "common.",
+     "gap": "common",
+     "id": "w78-english-is-our-common"
+    },
+    {
+     "en": "Speak slowly for non-native speakers.",
+     "es": "Habla despacio para los no nativos.",
+     "note": "non-native.",
+     "gap": "native",
+     "id": "w78-speak-slowly-for-non"
+    },
+    {
+     "en": "Avoid idioms in international emails.",
+     "es": "Evita modismos en correos internacionales.",
+     "note": "Clarity.",
+     "gap": "idioms",
+     "id": "w78-avoid-idioms-in-international"
+    },
+    {
+     "en": "Diversity makes us stronger.",
+     "es": "La diversidad nos hace más fuertes.",
+     "note": "Value.",
+     "gap": "Diversity",
+     "id": "w78-diversity-makes-us-stronger"
+    }
+   ],
+   "tip": {
+    "title": "Global English",
+    "body": [
+     "Use clear, simple English with international teams: short sentences, no slang."
+    ],
+    "examples": [
+     {
+      "en": "Keep it simple.",
+      "es": "Mantenlo simple."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Global kickoff",
+    "setting": "You lead a call with five countries.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Mornings are bad for Australia.",
+      "es": "Las mañanas son malas para Australia."
+     },
+     {
+      "who": "Mafe",
+      "en": "We're spread across four time zones. Let's find a time that works for everyone.",
+      "es": "Estamos en cuatro husos horarios. Busquemos una hora que sirva a todos.",
+      "choices": [
+       {
+        "en": "We're spread across four time zones. Let's find a time that works for everyone.",
+        "ok": true,
+        "why": "Inclusive."
+       },
+       {
+        "en": "Let's find a time that works to everyone.",
+        "ok": false,
+        "why": "works for everyone."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Good idea.",
+      "es": "Buena idea."
+     },
+     {
+      "who": "Mafe",
+      "en": "And let's avoid idioms. English is our common language, but not everyone's first.",
+      "es": "Y evitemos modismos. El inglés es común, pero no es la lengua materna de todos.",
+      "choices": [
+       {
+        "en": "And let's avoid idioms. English is our common language, but not everyone's first.",
+        "ok": true,
+        "why": "Clarity."
+       },
+       {
+        "en": "Let's avoid to use idioms.",
+        "ok": false,
+        "why": "avoid + -ing / avoid idioms."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w78l4"
+  }
+ ]
+}

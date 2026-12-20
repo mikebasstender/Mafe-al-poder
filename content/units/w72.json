@@ -1,0 +1,451 @@
+{
+ "id": "w72",
+ "title": "Coaching and mentoring",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Coaching questions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What would you like to achieve?",
+     "es": "¿Qué te gustaría lograr?",
+     "note": "Goal question.",
+     "gap": "achieve",
+     "id": "w72-what-would-you-like"
+    },
+    {
+     "en": "What's getting in the way?",
+     "es": "¿Qué te lo está impidiendo?",
+     "note": "Obstacle question.",
+     "gap": "way",
+     "id": "w72-what-s-getting-in"
+    },
+    {
+     "en": "What options do you have?",
+     "es": "¿Qué opciones tienes?",
+     "note": "Options.",
+     "gap": "options",
+     "id": "w72-what-options-do-you"
+    },
+    {
+     "en": "What would you do if you couldn't fail?",
+     "es": "¿Qué harías si no pudieras fallar?",
+     "note": "Powerful question.",
+     "gap": "fail",
+     "id": "w72-what-would-you-do"
+    },
+    {
+     "en": "What's the first small step?",
+     "es": "¿Cuál es el primer paso pequeño?",
+     "note": "Action.",
+     "gap": "step",
+     "id": "w72-what-s-the-first"
+    },
+    {
+     "en": "How will you know you've succeeded?",
+     "es": "¿Cómo sabrás que lo lograste?",
+     "note": "Success measure.",
+     "gap": "succeeded",
+     "id": "w72-how-will-you-know"
+    }
+   ],
+   "tip": {
+    "title": "Open questions",
+    "body": [
+     "Coaches ask open questions (what, how) instead of giving answers. Avoid why: it can sound like blame."
+    ],
+    "examples": [
+     {
+      "en": "What could you try?",
+      "es": "¿Qué podrías intentar?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Coaching Priya",
+    "setting": "Priya wants to grow.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "I want to become a manager, but I don't know how.",
+      "es": "Quiero ser gerente, pero no sé cómo."
+     },
+     {
+      "who": "Mafe",
+      "en": "What's getting in the way?",
+      "es": "¿Qué te lo está impidiendo?",
+      "choices": [
+       {
+        "en": "What's getting in the way?",
+        "ok": true,
+        "why": "Coaching question."
+       },
+       {
+        "en": "Why you are not a manager?",
+        "ok": false,
+        "why": "Open, not blaming."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "I'm afraid of speaking in meetings.",
+      "es": "Me da miedo hablar en reuniones."
+     },
+     {
+      "who": "Mafe",
+      "en": "What's the first small step you could take?",
+      "es": "¿Cuál es el primer pasito que podrías dar?",
+      "choices": [
+       {
+        "en": "What's the first small step you could take?",
+        "ok": true,
+        "why": "Action."
+       },
+       {
+        "en": "You must speak in meetings.",
+        "ok": false,
+        "why": "Ask, don't tell."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w72l1"
+  },
+  {
+   "title": "Active listening",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "So what I'm hearing is...",
+     "es": "Entonces lo que escucho es...",
+     "note": "Reflect.",
+     "gap": "hearing",
+     "id": "w72-so-what-i-m"
+    },
+    {
+     "en": "Tell me more about that.",
+     "es": "Cuéntame más de eso.",
+     "note": "Explore.",
+     "gap": "more",
+     "id": "w72-tell-me-more-about"
+    },
+    {
+     "en": "How did that make you feel?",
+     "es": "¿Cómo te hizo sentir eso?",
+     "note": "Feelings.",
+     "gap": "feel",
+     "id": "w72-how-did-that-make"
+    },
+    {
+     "en": "That must have been frustrating.",
+     "es": "Eso debió ser frustrante.",
+     "note": "Empathy.",
+     "gap": "frustrating",
+     "id": "w72-that-must-have-been"
+    },
+    {
+     "en": "Take your time.",
+     "es": "Tómate tu tiempo.",
+     "note": "Patience.",
+     "gap": "time",
+     "id": "w72-take-your-time"
+    },
+    {
+     "en": "I'm not here to judge.",
+     "es": "No estoy aquí para juzgar.",
+     "note": "Safety.",
+     "gap": "judge",
+     "id": "w72-i-m-not-here"
+    }
+   ],
+   "tip": {
+    "title": "Reflecting back",
+    "body": [
+     "Repeat the idea in your words: So what you're saying is... / It sounds like..."
+    ],
+    "examples": [
+     {
+      "en": "It sounds like you're tired.",
+      "es": "Suena a que estás cansada."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Listening to Tom",
+    "setting": "Tom is unhappy.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Nobody listens to my ideas.",
+      "es": "Nadie escucha mis ideas."
+     },
+     {
+      "who": "Mafe",
+      "en": "That must have been frustrating. Tell me more about that.",
+      "es": "Eso debió ser frustrante. Cuéntame más.",
+      "choices": [
+       {
+        "en": "That must have been frustrating. Tell me more about that.",
+        "ok": true,
+        "why": "Empathy."
+       },
+       {
+        "en": "That must be frustrated.",
+        "ok": false,
+        "why": "must have been frustrating."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "In meetings they always interrupt me.",
+      "es": "En las reuniones siempre me interrumpen."
+     },
+     {
+      "who": "Mafe",
+      "en": "So what I'm hearing is that you need space to speak.",
+      "es": "Entonces lo que escucho es que necesitas espacio para hablar.",
+      "choices": [
+       {
+        "en": "So what I'm hearing is that you need space to speak.",
+        "ok": true,
+        "why": "Reflect."
+       },
+       {
+        "en": "So what I'm listening is...",
+        "ok": false,
+        "why": "what I'm hearing."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w72l2"
+  },
+  {
+   "title": "Mentoring",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "When I was in your position, I made the same mistake.",
+     "es": "Cuando estaba en tu posición, cometí el mismo error.",
+     "note": "Share experience.",
+     "gap": "position",
+     "id": "w72-when-i-was-in"
+    },
+    {
+     "en": "Can I share something that worked for me?",
+     "es": "¿Te puedo compartir algo que me funcionó?",
+     "note": "Ask permission.",
+     "gap": "worked",
+     "id": "w72-can-i-share-something"
+    },
+    {
+     "en": "Don't be too hard on yourself.",
+     "es": "No seas tan dura contigo misma.",
+     "note": "be hard on.",
+     "gap": "hard",
+     "id": "w72-don-t-be-too"
+    },
+    {
+     "en": "You have what it takes.",
+     "es": "Tienes lo que se necesita.",
+     "note": "Encourage.",
+     "gap": "takes",
+     "id": "w72-you-have-what-it"
+    },
+    {
+     "en": "Let's check in every two weeks.",
+     "es": "Revisemos cada dos semanas.",
+     "note": "check in.",
+     "gap": "check",
+     "id": "w72-let-s-check-in"
+    },
+    {
+     "en": "I'm proud of how far you've come.",
+     "es": "Estoy orgullosa de lo lejos que has llegado.",
+     "note": "Praise.",
+     "gap": "proud",
+     "id": "w72-i-m-proud-of"
+    }
+   ],
+   "tip": {
+    "title": "Be hard on",
+    "body": [
+     "be hard on someone = ser duro con. Don't be hard on yourself."
+    ],
+    "examples": [
+     {
+      "en": "He's too hard on his team.",
+      "es": "Es muy duro con su equipo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Mentor session",
+    "setting": "Priya made a mistake.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "I messed up the presentation.",
+      "es": "Arruiné la presentación."
+     },
+     {
+      "who": "Mafe",
+      "en": "Don't be too hard on yourself. When I was in your position, I made the same mistake.",
+      "es": "No seas dura contigo. Cuando estaba en tu lugar, cometí el mismo error.",
+      "choices": [
+       {
+        "en": "Don't be too hard on yourself. When I was in your position, I made the same mistake.",
+        "ok": true,
+        "why": "Mentoring."
+       },
+       {
+        "en": "Don't be too hard with yourself.",
+        "ok": false,
+        "why": "hard on yourself."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Really?",
+      "es": "¿En serio?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Really. You have what it takes. Let's check in every two weeks.",
+      "es": "En serio. Tienes lo que se necesita. Revisemos cada dos semanas.",
+      "choices": [
+       {
+        "en": "Really. You have what it takes. Let's check in every two weeks.",
+        "ok": true,
+        "why": "Support."
+       },
+       {
+        "en": "You have what it needs.",
+        "ok": false,
+        "why": "what it takes."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w72l3"
+  },
+  {
+   "title": "Development plans",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let's set some goals for this year.",
+     "es": "Pongamos algunas metas para este año.",
+     "note": "set goals.",
+     "gap": "goals",
+     "id": "w72-let-s-set-some"
+    },
+    {
+     "en": "Goals should be specific and measurable.",
+     "es": "Las metas deben ser específicas y medibles.",
+     "note": "SMART.",
+     "gap": "measurable",
+     "id": "w72-goals-should-be-specific"
+    },
+    {
+     "en": "What skills do you want to develop?",
+     "es": "¿Qué habilidades quieres desarrollar?",
+     "note": "develop.",
+     "gap": "develop",
+     "id": "w72-what-skills-do-you"
+    },
+    {
+     "en": "I'll give you more responsibility.",
+     "es": "Te daré más responsabilidad.",
+     "note": "Growth.",
+     "gap": "responsibility",
+     "id": "w72-i-ll-give-you"
+    },
+    {
+     "en": "You'll shadow me in the next audit.",
+     "es": "Me acompañarás en la próxima auditoría.",
+     "note": "shadow = acompañar para aprender.",
+     "gap": "shadow",
+     "id": "w72-you-ll-shadow-me"
+    },
+    {
+     "en": "Let's review your progress in June.",
+     "es": "Revisemos tu avance en junio.",
+     "note": "Review.",
+     "gap": "progress",
+     "id": "w72-let-s-review-your"
+    }
+   ],
+   "tip": {
+    "title": "Shadow",
+    "body": [
+     "shadow someone = acompañar a alguien para aprender de su trabajo."
+    ],
+    "examples": [
+     {
+      "en": "New staff shadow senior inspectors.",
+      "es": "El personal nuevo acompaña a los inspectores sénior."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Annual review",
+    "setting": "You meet Priya for her plan.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "What's next for me?",
+      "es": "¿Qué sigue para mí?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Let's set some goals. They should be specific and measurable.",
+      "es": "Pongamos metas. Deben ser específicas y medibles.",
+      "choices": [
+       {
+        "en": "Let's set some goals. They should be specific and measurable.",
+        "ok": true,
+        "why": "Goals."
+       },
+       {
+        "en": "Let's put some goals.",
+        "ok": false,
+        "why": "set goals."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Can I learn auditing?",
+      "es": "¿Puedo aprender auditoría?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. You'll shadow me in the next audit.",
+      "es": "Sí. Me acompañarás en la próxima auditoría.",
+      "choices": [
+       {
+        "en": "Yes. You'll shadow me in the next audit.",
+        "ok": true,
+        "why": "shadow."
+       },
+       {
+        "en": "You'll follow me like a shadow.",
+        "ok": false,
+        "why": "You'll shadow me."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w72l4"
+  }
+ ]
+}

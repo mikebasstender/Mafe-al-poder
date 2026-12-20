@@ -14,7 +14,7 @@ for f in glob.glob(R+'content/units/[uw]*.json'):
         tp=l.get('tip')
         if tp:
             for e in tp.get('examples',[]): other.add(norm(e['en']))
-    for p in u['chapter']['paragraphs']: other.add(norm(p['en']))
+    for p in (u.get('chapter') or {}).get('paragraphs', []): other.add(norm(p['en']))
 c=json.load(open(R+'content/course.json'))
 for sp in c.get('specials',[]):
     for p in sp['phrases']: phr.add(norm(p['en']))

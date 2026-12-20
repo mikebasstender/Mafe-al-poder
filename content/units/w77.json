@@ -1,0 +1,446 @@
+{
+ "id": "w77",
+ "title": "Crisis communication",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "First statements",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We are aware of the incident.",
+     "es": "Estamos al tanto del incidente.",
+     "note": "Official statement.",
+     "gap": "aware",
+     "id": "w77-we-are-aware-of"
+    },
+    {
+     "en": "Our priority is the safety of our people.",
+     "es": "Nuestra prioridad es la seguridad de nuestra gente.",
+     "note": "Priority.",
+     "gap": "priority",
+     "id": "w77-our-priority-is-the"
+    },
+    {
+     "en": "Emergency services are on site.",
+     "es": "Los servicios de emergencia están en el lugar.",
+     "note": "Facts.",
+     "gap": "site",
+     "id": "w77-emergency-services-are-on"
+    },
+    {
+     "en": "We will provide updates as soon as possible.",
+     "es": "Daremos actualizaciones lo antes posible.",
+     "note": "Promise.",
+     "gap": "updates",
+     "id": "w77-we-will-provide-updates"
+    },
+    {
+     "en": "It is too early to speculate.",
+     "es": "Es muy pronto para especular.",
+     "note": "Avoid guesses.",
+     "gap": "speculate",
+     "id": "w77-it-is-too-early"
+    },
+    {
+     "en": "Our thoughts are with the families.",
+     "es": "Nuestros pensamientos están con las familias.",
+     "note": "Empathy.",
+     "gap": "thoughts",
+     "id": "w77-our-thoughts-are-with"
+    }
+   ],
+   "tip": {
+    "title": "Crisis rules",
+    "body": [
+     "Facts only, empathy, priorities, next update. Never guess."
+    ],
+    "examples": [
+     {
+      "en": "We will update you at 6 p.m.",
+      "es": "Les actualizaremos a las 6 p.m."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Press call",
+    "setting": "A journalist calls after a fire.",
+    "lines": [
+     {
+      "who": "Journalist",
+      "en": "What caused the fire?",
+      "es": "¿Qué causó el incendio?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It is too early to speculate. Our priority is the safety of our people.",
+      "es": "Es muy pronto para especular. Nuestra prioridad es la seguridad de la gente.",
+      "choices": [
+       {
+        "en": "It is too early to speculate. Our priority is the safety of our people.",
+        "ok": true,
+        "why": "Crisis rule."
+       },
+       {
+        "en": "I think it was the electrician's fault.",
+        "ok": false,
+        "why": "Never guess."
+       }
+      ]
+     },
+     {
+      "who": "Journalist",
+      "en": "Were people hurt?",
+      "es": "¿Hubo heridos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Emergency services are on site. We will provide updates as soon as possible.",
+      "es": "Los servicios de emergencia están allí. Daremos actualizaciones pronto.",
+      "choices": [
+       {
+        "en": "Emergency services are on site. We will provide updates as soon as possible.",
+        "ok": true,
+        "why": "Facts + promise."
+       },
+       {
+        "en": "Emergency services are in the site.",
+        "ok": false,
+        "why": "on site."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w77l1"
+  },
+  {
+   "title": "Impersonal passive",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It is believed that the fire started in the kitchen.",
+     "es": "Se cree que el fuego empezó en la cocina.",
+     "note": "It is believed that.",
+     "gap": "believed",
+     "id": "w77-it-is-believed-that"
+    },
+    {
+     "en": "It has been confirmed that nobody died.",
+     "es": "Se confirmó que nadie murió.",
+     "note": "Present perfect passive.",
+     "gap": "confirmed",
+     "id": "w77-it-has-been-confirmed"
+    },
+    {
+     "en": "Two workers are reported to be injured.",
+     "es": "Se informa que hay dos trabajadores heridos.",
+     "note": "be reported to.",
+     "gap": "reported",
+     "id": "w77-two-workers-are-reported"
+    },
+    {
+     "en": "The cause is thought to be electrical.",
+     "es": "Se piensa que la causa es eléctrica.",
+     "note": "be thought to.",
+     "gap": "thought",
+     "id": "w77-the-cause-is-thought"
+    },
+    {
+     "en": "It is expected that operations will resume tomorrow.",
+     "es": "Se espera que las operaciones se reanuden mañana.",
+     "note": "It is expected.",
+     "gap": "resume",
+     "id": "w77-it-is-expected-that"
+    },
+    {
+     "en": "The area is said to be safe now.",
+     "es": "Se dice que el área ya es segura.",
+     "note": "be said to.",
+     "gap": "safe",
+     "id": "w77-the-area-is-said"
+    }
+   ],
+   "tip": {
+    "title": "Impersonal passive",
+    "body": [
+     "It is believed/said/reported that... / X is believed/said to be... Formal and careful."
+    ],
+    "examples": [
+     {
+      "en": "He is said to be the best.",
+      "es": "Se dice que es el mejor."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Second update",
+    "setting": "Two hours later.",
+    "lines": [
+     {
+      "who": "Journalist",
+      "en": "Any news?",
+      "es": "¿Novedades?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It has been confirmed that nobody died. Two workers are reported to be injured.",
+      "es": "Se confirmó que nadie murió. Se informa que hay dos heridos.",
+      "choices": [
+       {
+        "en": "It has been confirmed that nobody died. Two workers are reported to be injured.",
+        "ok": true,
+        "why": "Impersonal passive."
+       },
+       {
+        "en": "It has confirmed that nobody died.",
+        "ok": false,
+        "why": "It has been confirmed."
+       }
+      ]
+     },
+     {
+      "who": "Journalist",
+      "en": "And the cause?",
+      "es": "¿Y la causa?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The cause is thought to be electrical, but it is under investigation.",
+      "es": "Se piensa que la causa es eléctrica, pero está en investigación.",
+      "choices": [
+       {
+        "en": "The cause is thought to be electrical, but it is under investigation.",
+        "ok": true,
+        "why": "Careful."
+       },
+       {
+        "en": "The cause is thought that electrical.",
+        "ok": false,
+        "why": "is thought to be."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w77l2"
+  },
+  {
+   "title": "Internal communication",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Please do not talk to the media.",
+     "es": "Por favor no hablen con los medios.",
+     "note": "Instruction.",
+     "gap": "media",
+     "id": "w77-please-do-not-talk"
+    },
+    {
+     "en": "All questions should be directed to me.",
+     "es": "Todas las preguntas deben dirigirse a mí.",
+     "note": "Passive modal.",
+     "gap": "directed",
+     "id": "w77-all-questions-should-be"
+    },
+    {
+     "en": "We'll hold a briefing at 5 p.m.",
+     "es": "Haremos una reunión informativa a las 5 p.m.",
+     "note": "hold a briefing.",
+     "gap": "briefing",
+     "id": "w77-we-ll-hold-a"
+    },
+    {
+     "en": "Counseling is available for anyone who needs it.",
+     "es": "Hay apoyo psicológico para quien lo necesite.",
+     "note": "Care.",
+     "gap": "Counseling",
+     "id": "w77-counseling-is-available-for"
+    },
+    {
+     "en": "Rumors spread fast, so stick to the facts.",
+     "es": "Los rumores se riegan rápido; cíñanse a los hechos.",
+     "note": "stick to.",
+     "gap": "Rumors",
+     "id": "w77-rumors-spread-fast-so"
+    },
+    {
+     "en": "Thank you for staying calm.",
+     "es": "Gracias por mantener la calma.",
+     "note": "Thanks.",
+     "gap": "calm",
+     "id": "w77-thank-you-for-staying"
+    }
+   ],
+   "tip": {
+    "title": "Stick to",
+    "body": [
+     "stick to = ceñirse a: stick to the facts, stick to the plan."
+    ],
+    "examples": [
+     {
+      "en": "Stick to the plan.",
+      "es": "Síganse al plan."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Staff briefing",
+    "setting": "You speak to all employees.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Please do not talk to the media. All questions should be directed to me.",
+      "es": "No hablen con los medios. Todas las preguntas deben dirigirse a mí.",
+      "choices": [
+       {
+        "en": "Please do not talk to the media. All questions should be directed to me.",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "All questions should direct to me.",
+        "ok": false,
+        "why": "should be directed."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Some people are scared.",
+      "es": "Algunos tienen miedo."
+     },
+     {
+      "who": "Mafe",
+      "en": "Counseling is available for anyone who needs it. And stick to the facts: rumors spread fast.",
+      "es": "Hay apoyo psicológico. Y cíñanse a los hechos: los rumores vuelan.",
+      "choices": [
+       {
+        "en": "Counseling is available for anyone who needs it. And stick to the facts: rumors spread fast.",
+        "ok": true,
+        "why": "Care."
+       },
+       {
+        "en": "Stick at the facts.",
+        "ok": false,
+        "why": "stick to."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w77l3"
+  },
+  {
+   "title": "After the crisis",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We take full responsibility.",
+     "es": "Asumimos toda la responsabilidad.",
+     "note": "Accountability.",
+     "gap": "responsibility",
+     "id": "w77-we-take-full-responsibility"
+    },
+    {
+     "en": "Lessons have been learned.",
+     "es": "Se aprendieron lecciones.",
+     "note": "Passive.",
+     "gap": "Lessons",
+     "id": "w77-lessons-have-been-learned"
+    },
+    {
+     "en": "We are reviewing all our procedures.",
+     "es": "Estamos revisando todos los procedimientos.",
+     "note": "Action.",
+     "gap": "reviewing",
+     "id": "w77-we-are-reviewing-all"
+    },
+    {
+     "en": "An independent investigation will be carried out.",
+     "es": "Se hará una investigación independiente.",
+     "note": "Passive.",
+     "gap": "independent",
+     "id": "w77-an-independent-investigation-will"
+    },
+    {
+     "en": "We are committed to transparency.",
+     "es": "Estamos comprometidos con la transparencia.",
+     "note": "committed to.",
+     "gap": "transparency",
+     "id": "w77-we-are-committed-to"
+    },
+    {
+     "en": "Trust is earned, not given.",
+     "es": "La confianza se gana, no se regala.",
+     "note": "Saying.",
+     "gap": "earned",
+     "id": "w77-trust-is-earned-not"
+    }
+   ],
+   "tip": {
+    "title": "Committed to",
+    "body": [
+     "be committed to + noun/-ing: We're committed to improving."
+    ],
+    "examples": [
+     {
+      "en": "We're committed to safety.",
+      "es": "Estamos comprometidos con la seguridad."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Final statement",
+    "setting": "A week later, a press conference.",
+    "lines": [
+     {
+      "who": "Journalist",
+      "en": "What will you do now?",
+      "es": "¿Qué harán ahora?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We take full responsibility. An independent investigation will be carried out.",
+      "es": "Asumimos toda la responsabilidad. Se hará una investigación independiente.",
+      "choices": [
+       {
+        "en": "We take full responsibility. An independent investigation will be carried out.",
+        "ok": true,
+        "why": "Accountability."
+       },
+       {
+        "en": "We take all the responsibilities.",
+        "ok": false,
+        "why": "full responsibility."
+       }
+      ]
+     },
+     {
+      "who": "Journalist",
+      "en": "Can people trust you?",
+      "es": "¿Pueden confiar en ustedes?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We are committed to transparency. Trust is earned, not given.",
+      "es": "Estamos comprometidos con la transparencia. La confianza se gana.",
+      "choices": [
+       {
+        "en": "We are committed to transparency. Trust is earned, not given.",
+        "ok": true,
+        "why": "Values."
+       },
+       {
+        "en": "We are committed with transparency.",
+        "ok": false,
+        "why": "committed to."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w77l4"
+  }
+ ]
+}
