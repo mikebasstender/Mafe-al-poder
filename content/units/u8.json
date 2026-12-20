@@ -1,0 +1,519 @@
+{
+ "id": "u8",
+ "title": "Protective equipment",
+ "chapter": {
+  "kicker": "Capítulo 8, Gear Up",
+  "title": "Equipo completo",
+  "paragraphs": [
+   {
+    "en": "The chief calls a meeting. \"We must protect ourselves.\"",
+    "es": "El jefe convoca una reunión. \"Debemos protegernos.\""
+   },
+   {
+    "en": "Mafe explains the rules. Everyone must wear gloves and goggles.",
+    "es": "Mafe explica las reglas. Todos deben usar guantes y gafas."
+   },
+   {
+    "en": "\"You mustn't go to the garage alone,\" she says.",
+    "es": "\"No deben ir solos al garaje\", dice ella."
+   },
+   {
+    "en": "Dr. Kim has to wear a mask in the lab all the time.",
+    "es": "El Dr. Kim tiene que usar mascarilla en el laboratorio todo el tiempo."
+   },
+   {
+    "en": "Nobody complains. They saw Sam's eyes on the camera.",
+    "es": "Nadie se queja. Vieron los ojos de Sam en la cámara."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué deben usar todos?",
+    "options": [
+     "Guantes y gafas",
+     "Botas",
+     "Cascos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué está prohibido?",
+    "options": [
+     "Comer en el laboratorio",
+     "Ir solos al garaje",
+     "Usar el radio"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué tiene que usar el Dr. Kim?",
+    "options": [
+     "Guantes",
+     "Mascarilla",
+     "Casco"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "PPE",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Wear safety goggles.",
+     "es": "Usa gafas de seguridad.",
+     "note": "goggles = gafas de seguridad.",
+     "gap": "goggles",
+     "id": "u8-wear-safety-goggles"
+    },
+    {
+     "en": "Put on your gloves.",
+     "es": "Ponte los guantes.",
+     "note": "gloves = guantes.",
+     "gap": "gloves",
+     "id": "u8-put-on-your-gloves"
+    },
+    {
+     "en": "You need safety boots.",
+     "es": "Necesitas botas de seguridad.",
+     "note": "boots = botas.",
+     "gap": "boots",
+     "id": "u8-you-need-safety-boots"
+    },
+    {
+     "en": "Use ear protection in this area.",
+     "es": "Usa protección auditiva en esta área.",
+     "note": "ear protection, earplugs = tapones.",
+     "gap": "ear",
+     "id": "u8-use-ear-protection-in"
+    },
+    {
+     "en": "Wear a high-visibility vest.",
+     "es": "Usa un chaleco reflectivo.",
+     "note": "high-visibility vest = chaleco reflectivo.",
+     "gap": "vest",
+     "id": "u8-wear-a-high-visibility"
+    },
+    {
+     "en": "This mask protects you from dust.",
+     "es": "Esta mascarilla te protege del polvo.",
+     "note": "protect from = proteger de.",
+     "gap": "dust",
+     "id": "u8-this-mask-protects-you"
+    }
+   ],
+   "tip": {
+    "title": "Wear y put on",
+    "body": [
+     "wear = llevar puesto (estado): She wears a helmet.",
+     "put on = ponerse (acción): Put on your helmet."
+    ],
+    "examples": [
+     {
+      "en": "Put on your gloves.",
+      "es": "Ponte los guantes."
+     },
+     {
+      "en": "I always wear boots.",
+      "es": "Siempre uso botas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Entrada al laboratorio",
+    "setting": "Revisas el EPP de Dr. Kim.",
+    "lines": [
+     {
+      "who": "Dr. Kim",
+      "en": "Can I go in now?",
+      "es": "¿Puedo entrar ya?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Not yet. Put on your gloves and wear safety goggles.",
+      "es": "Todavía no. Ponte los guantes y usa gafas de seguridad.",
+      "choices": [
+       {
+        "en": "Not yet. Put on your gloves and wear safety goggles.",
+        "ok": true,
+        "why": "Instrucciones claras."
+       },
+       {
+        "en": "Not yet. Put your gloves.",
+        "ok": false,
+        "why": "Es put on."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "Do I need a mask?",
+      "es": "¿Necesito mascarilla?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. This mask protects you from dust.",
+      "es": "Sí. Esta mascarilla te protege del polvo.",
+      "choices": [
+       {
+        "en": "Yes. This mask protects you from dust.",
+        "ok": true,
+        "why": "protect from."
+       },
+       {
+        "en": "Yes. This mask protect you of dust.",
+        "ok": false,
+        "why": "protects (it) y from."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u8l1"
+  },
+  {
+   "title": "Must and mustn't",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "You must wear a hard hat.",
+     "es": "Debes usar casco.",
+     "note": "must = obligación fuerte (regla).",
+     "gap": "must",
+     "id": "u8-you-must-wear-a"
+    },
+    {
+     "en": "You mustn't smoke here.",
+     "es": "No debes fumar aquí.",
+     "note": "mustn't = prohibido.",
+     "gap": "smoke",
+     "id": "u8-you-mustn-t-smoke"
+    },
+    {
+     "en": "Visitors must sign in.",
+     "es": "Los visitantes deben registrarse.",
+     "note": "sign in = registrarse.",
+     "gap": "sign",
+     "id": "u8-visitors-must-sign-in"
+    },
+    {
+     "en": "You mustn't run in the hall.",
+     "es": "No debes correr en el pasillo.",
+     "note": "mustn't + verbo base.",
+     "gap": "run",
+     "id": "u8-you-mustn-t-run"
+    },
+    {
+     "en": "Workers must report all incidents.",
+     "es": "Los trabajadores deben reportar todos los incidentes.",
+     "note": "incident = incidente.",
+     "gap": "report",
+     "id": "u8-workers-must-report-all"
+    },
+    {
+     "en": "You must keep exits clear.",
+     "es": "Debes mantener las salidas despejadas.",
+     "note": "keep clear = mantener despejado.",
+     "gap": "clear",
+     "id": "u8-you-must-keep-exits"
+    }
+   ],
+   "tip": {
+    "title": "Must y mustn't",
+    "body": [
+     "must + verbo base = obligación: You must wear gloves.",
+     "mustn't + verbo base = prohibición: You mustn't eat here."
+    ],
+    "examples": [
+     {
+      "en": "You must stop.",
+      "es": "Debes parar."
+     },
+     {
+      "en": "You mustn't touch it.",
+      "es": "No debes tocarlo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Charla de seguridad",
+    "setting": "Das la charla diaria de 5 minutos.",
+    "lines": [
+     {
+      "who": "Laura",
+      "en": "What are the rules today?",
+      "es": "¿Cuáles son las reglas hoy?"
+     },
+     {
+      "who": "Mafe",
+      "en": "You must wear a hard hat and you mustn't run in the hall.",
+      "es": "Deben usar casco y no deben correr en el pasillo.",
+      "choices": [
+       {
+        "en": "You must wear a hard hat and you mustn't run in the hall.",
+        "ok": true,
+        "why": "Obligación y prohibición."
+       },
+       {
+        "en": "You must to wear a hard hat.",
+        "ok": false,
+        "why": "Sin to después de must."
+       }
+      ]
+     },
+     {
+      "who": "Laura",
+      "en": "And visitors?",
+      "es": "¿Y los visitantes?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Visitors must sign in.",
+      "es": "Los visitantes deben registrarse.",
+      "choices": [
+       {
+        "en": "Visitors must sign in.",
+        "ok": true,
+        "why": "must + verbo base."
+       },
+       {
+        "en": "Visitors musts sign in.",
+        "ok": false,
+        "why": "must nunca cambia."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u8l2"
+  },
+  {
+   "title": "Have to",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I have to check the equipment.",
+     "es": "Tengo que revisar el equipo.",
+     "note": "have to = tener que.",
+     "gap": "check",
+     "id": "u8-i-have-to-check"
+    },
+    {
+     "en": "She has to train the new workers.",
+     "es": "Ella tiene que capacitar a los nuevos.",
+     "note": "he/she has to.",
+     "gap": "has",
+     "id": "u8-she-has-to-train"
+    },
+    {
+     "en": "Do I have to wear this?",
+     "es": "¿Tengo que usar esto?",
+     "note": "Pregunta: Do I have to...?",
+     "gap": "have",
+     "id": "u8-do-i-have-to"
+    },
+    {
+     "en": "You don't have to come.",
+     "es": "No tienes que venir.",
+     "note": "don't have to = no es necesario (no es prohibido).",
+     "gap": "don't",
+     "id": "u8-you-don-t-have"
+    },
+    {
+     "en": "We have to finish today.",
+     "es": "Tenemos que terminar hoy.",
+     "note": "have to + verbo base.",
+     "gap": "finish",
+     "id": "u8-we-have-to-finish"
+    },
+    {
+     "en": "The equipment has to be inspected.",
+     "es": "El equipo tiene que ser inspeccionado.",
+     "note": "has to be + participio.",
+     "gap": "inspected",
+     "id": "u8-the-equipment-has-to"
+    }
+   ],
+   "tip": {
+    "title": "Mustn't vs don't have to",
+    "body": [
+     "mustn't = está prohibido.",
+     "don't have to = no es necesario, puedes si quieres."
+    ],
+    "examples": [
+     {
+      "en": "You mustn't enter.",
+      "es": "Está prohibido entrar."
+     },
+     {
+      "en": "You don't have to enter.",
+      "es": "No es necesario que entres."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Reunión de turno",
+    "setting": "Organizas las tareas del día.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "What do you have to do today?",
+      "es": "¿Qué tienes que hacer hoy?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I have to check the equipment.",
+      "es": "Tengo que revisar el equipo.",
+      "choices": [
+       {
+        "en": "I have to check the equipment.",
+        "ok": true,
+        "why": "have to + verbo."
+       },
+       {
+        "en": "I have check the equipment.",
+        "ok": false,
+        "why": "Falta to: have to check."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Does Laura have to help you?",
+      "es": "¿Laura tiene que ayudarte?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No, she doesn't have to. I can do it.",
+      "es": "No, no tiene que hacerlo. Yo puedo.",
+      "choices": [
+       {
+        "en": "No, she doesn't have to. I can do it.",
+        "ok": true,
+        "why": "doesn't have to = no es necesario."
+       },
+       {
+        "en": "No, she mustn't. I can do it.",
+        "ok": false,
+        "why": "mustn't sería prohibido."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u8l3"
+  },
+  {
+   "title": "Safety talk",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Good morning, everyone.",
+     "es": "Buenos días a todos.",
+     "note": "Apertura de charla.",
+     "gap": "everyone",
+     "id": "u8-good-morning-everyone"
+    },
+    {
+     "en": "Today's topic is hand safety.",
+     "es": "El tema de hoy es la seguridad de las manos.",
+     "note": "topic = tema.",
+     "gap": "topic",
+     "id": "u8-today-s-topic-is"
+    },
+    {
+     "en": "Most hand injuries are preventable.",
+     "es": "La mayoría de lesiones en manos son prevenibles.",
+     "note": "most = la mayoría.",
+     "gap": "preventable",
+     "id": "u8-most-hand-injuries-are"
+    },
+    {
+     "en": "Always use the right gloves.",
+     "es": "Siempre usa los guantes correctos.",
+     "note": "right = correcto.",
+     "gap": "right",
+     "id": "u8-always-use-the-right"
+    },
+    {
+     "en": "Any questions?",
+     "es": "¿Alguna pregunta?",
+     "note": "Cierre.",
+     "gap": "questions",
+     "id": "u8-any-questions"
+    },
+    {
+     "en": "Thank you for your attention.",
+     "es": "Gracias por su atención.",
+     "note": "Cierre formal.",
+     "gap": "attention",
+     "id": "u8-thank-you-for-your"
+    }
+   ],
+   "tip": {
+    "title": "Estructura de una charla de 5 minutos",
+    "body": [
+     "1. Saludo y tema. 2. Por qué importa. 3. Dos o tres reglas. 4. Preguntas y cierre."
+    ],
+    "examples": [
+     {
+      "en": "Today's topic is fire safety.",
+      "es": "El tema de hoy es seguridad contra incendios."
+     },
+     {
+      "en": "Any questions?",
+      "es": "¿Alguna pregunta?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Tu primera charla",
+    "setting": "Das la charla de seguridad al equipo.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Good morning, everyone. Today's topic is hand safety.",
+      "es": "Buenos días a todos. El tema de hoy es la seguridad de las manos.",
+      "choices": [
+       {
+        "en": "Good morning, everyone. Today's topic is hand safety.",
+        "ok": true,
+        "why": "Apertura clara."
+       },
+       {
+        "en": "Good morning, everybody's. Today topic is hand safety.",
+        "ok": false,
+        "why": "everyone y Today's."
+       }
+      ]
+     },
+     {
+      "who": "Sam",
+      "en": "Why is it important?",
+      "es": "¿Por qué es importante?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Because most hand injuries are preventable. Always use the right gloves.",
+      "es": "Porque la mayoría de lesiones son prevenibles. Usa siempre los guantes correctos.",
+      "choices": [
+       {
+        "en": "Because most hand injuries are preventable. Always use the right gloves.",
+        "ok": true,
+        "why": "Por qué + regla."
+       },
+       {
+        "en": "Because the most hand injuries are preventable.",
+        "ok": false,
+        "why": "Sin the: most hand injuries."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u8l4"
+  }
+ ]
+}

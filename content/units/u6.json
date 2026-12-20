@@ -1,0 +1,529 @@
+{
+ "id": "u6",
+ "title": "The station",
+ "chapter": {
+  "kicker": "Capítulo 6, The Map",
+  "title": "El mapa de la estación",
+  "paragraphs": [
+   {
+    "en": "Mafe draws a map of the station.",
+    "es": "Mafe dibuja un mapa de la estación."
+   },
+   {
+    "en": "There is a lab, a kitchen, a garage and twelve rooms.",
+    "es": "Hay un laboratorio, una cocina, un garaje y doce cuartos."
+   },
+   {
+    "en": "The garage is next to the kitchen. That is a problem.",
+    "es": "El garaje está al lado de la cocina. Eso es un problema."
+   },
+   {
+    "en": "There are two exits, but one exit is behind the garage.",
+    "es": "Hay dos salidas, pero una salida está detrás del garaje."
+   },
+   {
+    "en": "\"We need a new plan,\" says Mafe.",
+    "es": "\"Necesitamos un plan nuevo\", dice Mafe."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué está al lado de la cocina?",
+    "options": [
+     "El laboratorio",
+     "El garaje",
+     "La salida"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Cuántas salidas hay?",
+    "options": [
+     "Una",
+     "Dos",
+     "Tres"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Dónde está una de las salidas?",
+    "options": [
+     "Detrás del garaje",
+     "En la cocina",
+     "En el laboratorio"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "There is, there are",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "There is a fire extinguisher in the hall.",
+     "es": "Hay un extintor en el pasillo.",
+     "note": "There is = hay (singular).",
+     "gap": "extinguisher",
+     "id": "u6-there-is-a-fire"
+    },
+    {
+     "en": "There are two emergency exits.",
+     "es": "Hay dos salidas de emergencia.",
+     "note": "There are = hay (plural).",
+     "gap": "exits",
+     "id": "u6-there-are-two-emergency"
+    },
+    {
+     "en": "Is there a first aid kit?",
+     "es": "¿Hay un botiquín?",
+     "note": "Pregunta: Is there...? / Are there...?",
+     "gap": "there",
+     "id": "u6-is-there-a-first"
+    },
+    {
+     "en": "There isn't a fire alarm here.",
+     "es": "No hay alarma de incendio aquí.",
+     "note": "Negación: There isn't / There aren't.",
+     "gap": "alarm",
+     "id": "u6-there-isn-t-a"
+    },
+    {
+     "en": "There are no signs on the wall.",
+     "es": "No hay señales en la pared.",
+     "note": "there are no = no hay ninguno.",
+     "gap": "signs",
+     "id": "u6-there-are-no-signs"
+    },
+    {
+     "en": "How many people are there?",
+     "es": "¿Cuántas personas hay?",
+     "note": "How many + plural.",
+     "gap": "many",
+     "id": "u6-how-many-people-are"
+    }
+   ],
+   "tip": {
+    "title": "Hay en inglés",
+    "body": [
+     "There is + singular, There are + plural.",
+     "Pregunta: Is there? Are there? Negación: There isn't, There aren't."
+    ],
+    "examples": [
+     {
+      "en": "There is a door.",
+      "es": "Hay una puerta."
+     },
+     {
+      "en": "Are there any exits?",
+      "es": "¿Hay salidas?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Recorrido con el jefe",
+    "setting": "Revisas el pasillo principal.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "Is there a fire extinguisher here?",
+      "es": "¿Hay un extintor aquí?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, there is one in the hall.",
+      "es": "Sí, hay uno en el pasillo.",
+      "choices": [
+       {
+        "en": "Yes, there is one in the hall.",
+        "ok": true,
+        "why": "Singular: there is."
+       },
+       {
+        "en": "Yes, there are one in the hall.",
+        "ok": false,
+        "why": "Uno = singular: there is."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "And emergency exits?",
+      "es": "¿Y salidas de emergencia?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There are two emergency exits.",
+      "es": "Hay dos salidas de emergencia.",
+      "choices": [
+       {
+        "en": "There are two emergency exits.",
+        "ok": true,
+        "why": "Plural: there are."
+       },
+       {
+        "en": "There is two emergency exits.",
+        "ok": false,
+        "why": "Dos = plural: there are."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u6l1"
+  },
+  {
+   "title": "Where is it?",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The exit is next to the kitchen.",
+     "es": "La salida está al lado de la cocina.",
+     "note": "next to = al lado de.",
+     "gap": "next",
+     "id": "u6-the-exit-is-next"
+    },
+    {
+     "en": "The kit is behind the door.",
+     "es": "El botiquín está detrás de la puerta.",
+     "note": "behind = detrás de.",
+     "gap": "behind",
+     "id": "u6-the-kit-is-behind"
+    },
+    {
+     "en": "The alarm is in front of the stairs.",
+     "es": "La alarma está frente a las escaleras.",
+     "note": "in front of = frente a.",
+     "gap": "front",
+     "id": "u6-the-alarm-is-in"
+    },
+    {
+     "en": "The office is between the lab and the garage.",
+     "es": "La oficina está entre el laboratorio y el garaje.",
+     "note": "between = entre (dos cosas).",
+     "gap": "between",
+     "id": "u6-the-office-is-between"
+    },
+    {
+     "en": "The meeting point is outside.",
+     "es": "El punto de encuentro está afuera.",
+     "note": "meeting point = punto de encuentro.",
+     "gap": "outside",
+     "id": "u6-the-meeting-point-is"
+    },
+    {
+     "en": "It's on the second floor.",
+     "es": "Está en el segundo piso.",
+     "note": "Pisos con on: on the first floor.",
+     "gap": "floor",
+     "id": "u6-it-s-on-the"
+    }
+   ],
+   "tip": {
+    "title": "Preposiciones de lugar",
+    "body": [
+     "next to, behind, in front of, between, on, in, under.",
+     "Pisos: on the second floor. Edificios y cuartos: in the lab."
+    ],
+    "examples": [
+     {
+      "en": "on the table",
+      "es": "sobre la mesa"
+     },
+     {
+      "en": "under the desk",
+      "es": "debajo del escritorio"
+     },
+     {
+      "en": "in the lab",
+      "es": "en el laboratorio"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Visitante perdido",
+    "setting": "Un técnico nuevo busca la salida.",
+    "lines": [
+     {
+      "who": "Visitor",
+      "en": "Excuse me, where is the meeting point?",
+      "es": "Disculpe, ¿dónde está el punto de encuentro?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's outside, in front of the main door.",
+      "es": "Está afuera, frente a la puerta principal.",
+      "choices": [
+       {
+        "en": "It's outside, in front of the main door.",
+        "ok": true,
+        "why": "in front of = frente a."
+       },
+       {
+        "en": "It's outside, in front the main door.",
+        "ok": false,
+        "why": "Falta of: in front of."
+       }
+      ]
+     },
+     {
+      "who": "Visitor",
+      "en": "And the first aid kit?",
+      "es": "¿Y el botiquín?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's behind the door, on the second floor.",
+      "es": "Está detrás de la puerta, en el segundo piso.",
+      "choices": [
+       {
+        "en": "It's behind the door, on the second floor.",
+        "ok": true,
+        "why": "behind y on the floor."
+       },
+       {
+        "en": "It's behind the door, in the second floor.",
+        "ok": false,
+        "why": "Pisos con on."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u6l2"
+  },
+  {
+   "title": "Describing places",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The plant is very big.",
+     "es": "La planta es muy grande.",
+     "note": "big, small, large, huge.",
+     "gap": "big",
+     "id": "u6-the-plant-is-very"
+    },
+    {
+     "en": "The floor is slippery.",
+     "es": "El piso está resbaloso.",
+     "note": "slippery = resbaloso. Palabra clave en SST.",
+     "gap": "slippery",
+     "id": "u6-the-floor-is-slippery"
+    },
+    {
+     "en": "The room is too dark.",
+     "es": "El cuarto está demasiado oscuro.",
+     "note": "too = demasiado (problema).",
+     "gap": "dark",
+     "id": "u6-the-room-is-too"
+    },
+    {
+     "en": "The area is clean and safe.",
+     "es": "El área está limpia y segura.",
+     "note": "clean = limpio, safe = seguro.",
+     "gap": "safe",
+     "id": "u6-the-area-is-clean"
+    },
+    {
+     "en": "The hall is narrow.",
+     "es": "El pasillo es estrecho.",
+     "note": "narrow = estrecho, wide = ancho.",
+     "gap": "narrow",
+     "id": "u6-the-hall-is-narrow"
+    },
+    {
+     "en": "It's noisy in the garage.",
+     "es": "Hay mucho ruido en el garaje.",
+     "note": "noisy = ruidoso. noise = ruido.",
+     "gap": "noisy",
+     "id": "u6-it-s-noisy-in"
+    }
+   ],
+   "tip": {
+    "title": "Very y too",
+    "body": [
+     "very = muy (neutro): very big.",
+     "too = demasiado (es un problema): too dark, too noisy."
+    ],
+    "examples": [
+     {
+      "en": "It's very bright.",
+      "es": "Es muy luminoso."
+     },
+     {
+      "en": "It's too dark.",
+      "es": "Está demasiado oscuro."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Informe del garaje",
+    "setting": "El jefe pregunta cómo está el garaje.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "How is the garage?",
+      "es": "¿Cómo está el garaje?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's too dark and the floor is slippery.",
+      "es": "Está demasiado oscuro y el piso está resbaloso.",
+      "choices": [
+       {
+        "en": "It's too dark and the floor is slippery.",
+        "ok": true,
+        "why": "too para problemas."
+       },
+       {
+        "en": "It's very dark and the floor is slipping.",
+        "ok": false,
+        "why": "Para un problema: too. Y slippery."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Is it noisy?",
+      "es": "¿Hay ruido?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, it's very noisy.",
+      "es": "Sí, hay mucho ruido.",
+      "choices": [
+       {
+        "en": "Yes, it's very noisy.",
+        "ok": true,
+        "why": "very noisy."
+       },
+       {
+        "en": "Yes, it's very noise.",
+        "ok": false,
+        "why": "Adjetivo: noisy."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u6l3"
+  },
+  {
+   "title": "My workplace",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I work in a big building.",
+     "es": "Trabajo en un edificio grande.",
+     "note": "building = edificio.",
+     "gap": "building",
+     "id": "u6-i-work-in-a"
+    },
+    {
+     "en": "My office has a window.",
+     "es": "Mi oficina tiene una ventana.",
+     "note": "has = tiene (con it/he/she).",
+     "gap": "window",
+     "id": "u6-my-office-has-a"
+    },
+    {
+     "en": "There are fifty people on my floor.",
+     "es": "Hay cincuenta personas en mi piso.",
+     "note": "on my floor.",
+     "gap": "fifty",
+     "id": "u6-there-are-fifty-people"
+    },
+    {
+     "en": "The parking lot is in front of the building.",
+     "es": "El parqueadero está frente al edificio.",
+     "note": "parking lot = parqueadero.",
+     "gap": "parking",
+     "id": "u6-the-parking-lot-is"
+    },
+    {
+     "en": "We have a cafeteria on the first floor.",
+     "es": "Tenemos una cafetería en el primer piso.",
+     "note": "first floor.",
+     "gap": "cafeteria",
+     "id": "u6-we-have-a-cafeteria"
+    },
+    {
+     "en": "I like my workplace.",
+     "es": "Me gusta mi lugar de trabajo.",
+     "note": "workplace = lugar de trabajo.",
+     "gap": "workplace",
+     "id": "u6-i-like-my-workplace"
+    }
+   ],
+   "tip": {
+    "title": "Have y has",
+    "body": [
+     "I/you/we/they have. He/she/it has.",
+     "My office has a window. We have a cafeteria."
+    ],
+    "examples": [
+     {
+      "en": "The building has ten floors.",
+      "es": "El edificio tiene diez pisos."
+     },
+     {
+      "en": "We have two exits.",
+      "es": "Tenemos dos salidas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Describe tu oficina",
+    "setting": "En la entrevista te piden describir tu lugar de trabajo.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Describe your workplace.",
+      "es": "Describa su lugar de trabajo."
+     },
+     {
+      "who": "Mafe",
+      "en": "I work in a big building. There are fifty people on my floor.",
+      "es": "Trabajo en un edificio grande. Hay cincuenta personas en mi piso.",
+      "choices": [
+       {
+        "en": "I work in a big building. There are fifty people on my floor.",
+        "ok": true,
+        "why": "Descripción clara con there are."
+       },
+       {
+        "en": "I work in a building big.",
+        "ok": false,
+        "why": "Adjetivo antes: big building."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Do you like it?",
+      "es": "¿Le gusta?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. My office has a window and it's very quiet.",
+      "es": "Sí. Mi oficina tiene ventana y es muy tranquila.",
+      "choices": [
+       {
+        "en": "Yes. My office has a window and it's very quiet.",
+        "ok": true,
+        "why": "has con my office."
+       },
+       {
+        "en": "Yes. My office have a window.",
+        "ok": false,
+        "why": "Con it: has."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u6l4"
+  }
+ ]
+}

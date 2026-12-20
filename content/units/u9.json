@@ -1,0 +1,520 @@
+{
+ "id": "u9",
+ "title": "Instructions",
+ "chapter": {
+  "kicker": "Capítulo 9, The Plan",
+  "title": "El plan de evacuación",
+  "paragraphs": [
+   {
+    "en": "Mafe writes the evacuation plan step by step.",
+    "es": "Mafe escribe el plan de evacuación paso a paso."
+   },
+   {
+    "en": "First, sound the alarm. Then, go to the north exit.",
+    "es": "Primero, suena la alarma. Luego, vayan a la salida norte."
+   },
+   {
+    "en": "After that, count everyone at the meeting point.",
+    "es": "Después, cuenten a todos en el punto de encuentro."
+   },
+   {
+    "en": "Finally, call the base by radio.",
+    "es": "Por último, llamen a la base por radio."
+   },
+   {
+    "en": "They practice twice. On the second time, they are ready.",
+    "es": "Practican dos veces. La segunda vez, están listos."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué es lo primero?",
+    "options": [
+     "Contar a todos",
+     "Sonar la alarma",
+     "Llamar a la base"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Dónde cuentan a todos?",
+    "options": [
+     "En el garaje",
+     "En el punto de encuentro",
+     "En la cocina"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Cuántas veces practican?",
+    "options": [
+     "Una",
+     "Dos",
+     "Tres"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Step by step",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "First, turn off the machine.",
+     "es": "Primero, apaga la máquina.",
+     "note": "turn off = apagar. turn on = encender.",
+     "gap": "off",
+     "id": "u9-first-turn-off-the"
+    },
+    {
+     "en": "Then, unplug it.",
+     "es": "Luego, desconéctala.",
+     "note": "unplug = desconectar.",
+     "gap": "unplug",
+     "id": "u9-then-unplug-it"
+    },
+    {
+     "en": "Next, put the lock on.",
+     "es": "Después, pon el candado.",
+     "note": "lock = candado (bloqueo).",
+     "gap": "lock",
+     "id": "u9-next-put-the-lock"
+    },
+    {
+     "en": "After that, check that it doesn't start.",
+     "es": "Después de eso, verifica que no arranque.",
+     "note": "check that = verificar que.",
+     "gap": "check",
+     "id": "u9-after-that-check-that"
+    },
+    {
+     "en": "Finally, write it in the log.",
+     "es": "Por último, anótalo en el registro.",
+     "note": "log = registro, bitácora.",
+     "gap": "log",
+     "id": "u9-finally-write-it-in"
+    },
+    {
+     "en": "Don't skip any step.",
+     "es": "No te saltes ningún paso.",
+     "note": "skip = saltarse.",
+     "gap": "skip",
+     "id": "u9-don-t-skip-any"
+    }
+   ],
+   "tip": {
+    "title": "Imperativos en secuencia",
+    "body": [
+     "Un procedimiento = verbos en imperativo + conectores.",
+     "First, turn off. Then, unplug. Finally, check."
+    ],
+    "examples": [
+     {
+      "en": "First, stop.",
+      "es": "Primero, detente."
+     },
+     {
+      "en": "Then, call your supervisor.",
+      "es": "Luego, llama a tu supervisor."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Bloqueo de energía",
+    "setting": "Enseñas a Sam a bloquear una máquina.",
+    "lines": [
+     {
+      "who": "Sam",
+      "en": "What do I do first?",
+      "es": "¿Qué hago primero?"
+     },
+     {
+      "who": "Mafe",
+      "en": "First, turn off the machine. Then, unplug it.",
+      "es": "Primero, apaga la máquina. Luego, desconéctala.",
+      "choices": [
+       {
+        "en": "First, turn off the machine. Then, unplug it.",
+        "ok": true,
+        "why": "Secuencia clara."
+       },
+       {
+        "en": "First, turn of the machine.",
+        "ok": false,
+        "why": "Es off, con dos f."
+       }
+      ]
+     },
+     {
+      "who": "Sam",
+      "en": "And then?",
+      "es": "¿Y luego?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Next, put the lock on. Don't skip any step.",
+      "es": "Después, pon el candado. No te saltes ningún paso.",
+      "choices": [
+       {
+        "en": "Next, put the lock on. Don't skip any step.",
+        "ok": true,
+        "why": "Instrucción + advertencia."
+       },
+       {
+        "en": "Next, put the lock on. No skip any step.",
+        "ok": false,
+        "why": "Prohibición: Don't skip."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u9l1"
+  },
+  {
+   "title": "Evacuation",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Stay calm.",
+     "es": "Mantén la calma.",
+     "note": "calm = calma.",
+     "gap": "calm",
+     "id": "u9-stay-calm"
+    },
+    {
+     "en": "Leave the building now.",
+     "es": "Salgan del edificio ya.",
+     "note": "leave = salir de.",
+     "gap": "Leave",
+     "id": "u9-leave-the-building-now"
+    },
+    {
+     "en": "Use the stairs, not the elevator.",
+     "es": "Usen las escaleras, no el ascensor.",
+     "note": "stairs = escaleras, elevator = ascensor.",
+     "gap": "stairs",
+     "id": "u9-use-the-stairs-not"
+    },
+    {
+     "en": "Go to the meeting point.",
+     "es": "Vayan al punto de encuentro.",
+     "note": "meeting point.",
+     "gap": "point",
+     "id": "u9-go-to-the-meeting"
+    },
+    {
+     "en": "Don't go back inside.",
+     "es": "No vuelvan a entrar.",
+     "note": "go back = regresar.",
+     "gap": "back",
+     "id": "u9-don-t-go-back"
+    },
+    {
+     "en": "Is everyone here?",
+     "es": "¿Están todos aquí?",
+     "note": "Conteo final.",
+     "gap": "everyone",
+     "id": "u9-is-everyone-here"
+    }
+   ],
+   "tip": {
+    "title": "Instrucciones en emergencia",
+    "body": [
+     "Cortas, en imperativo y sin please si es urgente.",
+     "Leave now. Use the stairs. Don't run."
+    ],
+    "examples": [
+     {
+      "en": "Follow me.",
+      "es": "Síganme."
+     },
+     {
+      "en": "Don't run.",
+      "es": "No corran."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Simulacro",
+    "setting": "Suena la alarma y diriges la evacuación.",
+    "lines": [
+     {
+      "who": "Laura",
+      "en": "What's happening?",
+      "es": "¿Qué está pasando?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Stay calm. Leave the building now.",
+      "es": "Mantén la calma. Sal del edificio ya.",
+      "choices": [
+       {
+        "en": "Stay calm. Leave the building now.",
+        "ok": true,
+        "why": "Instrucciones cortas."
+       },
+       {
+        "en": "Stay calm. You leaving the building now.",
+        "ok": false,
+        "why": "Imperativo: Leave."
+       }
+      ]
+     },
+     {
+      "who": "Laura",
+      "en": "Can I take the elevator?",
+      "es": "¿Puedo tomar el ascensor?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No. Use the stairs and go to the meeting point.",
+      "es": "No. Usa las escaleras y ve al punto de encuentro.",
+      "choices": [
+       {
+        "en": "No. Use the stairs and go to the meeting point.",
+        "ok": true,
+        "why": "Instrucción clara."
+       },
+       {
+        "en": "No. Use the stairs and go at the meeting point.",
+        "ok": false,
+        "why": "go to."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u9l2"
+  },
+  {
+   "title": "Asking for instructions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What should I do?",
+     "es": "¿Qué debo hacer?",
+     "note": "should = debería (consejo).",
+     "gap": "should",
+     "id": "u9-what-should-i-do"
+    },
+    {
+     "en": "How does this work?",
+     "es": "¿Cómo funciona esto?",
+     "note": "work = funcionar (máquinas).",
+     "gap": "work",
+     "id": "u9-how-does-this-work"
+    },
+    {
+     "en": "Can you show me?",
+     "es": "¿Me puedes mostrar?",
+     "note": "show = mostrar.",
+     "gap": "show",
+     "id": "u9-can-you-show-me"
+    },
+    {
+     "en": "Is this correct?",
+     "es": "¿Esto está bien?",
+     "note": "correct = correcto.",
+     "gap": "correct",
+     "id": "u9-is-this-correct"
+    },
+    {
+     "en": "What's the next step?",
+     "es": "¿Cuál es el siguiente paso?",
+     "note": "next step.",
+     "gap": "step",
+     "id": "u9-what-s-the-next"
+    },
+    {
+     "en": "Got it, thanks.",
+     "es": "Entendido, gracias.",
+     "note": "Got it = entendido (informal).",
+     "gap": "Got",
+     "id": "u9-got-it-thanks"
+    }
+   ],
+   "tip": {
+    "title": "Should",
+    "body": [
+     "should + verbo base = debería: You should rest.",
+     "Pregunta: What should I do?"
+    ],
+    "examples": [
+     {
+      "en": "You should call the doctor.",
+      "es": "Deberías llamar al médico."
+     },
+     {
+      "en": "Should I wait?",
+      "es": "¿Debería esperar?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Máquina nueva",
+    "setting": "Llega un equipo nuevo y Dr. Kim te explica.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "How does this work?",
+      "es": "¿Cómo funciona esto?",
+      "choices": [
+       {
+        "en": "How does this work?",
+        "ok": true,
+        "why": "Pregunta con does."
+       },
+       {
+        "en": "How this works?",
+        "ok": false,
+        "why": "Pregunta: How does this work?"
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "Press the green button and wait.",
+      "es": "Presiona el botón verde y espera."
+     },
+     {
+      "who": "Mafe",
+      "en": "Got it. What's the next step?",
+      "es": "Entendido. ¿Cuál es el siguiente paso?",
+      "choices": [
+       {
+        "en": "Got it. What's the next step?",
+        "ok": true,
+        "why": "Confirmas y avanzas."
+       },
+       {
+        "en": "Got it. Which is the next step?",
+        "ok": false,
+        "why": "Lo natural es What's the next step?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u9l3"
+  },
+  {
+   "title": "Giving directions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Go straight ahead.",
+     "es": "Sigue derecho.",
+     "note": "straight ahead = derecho.",
+     "gap": "straight",
+     "id": "u9-go-straight-ahead"
+    },
+    {
+     "en": "Turn left at the end of the hall.",
+     "es": "Gira a la izquierda al final del pasillo.",
+     "note": "left = izquierda.",
+     "gap": "left",
+     "id": "u9-turn-left-at-the"
+    },
+    {
+     "en": "Turn right after the lab.",
+     "es": "Gira a la derecha después del laboratorio.",
+     "note": "right = derecha.",
+     "gap": "right",
+     "id": "u9-turn-right-after-the"
+    },
+    {
+     "en": "It's on your left.",
+     "es": "Está a tu izquierda.",
+     "note": "on your left / on your right.",
+     "gap": "left",
+     "id": "u9-it-s-on-your"
+    },
+    {
+     "en": "Go up the stairs.",
+     "es": "Sube las escaleras.",
+     "note": "go up = subir, go down = bajar.",
+     "gap": "up",
+     "id": "u9-go-up-the-stairs"
+    },
+    {
+     "en": "You can't miss it.",
+     "es": "No tiene pérdida.",
+     "note": "Expresión común al final.",
+     "gap": "miss",
+     "id": "u9-you-can-t-miss"
+    }
+   ],
+   "tip": {
+    "title": "Direcciones",
+    "body": [
+     "go straight, turn left, turn right, go up, go down.",
+     "on your left, on your right, at the end of."
+    ],
+    "examples": [
+     {
+      "en": "Turn left.",
+      "es": "Gira a la izquierda."
+     },
+     {
+      "en": "It's at the end of the hall.",
+      "es": "Está al final del pasillo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "¿Dónde está la salida norte?",
+    "setting": "El nuevo médico no conoce la estación.",
+    "lines": [
+     {
+      "who": "Doctor",
+      "en": "Where is the north exit?",
+      "es": "¿Dónde está la salida norte?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Go straight ahead and turn left at the end of the hall.",
+      "es": "Sigue derecho y gira a la izquierda al final del pasillo.",
+      "choices": [
+       {
+        "en": "Go straight ahead and turn left at the end of the hall.",
+        "ok": true,
+        "why": "Direcciones claras."
+       },
+       {
+        "en": "Go straight and turn to left in the end of the hall.",
+        "ok": false,
+        "why": "turn left, at the end."
+       }
+      ]
+     },
+     {
+      "who": "Doctor",
+      "en": "Thank you!",
+      "es": "¡Gracias!"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's on your right. You can't miss it.",
+      "es": "Está a tu derecha. No tiene pérdida.",
+      "choices": [
+       {
+        "en": "It's on your right. You can't miss it.",
+        "ok": true,
+        "why": "Cierre natural."
+       },
+       {
+        "en": "It's in your right.",
+        "ok": false,
+        "why": "Es on your right."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u9l4"
+  }
+ ]
+}

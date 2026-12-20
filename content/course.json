@@ -85,23 +85,28 @@
   },
   "u6": {
    "week": 6,
-   "title": "The station"
+   "title": "The station",
+   "file": "content/units/u6.json"
   },
   "u7": {
    "week": 7,
-   "title": "Hazards"
+   "title": "Hazards",
+   "file": "content/units/u7.json"
   },
   "u8": {
    "week": 8,
-   "title": "Protective equipment"
+   "title": "Protective equipment",
+   "file": "content/units/u8.json"
   },
   "u9": {
    "week": 9,
-   "title": "Instructions"
+   "title": "Instructions",
+   "file": "content/units/u9.json"
   },
   "u10": {
    "week": 10,
-   "title": "What happened?"
+   "title": "What happened?",
+   "file": "content/units/u10.json"
   },
   "u11": {
    "week": 11,

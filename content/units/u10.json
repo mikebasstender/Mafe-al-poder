@@ -1,0 +1,527 @@
+{
+ "id": "u10",
+ "title": "What happened?",
+ "chapter": {
+  "kicker": "Capítulo 10, The Incident",
+  "title": "El incidente",
+  "paragraphs": [
+   {
+    "en": "Last night the garage door opened.",
+    "es": "Anoche la puerta del garaje se abrió."
+   },
+   {
+    "en": "Sam walked to the kitchen. He was very slow and very hungry.",
+    "es": "Sam caminó a la cocina. Estaba muy lento y muy hambriento."
+   },
+   {
+    "en": "Mafe saw him on the camera and sounded the alarm.",
+    "es": "Mafe lo vio en la cámara y sonó la alarma."
+   },
+   {
+    "en": "Everyone went to the meeting point. Nobody was hurt.",
+    "es": "Todos fueron al punto de encuentro. Nadie salió herido."
+   },
+   {
+    "en": "In the morning, Mafe wrote the incident report. The plan worked.",
+    "es": "En la mañana, Mafe escribió el reporte del incidente. El plan funcionó."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué se abrió anoche?",
+    "options": [
+     "La puerta del laboratorio",
+     "La puerta del garaje",
+     "La salida norte"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué hizo Mafe?",
+    "options": [
+     "Sonó la alarma",
+     "Llamó a Sam",
+     "Cerró la cocina"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Hubo heridos?",
+    "options": [
+     "Sí, uno",
+     "Sí, dos",
+     "No"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Past simple: regular",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I checked the area yesterday.",
+     "es": "Revisé el área ayer.",
+     "note": "Verbos regulares: + ed. check → checked.",
+     "gap": "checked",
+     "id": "u10-i-checked-the-area"
+    },
+    {
+     "en": "The worker slipped on the floor.",
+     "es": "El trabajador se resbaló en el piso.",
+     "note": "slip → slipped (doble p).",
+     "gap": "slipped",
+     "id": "u10-the-worker-slipped-on"
+    },
+    {
+     "en": "We called the supervisor.",
+     "es": "Llamamos al supervisor.",
+     "note": "call → called.",
+     "gap": "called",
+     "id": "u10-we-called-the-supervisor"
+    },
+    {
+     "en": "The alarm started at nine.",
+     "es": "La alarma empezó a las nueve.",
+     "note": "start → started (suena start-id).",
+     "gap": "started",
+     "id": "u10-the-alarm-started-at"
+    },
+    {
+     "en": "Nobody reported the problem.",
+     "es": "Nadie reportó el problema.",
+     "note": "report → reported.",
+     "gap": "reported",
+     "id": "u10-nobody-reported-the-problem"
+    },
+    {
+     "en": "I worked late last night.",
+     "es": "Trabajé hasta tarde anoche.",
+     "note": "last night = anoche.",
+     "gap": "worked",
+     "id": "u10-i-worked-late-last"
+    }
+   ],
+   "tip": {
+    "title": "Pasado regular",
+    "body": [
+     "Verbo + ed: worked, called, checked.",
+     "La -ed suena t (checked), d (called) o id (started, reported)."
+    ],
+    "examples": [
+     {
+      "en": "I worked.",
+      "es": "Trabajé."
+     },
+     {
+      "en": "She called.",
+      "es": "Ella llamó."
+     },
+     {
+      "en": "It started.",
+      "es": "Empezó."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "¿Qué pasó ayer?",
+    "setting": "El jefe pregunta por el turno de ayer.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "What did you do yesterday?",
+      "es": "¿Qué hiciste ayer?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I checked the area and called the supervisor.",
+      "es": "Revisé el área y llamé al supervisor.",
+      "choices": [
+       {
+        "en": "I checked the area and called the supervisor.",
+        "ok": true,
+        "why": "Pasado regular."
+       },
+       {
+        "en": "I check the area and call the supervisor.",
+        "ok": false,
+        "why": "Fue ayer: checked, called."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Was there a problem?",
+      "es": "¿Hubo un problema?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. A worker slipped on the floor.",
+      "es": "Sí. Un trabajador se resbaló en el piso.",
+      "choices": [
+       {
+        "en": "Yes. A worker slipped on the floor.",
+        "ok": true,
+        "why": "slipped."
+       },
+       {
+        "en": "Yes. A worker sliped on the floor.",
+        "ok": false,
+        "why": "Doble p: slipped."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u10l1"
+  },
+  {
+   "title": "Past simple: irregular",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I saw the leak.",
+     "es": "Vi la fuga.",
+     "note": "see → saw.",
+     "gap": "saw",
+     "id": "u10-i-saw-the-leak"
+    },
+    {
+     "en": "He fell from the ladder.",
+     "es": "Él se cayó de la escalera.",
+     "note": "fall → fell. ladder = escalera de mano.",
+     "gap": "fell",
+     "id": "u10-he-fell-from-the"
+    },
+    {
+     "en": "She went to the hospital.",
+     "es": "Ella fue al hospital.",
+     "note": "go → went.",
+     "gap": "went",
+     "id": "u10-she-went-to-the"
+    },
+    {
+     "en": "We had a meeting.",
+     "es": "Tuvimos una reunión.",
+     "note": "have → had.",
+     "gap": "had",
+     "id": "u10-we-had-a-meeting"
+    },
+    {
+     "en": "I wrote the report.",
+     "es": "Escribí el reporte.",
+     "note": "write → wrote.",
+     "gap": "wrote",
+     "id": "u10-i-wrote-the-report"
+    },
+    {
+     "en": "They left early.",
+     "es": "Se fueron temprano.",
+     "note": "leave → left.",
+     "gap": "left",
+     "id": "u10-they-left-early"
+    }
+   ],
+   "tip": {
+    "title": "Irregulares que más usarás",
+    "body": [
+     "go → went, see → saw, have → had, fall → fell, write → wrote, leave → left, take → took, make → made."
+    ],
+    "examples": [
+     {
+      "en": "I went home.",
+      "es": "Fui a casa."
+     },
+     {
+      "en": "He took the bus.",
+      "es": "Él tomó el bus."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Accidente en el taller",
+    "setting": "Reportas un accidente al médico.",
+    "lines": [
+     {
+      "who": "Doctor",
+      "en": "What happened?",
+      "es": "¿Qué pasó?"
+     },
+     {
+      "who": "Mafe",
+      "en": "A worker fell from the ladder.",
+      "es": "Un trabajador se cayó de la escalera.",
+      "choices": [
+       {
+        "en": "A worker fell from the ladder.",
+        "ok": true,
+        "why": "fall → fell."
+       },
+       {
+        "en": "A worker falled from the ladder.",
+        "ok": false,
+        "why": "fall es irregular: fell."
+       }
+      ]
+     },
+     {
+      "who": "Doctor",
+      "en": "Where is he now?",
+      "es": "¿Dónde está ahora?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He went to the hospital. I wrote the report.",
+      "es": "Fue al hospital. Escribí el reporte.",
+      "choices": [
+       {
+        "en": "He went to the hospital. I wrote the report.",
+        "ok": true,
+        "why": "went y wrote."
+       },
+       {
+        "en": "He goed to the hospital.",
+        "ok": false,
+        "why": "go → went."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u10l2"
+  },
+  {
+   "title": "Questions in the past",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What happened?",
+     "es": "¿Qué pasó?",
+     "note": "happen → happened.",
+     "gap": "happened",
+     "id": "u10-what-happened"
+    },
+    {
+     "en": "When did it happen?",
+     "es": "¿Cuándo pasó?",
+     "note": "Pregunta: did + verbo base.",
+     "gap": "When",
+     "id": "u10-when-did-it-happen"
+    },
+    {
+     "en": "Where did it happen?",
+     "es": "¿Dónde pasó?",
+     "note": "did + verbo base.",
+     "gap": "Where",
+     "id": "u10-where-did-it-happen"
+    },
+    {
+     "en": "Did anyone see it?",
+     "es": "¿Alguien lo vio?",
+     "note": "Did + sujeto + verbo base.",
+     "gap": "anyone",
+     "id": "u10-did-anyone-see-it"
+    },
+    {
+     "en": "Was anyone hurt?",
+     "es": "¿Alguien resultó herido?",
+     "note": "Con to be: Was/Were.",
+     "gap": "hurt",
+     "id": "u10-was-anyone-hurt"
+    },
+    {
+     "en": "We didn't see anything.",
+     "es": "No vimos nada.",
+     "note": "Negativo: didn't + verbo base.",
+     "gap": "didn't",
+     "id": "u10-we-didn-t-see"
+    }
+   ],
+   "tip": {
+    "title": "Did en preguntas y negaciones",
+    "body": [
+     "Pregunta: Did you see it? (no Did you saw).",
+     "Negación: I didn't see it."
+    ],
+    "examples": [
+     {
+      "en": "Did you call?",
+      "es": "¿Llamaste?"
+     },
+     {
+      "en": "I didn't call.",
+      "es": "No llamé."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Investigación",
+    "setting": "Entrevistas a un testigo.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "When did it happen?",
+      "es": "¿Cuándo pasó?",
+      "choices": [
+       {
+        "en": "When did it happen?",
+        "ok": true,
+        "why": "did + verbo base."
+       },
+       {
+        "en": "When did it happened?",
+        "ok": false,
+        "why": "Después de did: happen."
+       }
+      ]
+     },
+     {
+      "who": "Witness",
+      "en": "At ten in the morning.",
+      "es": "A las diez de la mañana."
+     },
+     {
+      "who": "Mafe",
+      "en": "Did anyone see it?",
+      "es": "¿Alguien lo vio?",
+      "choices": [
+       {
+        "en": "Did anyone see it?",
+        "ok": true,
+        "why": "Pregunta correcta."
+       },
+       {
+        "en": "Did anyone saw it?",
+        "ok": false,
+        "why": "Después de did: see."
+       }
+      ]
+     },
+     {
+      "who": "Witness",
+      "en": "No, we didn't see anything.",
+      "es": "No, no vimos nada."
+     }
+    ]
+   },
+   "id": "u10l3"
+  },
+  {
+   "title": "Incident report",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The incident happened on Monday at 3 p.m.",
+     "es": "El incidente ocurrió el lunes a las 3 p.m.",
+     "note": "Fecha y hora primero.",
+     "gap": "incident",
+     "id": "u10-the-incident-happened-on"
+    },
+    {
+     "en": "The worker was not wearing gloves.",
+     "es": "El trabajador no estaba usando guantes.",
+     "note": "was + -ing = estaba haciendo.",
+     "gap": "wearing",
+     "id": "u10-the-worker-was-not"
+    },
+    {
+     "en": "He cut his hand.",
+     "es": "Se cortó la mano.",
+     "note": "cut → cut (igual).",
+     "gap": "cut",
+     "id": "u10-he-cut-his-hand"
+    },
+    {
+     "en": "We gave first aid.",
+     "es": "Dimos primeros auxilios.",
+     "note": "give → gave.",
+     "gap": "gave",
+     "id": "u10-we-gave-first-aid"
+    },
+    {
+     "en": "The root cause was lack of training.",
+     "es": "La causa raíz fue falta de capacitación.",
+     "note": "root cause = causa raíz. lack of = falta de.",
+     "gap": "cause",
+     "id": "u10-the-root-cause-was"
+    },
+    {
+     "en": "We recommend new training.",
+     "es": "Recomendamos nueva capacitación.",
+     "note": "Siempre cierra con una recomendación.",
+     "gap": "recommend",
+     "id": "u10-we-recommend-new-training"
+    }
+   ],
+   "tip": {
+    "title": "Estructura del reporte",
+    "body": [
+     "Cuándo y dónde → Qué pasó → Consecuencias → Causa raíz → Recomendación."
+    ],
+    "examples": [
+     {
+      "en": "The root cause was a wet floor.",
+      "es": "La causa raíz fue un piso mojado."
+     },
+     {
+      "en": "We recommend warning signs.",
+      "es": "Recomendamos señales de advertencia."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Reporte al gerente",
+    "setting": "Presentas el reporte del incidente.",
+    "lines": [
+     {
+      "who": "Manager",
+      "en": "Tell me about the incident.",
+      "es": "Cuénteme sobre el incidente."
+     },
+     {
+      "who": "Mafe",
+      "en": "It happened on Monday at 3 p.m. A worker cut his hand.",
+      "es": "Ocurrió el lunes a las 3 p.m. Un trabajador se cortó la mano.",
+      "choices": [
+       {
+        "en": "It happened on Monday at 3 p.m. A worker cut his hand.",
+        "ok": true,
+        "why": "Cuándo y qué."
+       },
+       {
+        "en": "It happened in Monday at 3 p.m.",
+        "ok": false,
+        "why": "Días con on."
+       }
+      ]
+     },
+     {
+      "who": "Manager",
+      "en": "What was the root cause?",
+      "es": "¿Cuál fue la causa raíz?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He was not wearing gloves. We recommend new training.",
+      "es": "No estaba usando guantes. Recomendamos nueva capacitación.",
+      "choices": [
+       {
+        "en": "He was not wearing gloves. We recommend new training.",
+        "ok": true,
+        "why": "Causa y recomendación."
+       },
+       {
+        "en": "He was not wear gloves.",
+        "ok": false,
+        "why": "was + -ing: wearing."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u10l4"
+  }
+ ]
+}

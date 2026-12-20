@@ -10,3 +10,10 @@ for f in sorted((root / 'content-src').glob('u*.py')):
         course['units'][u['id']]['file'] = f"content/units/{u['id']}.json"
         print('ok', u['id'], len(u['lessons']), 'lecciones', sum(len(l['phrases']) for l in u['lessons']), 'frases')
 (root / 'content/course.json').write_text(json.dumps(course, ensure_ascii=False, indent=1))
+# Revisión: la palabra del ejercicio de completar debe estar en la frase
+import re
+for f in sorted((root / 'content/units').glob('u*.json')):
+    for l in json.loads(f.read_text())['lessons']:
+        for p in l['phrases']:
+            g = p.get('gap')
+            if g and not re.search(r'\b' + re.escape(g) + r'\b', p['en']): print('AVISO gap', f.name, p['en'], g)

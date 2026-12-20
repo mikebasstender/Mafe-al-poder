@@ -1,0 +1,529 @@
+{
+ "id": "u7",
+ "title": "Hazards",
+ "chapter": {
+  "kicker": "Capítulo 7, Risk Map",
+  "title": "El mapa de riesgos",
+  "paragraphs": [
+   {
+    "en": "Mafe walks around the station with a checklist.",
+    "es": "Mafe recorre la estación con una lista de chequeo."
+   },
+   {
+    "en": "In the kitchen there are wet floors and hot oil.",
+    "es": "En la cocina hay pisos mojados y aceite caliente."
+   },
+   {
+    "en": "In the lab there are chemicals without labels. That's a high risk.",
+    "es": "En el laboratorio hay químicos sin etiquetas. Es un riesgo alto."
+   },
+   {
+    "en": "In the garage she hears a noise. Something can't open the door. Yet.",
+    "es": "En el garaje oye un ruido. Algo no puede abrir la puerta. Todavía."
+   },
+   {
+    "en": "She writes: Garage, risk level: very high.",
+    "es": "Escribe: Garaje, nivel de riesgo: muy alto."
+   }
+  ],
+  "questions": [
+   {
+    "q": "¿Qué hay en la cocina?",
+    "options": [
+     "Químicos",
+     "Pisos mojados y aceite caliente",
+     "Cables"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "¿Qué problema tienen los químicos?",
+    "options": [
+     "No tienen etiquetas",
+     "Están vencidos",
+     "Están abiertos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "¿Qué nivel de riesgo tiene el garaje?",
+    "options": [
+     "Bajo",
+     "Medio",
+     "Muy alto"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Hazards",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "A hazard is something that can cause harm.",
+     "es": "Un peligro es algo que puede causar daño.",
+     "note": "hazard = peligro (la fuente). harm = daño.",
+     "gap": "hazard",
+     "id": "u7-a-hazard-is-something"
+    },
+    {
+     "en": "Wet floors are a slip hazard.",
+     "es": "Los pisos mojados son un peligro de resbalón.",
+     "note": "slip = resbalar, trip = tropezar, fall = caer.",
+     "gap": "slip",
+     "id": "u7-wet-floors-are-a"
+    },
+    {
+     "en": "Loose cables can cause trips.",
+     "es": "Los cables sueltos pueden causar tropiezos.",
+     "note": "loose = suelto.",
+     "gap": "cables",
+     "id": "u7-loose-cables-can-cause"
+    },
+    {
+     "en": "This chemical is toxic.",
+     "es": "Este químico es tóxico.",
+     "note": "toxic, flammable (inflamable), corrosive.",
+     "gap": "toxic",
+     "id": "u7-this-chemical-is-toxic"
+    },
+    {
+     "en": "The noise level is too high.",
+     "es": "El nivel de ruido es demasiado alto.",
+     "note": "noise level = nivel de ruido.",
+     "gap": "noise",
+     "id": "u7-the-noise-level-is"
+    },
+    {
+     "en": "Watch out!",
+     "es": "¡Cuidado!",
+     "note": "Advertencia rápida. También: Be careful!",
+     "gap": "Watch",
+     "id": "u7-watch-out"
+    }
+   ],
+   "tip": {
+    "title": "Hazard vs risk",
+    "body": [
+     "Hazard: lo que puede hacer daño (un piso mojado).",
+     "Risk: la probabilidad y gravedad del daño (alta, media, baja)."
+    ],
+    "examples": [
+     {
+      "en": "The hazard is the wet floor.",
+      "es": "El peligro es el piso mojado."
+     },
+     {
+      "en": "The risk is high.",
+      "es": "El riesgo es alto."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Inspección de la cocina",
+    "setting": "Revisas la cocina con Laura.",
+    "lines": [
+     {
+      "who": "Laura",
+      "en": "What's the problem here?",
+      "es": "¿Cuál es el problema aquí?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Wet floors are a slip hazard.",
+      "es": "Los pisos mojados son un peligro de resbalón.",
+      "choices": [
+       {
+        "en": "Wet floors are a slip hazard.",
+        "ok": true,
+        "why": "Nombras el peligro con precisión."
+       },
+       {
+        "en": "Wet floors are a slip risk hazard danger.",
+        "ok": false,
+        "why": "Sobra: slip hazard es suficiente."
+       }
+      ]
+     },
+     {
+      "who": "Laura",
+      "en": "And the cables?",
+      "es": "¿Y los cables?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Loose cables can cause trips. Watch out!",
+      "es": "Los cables sueltos pueden causar tropiezos. ¡Cuidado!",
+      "choices": [
+       {
+        "en": "Loose cables can cause trips. Watch out!",
+        "ok": true,
+        "why": "can + verbo base."
+       },
+       {
+        "en": "Loose cables can causes trips.",
+        "ok": false,
+        "why": "Después de can: verbo base."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u7l1"
+  },
+  {
+   "title": "Can and can't",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "You can't enter without a hard hat.",
+     "es": "No puedes entrar sin casco.",
+     "note": "can't = no poder / no se permite.",
+     "gap": "enter",
+     "id": "u7-you-can-t-enter"
+    },
+    {
+     "en": "Can I use this machine?",
+     "es": "¿Puedo usar esta máquina?",
+     "note": "Pedir permiso: Can I...?",
+     "gap": "machine",
+     "id": "u7-can-i-use-this"
+    },
+    {
+     "en": "Only trained workers can use it.",
+     "es": "Solo los trabajadores capacitados pueden usarla.",
+     "note": "trained = capacitado.",
+     "gap": "trained",
+     "id": "u7-only-trained-workers-can"
+    },
+    {
+     "en": "This can cause a fire.",
+     "es": "Esto puede causar un incendio.",
+     "note": "can = posibilidad.",
+     "gap": "fire",
+     "id": "u7-this-can-cause-a"
+    },
+    {
+     "en": "I can speak a little English.",
+     "es": "Puedo hablar un poco de inglés.",
+     "note": "can = habilidad.",
+     "gap": "little",
+     "id": "u7-i-can-speak-a"
+    },
+    {
+     "en": "You can call me any time.",
+     "es": "Me puedes llamar cuando quieras.",
+     "note": "any time = en cualquier momento.",
+     "gap": "call",
+     "id": "u7-you-can-call-me"
+    }
+   ],
+   "tip": {
+    "title": "Can: tres usos",
+    "body": [
+     "Habilidad: I can swim.",
+     "Permiso: Can I go?",
+     "Posibilidad: This can cause a fire.",
+     "Siempre seguido del verbo base: can use, no can to use."
+    ],
+    "examples": [
+     {
+      "en": "I can drive.",
+      "es": "Sé manejar."
+     },
+     {
+      "en": "You can't smoke here.",
+      "es": "No puedes fumar aquí."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Un técnico apurado",
+    "setting": "Sam quiere usar una máquina sin capacitación.",
+    "lines": [
+     {
+      "who": "Sam",
+      "en": "Can I use this machine?",
+      "es": "¿Puedo usar esta máquina?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No. Only trained workers can use it.",
+      "es": "No. Solo trabajadores capacitados pueden usarla.",
+      "choices": [
+       {
+        "en": "No. Only trained workers can use it.",
+        "ok": true,
+        "why": "can + verbo base."
+       },
+       {
+        "en": "No. Only trained workers can to use it.",
+        "ok": false,
+        "why": "Sin to después de can."
+       }
+      ]
+     },
+     {
+      "who": "Sam",
+      "en": "Why?",
+      "es": "¿Por qué?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Because it can cause serious injuries.",
+      "es": "Porque puede causar lesiones graves.",
+      "choices": [
+       {
+        "en": "Because it can cause serious injuries.",
+        "ok": true,
+        "why": "can = posibilidad. injury = lesión."
+       },
+       {
+        "en": "Because it can causing serious injuries.",
+        "ok": false,
+        "why": "can + verbo base."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u7l2"
+  },
+  {
+   "title": "Risk levels",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The risk is low.",
+     "es": "El riesgo es bajo.",
+     "note": "low, medium, high.",
+     "gap": "low",
+     "id": "u7-the-risk-is-low"
+    },
+    {
+     "en": "This is a high-risk area.",
+     "es": "Esta es un área de alto riesgo.",
+     "note": "high-risk se usa como adjetivo.",
+     "gap": "area",
+     "id": "u7-this-is-a-high"
+    },
+    {
+     "en": "What is the probability?",
+     "es": "¿Cuál es la probabilidad?",
+     "note": "probability = probabilidad, likelihood también.",
+     "gap": "probability",
+     "id": "u7-what-is-the-probability"
+    },
+    {
+     "en": "The consequences can be serious.",
+     "es": "Las consecuencias pueden ser graves.",
+     "note": "serious = grave.",
+     "gap": "serious",
+     "id": "u7-the-consequences-can-be"
+    },
+    {
+     "en": "We need to reduce the risk.",
+     "es": "Necesitamos reducir el riesgo.",
+     "note": "need to + verbo.",
+     "gap": "reduce",
+     "id": "u7-we-need-to-reduce"
+    },
+    {
+     "en": "I recommend a control measure.",
+     "es": "Recomiendo una medida de control.",
+     "note": "control measure = medida de control.",
+     "gap": "measure",
+     "id": "u7-i-recommend-a-control"
+    }
+   ],
+   "tip": {
+    "title": "Need to",
+    "body": [
+     "need to + verbo = necesitar hacer algo.",
+     "We need to reduce the risk. You need to wear gloves."
+    ],
+    "examples": [
+     {
+      "en": "We need to act now.",
+      "es": "Necesitamos actuar ya."
+     },
+     {
+      "en": "I need to check the area.",
+      "es": "Necesito revisar el área."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Matriz de riesgos",
+    "setting": "Presentas tu evaluación al jefe.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "What is the risk in the lab?",
+      "es": "¿Cuál es el riesgo en el laboratorio?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's high. The consequences can be serious.",
+      "es": "Es alto. Las consecuencias pueden ser graves.",
+      "choices": [
+       {
+        "en": "It's high. The consequences can be serious.",
+        "ok": true,
+        "why": "Nivel + consecuencia."
+       },
+       {
+        "en": "It's tall. The consequences can be serious.",
+        "ok": false,
+        "why": "Para riesgo: high, no tall."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "What do you recommend?",
+      "es": "¿Qué recomiendas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We need to reduce the risk. I recommend labels for all chemicals.",
+      "es": "Necesitamos reducir el riesgo. Recomiendo etiquetas para todos los químicos.",
+      "choices": [
+       {
+        "en": "We need to reduce the risk. I recommend labels for all chemicals.",
+        "ok": true,
+        "why": "need to + recomendación concreta."
+       },
+       {
+        "en": "We need reduce the risk.",
+        "ok": false,
+        "why": "Falta to: need to reduce."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u7l3"
+  },
+  {
+   "title": "Report a hazard",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I want to report a hazard.",
+     "es": "Quiero reportar un peligro.",
+     "note": "report = reportar.",
+     "gap": "report",
+     "id": "u7-i-want-to-report"
+    },
+    {
+     "en": "There is a leak in the lab.",
+     "es": "Hay una fuga en el laboratorio.",
+     "note": "leak = fuga.",
+     "gap": "leak",
+     "id": "u7-there-is-a-leak"
+    },
+    {
+     "en": "The cable is damaged.",
+     "es": "El cable está dañado.",
+     "note": "damaged = dañado.",
+     "gap": "damaged",
+     "id": "u7-the-cable-is-damaged"
+    },
+    {
+     "en": "Nobody is hurt.",
+     "es": "Nadie está herido.",
+     "note": "hurt = herido. Siempre informa si hay heridos.",
+     "gap": "hurt",
+     "id": "u7-nobody-is-hurt"
+    },
+    {
+     "en": "Please send someone.",
+     "es": "Por favor envíen a alguien.",
+     "note": "send = enviar.",
+     "gap": "send",
+     "id": "u7-please-send-someone"
+    },
+    {
+     "en": "It's urgent.",
+     "es": "Es urgente.",
+     "note": "urgent.",
+     "gap": "urgent",
+     "id": "u7-it-s-urgent"
+    }
+   ],
+   "tip": {
+    "title": "Estructura de un reporte rápido",
+    "body": [
+     "1. Qué: There is a leak.",
+     "2. Dónde: in the lab.",
+     "3. Heridos: Nobody is hurt.",
+     "4. Qué necesitas: Please send someone."
+    ],
+    "examples": [
+     {
+      "en": "There is a fire in the kitchen.",
+      "es": "Hay un incendio en la cocina."
+     },
+     {
+      "en": "Two people are hurt.",
+      "es": "Dos personas están heridas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Llamada al jefe",
+    "setting": "Encuentras una fuga en el laboratorio.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "Ortiz here.",
+      "es": "Habla Ortiz."
+     },
+     {
+      "who": "Mafe",
+      "en": "I want to report a hazard. There is a leak in the lab.",
+      "es": "Quiero reportar un peligro. Hay una fuga en el laboratorio.",
+      "choices": [
+       {
+        "en": "I want to report a hazard. There is a leak in the lab.",
+        "ok": true,
+        "why": "Qué y dónde, en dos frases."
+       },
+       {
+        "en": "I want report a hazard.",
+        "ok": false,
+        "why": "want to + verbo."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Is anybody hurt?",
+      "es": "¿Hay alguien herido?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Nobody is hurt, but it's urgent. Please send someone.",
+      "es": "Nadie está herido, pero es urgente. Por favor envíen a alguien.",
+      "choices": [
+       {
+        "en": "Nobody is hurt, but it's urgent. Please send someone.",
+        "ok": true,
+        "why": "Reporte completo."
+       },
+       {
+        "en": "Nobody are hurt.",
+        "ok": false,
+        "why": "Nobody va con is."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u7l4"
+  }
+ ]
+}
