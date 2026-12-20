@@ -4,6 +4,7 @@ import { nowPlaying, pauseAudio, speak, canRecord, startRecording, stopRecording
 import { heroStation } from './art.js';
 import { visualHub, visualCards, visualGestures, visualScene } from './visual.js';
 import { pic } from './pics.js';
+import * as sync from './sync.js';
 
 const $ = s => document.querySelector(s);
 const view = $('#view'), app = $('#app');
@@ -21,7 +22,11 @@ async function loadCourse() {
   for (const sp of course.specials || []) for (const p of sp.phrases) bank[p.id] = p;
   for (const a of teacher.assignments) for (const p of a.phrases || []) bank[p.id] = p;
   for (const u of Object.values(units)) for (const l of u.lessons) for (const p of l.phrases) bank[p.id] = p;
+  sync.setSyncUrl(teacher.sync);
+  if (!sessionStorage.getItem('mafe.open')) { sessionStorage.setItem('mafe.open', 1); if (!localStorage.getItem('mafe.teacher')) sync.log({ type: 'entró', week: currentWeek() }); }
 }
+const logDone = (type, title, r) => { if (localStorage.getItem('mafe.teacher')) return; // el celular del profe no reporta
+  sync.log({ type, title, week: currentWeek(), score: r.score, right: r.right, total: r.total, minutes: r.minutes, missed: [...new Set((r.missed || []).map(p => p.en))] }); };
 
 const allLessons = () => course.stages.flatMap(s => s.units).filter(id => units[id]).flatMap(id => units[id].lessons.map(l => ({ ...l, unit: units[id] })));
 const nextLesson = () => { const done = store.get().lessons; return allLessons().find(l => !done[l.id]) || allLessons().at(-1); };
@@ -81,7 +86,8 @@ const views = {
       <h3 style="margin-top:28px">Copia de seguridad</h3>
       <p class="mute small" style="margin:6px 0 12px">Guarda tu progreso si vas a cambiar de celular.</p>
       <div class="btns"><button class="sec" id="bk">Copiar código</button><button class="sec" id="rs">Restaurar</button></div>
-      <p class="small" id="bkmsg" style="margin-top:10px"></p></div><main></main>`;
+      <p class="small" id="bkmsg" style="margin-top:10px"></p>
+      <a class="btn sec wide" style="margin-top:28px" href="#profe">Panel del profe</a></div><main></main>`;
   }
 };
 
@@ -146,7 +152,7 @@ function task(id) {
     for (const ph of a.phrases) bank[ph.id] = ph;
     runSession(view, { lesson: { id: 'tarea-' + a.id, title: a.title, phrases: a.phrases }, bank,
       onExit: () => { location.hash = '#hoy'; },
-      onDone: r => { view.innerHTML = `<div class="done-screen"><p class="mute">Tarea completa</p><div class="big">${r.score}%</div><h2 style="margin-top:8px">${esc(a.title)}</h2><p class="mute" style="margin:12px 0 24px">Tu profe la verá en tu próximo reporte.</p><a class="btn pri wide" href="#hoy">Volver al inicio</a></div>`; } });
+      onDone: r => { logDone('tarea', a.title, r); view.innerHTML = `<div class="done-screen"><p class="mute">Tarea completa</p><div class="big">${r.score}%</div><h2 style="margin-top:8px">${esc(a.title)}</h2><p class="mute" style="margin:12px 0 24px">Tu profe la verá en tu próximo reporte.</p><a class="btn pri wide" href="#hoy">Volver al inicio</a></div>`; } });
     return;
   }
   let blob = null;
@@ -203,7 +209,7 @@ function challenge() {
       if (left <= 0) {
         clearInterval(timer);
         const st = store.get(); st.challenges = st.challenges || {}; const prev = st.challenges[wk];
-        st.challenges[wk] = Math.max(prev ?? 0, pts); store.save();
+        st.challenges[wk] = Math.max(prev ?? 0, pts); store.save(); logDone('reto', '60 segundos', { score: pts });
         const mike = teacher.challenges?.[wk]?.mike;
         q.innerHTML = `<div class="done-screen"><p class="mute">Tiempo</p><div class="big">${pts}</div>
           <h2 style="margin-top:8px">${mike == null ? 'Ahora le toca al profe' : pts > mike ? 'Le ganaste al profe' : pts === mike ? 'Empate con el profe' : 'El profe va ganando'}</h2>
@@ -342,6 +348,7 @@ function lesson(id) {
     lesson: l, bank, level: wk <= 1 ? 0 : wk <= 10 ? 1 : 2,
     onExit: () => { location.hash = '#hoy'; },
     onDone: r => {
+      logDone(l.exam ? 'examen' : 'lección', l.title + (l.unit ? ` (${l.unit.title})` : ''), r);
       const ex = !!l.exam, next = !ex && l.unit && unitProgress(l.unit.id) >= 1 && !(examOf(l.unit.id) >= PASS);
       view.innerHTML = `<div class="done-screen"><p class="mute">${ex ? 'Examen de unidad' : 'Sesión completa'}</p><div class="big">${r.score}%</div><span class="grade">${gradeLabel(r.score)}</span>
         <h2 style="margin-top:12px">${ex ? (r.score >= PASS ? 'Unidad aprobada' : 'Repasa y vuelve a intentarlo') : r.caught ? 'El zombi te alcanzó. Mañana corres más' : r.score >= 85 ? 'Excelente trabajo, el zombi quedó atrás' : r.score >= 60 ? 'Buen avance' : 'Hoy costó, mañana sale mejor'}</h2>
@@ -414,10 +421,60 @@ function notebook() {
     const phrases = list(); for (const p of phrases) bank[p.id] = bank[p.id] || p;
     runSession(view, { lesson: { id: 'cuaderno', title: 'Mi cuaderno', practice: true, phrases }, bank, level: currentWeek() <= 1 ? 0 : 1,
       onExit: () => { location.hash = '#cuaderno'; notebook(); },
-      onDone: r => { view.innerHTML = `<div class="done-screen"><p class="mute">Práctica del cuaderno</p><div class="big">${r.score}%</div><span class="grade">${gradeLabel(r.score)}</span>
+      onDone: r => { logDone('cuaderno', 'Práctica del cuaderno', r); view.innerHTML = `<div class="done-screen"><p class="mute">Práctica del cuaderno</p><div class="big">${r.score}%</div><span class="grade">${gradeLabel(r.score)}</span>
         <div class="stats"><div><b>${r.right}/${r.total}</b><span>aciertos</span></div><div><b>${r.minutes}</b><span>minutos</span></div><div><b>${store.streak()}</b><span>días seguidos</span></div></div>
         <button class="btn pri wide" id="nbback">Volver al cuaderno</button></div>`; view.querySelector('#nbback').onclick = notebook; countUp(view.querySelector('.big'), r.score); } });
   };
+}
+
+// ---------- Panel del profe: avance de Mafe y presentaciones de clase ----------
+async function teacherPanel() {
+  const pin = localStorage.getItem('mafe.teacher');
+  if (!pin || sessionStorage.getItem('mafe.pinok') !== '1') {
+    view.innerHTML = `<div class="top"><a class="btn sec" href="#progreso" aria-label="Volver" style="min-height:44px;width:44px;padding:0">‹</a><span class="small mute">Solo para el profe</span></div>
+      <div class="pad" style="padding-top:0"><h1>Panel del profe</h1><p class="mute" style="margin:6px 0 16px">${pin ? 'Escribe tu clave.' : 'Primera vez en este celular: crea una clave de 4 o más números. Este celular quedará como el del profe y no enviará avance.'}</p>
+      <input id="pin" class="nbq" type="password" inputmode="numeric" autocomplete="off" placeholder="Clave"><button class="btn pri wide" id="pgo" style="margin-top:12px">${pin ? 'Entrar' : 'Crear clave'}</button><p class="small" id="pmsg" style="margin-top:10px"></p></div>`;
+    view.querySelector('#pgo').onclick = () => { const v = view.querySelector('#pin').value.trim();
+      if (!pin) { if (v.length < 4) { view.querySelector('#pmsg').textContent = 'Usa al menos 4 números.'; return; } localStorage.setItem('mafe.teacher', v); }
+      else if (v !== pin) { view.querySelector('#pmsg').textContent = 'Clave incorrecta.'; return; }
+      sessionStorage.setItem('mafe.pinok', '1'); teacherPanel(); };
+    return;
+  }
+  let decks = { decks: [] }; try { decks = await (await fetch('content/decks.json', { cache: 'no-cache' })).json(); } catch {}
+  const read = JSON.parse(localStorage.getItem('mafe.read') || 'null');
+  view.innerHTML = `<div class="top"><a class="btn sec" href="#progreso" aria-label="Volver" style="min-height:44px;width:44px;padding:0">‹</a><span class="small mute">Panel del profe</span></div>
+    <div class="pad" style="padding-top:0"><h1>Panel del profe</h1>
+    <h3 style="margin-top:18px">Avance de Mafe</h3><div id="av"></div>
+    <h3 style="margin-top:28px">Presentaciones de clase</h3><p class="mute small" style="margin:4px 0 10px">Ábrelas en tu computador o tablet para proyectar. Usa las flechas del teclado para avanzar.</p>
+    <div class="decks">${decks.decks.map(d => `<a class="item" href="${esc(d.url)}" target="_blank" rel="noopener"><span class="picbox wk">${esc(d.weeks)}</span><div><h3>${esc(d.label)}</h3><p>Semana${d.weeks.includes('-') ? 's' : ''} ${esc(d.weeks)}</p></div><span class="tag">Abrir</span></a>`).join('')}
+    ${decks.radio ? `<a class="item" href="${esc(decks.radio)}" target="_blank" rel="noopener"><span class="picbox">${pic('radio', 34)}</span><div><h3>Radio de dictados</h3><p>Audios para los ejercicios de escucha en clase</p></div><span class="tag">Abrir</span></a>` : ''}</div></div><main></main>`;
+  const av = view.querySelector('#av');
+  const setup = msg => { av.innerHTML = `${msg ? `<p class="small" style="color:var(--bad);margin:6px 0">${esc(msg)}</p>` : ''}<p class="mute small" style="margin:6px 0 10px">${teacher.sync ? 'Pega el enlace de tu hoja (el que termina en /exec) y tu clave de lectura, una sola vez.' : 'Aún no está conectada la hoja de avance.'}</p>
+      ${teacher.sync ? `<input id="ru" class="nbq" placeholder="https://script.google.com/…/exec" value="${esc(read?.u || teacher.sync)}"><input id="rk" class="nbq" style="margin-top:8px" placeholder="Clave de lectura" value="${esc(read?.k || '')}"><button class="btn pri wide" id="rgo" style="margin-top:10px">Ver avance</button>` : ''}`;
+    av.querySelector('#rgo')?.addEventListener('click', () => { localStorage.setItem('mafe.read', JSON.stringify({ u: av.querySelector('#ru').value.trim(), k: av.querySelector('#rk').value.trim() })); teacherPanel(); }); };
+  if (!read?.u || !read?.k) return setup();
+  av.innerHTML = '<p class="mute small">Cargando avance…</p>';
+  try {
+    const j = await (await fetch(`${read.u}?k=${encodeURIComponent(read.k)}`)).json();
+    if (j.error) return setup('La clave no coincide con la de tu hoja.');
+    const rows = (j.rows || []).map(r => ({ ...r, d: new Date(r.t) })).sort((a, b) => b.d - a.d);
+    const day = d => d.toLocaleDateString('es-CO', { weekday: 'short', day: 'numeric', month: 'short' });
+    const last = rows[0], since = last ? Math.floor((Date.now() - last.d) / 864e5) : null;
+    const week = Array.from({ length: 7 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - 6 + i); const k = d.toDateString(); return { d, on: rows.some(r => r.d.toDateString() === k && r.type !== 'entró'), open: rows.some(r => r.d.toDateString() === k) }; });
+    const graded = rows.filter(r => r.score !== '' && r.type !== 'entró' && r.type !== 'reto');
+    const avg = graded.slice(0, 10).reduce((a, r) => a + Number(r.score), 0) / Math.max(1, Math.min(10, graded.length));
+    const miss = {}; rows.slice(0, 60).forEach(r => String(r.missed || '').split(' | ').filter(Boolean).forEach(m => miss[m] = (miss[m] || 0) + 1));
+    const hard = Object.entries(miss).sort((a, b) => b[1] - a[1]).slice(0, 8);
+    av.innerHTML = `<p style="margin:6px 0 10px">${last ? `Último uso: <b>${since === 0 ? 'hoy' : since === 1 ? 'ayer' : `hace ${since} días`}</b> (${esc(day(last.d))}) · semana ${esc(String(last.week || '–'))}` : 'Todavía no hay actividad registrada.'}</p>
+      <div class="week7">${week.map(w => `<div class="${w.on ? 'on' : w.open ? 'open' : ''}"><i></i><span>${w.d.toLocaleDateString('es-CO', { weekday: 'narrow' })}</span></div>`).join('')}</div>
+      <p class="small mute" style="margin:6px 0 14px">Naranja: practicó · Gris: solo entró</p>
+      <div class="stats"><div><b>${graded.length ? Math.round(avg) + '%' : '–'}</b><span>promedio reciente</span></div><div><b>${rows.filter(r => r.type === 'lección').length}</b><span>lecciones</span></div><div><b>${rows.reduce((a, r) => a + (Number(r.minutes) || 0), 0)}</b><span>minutos</span></div></div>
+      ${hard.length ? `<p class="small" style="margin-top:12px"><b>Lo que más falla</b></p><div class="word-list" style="margin-top:6px">${hard.map(([m, n]) => `<span>${esc(m)} ×${n}</span>`).join('')}</div>` : ''}
+      <p class="small" style="margin-top:14px"><b>Actividad</b></p>
+      <div class="acts">${rows.filter(r => r.type !== 'entró').slice(0, 25).map(r => `<div><span class="mute small">${esc(day(r.d))}</span><b>${esc(r.type)}</b><span>${esc(r.title)}</span><em>${r.score !== '' ? esc(String(r.score)) + (r.type === 'reto' ? ' pts' : '%') : ''}</em></div>`).join('') || '<p class="mute small">Sin ejercicios todavía.</p>'}</div>
+      <button class="btn sec" id="chg" style="margin-top:12px">Cambiar enlace o clave</button>`;
+    av.querySelector('#chg').onclick = () => setup();
+  } catch { setup('No se pudo leer la hoja. Revisa el enlace y que la aplicación web esté publicada para cualquier persona.'); }
 }
 
 // ---------- Router ----------
@@ -432,6 +489,7 @@ function route() {
   if (h.startsWith('visual')) { app.classList.add('focus'); window.scrollTo(0, 0);
     if (h === 'visual') return visualHub(view); if (h === 'visual-tarjetas') return visualCards(view);
     if (h === 'visual-gestos') return visualGestures(view); if (h.startsWith('visual-escena-')) return visualScene(view, h.slice(14)); }
+  if (h === 'profe') { app.classList.add('focus'); window.scrollTo(0, 0); return teacherPanel(); }
   if (h === 'cuaderno') { app.classList.add('focus'); window.scrollTo(0, 0); return notebook(); }
   if (h.startsWith('capitulo-')) { app.classList.add('focus'); window.scrollTo(0, 0); return chapter(h.slice(9)); }
   const v = views[h] ? h : 'hoy';

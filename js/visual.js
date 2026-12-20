@@ -5,6 +5,7 @@ import { pic, picSrc } from './pics.js';
 import { holdButton, review } from './say.js';
 import { esc } from './util.js';
 import { noteBtn } from './engine.js';
+import { log } from './sync.js';
 
 let data = null;
 const load = async () => data || (data = await (await fetch('content/visual.json')).json());
@@ -32,6 +33,7 @@ export async function visualCards(view) {
   let i = 0, ok = 0;
   const card = () => {
     if (i >= deck.length) {
+      if (!localStorage.getItem('mafe.teacher')) log({ type: 'visual', title: 'Tarjetas', score: deck.length ? Math.round(ok / deck.length * 100) : 0, right: ok, total: deck.length });
       view.innerHTML = `<div class="done-screen"><p class="mute">Tarjetas</p><div class="big">${ok}/${deck.length}</div><h2 style="margin-top:8px">${ok === deck.length ? 'Memoria de sobreviviente' : 'Las que fallaste vuelven mañana'}</h2><a class="btn pri wide" style="margin-top:24px" href="#visual">Volver</a></div>`;
       return;
     }

@@ -94,3 +94,14 @@ El progreso de Mafe vive en su iPhone. En **Progreso > Copia de seguridad** pued
 ## 8. Voces de la app
 
 Las frases, diálogos, capítulos y canciones suenan con audios grabados por una voz neural abierta (Kokoro, licencia Apache 2.0), guardados en `audio/`. Si agregas frases nuevas (por ejemplo en una tarea), esas usan la voz del iPhone hasta que se regeneren los audios con `tools/tts_gen.py` (necesita Python, `pip install kokoro-onnx soundfile` y los archivos del modelo de https://github.com/thewh1teagle/kokoro-onnx/releases).
+
+## Panel del profe y avance automático
+
+- En el app: Progreso > **Panel del profe** (al final). La primera vez creas una clave en TU celular; ese celular queda marcado como del profe y no envía avance.
+- Ahí están todas las presentaciones de clase por semana y la Radio de dictados.
+- Avance automático (Google Sheets, gratis):
+  1. Crea una hoja nueva en Google Sheets (sheets.new).
+  2. Extensiones > Apps Script. Borra lo que haya y pega el contenido de `tools/hoja-avance.gs`. Cambia `CLAVE` por una palabra secreta tuya. Guarda.
+  3. Implementar > Nueva implementación > tipo **Aplicación web**. Ejecutar como: **yo**. Quién tiene acceso: **cualquier persona**. Autoriza los permisos. Copia la URL que termina en `/exec`.
+  4. En `content/teacher.json` agrega `"sync": "LA_URL"` (o pásame la URL y la pongo yo). Desde ahí, cada vez que Mafe entra o termina algo, se anota una fila en la hoja.
+  5. En el Panel del profe pega la URL y tu clave una vez. Verás último uso, días de la semana, promedio, lo que más falla y la actividad.
