@@ -1,0 +1,456 @@
+{
+ "id": "w28",
+ "title": "Shopping, money and complaints",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Shopping",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm just looking, thanks.",
+     "es": "Solo estoy mirando, gracias.",
+     "note": "In a shop.",
+     "gap": "looking",
+     "id": "w28-i-m-just-looking"
+    },
+    {
+     "en": "Do you have this in a smaller size?",
+     "es": "¿Tiene esto en una talla más pequeña?",
+     "note": "size.",
+     "gap": "size",
+     "id": "w28-do-you-have-this"
+    },
+    {
+     "en": "Can I try it on?",
+     "es": "¿Me lo puedo medir?",
+     "note": "try on = medirse.",
+     "gap": "try",
+     "id": "w28-can-i-try-it"
+    },
+    {
+     "en": "It doesn't fit.",
+     "es": "No me queda.",
+     "note": "fit = quedar (talla).",
+     "gap": "fit",
+     "id": "w28-it-doesn-t-fit"
+    },
+    {
+     "en": "How much is it?",
+     "es": "¿Cuánto cuesta?",
+     "note": "Price.",
+     "gap": "much",
+     "id": "w28-how-much-is-it"
+    },
+    {
+     "en": "Can I pay by card?",
+     "es": "¿Puedo pagar con tarjeta?",
+     "note": "pay by card / in cash.",
+     "gap": "card",
+     "id": "w28-can-i-pay-by"
+    }
+   ],
+   "tip": {
+    "title": "Too and enough",
+    "body": [
+     "too + adjective = demasiado: It's too big.",
+     "adjective + enough = suficiente: It isn't big enough."
+    ],
+    "examples": [
+     {
+      "en": "It's too expensive.",
+      "es": "Es demasiado caro."
+     },
+     {
+      "en": "It's not long enough.",
+      "es": "No es lo suficientemente largo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Buying boots",
+    "setting": "You need new safety boots.",
+    "lines": [
+     {
+      "who": "Clerk",
+      "en": "Can I help you?",
+      "es": "¿Le puedo ayudar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, do you have these boots in a smaller size? These are too big.",
+      "es": "Sí, ¿tiene estas botas en una talla más pequeña? Estas son muy grandes.",
+      "choices": [
+       {
+        "en": "Yes, do you have these boots in a smaller size? These are too big.",
+        "ok": true,
+        "why": "too + adjective."
+       },
+       {
+        "en": "These are big enough.",
+        "ok": false,
+        "why": "too big = demasiado grandes."
+       }
+      ]
+     },
+     {
+      "who": "Clerk",
+      "en": "Here you are.",
+      "es": "Aquí tiene."
+     },
+     {
+      "who": "Mafe",
+      "en": "Perfect, they fit. Can I pay by card?",
+      "es": "Perfecto, me quedan. ¿Puedo pagar con tarjeta?",
+      "choices": [
+       {
+        "en": "Perfect, they fit. Can I pay by card?",
+        "ok": true,
+        "why": "fit / by card."
+       },
+       {
+        "en": "Can I pay with card?",
+        "ok": false,
+        "why": "pay by card."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w28l1"
+  },
+  {
+   "title": "Money",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It's within our budget.",
+     "es": "Está dentro de nuestro presupuesto.",
+     "note": "within budget.",
+     "gap": "budget",
+     "id": "w28-it-s-within-our"
+    },
+    {
+     "en": "Can you give me a discount?",
+     "es": "¿Me puede hacer un descuento?",
+     "note": "discount.",
+     "gap": "discount",
+     "id": "w28-can-you-give-me"
+    },
+    {
+     "en": "That's a good deal.",
+     "es": "Es una buena oferta.",
+     "note": "deal.",
+     "gap": "deal",
+     "id": "w28-that-s-a-good"
+    },
+    {
+     "en": "It's a bit expensive.",
+     "es": "Es un poco caro.",
+     "note": "Soft complaint.",
+     "gap": "expensive",
+     "id": "w28-it-s-a-bit"
+    },
+    {
+     "en": "I'd like a receipt, please.",
+     "es": "Quisiera un recibo, por favor.",
+     "note": "receipt (p is silent).",
+     "gap": "receipt",
+     "id": "w28-i-d-like-a"
+    },
+    {
+     "en": "We spent too much money last month.",
+     "es": "Gastamos demasiado dinero el mes pasado.",
+     "note": "spend → spent.",
+     "gap": "spent",
+     "id": "w28-we-spent-too-much"
+    }
+   ],
+   "tip": {
+    "title": "Spend, cost, pay",
+    "body": [
+     "It costs $50. I spent $50 on boots. I paid $50 for boots."
+    ],
+    "examples": [
+     {
+      "en": "How much did you spend?",
+      "es": "¿Cuánto gastaste?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Buying equipment",
+    "setting": "You talk to a supplier.",
+    "lines": [
+     {
+      "who": "Supplier",
+      "en": "The total is five thousand dollars.",
+      "es": "El total es cinco mil dólares."
+     },
+     {
+      "who": "Mafe",
+      "en": "It's a bit expensive. Can you give me a discount?",
+      "es": "Es un poco caro. ¿Me puede hacer un descuento?",
+      "choices": [
+       {
+        "en": "It's a bit expensive. Can you give me a discount?",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "Is very expensive, give me discount.",
+        "ok": false,
+        "why": "Soften: It's a bit expensive. Can you...?"
+       }
+      ]
+     },
+     {
+      "who": "Supplier",
+      "en": "Ten percent.",
+      "es": "Diez por ciento."
+     },
+     {
+      "who": "Mafe",
+      "en": "That's a good deal. I'd like a receipt, please.",
+      "es": "Es buena oferta. Quisiera un recibo.",
+      "choices": [
+       {
+        "en": "That's a good deal. I'd like a receipt, please.",
+        "ok": true,
+        "why": "Close."
+       },
+       {
+        "en": "That's a good deal. I'd like a recipe.",
+        "ok": false,
+        "why": "receipt (recibo), recipe = receta."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w28l2"
+  },
+  {
+   "title": "Complaining politely",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'd like to make a complaint.",
+     "es": "Quisiera poner una queja.",
+     "note": "Formal.",
+     "gap": "complaint",
+     "id": "w28-i-d-like-to"
+    },
+    {
+     "en": "I'm afraid there's a problem with my order.",
+     "es": "Me temo que hay un problema con mi pedido.",
+     "note": "Soft.",
+     "gap": "order",
+     "id": "w28-i-m-afraid-there"
+    },
+    {
+     "en": "It arrived damaged.",
+     "es": "Llegó dañado.",
+     "note": "damaged.",
+     "gap": "damaged",
+     "id": "w28-it-arrived-damaged"
+    },
+    {
+     "en": "This isn't what I ordered.",
+     "es": "Esto no es lo que pedí.",
+     "note": "Clear.",
+     "gap": "ordered",
+     "id": "w28-this-isn-t-what"
+    },
+    {
+     "en": "I'd like a refund, please.",
+     "es": "Quisiera un reembolso, por favor.",
+     "note": "refund.",
+     "gap": "refund",
+     "id": "w28-i-d-like-ax"
+    },
+    {
+     "en": "Could you replace it?",
+     "es": "¿Lo podrían reemplazar?",
+     "note": "replace.",
+     "gap": "replace",
+     "id": "w28-could-you-replace-it"
+    }
+   ],
+   "tip": {
+    "title": "Complaint structure",
+    "body": [
+     "Problem → fact → what you want: There's a problem... It arrived... I'd like..."
+    ],
+    "examples": [
+     {
+      "en": "I'd like to speak to the manager.",
+      "es": "Quisiera hablar con el gerente."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Wrong order",
+    "setting": "You call the supplier.",
+    "lines": [
+     {
+      "who": "Supplier",
+      "en": "How can I help?",
+      "es": "¿En qué le ayudo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm afraid there's a problem with my order. The helmets arrived damaged.",
+      "es": "Me temo que hay un problema con mi pedido. Los cascos llegaron dañados.",
+      "choices": [
+       {
+        "en": "I'm afraid there's a problem with my order. The helmets arrived damaged.",
+        "ok": true,
+        "why": "Soft and clear."
+       },
+       {
+        "en": "Your helmets are bad and broken!",
+        "ok": false,
+        "why": "Too aggressive."
+       }
+      ]
+     },
+     {
+      "who": "Supplier",
+      "en": "I'm so sorry.",
+      "es": "Lo siento mucho."
+     },
+     {
+      "who": "Mafe",
+      "en": "Could you replace them this week?",
+      "es": "¿Los podrían reemplazar esta semana?",
+      "choices": [
+       {
+        "en": "Could you replace them this week?",
+        "ok": true,
+        "why": "Request."
+       },
+       {
+        "en": "Could you replace them in this week?",
+        "ok": false,
+        "why": "this week (no in)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w28l3"
+  },
+  {
+   "title": "Handling complaints",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm sorry to hear that.",
+     "es": "Lamento oír eso.",
+     "note": "Empathy.",
+     "gap": "hear",
+     "id": "w28-i-m-sorry-to"
+    },
+    {
+     "en": "Let me look into it.",
+     "es": "Déjeme revisarlo.",
+     "note": "look into = investigar.",
+     "gap": "look",
+     "id": "w28-let-me-look-into"
+    },
+    {
+     "en": "We'll sort it out as soon as possible.",
+     "es": "Lo resolveremos lo antes posible.",
+     "note": "sort out = resolver.",
+     "gap": "sort",
+     "id": "w28-we-ll-sort-it"
+    },
+    {
+     "en": "Thank you for your patience.",
+     "es": "Gracias por su paciencia.",
+     "note": "Polite.",
+     "gap": "patience",
+     "id": "w28-thank-you-for-your"
+    },
+    {
+     "en": "It won't happen again.",
+     "es": "No volverá a pasar.",
+     "note": "Promise.",
+     "gap": "happen",
+     "id": "w28-it-won-t-happen"
+    },
+    {
+     "en": "Is there anything else I can do?",
+     "es": "¿Hay algo más que pueda hacer?",
+     "note": "Close.",
+     "gap": "else",
+     "id": "w28-is-there-anything-else"
+    }
+   ],
+   "tip": {
+    "title": "Sort out",
+    "body": [
+     "sort out = solve: We'll sort it out. (object can go in the middle)"
+    ],
+    "examples": [
+     {
+      "en": "Let's sort this out.",
+      "es": "Resolvamos esto."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A worker complains",
+    "setting": "A worker is angry about the new boots.",
+    "lines": [
+     {
+      "who": "Worker",
+      "en": "These boots hurt my feet!",
+      "es": "¡Estas botas me lastiman los pies!"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm sorry to hear that. Let me look into it.",
+      "es": "Lamento oír eso. Déjame revisarlo.",
+      "choices": [
+       {
+        "en": "I'm sorry to hear that. Let me look into it.",
+        "ok": true,
+        "why": "Empathy."
+       },
+       {
+        "en": "Is not my problem.",
+        "ok": false,
+        "why": "Show empathy."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "I need a solution.",
+      "es": "Necesito una solución."
+     },
+     {
+      "who": "Mafe",
+      "en": "We'll sort it out as soon as possible. Thank you for your patience.",
+      "es": "Lo resolveremos lo antes posible. Gracias por tu paciencia.",
+      "choices": [
+       {
+        "en": "We'll sort it out as soon as possible. Thank you for your patience.",
+        "ok": true,
+        "why": "Promise."
+       },
+       {
+        "en": "We'll sort out it.",
+        "ok": false,
+        "why": "sort it out."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w28l4"
+  }
+ ]
+}

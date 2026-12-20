@@ -64,7 +64,15 @@
    "goal": "Primeras semanas en un trabajo nuevo: llamadas, correos y videollamadas.",
    "units": [
     "u21",
-    "u22"
+    "w22",
+    "w23",
+    "w24",
+    "w25",
+    "u22",
+    "w27",
+    "w28",
+    "w29",
+    "w30"
    ]
   },
   {
@@ -325,6 +333,46 @@
    "week": 96,
    "file": "content/units/u36.json",
    "title": "B2 mock exam"
+  },
+  "w22": {
+   "week": 22,
+   "title": "Small talk at work",
+   "file": "content/units/w22.json"
+  },
+  "w23": {
+   "week": 23,
+   "title": "Schedules and appointments",
+   "file": "content/units/w23.json"
+  },
+  "w24": {
+   "week": 24,
+   "title": "Directions and places",
+   "file": "content/units/w24.json"
+  },
+  "w25": {
+   "week": 25,
+   "title": "Business lunches and food",
+   "file": "content/units/w25.json"
+  },
+  "w27": {
+   "week": 27,
+   "title": "Health and sick leave",
+   "file": "content/units/w27.json"
+  },
+  "w28": {
+   "week": 28,
+   "title": "Shopping, money and complaints",
+   "file": "content/units/w28.json"
+  },
+  "w29": {
+   "week": 29,
+   "title": "Travel for work",
+   "file": "content/units/w29.json"
+  },
+  "w30": {
+   "week": 30,
+   "title": "Review: settling in",
+   "file": "content/units/w30.json"
   }
  },
  "extras": {

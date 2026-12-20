@@ -23,6 +23,7 @@ async function loadCourse() {
 
 const allLessons = () => course.stages.flatMap(s => s.units).filter(id => units[id]).flatMap(id => units[id].lessons.map(l => ({ ...l, unit: units[id] })));
 const nextLesson = () => { const done = store.get().lessons; return allLessons().find(l => !done[l.id]) || allLessons().at(-1); };
+const storyUnit = u => { const ids = course.stages.flatMap(s => s.units).filter(id => units[id]); let best = units[ids[0]]; for (const id of ids) { if (units[id].chapter?.paragraphs) best = units[id]; if (id === u.id) break; } return best; };
 const unitProgress = id => { const u = units[id]; if (!u) return 0; const d = store.get().lessons; return u.lessons.filter(l => d[l.id]).length / u.lessons.length; };
 
 // ---------- Vistas ----------
@@ -35,7 +36,7 @@ const views = {
     const weekday = d.toLocaleDateString('es-CO', { weekday: 'long' });
     return `<header class="hi"><div><p class="mute small">${weekday[0].toUpperCase() + weekday.slice(1)}, día ${dayN}</p><h1>${currentWeek() > 1 ? 'Hi, Mafe' : 'Hola, Mafe'}</h1></div>
         <div class="streak" aria-label="Racha de ${st} días"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-7z" fill="var(--or)"/></svg>${st} ${st === 1 ? 'día' : 'días'}</div></header>
-      <div class="hero">${heroStation}<a class="cap" href="#capitulo-${esc(l.unit.id)}" style="text-decoration:none"><small>${esc(l.unit.chapter?.kicker || 'Capítulo 1, Day Zero')}</small><h2>${esc(l.unit.chapter?.title || 'Tu primer día en la estación')}</h2></a></div>
+      <div class="hero">${heroStation}<a class="cap" href="#capitulo-${esc(storyUnit(l.unit).id)}" style="text-decoration:none"><small>${esc(storyUnit(l.unit).chapter?.kicker)}</small><h2>${esc(storyUnit(l.unit).chapter?.title)}</h2></a></div>
       <main><div class="today">
         <div class="row"><div><p style="opacity:.7" class="small">${currentWeek() > 1 ? (doneToday ? 'Done for today. Want more?' : "Today's session") : (doneToday ? 'Sesión de hoy completa. Puedes hacer otra' : 'Sesión de hoy')}</p><h2>${esc(l.title)}</h2></div><div class="min">${l.minutes || 20}<span style="font-size:20px"> min</span></div></div>
         <div class="steps">${['Repaso', 'Frases', 'Graba', 'Diálogo', 'Prueba'].map(s => `<div class="${doneToday ? 'done' : ''}"><i></i>${s}</div>`).join('')}</div>
@@ -46,7 +47,7 @@ const views = {
 
   ruta() {
     const d = store.get().lessons;
-    return `<div class="pad"><h1>${currentWeek() > 1 ? "Your path to B2" : "Tu ruta a B2"}</h1><p class="mute">${currentWeek() > 1 ? "Up to May: one unit a week. After May: one unit every five weeks." : "Hasta mayo, una unidad por semana. Después, una cada cinco semanas."}</p></div><main>${course.stages.map(s => `
+    return `<div class="pad"><h1>${currentWeek() > 1 ? "Your path to B2" : "Tu ruta a B2"}</h1><p class="mute">${currentWeek() > 1 ? "One unit a week." : "Una unidad por semana."}</p></div><main>${course.stages.map(s => `
       <div class="stage"><h2>${esc(s.title)}</h2><p class="mute small">Semanas ${esc(s.weeks)} · ${esc(s.level)}. ${esc(s.goal)}</p>
       ${s.units.map(id => {
         const u = units[id], meta = course.units[id], pct = unitProgress(id);
@@ -275,7 +276,7 @@ function extras() {
   const t = course.extras || {}, wk = currentWeek();
   const g = [...songs].reverse().find(x => x.week <= wk);
   const songItem = g ? `<a class="item" href="#cancion-${esc(g.id)}">${NOTE_ICON}<div><h3>Canción de la semana</h3><p>${esc(g.artist)}, ${esc(g.title)}</p></div><span class="tag">Escuchar</span></a>` : '';
-  const u = nextLesson().unit;
+  const u = storyUnit(nextLesson().unit);
   const chap = u.chapter?.paragraphs ? `<a class="item" href="#capitulo-${esc(u.id)}"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--ink)"/><path d="M13 15h10v20H13zM25 15h10v20H25z" fill="none" stroke="var(--or)" stroke-width="2.5"/></svg><div><h3>Capítulo de la semana</h3><p>${esc(u.chapter.title)}</p></div><span class="tag">Leer</span></a>` : '';
   const done = store.get().lessons;
   const tasks = teacher.assignments.filter(a => !done['tarea-' + a.id]).map(a => `<a class="item" href="#tarea-${esc(a.id)}">${TASK_ICON}<div><h3>Tarea del profe</h3><p>${esc(a.title)}</p></div><span class="tag">${esc(dueLabel(a.due))}</span></a>`).join('');

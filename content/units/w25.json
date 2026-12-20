@@ -1,0 +1,457 @@
+{
+ "id": "w25",
+ "title": "Business lunches and food",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "At the restaurant",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Could we have a table for three?",
+     "es": "¿Nos da una mesa para tres?",
+     "note": "Arriving.",
+     "gap": "table",
+     "id": "w25-could-we-have-a"
+    },
+    {
+     "en": "Could I see the menu, please?",
+     "es": "¿Me muestra la carta, por favor?",
+     "note": "menu.",
+     "gap": "menu",
+     "id": "w25-could-i-see-the"
+    },
+    {
+     "en": "I'd like the chicken, please.",
+     "es": "Quisiera el pollo, por favor.",
+     "note": "Ordering.",
+     "gap": "chicken",
+     "id": "w25-i-d-like-the"
+    },
+    {
+     "en": "What do you recommend?",
+     "es": "¿Qué me recomienda?",
+     "note": "Ask the waiter.",
+     "gap": "recommend",
+     "id": "w25-what-do-you-recommend"
+    },
+    {
+     "en": "Could we have the check, please?",
+     "es": "¿Nos trae la cuenta, por favor?",
+     "note": "check (US) / bill (UK).",
+     "gap": "check",
+     "id": "w25-could-we-have-the"
+    },
+    {
+     "en": "Is service included?",
+     "es": "¿El servicio está incluido?",
+     "note": "Tip question.",
+     "gap": "included",
+     "id": "w25-is-service-included"
+    }
+   ],
+   "tip": {
+    "title": "Would like",
+    "body": [
+     "I'd like = I would like: polite for ordering.",
+     "Would you like...? = ¿Quisieras...?"
+    ],
+    "examples": [
+     {
+      "en": "Would you like a drink?",
+      "es": "¿Quieres algo de tomar?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Lunch with a client",
+    "setting": "The waiter comes.",
+    "lines": [
+     {
+      "who": "Waiter",
+      "en": "Are you ready to order?",
+      "es": "¿Listos para ordenar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. I'd like the chicken, please. What do you recommend for dessert?",
+      "es": "Sí. Quisiera el pollo, por favor. ¿Qué recomienda de postre?",
+      "choices": [
+       {
+        "en": "Yes. I'd like the chicken, please. What do you recommend for dessert?",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "Yes. I want chicken. What you recommend?",
+        "ok": false,
+        "why": "I'd like... What do you recommend?"
+       }
+      ]
+     },
+     {
+      "who": "Waiter",
+      "en": "The chocolate cake is excellent.",
+      "es": "El pastel de chocolate es excelente."
+     },
+     {
+      "who": "Mafe",
+      "en": "Perfect. And could we have the check at the end?",
+      "es": "Perfecto. ¿Y nos trae la cuenta al final?",
+      "choices": [
+       {
+        "en": "Perfect. And could we have the check at the end?",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "And give me the check.",
+        "ok": false,
+        "why": "Could we have...?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w25l1"
+  },
+  {
+   "title": "Food vocabulary",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm allergic to nuts.",
+     "es": "Soy alérgica a las nueces.",
+     "note": "allergic to.",
+     "gap": "allergic",
+     "id": "w25-i-m-allergic-to"
+    },
+    {
+     "en": "Is this dish spicy?",
+     "es": "¿Este plato es picante?",
+     "note": "spicy.",
+     "gap": "spicy",
+     "id": "w25-is-this-dish-spicy"
+    },
+    {
+     "en": "I'm vegetarian.",
+     "es": "Soy vegetariana.",
+     "note": "Diet.",
+     "gap": "vegetarian",
+     "id": "w25-i-m-vegetarian"
+    },
+    {
+     "en": "Could I have it without onions?",
+     "es": "¿Me lo da sin cebolla?",
+     "note": "without.",
+     "gap": "without",
+     "id": "w25-could-i-have-it"
+    },
+    {
+     "en": "The steak is a bit overcooked.",
+     "es": "La carne está un poco pasada.",
+     "note": "overcooked / undercooked.",
+     "gap": "overcooked",
+     "id": "w25-the-steak-is-a"
+    },
+    {
+     "en": "This is delicious!",
+     "es": "¡Esto está delicioso!",
+     "note": "Compliment.",
+     "gap": "delicious",
+     "id": "w25-this-is-delicious"
+    }
+   ],
+   "tip": {
+    "title": "Countable and uncountable",
+    "body": [
+     "Countable: an apple, two eggs, many eggs, a few eggs.",
+     "Uncountable: some rice, much water, a little sugar."
+    ],
+    "examples": [
+     {
+      "en": "How much rice?",
+      "es": "¿Cuánto arroz?"
+     },
+     {
+      "en": "How many eggs?",
+      "es": "¿Cuántos huevos?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Special requests",
+    "setting": "You order with Oliver.",
+    "lines": [
+     {
+      "who": "Waiter",
+      "en": "Anything else?",
+      "es": "¿Algo más?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Is the soup spicy? I'm allergic to chili.",
+      "es": "¿La sopa es picante? Soy alérgica al ají.",
+      "choices": [
+       {
+        "en": "Is the soup spicy? I'm allergic to chili.",
+        "ok": true,
+        "why": "allergic to."
+       },
+       {
+        "en": "I'm allergic of chili.",
+        "ok": false,
+        "why": "allergic to."
+       }
+      ]
+     },
+     {
+      "who": "Waiter",
+      "en": "A little. I can bring it without chili.",
+      "es": "Un poco. Se la puedo traer sin ají."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great, thank you.",
+      "es": "Perfecto, gracias.",
+      "choices": [
+       {
+        "en": "Great, thank you.",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "Great, thanks you.",
+        "ok": false,
+        "why": "Thank you / Thanks."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w25l2"
+  },
+  {
+   "title": "Hosting a guest",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me take you to my favorite place.",
+     "es": "Déjame llevarte a mi sitio favorito.",
+     "note": "Hosting.",
+     "gap": "favorite",
+     "id": "w25-let-me-take-you"
+    },
+    {
+     "en": "Have you ever tried Colombian food?",
+     "es": "¿Has probado comida colombiana?",
+     "note": "Present perfect + ever.",
+     "gap": "tried",
+     "id": "w25-have-you-ever-tried"
+    },
+    {
+     "en": "You should try the arepas.",
+     "es": "Deberías probar las arepas.",
+     "note": "Recommend.",
+     "gap": "try",
+     "id": "w25-you-should-try-the"
+    },
+    {
+     "en": "It's a typical dish from my region.",
+     "es": "Es un plato típico de mi región.",
+     "note": "typical dish.",
+     "gap": "typical",
+     "id": "w25-it-s-a-typical"
+    },
+    {
+     "en": "This one's on me.",
+     "es": "Yo invito.",
+     "note": "I'll pay.",
+     "gap": "me",
+     "id": "w25-this-one-s-on"
+    },
+    {
+     "en": "Help yourself.",
+     "es": "Sírvete.",
+     "note": "Offer food.",
+     "gap": "yourself",
+     "id": "w25-help-yourself"
+    }
+   ],
+   "tip": {
+    "title": "Have you ever...?",
+    "body": [
+     "Experience questions: Have you ever tried...? Yes, I have. / No, never."
+    ],
+    "examples": [
+     {
+      "en": "I've never tried sushi.",
+      "es": "Nunca he probado sushi."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Oliver visits Bogotá",
+    "setting": "You take him to lunch.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "What should I order?",
+      "es": "¿Qué pido?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Have you ever tried ajiaco? It's a typical dish from Bogotá.",
+      "es": "¿Has probado el ajiaco? Es un plato típico de Bogotá.",
+      "choices": [
+       {
+        "en": "Have you ever tried ajiaco? It's a typical dish from Bogotá.",
+        "ok": true,
+        "why": "Experience + description."
+       },
+       {
+        "en": "Did you ever try ajiaco? Is typical dish.",
+        "ok": false,
+        "why": "Have you ever tried...? It's a..."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Never. Let's try it.",
+      "es": "Nunca. Probémoslo."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great. And this one's on me.",
+      "es": "Perfecto. Y yo invito.",
+      "choices": [
+       {
+        "en": "Great. And this one's on me.",
+        "ok": true,
+        "why": "Offer to pay."
+       },
+       {
+        "en": "And I invite.",
+        "ok": false,
+        "why": "This one's on me."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w25l3"
+  },
+  {
+   "title": "Table talk",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Cheers!",
+     "es": "¡Salud!",
+     "note": "Toast.",
+     "gap": "Cheers",
+     "id": "w25-cheers"
+    },
+    {
+     "en": "How's your food?",
+     "es": "¿Qué tal tu comida?",
+     "note": "Check.",
+     "gap": "food",
+     "id": "w25-how-s-your-food"
+    },
+    {
+     "en": "I couldn't eat another bite.",
+     "es": "No podría comer ni un bocado más.",
+     "note": "I'm full.",
+     "gap": "bite",
+     "id": "w25-i-couldn-t-eat"
+    },
+    {
+     "en": "Shall we get dessert?",
+     "es": "¿Pedimos postre?",
+     "note": "Shall we = suggestion.",
+     "gap": "dessert",
+     "id": "w25-shall-we-get-dessert"
+    },
+    {
+     "en": "Let's split the bill.",
+     "es": "Dividamos la cuenta.",
+     "note": "split.",
+     "gap": "split",
+     "id": "w25-let-s-split-the"
+    },
+    {
+     "en": "Thanks for a lovely lunch.",
+     "es": "Gracias por un almuerzo delicioso.",
+     "note": "Thank host.",
+     "gap": "lovely",
+     "id": "w25-thanks-for-a-lovely"
+    }
+   ],
+   "tip": {
+    "title": "Shall we...?",
+    "body": [
+     "Shall we + verb = ¿...? (suggestion): Shall we start? Shall we go?"
+    ],
+    "examples": [
+     {
+      "en": "Shall we order?",
+      "es": "¿Pedimos?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "End of lunch",
+    "setting": "The meal is finished.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Shall we get dessert?",
+      "es": "¿Pedimos postre?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I couldn't eat another bite! Let's split the bill.",
+      "es": "¡No podría comer ni un bocado más! Dividamos la cuenta.",
+      "choices": [
+       {
+        "en": "I couldn't eat another bite! Let's split the bill.",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "I can't eat other bite.",
+        "ok": false,
+        "why": "I couldn't eat another bite."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Sure.",
+      "es": "Claro."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks for a lovely lunch.",
+      "es": "Gracias por un almuerzo delicioso.",
+      "choices": [
+       {
+        "en": "Thanks for a lovely lunch.",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "Thanks for a lovely launch.",
+        "ok": false,
+        "why": "lunch."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w25l4"
+  }
+ ]
+}

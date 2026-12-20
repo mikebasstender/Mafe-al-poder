@@ -1,0 +1,455 @@
+{
+ "id": "w29",
+ "title": "Travel for work",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "At the airport",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'd like to check in, please.",
+     "es": "Quisiera hacer el check-in.",
+     "note": "check in.",
+     "gap": "check",
+     "id": "w29-i-d-like-to"
+    },
+    {
+     "en": "Can I have a window seat?",
+     "es": "¿Me da una silla de ventana?",
+     "note": "window / aisle seat.",
+     "gap": "window",
+     "id": "w29-can-i-have-a"
+    },
+    {
+     "en": "I only have carry-on luggage.",
+     "es": "Solo tengo equipaje de mano.",
+     "note": "carry-on.",
+     "gap": "luggage",
+     "id": "w29-i-only-have-carry"
+    },
+    {
+     "en": "What time does boarding start?",
+     "es": "¿A qué hora empieza el abordaje?",
+     "note": "boarding.",
+     "gap": "boarding",
+     "id": "w29-what-time-does-boarding"
+    },
+    {
+     "en": "My flight has been delayed.",
+     "es": "Mi vuelo se retrasó.",
+     "note": "be delayed.",
+     "gap": "delayed",
+     "id": "w29-my-flight-has-been"
+    },
+    {
+     "en": "Where's gate twelve?",
+     "es": "¿Dónde está la puerta doce?",
+     "note": "gate.",
+     "gap": "gate",
+     "id": "w29-where-s-gate-twelve"
+    }
+   ],
+   "tip": {
+    "title": "Will for quick decisions",
+    "body": [
+     "Use will for decisions at the moment: I'll take the window seat. I'll have a coffee."
+    ],
+    "examples": [
+     {
+      "en": "I'll take it.",
+      "es": "Me lo llevo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Check-in desk",
+    "setting": "You fly to a conference.",
+    "lines": [
+     {
+      "who": "Agent",
+      "en": "Passport, please. Any bags to check?",
+      "es": "Pasaporte, por favor. ¿Equipaje para documentar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No, I only have carry-on luggage. Can I have a window seat?",
+      "es": "No, solo equipaje de mano. ¿Me da ventana?",
+      "choices": [
+       {
+        "en": "No, I only have carry-on luggage. Can I have a window seat?",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "No, only hand luggages.",
+        "ok": false,
+        "why": "luggage is uncountable."
+       }
+      ]
+     },
+     {
+      "who": "Agent",
+      "en": "Sure. Boarding starts at 7:15.",
+      "es": "Claro. El abordaje empieza a las 7:15."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great. I'll get a coffee first.",
+      "es": "Perfecto. Primero me tomo un café.",
+      "choices": [
+       {
+        "en": "Great. I'll get a coffee first.",
+        "ok": true,
+        "why": "will for decisions."
+       },
+       {
+        "en": "Great. I get a coffee first.",
+        "ok": false,
+        "why": "I'll get."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w29l1"
+  },
+  {
+   "title": "At the hotel",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I have a reservation under the name Gómez.",
+     "es": "Tengo una reserva a nombre de Gómez.",
+     "note": "under the name.",
+     "gap": "reservation",
+     "id": "w29-i-have-a-reservation"
+    },
+    {
+     "en": "What time is checkout?",
+     "es": "¿A qué hora es la salida?",
+     "note": "checkout.",
+     "gap": "checkout",
+     "id": "w29-what-time-is-checkout"
+    },
+    {
+     "en": "Is breakfast included?",
+     "es": "¿El desayuno está incluido?",
+     "note": "included.",
+     "gap": "breakfast",
+     "id": "w29-is-breakfast-included"
+    },
+    {
+     "en": "The air conditioning isn't working.",
+     "es": "El aire acondicionado no funciona.",
+     "note": "Problem.",
+     "gap": "working",
+     "id": "w29-the-air-conditioning-isn"
+    },
+    {
+     "en": "Could I have a late checkout?",
+     "es": "¿Podría salir más tarde?",
+     "note": "Request.",
+     "gap": "late",
+     "id": "w29-could-i-have-a"
+    },
+    {
+     "en": "What's the Wi-Fi password?",
+     "es": "¿Cuál es la clave del wifi?",
+     "note": "password.",
+     "gap": "password",
+     "id": "w29-what-s-the-wi"
+    }
+   ],
+   "tip": {
+    "title": "Under the name",
+    "body": [
+     "A reservation under the name of... = a nombre de..."
+    ],
+    "examples": [
+     {
+      "en": "A table under the name Mafe.",
+      "es": "Una mesa a nombre de Mafe."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Hotel reception",
+    "setting": "You arrive late at night.",
+    "lines": [
+     {
+      "who": "Receptionist",
+      "en": "Good evening. Do you have a reservation?",
+      "es": "Buenas noches. ¿Tiene reserva?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, under the name Gómez. Is breakfast included?",
+      "es": "Sí, a nombre de Gómez. ¿El desayuno está incluido?",
+      "choices": [
+       {
+        "en": "Yes, under the name Gómez. Is breakfast included?",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "Yes, in the name of Gómez.",
+        "ok": false,
+        "why": "under the name."
+       }
+      ]
+     },
+     {
+      "who": "Receptionist",
+      "en": "Yes, from six to ten.",
+      "es": "Sí, de seis a diez."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great. And what time is checkout?",
+      "es": "Perfecto. ¿Y a qué hora es la salida?",
+      "choices": [
+       {
+        "en": "Great. And what time is checkout?",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "And what hour is checkout?",
+        "ok": false,
+        "why": "What time."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w29l2"
+  },
+  {
+   "title": "Problems when traveling",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I missed my connection.",
+     "es": "Perdí mi conexión.",
+     "note": "miss = perder (un vuelo).",
+     "gap": "missed",
+     "id": "w29-i-missed-my-connection"
+    },
+    {
+     "en": "My luggage didn't arrive.",
+     "es": "Mi equipaje no llegó.",
+     "note": "Lost luggage.",
+     "gap": "arrive",
+     "id": "w29-my-luggage-didn-t"
+    },
+    {
+     "en": "Could you book me on the next flight?",
+     "es": "¿Me podría poner en el próximo vuelo?",
+     "note": "book.",
+     "gap": "book",
+     "id": "w29-could-you-book-me"
+    },
+    {
+     "en": "I need a receipt for my expenses.",
+     "es": "Necesito un recibo para mis gastos.",
+     "note": "expenses.",
+     "gap": "expenses",
+     "id": "w29-i-need-a-receipt"
+    },
+    {
+     "en": "Is there a shuttle to the city center?",
+     "es": "¿Hay transporte al centro?",
+     "note": "shuttle.",
+     "gap": "shuttle",
+     "id": "w29-is-there-a-shuttle"
+    },
+    {
+     "en": "How long is the delay?",
+     "es": "¿Cuánto es el retraso?",
+     "note": "delay (noun).",
+     "gap": "delay",
+     "id": "w29-how-long-is-the"
+    }
+   ],
+   "tip": {
+    "title": "Miss vs lose",
+    "body": [
+     "miss: a flight, a bus, a meeting. lose: keys, a bag, a game."
+    ],
+    "examples": [
+     {
+      "en": "I missed the bus.",
+      "es": "Perdí el bus."
+     },
+     {
+      "en": "I lost my keys.",
+      "es": "Perdí mis llaves."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Missed flight",
+    "setting": "You talk to an airline agent.",
+    "lines": [
+     {
+      "who": "Agent",
+      "en": "How can I help?",
+      "es": "¿En qué le ayudo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I missed my connection. Could you book me on the next flight?",
+      "es": "Perdí mi conexión. ¿Me podría poner en el próximo vuelo?",
+      "choices": [
+       {
+        "en": "I missed my connection. Could you book me on the next flight?",
+        "ok": true,
+        "why": "miss."
+       },
+       {
+        "en": "I lost my connection.",
+        "ok": false,
+        "why": "missed (flight)."
+       }
+      ]
+     },
+     {
+      "who": "Agent",
+      "en": "The next one leaves at six.",
+      "es": "El próximo sale a las seis."
+     },
+     {
+      "who": "Mafe",
+      "en": "That's fine. How long is the delay for my luggage?",
+      "es": "Está bien. ¿Y cuánto se demora mi equipaje?",
+      "choices": [
+       {
+        "en": "That's fine. How long is the delay for my luggage?",
+        "ok": true,
+        "why": "Follow-up."
+       },
+       {
+        "en": "That's fine. How much is the delay?",
+        "ok": false,
+        "why": "How long."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w29l3"
+  },
+  {
+   "title": "Business trip talk",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm here for a conference.",
+     "es": "Estoy aquí por una conferencia.",
+     "note": "Purpose.",
+     "gap": "conference",
+     "id": "w29-i-m-here-for"
+    },
+    {
+     "en": "It's my first time in London.",
+     "es": "Es mi primera vez en Londres.",
+     "note": "first time.",
+     "gap": "first",
+     "id": "w29-it-s-my-first"
+    },
+    {
+     "en": "I'm staying for three nights.",
+     "es": "Me quedo tres noches.",
+     "note": "Present continuous.",
+     "gap": "staying",
+     "id": "w29-i-m-staying-for"
+    },
+    {
+     "en": "Could you recommend a good restaurant nearby?",
+     "es": "¿Me recomienda un buen restaurante cerca?",
+     "note": "nearby.",
+     "gap": "nearby",
+     "id": "w29-could-you-recommend-a"
+    },
+    {
+     "en": "I'll be back in the office on Monday.",
+     "es": "Vuelvo a la oficina el lunes.",
+     "note": "be back.",
+     "gap": "back",
+     "id": "w29-i-ll-be-back"
+    },
+    {
+     "en": "The trip was really productive.",
+     "es": "El viaje fue muy productivo.",
+     "note": "Report back.",
+     "gap": "productive",
+     "id": "w29-the-trip-was-really"
+    }
+   ],
+   "tip": {
+    "title": "Purpose",
+    "body": [
+     "I'm here for + noun (for a conference). I'm here to + verb (to visit a client)."
+    ],
+    "examples": [
+     {
+      "en": "I'm here to inspect the site.",
+      "es": "Estoy aquí para inspeccionar la planta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Immigration",
+    "setting": "Passport control.",
+    "lines": [
+     {
+      "who": "Officer",
+      "en": "What's the purpose of your visit?",
+      "es": "¿Cuál es el propósito de su visita?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm here for a safety conference.",
+      "es": "Estoy aquí por una conferencia de seguridad.",
+      "choices": [
+       {
+        "en": "I'm here for a safety conference.",
+        "ok": true,
+        "why": "Purpose."
+       },
+       {
+        "en": "I'm here for visit a conference.",
+        "ok": false,
+        "why": "for a conference."
+       }
+      ]
+     },
+     {
+      "who": "Officer",
+      "en": "How long are you staying?",
+      "es": "¿Cuánto tiempo se queda?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm staying for three nights.",
+      "es": "Me quedo tres noches.",
+      "choices": [
+       {
+        "en": "I'm staying for three nights.",
+        "ok": true,
+        "why": "Present continuous."
+       },
+       {
+        "en": "I stay three nights since today.",
+        "ok": false,
+        "why": "I'm staying for three nights."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w29l4"
+  }
+ ]
+}

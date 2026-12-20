@@ -1,0 +1,446 @@
+{
+ "id": "w27",
+ "title": "Health and sick leave",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Symptoms",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've got a headache.",
+     "es": "Tengo dolor de cabeza.",
+     "note": "have got = have.",
+     "gap": "headache",
+     "id": "w27-i-ve-got-a"
+    },
+    {
+     "en": "My back hurts.",
+     "es": "Me duele la espalda.",
+     "note": "hurt = doler.",
+     "gap": "hurts",
+     "id": "w27-my-back-hurts"
+    },
+    {
+     "en": "I feel dizzy.",
+     "es": "Me siento mareada.",
+     "note": "dizzy.",
+     "gap": "dizzy",
+     "id": "w27-i-feel-dizzy"
+    },
+    {
+     "en": "I have a sore throat.",
+     "es": "Me duele la garganta.",
+     "note": "sore throat.",
+     "gap": "throat",
+     "id": "w27-i-have-a-sore"
+    },
+    {
+     "en": "I think I've got a fever.",
+     "es": "Creo que tengo fiebre.",
+     "note": "fever.",
+     "gap": "fever",
+     "id": "w27-i-think-i-ve"
+    },
+    {
+     "en": "I've been coughing all night.",
+     "es": "He estado tosiendo toda la noche.",
+     "note": "Present perfect continuous.",
+     "gap": "coughing",
+     "id": "w27-i-ve-been-coughing"
+    }
+   ],
+   "tip": {
+    "title": "Talking about pain",
+    "body": [
+     "My ___ hurts. / I've got a ___ache. / I have a sore ___."
+    ],
+    "examples": [
+     {
+      "en": "My knee hurts.",
+      "es": "Me duele la rodilla."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Feeling sick",
+    "setting": "Priya notices you look pale.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Are you OK? You look pale.",
+      "es": "¿Estás bien? Te ves pálida."
+     },
+     {
+      "who": "Mafe",
+      "en": "Not really. I've got a headache and I feel dizzy.",
+      "es": "No mucho. Tengo dolor de cabeza y me siento mareada.",
+      "choices": [
+       {
+        "en": "Not really. I've got a headache and I feel dizzy.",
+        "ok": true,
+        "why": "Symptoms."
+       },
+       {
+        "en": "No. I have headache and I'm dizzy feeling.",
+        "ok": false,
+        "why": "I've got a headache and I feel dizzy."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "You should go home.",
+      "es": "Deberías irte a casa."
+     },
+     {
+      "who": "Mafe",
+      "en": "You're right. My throat hurts too.",
+      "es": "Tienes razón. También me duele la garganta.",
+      "choices": [
+       {
+        "en": "You're right. My throat hurts too.",
+        "ok": true,
+        "why": "hurts."
+       },
+       {
+        "en": "My throat is hurting me too.",
+        "ok": false,
+        "why": "My throat hurts."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w27l1"
+  },
+  {
+   "title": "At the doctor's",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "How long have you had these symptoms?",
+     "es": "¿Hace cuánto tiene estos síntomas?",
+     "note": "Doctor question.",
+     "gap": "symptoms",
+     "id": "w27-how-long-have-you"
+    },
+    {
+     "en": "Since yesterday morning.",
+     "es": "Desde ayer en la mañana.",
+     "note": "since + point in time.",
+     "gap": "Since",
+     "id": "w27-since-yesterday-morning"
+    },
+    {
+     "en": "Are you taking any medication?",
+     "es": "¿Está tomando algún medicamento?",
+     "note": "take medication.",
+     "gap": "medication",
+     "id": "w27-are-you-taking-any"
+    },
+    {
+     "en": "Take one pill every eight hours.",
+     "es": "Tome una pastilla cada ocho horas.",
+     "note": "Instructions.",
+     "gap": "pill",
+     "id": "w27-take-one-pill-every"
+    },
+    {
+     "en": "You need to rest for two days.",
+     "es": "Necesita reposar dos días.",
+     "note": "rest.",
+     "gap": "rest",
+     "id": "w27-you-need-to-rest"
+    },
+    {
+     "en": "Here's a medical certificate.",
+     "es": "Aquí tiene una incapacidad médica.",
+     "note": "certificate.",
+     "gap": "certificate",
+     "id": "w27-here-s-a-medical"
+    }
+   ],
+   "tip": {
+    "title": "For and since",
+    "body": [
+     "for + period: for two days. since + point: since Monday."
+    ],
+    "examples": [
+     {
+      "en": "I've been sick since Monday.",
+      "es": "Estoy enferma desde el lunes."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The clinic",
+    "setting": "You see a doctor.",
+    "lines": [
+     {
+      "who": "Doctor",
+      "en": "How long have you had a fever?",
+      "es": "¿Hace cuánto tiene fiebre?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Since yesterday morning.",
+      "es": "Desde ayer en la mañana.",
+      "choices": [
+       {
+        "en": "Since yesterday morning.",
+        "ok": true,
+        "why": "since + point."
+       },
+       {
+        "en": "For yesterday morning.",
+        "ok": false,
+        "why": "since yesterday."
+       }
+      ]
+     },
+     {
+      "who": "Doctor",
+      "en": "Are you taking any medication?",
+      "es": "¿Está tomando algún medicamento?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No, I'm not taking anything.",
+      "es": "No, no estoy tomando nada.",
+      "choices": [
+       {
+        "en": "No, I'm not taking anything.",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "No, I don't take nothing.",
+        "ok": false,
+        "why": "No double negative: anything."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w27l2"
+  },
+  {
+   "title": "Calling in sick",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm calling in sick today.",
+     "es": "Llamo para avisar que estoy enferma.",
+     "note": "call in sick.",
+     "gap": "sick",
+     "id": "w27-i-m-calling-in"
+    },
+    {
+     "en": "I won't be able to come in.",
+     "es": "No voy a poder ir.",
+     "note": "won't be able to.",
+     "gap": "able",
+     "id": "w27-i-won-t-be"
+    },
+    {
+     "en": "I'll work from home if I can.",
+     "es": "Trabajaré desde casa si puedo.",
+     "note": "First conditional.",
+     "gap": "home",
+     "id": "w27-i-ll-work-from"
+    },
+    {
+     "en": "Could you cover the morning meeting?",
+     "es": "¿Podrías cubrirme en la reunión de la mañana?",
+     "note": "cover = reemplazar.",
+     "gap": "cover",
+     "id": "w27-could-you-cover-the"
+    },
+    {
+     "en": "I'll send the certificate tomorrow.",
+     "es": "Envío la incapacidad mañana.",
+     "note": "Future.",
+     "gap": "send",
+     "id": "w27-i-ll-send-the"
+    },
+    {
+     "en": "Get well soon!",
+     "es": "¡Que te mejores!",
+     "note": "Reply.",
+     "gap": "well",
+     "id": "w27-get-well-soon"
+    }
+   ],
+   "tip": {
+    "title": "Will be able to",
+    "body": [
+     "can has no future: will be able to. I won't be able to come."
+    ],
+    "examples": [
+     {
+      "en": "I'll be able to help tomorrow.",
+      "es": "Podré ayudar mañana."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Call to your boss",
+    "setting": "You call the Director early.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Good morning. I'm calling in sick today. I won't be able to come in.",
+      "es": "Buenos días. Llamo para avisar que estoy enferma. No voy a poder ir.",
+      "choices": [
+       {
+        "en": "Good morning. I'm calling in sick today. I won't be able to come in.",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "Good morning. I'm sick, I can't to come.",
+        "ok": false,
+        "why": "I won't be able to come in."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Sorry to hear that. Get well soon.",
+      "es": "Qué pena. Que te mejores."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks. Could Priya cover the morning meeting?",
+      "es": "Gracias. ¿Podría Priya cubrir la reunión?",
+      "choices": [
+       {
+        "en": "Thanks. Could Priya cover the morning meeting?",
+        "ok": true,
+        "why": "Plan."
+       },
+       {
+        "en": "Could Priya to cover?",
+        "ok": false,
+        "why": "Could Priya cover...?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w27l3"
+  },
+  {
+   "title": "Health at work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Sitting all day is bad for your back.",
+     "es": "Estar sentado todo el día es malo para la espalda.",
+     "note": "-ing as subject.",
+     "gap": "Sitting",
+     "id": "w27-sitting-all-day-is"
+    },
+    {
+     "en": "Remember to take regular breaks.",
+     "es": "Recuerda tomar pausas regulares.",
+     "note": "remember to.",
+     "gap": "breaks",
+     "id": "w27-remember-to-take-regular"
+    },
+    {
+     "en": "Adjust your chair to the right height.",
+     "es": "Ajusta tu silla a la altura correcta.",
+     "note": "Ergonomics.",
+     "gap": "height",
+     "id": "w27-adjust-your-chair-to"
+    },
+    {
+     "en": "Stress can cause serious health problems.",
+     "es": "El estrés puede causar problemas de salud graves.",
+     "note": "cause.",
+     "gap": "cause",
+     "id": "w27-stress-can-cause-serious"
+    },
+    {
+     "en": "Drink plenty of water.",
+     "es": "Toma suficiente agua.",
+     "note": "plenty of.",
+     "gap": "plenty",
+     "id": "w27-drink-plenty-of-water"
+    },
+    {
+     "en": "Report any injury, however small.",
+     "es": "Reporta cualquier lesión, por pequeña que sea.",
+     "note": "however + adjective.",
+     "gap": "injury",
+     "id": "w27-report-any-injury-however"
+    }
+   ],
+   "tip": {
+    "title": "Gerund as subject",
+    "body": [
+     "Use -ing as a subject: Smoking is dangerous. Lifting heavy boxes hurts your back."
+    ],
+    "examples": [
+     {
+      "en": "Walking is good for you.",
+      "es": "Caminar te hace bien."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Active breaks talk",
+    "setting": "You give a short talk to the team.",
+    "lines": [
+     {
+      "who": "Worker",
+      "en": "Why do we need active breaks?",
+      "es": "¿Por qué necesitamos pausas activas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Because sitting all day is bad for your back.",
+      "es": "Porque estar sentado todo el día es malo para la espalda.",
+      "choices": [
+       {
+        "en": "Because sitting all day is bad for your back.",
+        "ok": true,
+        "why": "Gerund subject."
+       },
+       {
+        "en": "Because sit all day is bad.",
+        "ok": false,
+        "why": "Sitting all day is bad."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Anything else?",
+      "es": "¿Algo más?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. Drink plenty of water and report any injury, however small.",
+      "es": "Sí. Tomen suficiente agua y reporten cualquier lesión, por pequeña que sea.",
+      "choices": [
+       {
+        "en": "Yes. Drink plenty of water and report any injury, however small.",
+        "ok": true,
+        "why": "Advice."
+       },
+       {
+        "en": "Drink plenty water.",
+        "ok": false,
+        "why": "plenty of water."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w27l4"
+  }
+ ]
+}

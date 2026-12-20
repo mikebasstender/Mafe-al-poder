@@ -1,0 +1,451 @@
+{
+ "id": "w24",
+ "title": "Directions and places",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Inside a building",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Excuse me, where's the meeting room?",
+     "es": "Disculpe, ¿dónde está la sala de reuniones?",
+     "note": "Polite question.",
+     "gap": "meeting",
+     "id": "w24-excuse-me-where-s"
+    },
+    {
+     "en": "It's on the third floor.",
+     "es": "Está en el tercer piso.",
+     "note": "on + floor.",
+     "gap": "floor",
+     "id": "w24-it-s-on-the"
+    },
+    {
+     "en": "Take the elevator and turn left.",
+     "es": "Tome el ascensor y gire a la izquierda.",
+     "note": "Imperatives for directions.",
+     "gap": "elevator",
+     "id": "w24-take-the-elevator-and"
+    },
+    {
+     "en": "It's at the end of the corridor.",
+     "es": "Está al final del pasillo.",
+     "note": "at the end of.",
+     "gap": "end",
+     "id": "w24-it-s-at-the"
+    },
+    {
+     "en": "The fire exit is next to the stairs.",
+     "es": "La salida de emergencia está al lado de las escaleras.",
+     "note": "next to.",
+     "gap": "exit",
+     "id": "w24-the-fire-exit-is"
+    },
+    {
+     "en": "You can't miss it.",
+     "es": "No tiene pérdida.",
+     "note": "Very common.",
+     "gap": "miss",
+     "id": "w24-you-can-t-miss"
+    }
+   ],
+   "tip": {
+    "title": "Prepositions of place",
+    "body": [
+     "next to, opposite (en frente), between, behind, at the end of, on the left/right."
+    ],
+    "examples": [
+     {
+      "en": "It's opposite the lab.",
+      "es": "Está en frente del laboratorio."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A visitor is lost",
+    "setting": "A visitor stops you in the lobby.",
+    "lines": [
+     {
+      "who": "Visitor",
+      "en": "Excuse me, where's the training room?",
+      "es": "Disculpe, ¿dónde está la sala de capacitación?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's on the third floor. Take the elevator and turn left.",
+      "es": "Está en el tercer piso. Tome el ascensor y gire a la izquierda.",
+      "choices": [
+       {
+        "en": "It's on the third floor. Take the elevator and turn left.",
+        "ok": true,
+        "why": "Clear directions."
+       },
+       {
+        "en": "It's in the three floor.",
+        "ok": false,
+        "why": "on the third floor."
+       }
+      ]
+     },
+     {
+      "who": "Visitor",
+      "en": "Thank you!",
+      "es": "¡Gracias!"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's at the end of the corridor. You can't miss it.",
+      "es": "Está al final del pasillo. No tiene pérdida.",
+      "choices": [
+       {
+        "en": "It's at the end of the corridor. You can't miss it.",
+        "ok": true,
+        "why": "Helpful."
+       },
+       {
+        "en": "It's in the end of corridor.",
+        "ok": false,
+        "why": "at the end of the corridor."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w24l1"
+  },
+  {
+   "title": "In the city",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "How do I get to the train station?",
+     "es": "¿Cómo llego a la estación de tren?",
+     "note": "get to = llegar a.",
+     "gap": "get",
+     "id": "w24-how-do-i-get"
+    },
+    {
+     "en": "Go straight ahead for two blocks.",
+     "es": "Siga derecho dos cuadras.",
+     "note": "straight ahead.",
+     "gap": "straight",
+     "id": "w24-go-straight-ahead-for"
+    },
+    {
+     "en": "Turn right at the traffic lights.",
+     "es": "Gire a la derecha en el semáforo.",
+     "note": "traffic lights = semáforo.",
+     "gap": "lights",
+     "id": "w24-turn-right-at-the"
+    },
+    {
+     "en": "It's on the corner.",
+     "es": "Está en la esquina.",
+     "note": "on the corner.",
+     "gap": "corner",
+     "id": "w24-it-s-on-thex"
+    },
+    {
+     "en": "Is it within walking distance?",
+     "es": "¿Se puede ir caminando?",
+     "note": "within walking distance.",
+     "gap": "walking",
+     "id": "w24-is-it-within-walking"
+    },
+    {
+     "en": "You'd better take a taxi.",
+     "es": "Mejor tome un taxi.",
+     "note": "Advice.",
+     "gap": "taxi",
+     "id": "w24-you-d-better-take"
+    }
+   ],
+   "tip": {
+    "title": "Imperatives",
+    "body": [
+     "Directions use the base verb: Go, Turn, Take, Cross. Negative: Don't cross here."
+    ],
+    "examples": [
+     {
+      "en": "Cross the street.",
+      "es": "Cruce la calle."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Finding the hotel",
+    "setting": "You ask a man on the street.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Excuse me, how do I get to the Central Hotel?",
+      "es": "Disculpe, ¿cómo llego al Hotel Central?",
+      "choices": [
+       {
+        "en": "Excuse me, how do I get to the Central Hotel?",
+        "ok": true,
+        "why": "get to."
+       },
+       {
+        "en": "Excuse me, how I arrive to the hotel?",
+        "ok": false,
+        "why": "How do I get to...?"
+       }
+      ]
+     },
+     {
+      "who": "Man",
+      "en": "Go straight ahead and turn right at the traffic lights.",
+      "es": "Siga derecho y gire a la derecha en el semáforo."
+     },
+     {
+      "who": "Mafe",
+      "en": "Is it within walking distance?",
+      "es": "¿Se puede ir caminando?",
+      "choices": [
+       {
+        "en": "Is it within walking distance?",
+        "ok": true,
+        "why": "Natural question."
+       },
+       {
+        "en": "Is it near for walk?",
+        "ok": false,
+        "why": "within walking distance."
+       }
+      ]
+     },
+     {
+      "who": "Man",
+      "en": "Yes, about five minutes.",
+      "es": "Sí, unos cinco minutos."
+     }
+    ]
+   },
+   "id": "w24l2"
+  },
+  {
+   "title": "Describing a site",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The warehouse is behind the main building.",
+     "es": "La bodega está detrás del edificio principal.",
+     "note": "behind.",
+     "gap": "behind",
+     "id": "w24-the-warehouse-is-behind"
+    },
+    {
+     "en": "The assembly point is in the parking lot.",
+     "es": "El punto de encuentro está en el parqueadero.",
+     "note": "assembly point.",
+     "gap": "assembly",
+     "id": "w24-the-assembly-point-is"
+    },
+    {
+     "en": "There's a first aid station near the gate.",
+     "es": "Hay una estación de primeros auxilios cerca de la portería.",
+     "note": "near.",
+     "gap": "near",
+     "id": "w24-there-s-a-first"
+    },
+    {
+     "en": "The chemicals are stored in a separate room.",
+     "es": "Los químicos se guardan en un cuarto aparte.",
+     "note": "be stored.",
+     "gap": "stored",
+     "id": "w24-the-chemicals-are-stored"
+    },
+    {
+     "en": "Follow the yellow line on the floor.",
+     "es": "Siga la línea amarilla del piso.",
+     "note": "Safety signage.",
+     "gap": "line",
+     "id": "w24-follow-the-yellow-line"
+    },
+    {
+     "en": "Visitors must stay in the marked area.",
+     "es": "Los visitantes deben quedarse en el área marcada.",
+     "note": "must.",
+     "gap": "marked",
+     "id": "w24-visitors-must-stay-in"
+    }
+   ],
+   "tip": {
+    "title": "There is / there are",
+    "body": [
+     "There's a gate. There are two exits. Is there a first aid kit?"
+    ],
+    "examples": [
+     {
+      "en": "There are three exits.",
+      "es": "Hay tres salidas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Site tour",
+    "setting": "You show new contractors the plant.",
+    "lines": [
+     {
+      "who": "Contractor",
+      "en": "Where's the assembly point?",
+      "es": "¿Dónde está el punto de encuentro?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's in the parking lot. Follow the yellow line on the floor.",
+      "es": "Está en el parqueadero. Siga la línea amarilla del piso.",
+      "choices": [
+       {
+        "en": "It's in the parking lot. Follow the yellow line on the floor.",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "Is in the parking. Follow the yellow line in the floor.",
+        "ok": false,
+        "why": "It's in the parking lot... on the floor."
+       }
+      ]
+     },
+     {
+      "who": "Contractor",
+      "en": "And first aid?",
+      "es": "¿Y primeros auxilios?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There's a first aid station near the gate.",
+      "es": "Hay una estación de primeros auxilios cerca de la portería.",
+      "choices": [
+       {
+        "en": "There's a first aid station near the gate.",
+        "ok": true,
+        "why": "There's + near."
+       },
+       {
+        "en": "There is a first aid station near of the gate.",
+        "ok": false,
+        "why": "near the gate (no of)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w24l3"
+  },
+  {
+   "title": "Asking for clarification",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Sorry, was that left or right?",
+     "es": "Perdón, ¿era izquierda o derecha?",
+     "note": "Check.",
+     "gap": "left",
+     "id": "w24-sorry-was-that-left"
+    },
+    {
+     "en": "Could you show me on the map?",
+     "es": "¿Me lo podría mostrar en el mapa?",
+     "note": "on the map.",
+     "gap": "map",
+     "id": "w24-could-you-show-me"
+    },
+    {
+     "en": "Is it far from here?",
+     "es": "¿Es lejos de aquí?",
+     "note": "far from.",
+     "gap": "far",
+     "id": "w24-is-it-far-from"
+    },
+    {
+     "en": "Which floor did you say?",
+     "es": "¿Qué piso dijo?",
+     "note": "Check detail.",
+     "gap": "floor",
+     "id": "w24-which-floor-did-you"
+    },
+    {
+     "en": "So I go past the bank and then turn left?",
+     "es": "¿Entonces paso el banco y luego giro a la izquierda?",
+     "note": "go past = pasar por.",
+     "gap": "past",
+     "id": "w24-so-i-go-past"
+    },
+    {
+     "en": "I think I'm lost.",
+     "es": "Creo que estoy perdida.",
+     "note": "lost.",
+     "gap": "lost",
+     "id": "w24-i-think-i-m"
+    }
+   ],
+   "tip": {
+    "title": "Checking directions",
+    "body": [
+     "Repeat the directions back: So I go... and then...?"
+    ],
+    "examples": [
+     {
+      "en": "So it's the second door on the left?",
+      "es": "¿Entonces es la segunda puerta a la izquierda?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "On the phone",
+    "setting": "You can't find the client's office.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Hi, I think I'm lost. Is it far from the metro?",
+      "es": "Hola, creo que estoy perdida. ¿Es lejos del metro?",
+      "choices": [
+       {
+        "en": "Hi, I think I'm lost. Is it far from the metro?",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "Hi, I think I'm losing.",
+        "ok": false,
+        "why": "I'm lost."
+       }
+      ]
+     },
+     {
+      "who": "Client",
+      "en": "No. Go past the bank and turn left.",
+      "es": "No. Pase el banco y gire a la izquierda."
+     },
+     {
+      "who": "Mafe",
+      "en": "So I go past the bank and then turn left?",
+      "es": "¿Entonces paso el banco y giro a la izquierda?",
+      "choices": [
+       {
+        "en": "So I go past the bank and then turn left?",
+        "ok": true,
+        "why": "Check back."
+       },
+       {
+        "en": "So I pass for the bank?",
+        "ok": false,
+        "why": "go past the bank."
+       }
+      ]
+     },
+     {
+      "who": "Client",
+      "en": "Exactly. We're on the second floor.",
+      "es": "Exacto. Estamos en el segundo piso."
+     }
+    ]
+   },
+   "id": "w24l4"
+  }
+ ]
+}

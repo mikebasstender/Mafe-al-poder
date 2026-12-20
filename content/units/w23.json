@@ -1,0 +1,451 @@
+{
+ "id": "w23",
+ "title": "Schedules and appointments",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Making appointments",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'd like to make an appointment.",
+     "es": "Quisiera pedir una cita.",
+     "note": "appointment = cita formal.",
+     "gap": "appointment",
+     "id": "w23-i-d-like-to"
+    },
+    {
+     "en": "Are you free on Thursday afternoon?",
+     "es": "¿Estás libre el jueves en la tarde?",
+     "note": "on + day.",
+     "gap": "free",
+     "id": "w23-are-you-free-on"
+    },
+    {
+     "en": "How about ten o'clock?",
+     "es": "¿Qué tal a las diez?",
+     "note": "Suggest a time.",
+     "gap": "How",
+     "id": "w23-how-about-ten-o"
+    },
+    {
+     "en": "That works for me.",
+     "es": "Me sirve.",
+     "note": "Accept a time.",
+     "gap": "works",
+     "id": "w23-that-works-for-me"
+    },
+    {
+     "en": "I'm meeting the supplier at three.",
+     "es": "Me reúno con el proveedor a las tres.",
+     "note": "Present continuous for fixed plans.",
+     "gap": "meeting",
+     "id": "w23-i-m-meeting-the"
+    },
+    {
+     "en": "Let me check my calendar.",
+     "es": "Déjame revisar mi calendario.",
+     "note": "Buy time.",
+     "gap": "calendar",
+     "id": "w23-let-me-check-my"
+    }
+   ],
+   "tip": {
+    "title": "Present continuous for plans",
+    "body": [
+     "Fixed arrangements: I'm seeing the doctor tomorrow.",
+     "Prepositions: at 3:00, on Monday, in March, in the morning."
+    ],
+    "examples": [
+     {
+      "en": "We're having a meeting on Friday.",
+      "es": "Tenemos una reunión el viernes."
+     },
+     {
+      "en": "at noon / on May 5th / in 2027",
+      "es": "al mediodía / el 5 de mayo / en 2027"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Booking a meeting",
+    "setting": "You call a supplier.",
+    "lines": [
+     {
+      "who": "Supplier",
+      "en": "When would you like to meet?",
+      "es": "¿Cuándo le gustaría reunirse?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Are you free on Thursday afternoon?",
+      "es": "¿Está libre el jueves en la tarde?",
+      "choices": [
+       {
+        "en": "Are you free on Thursday afternoon?",
+        "ok": true,
+        "why": "on + day."
+       },
+       {
+        "en": "Are you free in Thursday afternoon?",
+        "ok": false,
+        "why": "on Thursday."
+       }
+      ]
+     },
+     {
+      "who": "Supplier",
+      "en": "Yes. How about three o'clock?",
+      "es": "Sí. ¿Qué tal a las tres?"
+     },
+     {
+      "who": "Mafe",
+      "en": "That works for me. See you then.",
+      "es": "Me sirve. Nos vemos.",
+      "choices": [
+       {
+        "en": "That works for me. See you then.",
+        "ok": true,
+        "why": "Accept."
+       },
+       {
+        "en": "That work for me.",
+        "ok": false,
+        "why": "works."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w23l1"
+  },
+  {
+   "title": "Changing plans",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Something has come up.",
+     "es": "Me surgió algo.",
+     "note": "come up = aparecer un imprevisto.",
+     "gap": "come",
+     "id": "w23-something-has-come-up"
+    },
+    {
+     "en": "Could we reschedule the meeting?",
+     "es": "¿Podríamos reprogramar la reunión?",
+     "note": "reschedule.",
+     "gap": "reschedule",
+     "id": "w23-could-we-reschedule-the"
+    },
+    {
+     "en": "Can we move it to next week?",
+     "es": "¿La podemos pasar a la próxima semana?",
+     "note": "move = cambiar de fecha.",
+     "gap": "move",
+     "id": "w23-can-we-move-it"
+    },
+    {
+     "en": "I'm afraid I have to cancel.",
+     "es": "Me temo que tengo que cancelar.",
+     "note": "Polite bad news.",
+     "gap": "cancel",
+     "id": "w23-i-m-afraid-i"
+    },
+    {
+     "en": "Sorry for the short notice.",
+     "es": "Perdón por avisar con tan poco tiempo.",
+     "note": "short notice.",
+     "gap": "notice",
+     "id": "w23-sorry-for-the-short"
+    },
+    {
+     "en": "Is Monday any better for you?",
+     "es": "¿El lunes te queda mejor?",
+     "note": "Offer alternative.",
+     "gap": "better",
+     "id": "w23-is-monday-any-better"
+    }
+   ],
+   "tip": {
+    "title": "Polite bad news",
+    "body": [
+     "I'm afraid... / Unfortunately... / Sorry for the short notice."
+    ],
+    "examples": [
+     {
+      "en": "Unfortunately, I can't make it.",
+      "es": "Lamentablemente no puedo ir."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A problem with the date",
+    "setting": "You must change a meeting.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Hi Oliver. Something has come up. Could we reschedule our meeting?",
+      "es": "Hola Oliver. Me surgió algo. ¿Podríamos reprogramar la reunión?",
+      "choices": [
+       {
+        "en": "Hi Oliver. Something has come up. Could we reschedule our meeting?",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "Hi. Something came. We change the meeting?",
+        "ok": false,
+        "why": "Something has come up. Could we reschedule?"
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Sure. When?",
+      "es": "Claro. ¿Cuándo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Is Monday any better for you? Sorry for the short notice.",
+      "es": "¿El lunes te queda mejor? Perdón por avisar tan tarde.",
+      "choices": [
+       {
+        "en": "Is Monday any better for you? Sorry for the short notice.",
+        "ok": true,
+        "why": "Offer + apology."
+       },
+       {
+        "en": "Monday is better for you?",
+        "ok": false,
+        "why": "Is Monday any better...?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w23l2"
+  },
+  {
+   "title": "Talking about time",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm running late.",
+     "es": "Voy tarde.",
+     "note": "run late = ir con retraso.",
+     "gap": "running",
+     "id": "w23-i-m-running-late"
+    },
+    {
+     "en": "I'll be there in ten minutes.",
+     "es": "Llego en diez minutos.",
+     "note": "in + time = dentro de.",
+     "gap": "ten",
+     "id": "w23-i-ll-be-there"
+    },
+    {
+     "en": "The meeting lasted two hours.",
+     "es": "La reunión duró dos horas.",
+     "note": "last = durar.",
+     "gap": "lasted",
+     "id": "w23-the-meeting-lasted-two"
+    },
+    {
+     "en": "We finished ahead of schedule.",
+     "es": "Terminamos antes de lo previsto.",
+     "note": "ahead of / behind schedule.",
+     "gap": "ahead",
+     "id": "w23-we-finished-ahead-of"
+    },
+    {
+     "en": "It takes about twenty minutes to get there.",
+     "es": "Se tarda unos veinte minutos en llegar.",
+     "note": "It takes + time + to.",
+     "gap": "takes",
+     "id": "w23-it-takes-about-twenty"
+    },
+    {
+     "en": "I'm available from nine to five.",
+     "es": "Estoy disponible de nueve a cinco.",
+     "note": "from... to...",
+     "gap": "available",
+     "id": "w23-i-m-available-from"
+    }
+   ],
+   "tip": {
+    "title": "It takes",
+    "body": [
+     "It takes me 20 minutes to get to work. (Me demoro 20 minutos...)"
+    ],
+    "examples": [
+     {
+      "en": "How long does it take?",
+      "es": "¿Cuánto se demora?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Late again",
+    "setting": "You call Priya from the car.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Where are you? The meeting starts now.",
+      "es": "¿Dónde estás? La reunión empieza ya."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, I'm running late. I'll be there in ten minutes.",
+      "es": "Perdón, voy tarde. Llego en diez minutos.",
+      "choices": [
+       {
+        "en": "Sorry, I'm running late. I'll be there in ten minutes.",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "Sorry, I'm late running.",
+        "ok": false,
+        "why": "I'm running late."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "OK, I'll tell them.",
+      "es": "Ok, les aviso."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks. It takes twenty minutes in this traffic!",
+      "es": "Gracias. ¡Con este tráfico uno se demora veinte minutos!",
+      "choices": [
+       {
+        "en": "Thanks. It takes twenty minutes in this traffic!",
+        "ok": true,
+        "why": "It takes."
+       },
+       {
+        "en": "It does twenty minutes.",
+        "ok": false,
+        "why": "It takes."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w23l3"
+  },
+  {
+   "title": "Planning the week",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What's on the agenda this week?",
+     "es": "¿Qué hay en la agenda esta semana?",
+     "note": "agenda = lista de temas.",
+     "gap": "agenda",
+     "id": "w23-what-s-on-the"
+    },
+    {
+     "en": "I'm fully booked on Tuesday.",
+     "es": "El martes estoy completamente ocupada.",
+     "note": "fully booked.",
+     "gap": "booked",
+     "id": "w23-i-m-fully-booked"
+    },
+    {
+     "en": "Let's block an hour for the inspection.",
+     "es": "Reservemos una hora para la inspección.",
+     "note": "block time.",
+     "gap": "block",
+     "id": "w23-let-s-block-an"
+    },
+    {
+     "en": "The deadline is Friday at noon.",
+     "es": "La fecha límite es el viernes al mediodía.",
+     "note": "at noon.",
+     "gap": "noon",
+     "id": "w23-the-deadline-is-friday"
+    },
+    {
+     "en": "I'll send you a calendar invite.",
+     "es": "Te envío una invitación al calendario.",
+     "note": "invite (noun) = invitation.",
+     "gap": "invite",
+     "id": "w23-i-ll-send-you"
+    },
+    {
+     "en": "Does that fit your schedule?",
+     "es": "¿Eso te cuadra con tu horario?",
+     "note": "fit = encajar.",
+     "gap": "fit",
+     "id": "w23-does-that-fit-your"
+    }
+   ],
+   "tip": {
+    "title": "Prepositions of time",
+    "body": [
+     "at: times (at 9, at noon). on: days and dates (on Friday). in: months, years, parts of the day (in May, in the morning)."
+    ],
+    "examples": [
+     {
+      "en": "on Friday at noon",
+      "es": "el viernes al mediodía"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Weekly planning",
+    "setting": "Monday meeting with Priya.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "What's on the agenda this week?",
+      "es": "¿Qué hay en la agenda esta semana?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The inspection is on Wednesday. I'm fully booked on Tuesday.",
+      "es": "La inspección es el miércoles. El martes estoy totalmente ocupada.",
+      "choices": [
+       {
+        "en": "The inspection is on Wednesday. I'm fully booked on Tuesday.",
+        "ok": true,
+        "why": "on + day."
+       },
+       {
+        "en": "The inspection is in Wednesday.",
+        "ok": false,
+        "why": "on Wednesday."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "And the report?",
+      "es": "¿Y el reporte?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The deadline is Friday at noon. I'll send you a calendar invite.",
+      "es": "La fecha límite es el viernes al mediodía. Te envío una invitación.",
+      "choices": [
+       {
+        "en": "The deadline is Friday at noon. I'll send you a calendar invite.",
+        "ok": true,
+        "why": "at noon."
+       },
+       {
+        "en": "Friday in noon.",
+        "ok": false,
+        "why": "at noon."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w23l4"
+  }
+ ]
+}

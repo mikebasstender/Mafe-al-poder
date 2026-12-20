@@ -1,0 +1,451 @@
+{
+ "id": "w30",
+ "title": "Review: settling in",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Review: people and plans",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We haven't met yet. I'm Mafe.",
+     "es": "Aún no nos conocemos. Soy Mafe.",
+     "note": "Present perfect + yet.",
+     "gap": "met",
+     "id": "w30-we-haven-t-met"
+    },
+    {
+     "en": "You're new here, aren't you?",
+     "es": "Eres nuevo aquí, ¿cierto?",
+     "note": "Question tag.",
+     "gap": "new",
+     "id": "w30-you-re-new-here"
+    },
+    {
+     "en": "I'm seeing the client on Friday.",
+     "es": "Veo al cliente el viernes.",
+     "note": "Plan.",
+     "gap": "seeing",
+     "id": "w30-i-m-seeing-the"
+    },
+    {
+     "en": "Could we move the call to Monday?",
+     "es": "¿Podemos pasar la llamada al lunes?",
+     "note": "Reschedule.",
+     "gap": "move",
+     "id": "w30-could-we-move-the"
+    },
+    {
+     "en": "I'm afraid I can't make it.",
+     "es": "Me temo que no puedo ir.",
+     "note": "make it = asistir.",
+     "gap": "make",
+     "id": "w30-i-m-afraid-i"
+    },
+    {
+     "en": "Let's keep in touch.",
+     "es": "Sigamos en contacto.",
+     "note": "keep in touch.",
+     "gap": "touch",
+     "id": "w30-let-s-keep-in"
+    }
+   ],
+   "tip": {
+    "title": "Block review",
+    "body": [
+     "Question tags, present continuous for plans, polite changes: Could we...? I'm afraid..."
+    ],
+    "examples": [
+     {
+      "en": "I'm afraid I can't make it.",
+      "es": "Me temo que no puedo ir."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Networking event",
+    "setting": "You meet someone new.",
+    "lines": [
+     {
+      "who": "Guest",
+      "en": "You're from Haven, aren't you?",
+      "es": "Eres de Haven, ¿cierto?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I am. We haven't met yet. I'm Mafe.",
+      "es": "Sí. Aún no nos conocemos. Soy Mafe.",
+      "choices": [
+       {
+        "en": "Yes, I am. We haven't met yet. I'm Mafe.",
+        "ok": true,
+        "why": "Short answer + intro."
+       },
+       {
+        "en": "Yes, I'm. We didn't meet yet.",
+        "ok": false,
+        "why": "Yes, I am. We haven't met yet."
+       }
+      ]
+     },
+     {
+      "who": "Guest",
+      "en": "Are you coming to the dinner tomorrow?",
+      "es": "¿Vienes a la cena mañana?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm afraid I can't make it. Let's keep in touch.",
+      "es": "Me temo que no puedo. Sigamos en contacto.",
+      "choices": [
+       {
+        "en": "I'm afraid I can't make it. Let's keep in touch.",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "I'm afraid I can't do it.",
+        "ok": false,
+        "why": "make it."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w30l1"
+  },
+  {
+   "title": "Review: daily situations",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Excuse me, how do I get to the lab?",
+     "es": "Disculpe, ¿cómo llego al laboratorio?",
+     "note": "Directions.",
+     "gap": "get",
+     "id": "w30-excuse-me-how-do"
+    },
+    {
+     "en": "I'd like the soup, please.",
+     "es": "Quisiera la sopa, por favor.",
+     "note": "Ordering.",
+     "gap": "soup",
+     "id": "w30-i-d-like-the"
+    },
+    {
+     "en": "My shoulder hurts.",
+     "es": "Me duele el hombro.",
+     "note": "Pain.",
+     "gap": "hurts",
+     "id": "w30-my-shoulder-hurts"
+    },
+    {
+     "en": "It's too small for me.",
+     "es": "Me queda muy pequeño.",
+     "note": "too.",
+     "gap": "small",
+     "id": "w30-it-s-too-small"
+    },
+    {
+     "en": "My flight was cancelled.",
+     "es": "Cancelaron mi vuelo.",
+     "note": "Passive past.",
+     "gap": "cancelled",
+     "id": "w30-my-flight-was-cancelled"
+    },
+    {
+     "en": "I'll call you back in five minutes.",
+     "es": "Te devuelvo la llamada en cinco minutos.",
+     "note": "call back.",
+     "gap": "back",
+     "id": "w30-i-ll-call-you"
+    }
+   ],
+   "tip": {
+    "title": "Mixed review",
+    "body": [
+     "Directions, food, health, shopping, travel: you can survive a normal day in English."
+    ],
+    "examples": [
+     {
+      "en": "I can do this!",
+      "es": "¡Yo puedo!"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A long day",
+    "setting": "Priya asks about your trip.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "How was the trip?",
+      "es": "¿Cómo estuvo el viaje?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Long! My flight was cancelled and my back hurts.",
+      "es": "¡Largo! Cancelaron mi vuelo y me duele la espalda.",
+      "choices": [
+       {
+        "en": "Long! My flight was cancelled and my back hurts.",
+        "ok": true,
+        "why": "Past + pain."
+       },
+       {
+        "en": "My flight was cancel and my back hurt me.",
+        "ok": false,
+        "why": "was cancelled / my back hurts."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Oh no! Do you need anything?",
+      "es": "¡Ay no! ¿Necesitas algo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Just a coffee. I'll call you back in five minutes.",
+      "es": "Solo un café. Te llamo en cinco minutos.",
+      "choices": [
+       {
+        "en": "Just a coffee. I'll call you back in five minutes.",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "Just a coffee. I call you back.",
+        "ok": false,
+        "why": "I'll call you back."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w30l2"
+  },
+  {
+   "title": "Review: work basics",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Could you walk me through it again?",
+     "es": "¿Me lo explicas otra vez paso a paso?",
+     "note": "walk through.",
+     "gap": "walk",
+     "id": "w30-could-you-walk-me"
+    },
+    {
+     "en": "I'm following up on the order.",
+     "es": "Hago seguimiento al pedido.",
+     "note": "follow up.",
+     "gap": "following",
+     "id": "w30-i-m-following-up"
+    },
+    {
+     "en": "Please note the new schedule.",
+     "es": "Tengan en cuenta el nuevo horario.",
+     "note": "Please note.",
+     "gap": "note",
+     "id": "w30-please-note-the-new"
+    },
+    {
+     "en": "I'm still getting used to it.",
+     "es": "Todavía me estoy acostumbrando.",
+     "note": "get used to.",
+     "gap": "used",
+     "id": "w30-i-m-still-getting"
+    },
+    {
+     "en": "Feel free to call me.",
+     "es": "Con confianza llámame.",
+     "note": "feel free.",
+     "gap": "free",
+     "id": "w30-feel-free-to-call"
+    },
+    {
+     "en": "Let me check and get back to you.",
+     "es": "Déjame revisar y te respondo.",
+     "note": "get back to.",
+     "gap": "check",
+     "id": "w30-let-me-check-and"
+    }
+   ],
+   "tip": {
+    "title": "Polite work phrases",
+    "body": [
+     "Could you...? / Would you mind...? / Feel free to... / Let me get back to you."
+    ],
+    "examples": [
+     {
+      "en": "Would you mind sending it again?",
+      "es": "¿Te molestaría enviarlo otra vez?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "New intern",
+    "setting": "You help a new intern.",
+    "lines": [
+     {
+      "who": "Intern",
+      "en": "I don't understand the system.",
+      "es": "No entiendo el sistema."
+     },
+     {
+      "who": "Mafe",
+      "en": "Don't worry, I'm still getting used to it too. Feel free to ask me.",
+      "es": "Tranquilo, yo también me estoy acostumbrando. Pregúntame con confianza.",
+      "choices": [
+       {
+        "en": "Don't worry, I'm still getting used to it too. Feel free to ask me.",
+        "ok": true,
+        "why": "Supportive."
+       },
+       {
+        "en": "Don't worry, I'm still getting use to it.",
+        "ok": false,
+        "why": "getting used to."
+       }
+      ]
+     },
+     {
+      "who": "Intern",
+      "en": "Can you walk me through it?",
+      "es": "¿Me lo explicas paso a paso?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Sure. Let me check my calendar and get back to you.",
+      "es": "Claro. Reviso mi agenda y te respondo.",
+      "choices": [
+       {
+        "en": "Sure. Let me check my calendar and get back to you.",
+        "ok": true,
+        "why": "Plan."
+       },
+       {
+        "en": "Sure. Let me check and I return you.",
+        "ok": false,
+        "why": "get back to you."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w30l3"
+  },
+  {
+   "title": "Oral check: tell me about you",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've been working as Head of Safety for a year.",
+     "es": "Llevo un año como jefa de seguridad.",
+     "note": "Present perfect continuous.",
+     "gap": "working",
+     "id": "w30-i-ve-been-working"
+    },
+    {
+     "en": "My typical day starts at seven.",
+     "es": "Mi día típico empieza a las siete.",
+     "note": "Routine.",
+     "gap": "typical",
+     "id": "w30-my-typical-day-starts"
+    },
+    {
+     "en": "What I enjoy most is training people.",
+     "es": "Lo que más disfruto es capacitar gente.",
+     "note": "What I enjoy most is...",
+     "gap": "enjoy",
+     "id": "w30-what-i-enjoy-most"
+    },
+    {
+     "en": "Last month I traveled to a conference.",
+     "es": "El mes pasado viajé a una conferencia.",
+     "note": "Past simple.",
+     "gap": "traveled",
+     "id": "w30-last-month-i-traveled"
+    },
+    {
+     "en": "Next week I'm meeting a new supplier.",
+     "es": "La próxima semana me reúno con un proveedor nuevo.",
+     "note": "Future plan.",
+     "gap": "Next",
+     "id": "w30-next-week-i-m"
+    },
+    {
+     "en": "My English has improved a lot.",
+     "es": "Mi inglés ha mejorado mucho.",
+     "note": "Present perfect result.",
+     "gap": "improved",
+     "id": "w30-my-english-has-improved"
+    }
+   ],
+   "tip": {
+    "title": "Oral check",
+    "body": [
+     "Answer with past, present and future: Last month... Now... Next week..."
+    ],
+    "examples": [
+     {
+      "en": "My English has improved a lot.",
+      "es": "Mi inglés ha mejorado mucho."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Oral check with Mike",
+    "setting": "Mike evaluates the block.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Tell me about your job.",
+      "es": "Háblame de tu trabajo."
+     },
+     {
+      "who": "Mafe",
+      "en": "I've been working as Head of Safety for a year. What I enjoy most is training people.",
+      "es": "Llevo un año como jefa de seguridad. Lo que más disfruto es capacitar gente.",
+      "choices": [
+       {
+        "en": "I've been working as Head of Safety for a year. What I enjoy most is training people.",
+        "ok": true,
+        "why": "Rich answer."
+       },
+       {
+        "en": "I work as Head of Safety since one year.",
+        "ok": false,
+        "why": "I've been working... for a year."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And your English?",
+      "es": "¿Y tu inglés?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It has improved a lot. Next week I'm meeting a new supplier in English.",
+      "es": "Ha mejorado mucho. La próxima semana me reúno con un proveedor en inglés.",
+      "choices": [
+       {
+        "en": "It has improved a lot. Next week I'm meeting a new supplier in English.",
+        "ok": true,
+        "why": "Present perfect + plan."
+       },
+       {
+        "en": "It improved a lot since. Next week I meet...",
+        "ok": false,
+        "why": "has improved / I'm meeting."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w30l4"
+  }
+ ]
+}

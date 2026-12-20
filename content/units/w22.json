@@ -1,0 +1,462 @@
+{
+ "id": "w22",
+ "title": "Small talk at work",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Breaking the ice",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "How was your weekend?",
+     "es": "¿Cómo estuvo tu fin de semana?",
+     "note": "The classic Monday question.",
+     "gap": "weekend",
+     "id": "w22-how-was-your-weekend"
+    },
+    {
+     "en": "Did you do anything fun?",
+     "es": "¿Hiciste algo divertido?",
+     "note": "Follow-up question.",
+     "gap": "fun",
+     "id": "w22-did-you-do-anything"
+    },
+    {
+     "en": "Not much, I just relaxed at home.",
+     "es": "No mucho, solo descansé en casa.",
+     "note": "Simple honest answer.",
+     "gap": "relaxed",
+     "id": "w22-not-much-i-just"
+    },
+    {
+     "en": "It's freezing today, isn't it?",
+     "es": "Hace un frío terrible hoy, ¿no?",
+     "note": "Question tag: invites agreement.",
+     "gap": "freezing",
+     "id": "w22-it-s-freezing-today"
+    },
+    {
+     "en": "Have you been working here long?",
+     "es": "¿Llevas mucho tiempo trabajando aquí?",
+     "note": "Present perfect continuous.",
+     "gap": "long",
+     "id": "w22-have-you-been-working"
+    },
+    {
+     "en": "Nice to finally meet you in person.",
+     "es": "Qué bueno conocerte por fin en persona.",
+     "note": "After emails or calls.",
+     "gap": "person",
+     "id": "w22-nice-to-finally-meet"
+    }
+   ],
+   "tip": {
+    "title": "Question tags",
+    "body": [
+     "Positive sentence → negative tag: It's cold, isn't it?",
+     "Negative sentence → positive tag: You aren't tired, are you?"
+    ],
+    "examples": [
+     {
+      "en": "You work in safety, don't you?",
+      "es": "Trabajas en seguridad, ¿cierto?"
+     },
+     {
+      "en": "It wasn't easy, was it?",
+      "es": "No fue fácil, ¿verdad?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Monday morning",
+    "setting": "Tom is at the coffee machine.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Morning, Mafe! How was your weekend?",
+      "es": "¡Buenos días, Mafe! ¿Cómo estuvo tu fin de semana?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Great, thanks. I just relaxed at home. How about you?",
+      "es": "Muy bien, gracias. Solo descansé en casa. ¿Y tú?",
+      "choices": [
+       {
+        "en": "Great, thanks. I just relaxed at home. How about you?",
+        "ok": true,
+        "why": "Answer and ask back."
+       },
+       {
+        "en": "Great. I just relax at home.",
+        "ok": false,
+        "why": "Past: relaxed."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "I went skiing. It's freezing today, isn't it?",
+      "es": "Fui a esquiar. Hace un frío terrible hoy, ¿no?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It is! I need another coffee.",
+      "es": "¡Sí! Necesito otro café.",
+      "choices": [
+       {
+        "en": "It is! I need another coffee.",
+        "ok": true,
+        "why": "Short natural answer."
+       },
+       {
+        "en": "Yes, it's freezing, isn't?",
+        "ok": false,
+        "why": "Short answer: It is!"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w22l1"
+  },
+  {
+   "title": "Agreeing and showing interest",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "So do I.",
+     "es": "Yo también.",
+     "note": "Agree with a positive sentence: I love coffee. So do I.",
+     "gap": "So",
+     "id": "w22-so-do-i"
+    },
+    {
+     "en": "Neither do I.",
+     "es": "Yo tampoco.",
+     "note": "Agree with a negative: I don't like Mondays. Neither do I.",
+     "gap": "Neither",
+     "id": "w22-neither-do-i"
+    },
+    {
+     "en": "Really? Tell me more.",
+     "es": "¿En serio? Cuéntame más.",
+     "note": "Shows interest.",
+     "gap": "more",
+     "id": "w22-really-tell-me-more"
+    },
+    {
+     "en": "That sounds amazing.",
+     "es": "Eso suena increíble.",
+     "note": "sounds + adjective.",
+     "gap": "amazing",
+     "id": "w22-that-sounds-amazing"
+    },
+    {
+     "en": "Me too!",
+     "es": "¡Yo también!",
+     "note": "Informal agreement.",
+     "gap": "too",
+     "id": "w22-me-too"
+    },
+    {
+     "en": "I know what you mean.",
+     "es": "Sé a qué te refieres.",
+     "note": "Empathy.",
+     "gap": "mean",
+     "id": "w22-i-know-what-you"
+    }
+   ],
+   "tip": {
+    "title": "So do I / Neither do I",
+    "body": [
+     "Use the same auxiliary: I'm tired. So am I. / I can't swim. Neither can I.",
+     "Me too / Me neither are informal."
+    ],
+    "examples": [
+     {
+      "en": "I'm hungry. So am I.",
+      "es": "Tengo hambre. Yo también."
+     },
+     {
+      "en": "I didn't go. Neither did I.",
+      "es": "No fui. Yo tampoco."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Lunch break",
+    "setting": "Priya talks about her plans.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "I love working early in the morning.",
+      "es": "Me encanta trabajar temprano en la mañana."
+     },
+     {
+      "who": "Mafe",
+      "en": "So do I. The office is so quiet.",
+      "es": "Yo también. La oficina es muy tranquila.",
+      "choices": [
+       {
+        "en": "So do I. The office is so quiet.",
+        "ok": true,
+        "why": "So do I."
+       },
+       {
+        "en": "So I do.",
+        "ok": false,
+        "why": "Order: So do I."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "I don't like the new parking rules.",
+      "es": "No me gustan las nuevas reglas del parqueadero."
+     },
+     {
+      "who": "Mafe",
+      "en": "Neither do I. They're confusing.",
+      "es": "Yo tampoco. Son confusas.",
+      "choices": [
+       {
+        "en": "Neither do I. They're confusing.",
+        "ok": true,
+        "why": "Neither do I."
+       },
+       {
+        "en": "Neither I don't.",
+        "ok": false,
+        "why": "Neither do I."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w22l2"
+  },
+  {
+   "title": "Safe topics and hobbies",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What do you like doing in your free time?",
+     "es": "¿Qué te gusta hacer en tu tiempo libre?",
+     "note": "like + -ing.",
+     "gap": "free",
+     "id": "w22-what-do-you-like"
+    },
+    {
+     "en": "I'm really into hiking.",
+     "es": "Me encanta el senderismo.",
+     "note": "be into = really like.",
+     "gap": "into",
+     "id": "w22-i-m-really-into"
+    },
+    {
+     "en": "I've been reading a great book lately.",
+     "es": "Últimamente estoy leyendo un libro genial.",
+     "note": "lately = últimamente.",
+     "gap": "lately",
+     "id": "w22-i-ve-been-reading"
+    },
+    {
+     "en": "Do you have any plans for the holidays?",
+     "es": "¿Tienes planes para las vacaciones?",
+     "note": "Safe topic.",
+     "gap": "plans",
+     "id": "w22-do-you-have-any"
+    },
+    {
+     "en": "I'm thinking of taking a cooking class.",
+     "es": "Estoy pensando en tomar una clase de cocina.",
+     "note": "thinking of + -ing.",
+     "gap": "thinking",
+     "id": "w22-i-m-thinking-of"
+    },
+    {
+     "en": "We should grab a coffee sometime.",
+     "es": "Deberíamos tomar un café algún día.",
+     "note": "grab a coffee = informal.",
+     "gap": "grab",
+     "id": "w22-we-should-grab-a"
+    }
+   ],
+   "tip": {
+    "title": "Be into / be keen on",
+    "body": [
+     "I'm into music. I'm keen on running. (Me gusta mucho...)",
+     "Avoid politics, salary and religion in small talk."
+    ],
+    "examples": [
+     {
+      "en": "I'm not into football.",
+      "es": "No me gusta mucho el fútbol."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Elevator chat",
+    "setting": "You meet Oliver from another team.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "What do you like doing in your free time?",
+      "es": "¿Qué te gusta hacer en tu tiempo libre?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm really into reading. And you?",
+      "es": "Me encanta leer. ¿Y tú?",
+      "choices": [
+       {
+        "en": "I'm really into reading. And you?",
+        "ok": true,
+        "why": "be into + -ing."
+       },
+       {
+        "en": "I'm really into read.",
+        "ok": false,
+        "why": "into reading."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Hiking, mostly. We should grab a coffee sometime.",
+      "es": "Senderismo, más que nada. Deberíamos tomar un café algún día."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sure, I'd love to!",
+      "es": "¡Claro, me encantaría!",
+      "choices": [
+       {
+        "en": "Sure, I'd love to!",
+        "ok": true,
+        "why": "Accept warmly."
+       },
+       {
+        "en": "Sure, I love to!",
+        "ok": false,
+        "why": "I'd love to."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w22l3"
+  },
+  {
+   "title": "Ending a conversation politely",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Anyway, I'd better get back to work.",
+     "es": "Bueno, mejor vuelvo al trabajo.",
+     "note": "I'd better = debería.",
+     "gap": "better",
+     "id": "w22-anyway-i-d-better"
+    },
+    {
+     "en": "It was nice chatting with you.",
+     "es": "Fue un gusto charlar contigo.",
+     "note": "chat = conversar.",
+     "gap": "chatting",
+     "id": "w22-it-was-nice-chatting"
+    },
+    {
+     "en": "Catch you later!",
+     "es": "¡Nos vemos!",
+     "note": "Informal goodbye.",
+     "gap": "later",
+     "id": "w22-catch-you-later"
+    },
+    {
+     "en": "I have a meeting in five minutes.",
+     "es": "Tengo una reunión en cinco minutos.",
+     "note": "Polite reason to leave.",
+     "gap": "meeting",
+     "id": "w22-i-have-a-meeting"
+    },
+    {
+     "en": "Let's continue this at lunch.",
+     "es": "Sigamos con esto en el almuerzo.",
+     "note": "Continue later.",
+     "gap": "lunch",
+     "id": "w22-let-s-continue-this"
+    },
+    {
+     "en": "Have a good one!",
+     "es": "¡Que te vaya bien!",
+     "note": "Casual goodbye.",
+     "gap": "good",
+     "id": "w22-have-a-good-one"
+    }
+   ],
+   "tip": {
+    "title": "I'd better",
+    "body": [
+     "I'd better + verb (no to) = es mejor que... I'd better go."
+    ],
+    "examples": [
+     {
+      "en": "You'd better hurry.",
+      "es": "Mejor apúrate."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Leaving the kitchen",
+    "setting": "The chat goes on too long.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "...and then my cousin said...",
+      "es": "...y entonces mi primo dijo..."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, Tom, I'd better get back to work. I have a meeting in five minutes.",
+      "es": "Perdón, Tom, mejor vuelvo al trabajo. Tengo una reunión en cinco minutos.",
+      "choices": [
+       {
+        "en": "Sorry, Tom, I'd better get back to work. I have a meeting in five minutes.",
+        "ok": true,
+        "why": "Polite exit."
+       },
+       {
+        "en": "Sorry, I'd better to go.",
+        "ok": false,
+        "why": "I'd better + verb."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "No problem!",
+      "es": "¡No hay problema!"
+     },
+     {
+      "who": "Mafe",
+      "en": "It was nice chatting with you. Catch you later!",
+      "es": "Fue un gusto charlar. ¡Nos vemos!",
+      "choices": [
+       {
+        "en": "It was nice chatting with you. Catch you later!",
+        "ok": true,
+        "why": "Friendly close."
+       },
+       {
+        "en": "It was nice to chatting.",
+        "ok": false,
+        "why": "nice chatting."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w22l4"
+  }
+ ]
+}
