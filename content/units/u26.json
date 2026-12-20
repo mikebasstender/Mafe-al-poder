@@ -3,19 +3,19 @@
  "title": "Rules and negotiation",
  "chapter": {
   "kicker": "Season 2, Chapter 6",
-  "title": "The deal",
+  "title": "El trato",
   "paragraphs": [
    {
-    "en": "The board wants to cut the safety budget by thirty percent.",
-    "es": "La junta quiere recortar el presupuesto de seguridad un treinta por ciento."
+    "en": "The council wants to cut the safety budget by thirty percent to build more farms.",
+    "es": "El consejo quiere recortar el presupuesto de seguridad un treinta por ciento para construir más granjas."
    },
    {
-    "en": "Mafe prepares her arguments. Every rule was written for a reason.",
-    "es": "Mafe prepara sus argumentos. Cada regla fue escrita por una razón."
+    "en": "Mafe prepares her arguments. Every rule at the wall was written for a reason, and some were written in blood.",
+    "es": "Mafe prepara sus argumentos. Cada regla del muro fue escrita por una razón, y algunas fueron escritas con sangre."
    },
    {
-    "en": "\"If you cut training, accidents will increase. I can offer a ten percent cut.\"",
-    "es": "\"Si recortan la capacitación, los accidentes aumentarán. Puedo ofrecer un recorte del diez por ciento.\""
+    "en": "\"If you cut training, the guards will make mistakes. I can offer a ten percent cut.\"",
+    "es": "\"Si recortan la capacitación, los guardias cometerán errores. Puedo ofrecer un recorte del diez por ciento.\""
    },
    {
     "en": "After two hours, they reach an agreement: fifteen percent.",
@@ -24,13 +24,13 @@
   ],
   "questions": [
    {
-    "q": "What does the board want to cut?",
+    "q": "Why does the council want to cut the budget?",
     "options": [
-     "Salaries",
-     "The safety budget",
-     "Flights"
+     "To build farms",
+     "To buy cars",
+     "To have a party"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "What does Mafe offer first?",

@@ -14,45 +14,41 @@
     "es": "\"Perdón, ¿puede hablar más despacio?\", dice Mafe."
    },
    {
-    "en": "\"This is Sam. I'm in the garage. I don't feel well.\"",
-    "es": "\"Soy Sam. Estoy en el garaje. No me siento bien.\""
+    "en": "\"This is Sam. I'm in the garage. Something bit me. I don't feel well.\"",
+    "es": "\"Habla Sam. Estoy en el garaje. Algo me mordió. No me siento bien.\""
    },
    {
-    "en": "\"Stay there, Sam. Don't open the door.\"",
-    "es": "\"Quédate ahí, Sam. No abras la puerta.\""
-   },
-   {
-    "en": "Mafe calls Chief Ortiz. Day Zero is not a joke.",
-    "es": "Mafe llama al jefe Ortiz. El Día Cero no es un chiste."
+    "en": "\"Stay there, Sam. Don't open the door.\" Mafe calls Chief Ortiz. The apocalypse is here.",
+    "es": "\"Quédate ahí, Sam. No abras la puerta.\" Mafe llama al jefe Ortiz. El apocalipsis está aquí."
    }
   ],
   "questions": [
    {
-    "q": "¿Dónde está Sam?",
+    "q": "Where is Sam?",
     "options": [
-     "En el laboratorio",
-     "En el garaje",
-     "En la cafetería"
+     "In the kitchen",
+     "In the garage",
+     "In the lab"
     ],
     "answer": 1
    },
    {
-    "q": "¿Qué le pide Mafe a la voz?",
+    "q": "What happened to Sam?",
     "options": [
-     "Hablar más despacio",
-     "Hablar más fuerte",
-     "Repetir su nombre"
+     "Something bit him",
+     "He is hungry",
+     "He lost his radio"
     ],
     "answer": 0
    },
    {
-    "q": "¿Cómo se siente Sam?",
+    "q": "What does Mafe say?",
     "options": [
-     "Bien",
-     "Cansado",
-     "No se siente bien"
+     "Open the door",
+     "Don't open the door",
+     "Come to the kitchen"
     ],
-    "answer": 2
+    "answer": 1
    }
   ]
  },

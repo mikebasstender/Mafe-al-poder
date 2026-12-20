@@ -8,7 +8,7 @@ const words = s => s.replace(/[.,!?]/g, '').split(/\s+/).filter(Boolean);
 const same = (a, b) => words(a).join(' ').toLowerCase() === words(b).join(' ').toLowerCase();
 
 const ICON_PLAY = '<svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8a5 5 0 0 1 0 8M18.5 5.5a8.5 8.5 0 0 1 0 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>';
-const PHASES = [['Repaso', 'Review'], ['Frases', 'Phrases'], ['Graba', 'Speak'], ['Diálogo', 'Dialogue'], ['Prueba', 'Quiz']];
+const PHASES = [['Repaso', 'Review'], ['Frases', 'Phrases'], ['Graba', 'Speak'], ['Diálogo', 'Dialogue'], ['Prueba', 'Quiz'], ['Examen', 'Unit test']];
 // Inmersión: 0 = apoyo en español, 1 = instrucciones en inglés y traducción al tocar, 2 = casi todo en inglés
 let LV = 0;
 const t = (es, en) => LV ? en : es;
@@ -20,6 +20,10 @@ export function buildSession(lesson, bank) {
   const steps = [];
   const pool = lesson.phrases;
   const others = id => shuffle(Object.values(bank).filter(p => p.id !== id));
+  if (lesson.exam) { // examen de unidad: solo preguntas calificadas, sin fase de aprendizaje
+    shuffle(pool).slice(0, 12).forEach((p, i) => steps.push({ phase: 5, type: ['listen', 'choose', 'build', 'gap'][i % 4], p, others: others(p.id) }));
+    return steps;
+  }
 
   const reviewIds = shuffle(store.dueItems(Object.keys(bank)).filter(id => !pool.some(p => p.id === id))).slice(0, 5);
   reviewIds.forEach((id, i) => steps.push({ phase: 0, type: ['listen', 'choose', 'build'][i % 3], p: bank[id] }));
@@ -44,15 +48,30 @@ export function runSession(root, { lesson, bank, onExit, onDone, level = 0 }) {
   const steps = buildSession(lesson, bank);
   const t0 = Date.now();
   let i = 0, right = 0, total = 0, missed = [];
+  // Evaluación en vivo y persecución: Mafe avanza con el progreso; cada error acerca al zombi, cada acierto lo aleja.
+  let good = 0, bad = 0, gap = 24, shown = 0;
+  const onAnswer = e => {
+    e.detail ? good++ : bad++;
+    gap = e.detail ? Math.min(24, gap + 3) : Math.max(4, gap - 7);
+    const tr = root.querySelector('.chase'); if (!tr) return;
+    tr.style.setProperty('--gap', gap + '%');
+    tr.classList.remove('hit', 'nice'); void tr.offsetWidth; tr.classList.add(e.detail ? 'nice' : 'hit');
+    root.querySelector('.live').innerHTML = scoreHtml();
+  };
+  const scoreHtml = () => `<b class="g">✓ ${good}</b><b class="b">✗ ${bad}</b>`;
+  document.addEventListener('answer', onAnswer);
+  const stop = () => document.removeEventListener('answer', onAnswer);
 
   const frame = () => {
-    const s = steps[i];
+    const s = steps[i], pct = Math.round(i / steps.length * 100);
     root.innerHTML = `
       <div class="top"><button id="x" aria-label="Salir de la sesión"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.5"/></svg></button>
-        <div class="bar"><i style="width:${Math.round(i / steps.length * 100)}%"></i></div><span class="small">${i + 1}/${steps.length}</span></div>
-      <p class="phase">${t(...PHASES[s.phase])}</p><div id="ex"></div>`;
-    root.querySelector('#x').onclick = () => { voice.speak(''); onExit(); };
+        <div class="chase" style="--p:${shown}%;--gap:${gap}%" aria-hidden="true"><div class="bar"><i></i></div>${ZOMBIE}${RUNNER}</div><span class="live" aria-label="Aciertos y errores">${scoreHtml()}</span></div>
+      <p class="phase">${t(...PHASES[s.phase])} · ${i + 1}/${steps.length}</p><div id="ex" class="enter"></div>`;
+    root.querySelector('#x').onclick = () => { stop(); voice.speak(''); onExit(); };
     window.scrollTo(0, 0);
+    requestAnimationFrame(() => requestAnimationFrame(() => root.querySelector('.chase')?.style.setProperty('--p', pct + '%')));
+    shown = pct;
     EX[s.type](root.querySelector('#ex'), s, result);
   };
 
@@ -64,15 +83,19 @@ export function runSession(root, { lesson, bank, onExit, onDone, level = 0 }) {
     i++;
     if (i < steps.length) frame();
     else {
+      stop();
       const minutes = Math.max(1, Math.round((Date.now() - t0) / 60000));
       store.addMinutes(minutes);
       const score = total ? Math.round(right / total * 100) : 100;
       store.finishLesson(lesson.id, score);
-      onDone({ score, minutes, right, total, missed });
+      onDone({ score, minutes, right, total, missed, caught: gap <= 4 });
     }
   };
   frame();
 }
+
+const RUNNER = '<svg class="runner" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="var(--or)"/><path d="M8 18a8 8 0 0 1 16 0z" fill="#fff"/><path d="M6 18h20" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M15 10h2v4h-2z" fill="var(--or)"/></svg>';
+const ZOMBIE = '<svg class="zombie" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#6f8f5a"/><circle cx="11" cy="14" r="3" fill="#fff"/><circle cx="21" cy="14" r="3" fill="#fff"/><path d="M10 22l3-2 3 2 3-2 3 2" stroke="#2a3324" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>';
 
 // ---------- Piezas comunes ----------
 const sayBox = (p, showEs) => `<div class="say"><button class="play" data-say="${esc(p.en)}" aria-label="Escuchar">${ICON_PLAY}</button>
@@ -80,7 +103,9 @@ const sayBox = (p, showEs) => `<div class="say"><button class="play" data-say="$
 
 function wirePlay(el) { el.querySelectorAll('[data-say]').forEach(b => b.onclick = () => voice.speak(b.dataset.say)); }
 
+const answered = ok => document.dispatchEvent(new CustomEvent('answer', { detail: ok }));
 function feedback(el, ok, p, extra = '') {
+  answered(ok);
   const box = document.createElement('div');
   box.className = 'fb ' + (ok ? 'good' : 'bad');
   box.innerHTML = ok
@@ -228,7 +253,7 @@ const EX = {
       asked++;
       pick.innerHTML = `<p class="phase" style="margin-top:16px">${t('Tu respuesta:','Your answer:')}</p><div class="opts">${shuffle(ln.choices).map(c => `<button class="sec" data-ok="${c.ok ? 1 : ''}" data-why="${esc(c.why || '')}" data-en="${esc(c.en)}">${esc(c.en)}</button>`).join('')}</div>`;
       pick.querySelectorAll('[data-en]').forEach(b => b.onclick = () => {
-        const good = !!b.dataset.ok; if (good) ok++;
+        const good = !!b.dataset.ok; if (good) ok++; answered(good);
         pick.querySelectorAll('button').forEach(x => { x.disabled = true; if (x.dataset.ok) x.classList.add('ok'); });
         if (!good) b.classList.add('no');
         const why = document.createElement('div'); why.className = 'fb ' + (good ? 'good' : 'bad');

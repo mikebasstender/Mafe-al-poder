@@ -6,51 +6,47 @@
   "title": "Una rutina extraña",
   "paragraphs": [
    {
-    "en": "Every day at the station is the same.",
-    "es": "Todos los días en la estación son iguales."
+    "en": "Every day at the station is the same. Mafe wakes up at six.",
+    "es": "Cada día en la estación es igual. Mafe se despierta a las seis."
    },
    {
-    "en": "Mafe wakes up at six. She drinks coffee and checks the doors.",
-    "es": "Mafe se despierta a las seis. Toma café y revisa las puertas."
+    "en": "She drinks coffee, listens to the news and checks the doors. The news is always bad: more zombies in more cities.",
+    "es": "Toma café, escucha las noticias y revisa las puertas. Las noticias siempre son malas: más zombis en más ciudades."
    },
    {
-    "en": "Dr. Kim usually works in the lab until midnight.",
-    "es": "El Dr. Kim normalmente trabaja en el laboratorio hasta la medianoche."
+    "en": "But today Sam, the mechanic, doesn't come to breakfast. He never misses breakfast.",
+    "es": "Pero hoy Sam, el mecánico, no viene al desayuno. Él nunca se pierde el desayuno."
    },
    {
-    "en": "But today Sam doesn't come to breakfast. He never misses breakfast.",
-    "es": "Pero hoy Sam no viene al desayuno. Él nunca falta al desayuno."
-   },
-   {
-    "en": "Mafe goes to his room. The door is open. The room is empty.",
-    "es": "Mafe va a su cuarto. La puerta está abierta. El cuarto está vacío."
+    "en": "Mafe goes to his room. The door is open. There is blood on the floor.",
+    "es": "Mafe va a su cuarto. La puerta está abierta. Hay sangre en el piso."
    }
   ],
   "questions": [
    {
-    "q": "¿A qué hora se despierta Mafe?",
+    "q": "What time does Mafe wake up?",
     "options": [
-     "A las cinco",
-     "A las seis",
-     "A las siete"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "¿Quién no viene al desayuno?",
-    "options": [
-     "Sam",
-     "Dr. Kim",
-     "Chief Ortiz"
+     "At six",
+     "At nine",
+     "At noon"
     ],
     "answer": 0
    },
    {
-    "q": "¿Cómo está el cuarto de Sam?",
+    "q": "Who is Sam?",
     "options": [
-     "Desordenado",
-     "Cerrado",
-     "Vacío"
+     "The chief",
+     "The mechanic",
+     "The doctor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is on the floor?",
+    "options": [
+     "Coffee",
+     "Water",
+     "Blood"
     ],
     "answer": 2
    }

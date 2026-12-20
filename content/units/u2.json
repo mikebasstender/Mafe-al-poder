@@ -7,54 +7,50 @@
   "paragraphs": [
    {
     "en": "The next morning, Mafe goes to the lab with Dr. Kim.",
-    "es": "A la mañana siguiente, Mafe va al laboratorio con el Dr. Kim."
+    "es": "A la mañana siguiente, Mafe va al laboratorio con la doctora Kim."
    },
    {
-    "en": "\"What do you do here?\" Mafe asks.",
-    "es": "\"¿Qué haces aquí?\", pregunta Mafe."
+    "en": "\"What do you do here?\" \"I'm a scientist. I study the virus. Infected people don't die. They walk. They are hungry.\"",
+    "es": "\"¿Qué haces aquí?\" \"Soy científica. Estudio el virus. Los infectados no mueren. Caminan. Tienen hambre.\""
    },
    {
-    "en": "\"I'm a scientist. I study a new virus,\" says Dr. Kim.",
-    "es": "\"Soy científico. Estudio un virus nuevo\", dice el Dr. Kim."
+    "en": "\"Zombies?\" asks Mafe. Dr. Kim doesn't answer. A red light is on.",
+    "es": "\"¿Zombis?\", pregunta Mafe. La doctora Kim no responde. Hay una luz roja encendida."
    },
    {
     "en": "Mafe checks the room. The door is broken and there is no first aid kit.",
     "es": "Mafe revisa el cuarto. La puerta está dañada y no hay botiquín."
    },
    {
-    "en": "\"This is a risk. I'm responsible for safety here,\" she says.",
-    "es": "\"Esto es un riesgo. Soy responsable de la seguridad aquí\", dice ella."
-   },
-   {
-    "en": "Then they hear a noise behind the door.",
-    "es": "Entonces oyen un ruido detrás de la puerta."
+    "en": "\"This is a big risk. I'm responsible for safety here.\"",
+    "es": "\"Esto es un riesgo grande. Yo soy responsable de la seguridad aquí.\""
    }
   ],
   "questions": [
    {
-    "q": "¿Qué hace el Dr. Kim?",
+    "q": "Who is Dr. Kim?",
     "options": [
-     "Es médico",
-     "Estudia un virus",
-     "Repara puertas"
+     "A pilot",
+     "A scientist",
+     "A cook"
     ],
     "answer": 1
    },
    {
-    "q": "¿Qué falta en el laboratorio?",
+    "q": "What do infected people do?",
     "options": [
-     "Un botiquín",
-     "Una luz",
-     "Un radio"
+     "They walk and are hungry",
+     "They fly",
+     "They sleep all day"
     ],
     "answer": 0
    },
    {
-    "q": "¿Qué oyen al final?",
+    "q": "What is broken?",
     "options": [
-     "Una alarma",
-     "Un ruido detrás de la puerta",
-     "Al jefe Ortiz"
+     "The radio",
+     "The door",
+     "The light"
     ],
     "answer": 1
    }

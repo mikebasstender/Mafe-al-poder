@@ -3,30 +3,30 @@
  "title": "Presentations",
  "chapter": {
   "kicker": "Season 2, Chapter 5",
-  "title": "The presentation",
+  "title": "La presentación",
   "paragraphs": [
    {
-    "en": "Mafe has to present the South Station case to the board.",
-    "es": "Mafe tiene que presentar el caso de la Estación Sur a la junta."
+    "en": "Mafe has to present the South Outpost case to the Haven council.",
+    "es": "Mafe tiene que presentar el caso del Puesto Sur al consejo de Haven."
    },
    {
     "en": "She has prepared ten slides and practiced three times.",
     "es": "Preparó diez diapositivas y practicó tres veces."
    },
    {
-    "en": "\"Good morning. Today I'd like to talk about what happened at South Station.\"",
-    "es": "\"Buenos días. Hoy quisiera hablar de lo que pasó en la Estación Sur.\""
+    "en": "\"Good morning. Today I'd like to talk about the new cure, and how we can produce it safely.\"",
+    "es": "\"Buenos días. Hoy quisiera hablar de la nueva cura y de cómo podemos producirla de forma segura.\""
    },
    {
-    "en": "Twenty minutes later, the board applauds. They approve her new safety plan.",
-    "es": "Veinte minutos después, la junta aplaude. Aprueban su nuevo plan de seguridad."
+    "en": "Twenty minutes later, the council applauds. They approve her plan: a cure factory inside the walls.",
+    "es": "Veinte minutos después, el consejo aplaude. Aprueban su plan: una fábrica de cura dentro de los muros."
    }
   ],
   "questions": [
    {
     "q": "Who does Mafe present to?",
     "options": [
-     "The board",
+     "The council",
      "Her team",
      "Students"
     ],
@@ -42,13 +42,13 @@
     "answer": 2
    },
    {
-    "q": "What does the board approve?",
+    "q": "What does the council approve?",
     "options": [
-     "Her vacation",
-     "Her safety plan",
-     "A new office"
+     "A cure factory",
+     "A new wall",
+     "A party"
     ],
-    "answer": 1
+    "answer": 0
    }
   ]
  },

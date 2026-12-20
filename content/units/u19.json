@@ -6,51 +6,47 @@
   "title": "¿Qué harías?",
   "paragraphs": [
    {
-    "en": "The director gives Mafe three cases.",
+    "en": "The Director gives Mafe three cases.",
     "es": "El director le da a Mafe tres casos."
    },
    {
-    "en": "\"What would you do if a worker refused to wear PPE?\"",
-    "es": "\"¿Qué haría si un trabajador se negara a usar EPP?\""
+    "en": "\"What would you do if a guard refused to wear his gloves at the wall?\" \"I would stop the work and talk to him first.\"",
+    "es": "\"¿Qué haría si un guardia se negara a usar guantes en el muro?\" \"Detendría el trabajo y hablaría primero con él.\""
    },
    {
-    "en": "\"I would stop the work and talk to him first.\"",
-    "es": "\"Detendría el trabajo y primero hablaría con él.\""
+    "en": "\"And if your boss asked you to ignore a hole in the wall?\" \"I wouldn't do it. Safety comes first.\"",
+    "es": "\"¿Y si su jefe le pidiera ignorar un hueco en el muro?\" \"No lo haría. La seguridad es primero.\""
    },
    {
-    "en": "\"And if your boss asked you to ignore a risk?\" \"I wouldn't do it. Safety comes first.\"",
-    "es": "\"¿Y si su jefe le pidiera ignorar un riesgo?\" \"No lo haría. La seguridad es primero.\""
-   },
-   {
-    "en": "The director writes something and nods.",
-    "es": "El director escribe algo y asiente."
+    "en": "\"Last one: a zombie horde is coming and the gate is open.\" \"I'd close the gate, sound the alarm and count my people.\" The Director writes something and nods.",
+    "es": "\"Último: viene una horda de zombis y la puerta está abierta.\" \"Cerraría la puerta, sonaría la alarma y contaría a mi gente.\" El director escribe algo y asiente."
    }
   ],
   "questions": [
    {
-    "q": "How many cases does the director give?",
+    "q": "How many cases does the Director give?",
     "options": [
      "Two",
      "Three",
-     "Four"
+     "Five"
     ],
     "answer": 1
    },
    {
-    "q": "What would Mafe do first with the worker?",
-    "options": [
-     "Fire him",
-     "Stop the work and talk",
-     "Call the police"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Would Mafe ignore a risk?",
+    "q": "Would Mafe ignore a hole in the wall?",
     "options": [
      "Yes",
      "No",
      "Maybe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What would she do first if the gate is open?",
+    "options": [
+     "Run",
+     "Close the gate",
+     "Call her mother"
     ],
     "answer": 1
    }

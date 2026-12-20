@@ -6,53 +6,49 @@
   "title": "El reporte final",
   "paragraphs": [
    {
-    "en": "The helicopter arrives tomorrow. The base wants a report.",
-    "es": "El helicóptero llega mañana. La base quiere un reporte."
+    "en": "The helicopter arrives tomorrow. The Director of Haven wants a report.",
+    "es": "El helicóptero llega mañana. El director de Haven quiere un reporte."
    },
    {
     "en": "Mafe writes: \"Dear Director, I am writing to report the events at North Station.\"",
-    "es": "Mafe escribe: \"Estimado Director, le escribo para reportar los eventos de la Estación Norte.\""
+    "es": "Mafe escribe: \"Estimado director, le escribo para reportar los eventos en la Estación Norte.\""
    },
    {
-    "en": "She describes the incident, the actions and the results.",
-    "es": "Describe el incidente, las acciones y los resultados."
+    "en": "She describes the outbreak, the incident, the actions and the results: one person infected, one person cured, zero deaths.",
+    "es": "Describe el brote, el incidente, las acciones y los resultados: una persona infectada, una persona curada, cero muertes."
    },
    {
-    "en": "\"Please find attached the full report. Best regards, Mafe.\"",
-    "es": "\"Adjunto encontrará el reporte completo. Saludos cordiales, Mafe.\""
-   },
-   {
-    "en": "She clicks send. Then she sleeps for twelve hours.",
-    "es": "Hace clic en enviar. Luego duerme doce horas."
+    "en": "\"Please find attached the full report. Best regards, Mafe.\" She presses send.",
+    "es": "\"Adjunto encontrará el reporte completo. Saludos cordiales, Mafe.\" Presiona enviar."
    }
   ],
   "questions": [
    {
     "q": "Who wants a report?",
     "options": [
-     "The base",
+     "The Director of Haven",
      "Sam",
-     "Laura"
+     "The pilot"
     ],
     "answer": 0
    },
    {
-    "q": "How does the email start?",
+    "q": "How many people were cured?",
     "options": [
-     "Hi Director",
-     "Dear Director",
-     "Hello friend"
+     "Zero",
+     "One",
+     "Four"
     ],
     "answer": 1
    },
    {
-    "q": "What does Mafe do after sending it?",
+    "q": "How many deaths were there?",
     "options": [
-     "She eats",
-     "She sleeps",
-     "She calls Mike"
+     "Zero",
+     "One",
+     "Two"
     ],
-    "answer": 1
+    "answer": 0
    }
   ]
  },

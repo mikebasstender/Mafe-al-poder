@@ -3,19 +3,19 @@
  "title": "Conditionals and hypotheticals",
  "chapter": {
   "kicker": "Season 3, Chapter 2",
-  "title": "What if",
+  "title": "Qué tal si",
   "paragraphs": [
    {
-    "en": "On the plane back from Madrid, Mafe can't sleep.",
-    "es": "En el avión de regreso de Madrid, Mafe no puede dormir."
+    "en": "On the way back, Mafe can't sleep.",
+    "es": "En el camino de regreso, Mafe no puede dormir."
    },
    {
-    "en": "She thinks about South Station. If she hadn't gone, people would have died.",
-    "es": "Piensa en la Estación Sur. Si no hubiera ido, habría muerto gente."
+    "en": "She thinks about South Outpost. If she hadn't gone, the stronger cure would have been lost.",
+    "es": "Piensa en el Puesto Sur. Si no hubiera ido, la cura más fuerte se habría perdido."
    },
    {
-    "en": "If she had listened to the email, she would never have found the samples.",
-    "es": "Si le hubiera hecho caso al correo, nunca habría encontrado las muestras."
+    "en": "If she had believed the email, thousands of people would still be zombies.",
+    "es": "Si le hubiera creído al correo, miles de personas seguirían siendo zombis."
    },
    {
     "en": "She opens her notebook and writes: Trust your instinct.",
@@ -26,7 +26,7 @@
    {
     "q": "Where is Mafe?",
     "options": [
-     "On a plane",
+     "On the way back",
      "At home",
      "In a meeting"
     ],
@@ -36,7 +36,7 @@
     "q": "What would have happened if she hadn't gone?",
     "options": [
      "Nothing",
-     "People would have died",
+     "The cure would have been lost",
      "She'd be promoted"
     ],
     "answer": 1

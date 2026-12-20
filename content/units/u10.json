@@ -6,50 +6,46 @@
   "title": "El incidente",
   "paragraphs": [
    {
-    "en": "Last night the garage door opened.",
-    "es": "Anoche la puerta del garaje se abrió."
+    "en": "Last night the garage door opened. Sam walked to the kitchen.",
+    "es": "Anoche se abrió la puerta del garaje. Sam caminó hasta la cocina."
    },
    {
-    "en": "Sam walked to the kitchen. He was very slow and very hungry.",
-    "es": "Sam caminó a la cocina. Estaba muy lento y muy hambriento."
+    "en": "He was very slow and very hungry. He wasn't Sam anymore. He was a zombie.",
+    "es": "Estaba muy lento y muy hambriento. Ya no era Sam. Era un zombi."
    },
    {
-    "en": "Mafe saw him on the camera and sounded the alarm.",
-    "es": "Mafe lo vio en la cámara y sonó la alarma."
+    "en": "Mafe saw him on the camera and sounded the alarm. Everyone went to the meeting point. Laura locked the kitchen door.",
+    "es": "Mafe lo vio en la cámara y sonó la alarma. Todos fueron al punto de encuentro. Laura cerró la puerta de la cocina."
    },
    {
-    "en": "Everyone went to the meeting point. Nobody was hurt.",
-    "es": "Todos fueron al punto de encuentro. Nadie salió herido."
-   },
-   {
-    "en": "In the morning, Mafe wrote the incident report. The plan worked.",
-    "es": "En la mañana, Mafe escribió el reporte del incidente. El plan funcionó."
+    "en": "Nobody was hurt. In the morning, Mafe wrote the incident report. The plan worked.",
+    "es": "Nadie salió herido. En la mañana, Mafe escribió el reporte del incidente. El plan funcionó."
    }
   ],
   "questions": [
    {
-    "q": "¿Qué se abrió anoche?",
+    "q": "Where did Sam go?",
     "options": [
-     "La puerta del laboratorio",
-     "La puerta del garaje",
-     "La salida norte"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "¿Qué hizo Mafe?",
-    "options": [
-     "Sonó la alarma",
-     "Llamó a Sam",
-     "Cerró la cocina"
+     "To the kitchen",
+     "To the lab",
+     "Outside"
     ],
     "answer": 0
    },
    {
-    "q": "¿Hubo heridos?",
+    "q": "Who locked the kitchen door?",
     "options": [
-     "Sí, uno",
-     "Sí, dos",
+     "Mafe",
+     "Laura",
+     "Dr. Kim"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was anyone hurt?",
+    "options": [
+     "Yes, Laura",
+     "Yes, the chief",
      "No"
     ],
     "answer": 2

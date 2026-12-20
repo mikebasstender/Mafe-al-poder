@@ -6,55 +6,51 @@
   "title": "Tu primer día en la estación",
   "paragraphs": [
    {
-    "en": "Mafe arrives at North Station. It's cold and dark.",
-    "es": "Mafe llega a la Estación Norte. Hace frío y está oscuro."
+    "en": "Mafe arrives at North Station, in the mountains. It's cold and dark.",
+    "es": "Mafe llega a la Estación Norte, en las montañas. Hace frío y está oscuro."
    },
    {
-    "en": "A man is at the gate. He has a radio and a hard hat.",
-    "es": "Un hombre está en la puerta. Tiene un radio y un casco."
-   },
-   {
-    "en": "\"Hello! I'm Chief Ortiz. What's your name?\"",
-    "es": "\"¡Hola! Soy el jefe Ortiz. ¿Cómo te llamas?\""
+    "en": "A man is at the gate. He has a radio and a hard hat. \"Hello! I'm Chief Ortiz. What's your name?\"",
+    "es": "Un hombre está en la puerta. Tiene un radio y un casco. \"¡Hola! Soy el jefe Ortiz. ¿Cómo te llamas?\""
    },
    {
     "en": "\"Hello, I'm Mafe. I'm the new safety officer.\"",
     "es": "\"Hola, soy Mafe. Soy la nueva oficial de seguridad.\""
    },
    {
-    "en": "\"Welcome, Mafe. We need you. The station is not safe.\"",
-    "es": "\"Bienvenida, Mafe. Te necesitamos. La estación no es segura.\""
+    "en": "The radio is on. A woman says: \"A new virus is in the city. Sick people bite. Stay inside.\"",
+    "es": "El radio está encendido. Una mujer dice: \"Hay un virus nuevo en la ciudad. Los enfermos muerden. Quédense adentro.\""
    },
    {
-    "en": "Mafe looks at the lab. A red light is on. Something is wrong.",
-    "es": "Mafe mira el laboratorio. Una luz roja está encendida. Algo anda mal."
+    "en": "Chief Ortiz looks at Mafe. \"Welcome. We need you. The world is not safe.\"",
+    "es": "El jefe Ortiz mira a Mafe. \"Bienvenida. Te necesitamos. El mundo no es seguro.\""
    }
   ],
   "questions": [
    {
-    "q": "¿Quién recibe a Mafe?",
+    "q": "Where is North Station?",
     "options": [
-     "Chief Ortiz",
-     "Dr. Kim",
-     "Laura"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "¿Cuál es el trabajo de Mafe?",
-    "options": [
-     "Científica",
-     "Oficial de seguridad",
-     "Recepcionista"
+     "In the city",
+     "In the mountains",
+     "At the beach"
     ],
     "answer": 1
    },
    {
-    "q": "¿Qué ve Mafe en el laboratorio?",
+    "q": "What is Mafe's job?",
     "options": [
-     "Una puerta abierta",
-     "Una luz roja",
-     "Un radio"
+     "Doctor",
+     "Safety officer",
+     "Pilot"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do sick people do?",
+    "options": [
+     "They sleep",
+     "They bite",
+     "They sing"
     ],
     "answer": 1
    }

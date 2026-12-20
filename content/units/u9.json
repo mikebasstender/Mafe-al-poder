@@ -10,16 +10,12 @@
     "es": "Mafe escribe el plan de evacuación paso a paso."
    },
    {
-    "en": "First, sound the alarm. Then, go to the north exit.",
-    "es": "Primero, suena la alarma. Luego, vayan a la salida norte."
+    "en": "First, sound the alarm. Then, go to the north exit. Don't run. Zombies follow noise.",
+    "es": "Primero, suena la alarma. Luego, ve a la salida norte. No corras. Los zombis siguen el ruido."
    },
    {
-    "en": "After that, count everyone at the meeting point.",
-    "es": "Después, cuenten a todos en el punto de encuentro."
-   },
-   {
-    "en": "Finally, call the base by radio.",
-    "es": "Por último, llamen a la base por radio."
+    "en": "After that, count everyone at the meeting point. Finally, call the base by radio.",
+    "es": "Después, cuenta a todos en el punto de encuentro. Por último, llama a la base por radio."
    },
    {
     "en": "They practice twice. On the second time, they are ready.",
@@ -28,29 +24,29 @@
   ],
   "questions": [
    {
-    "q": "¿Qué es lo primero?",
+    "q": "What is the first step?",
     "options": [
-     "Contar a todos",
-     "Sonar la alarma",
-     "Llamar a la base"
+     "Call the base",
+     "Sound the alarm",
+     "Run"
     ],
     "answer": 1
    },
    {
-    "q": "¿Dónde cuentan a todos?",
+    "q": "Why don't they run?",
     "options": [
-     "En el garaje",
-     "En el punto de encuentro",
-     "En la cocina"
+     "Zombies follow noise",
+     "The floor is wet",
+     "They are tired"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
-    "q": "¿Cuántas veces practican?",
+    "q": "How many times do they practice?",
     "options": [
-     "Una",
-     "Dos",
-     "Tres"
+     "Once",
+     "Twice",
+     "Ten times"
     ],
     "answer": 1
    }

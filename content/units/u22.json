@@ -3,28 +3,28 @@
  "title": "Phone calls and emails",
  "chapter": {
   "kicker": "Season 2, Chapter 2",
-  "title": "The silent station",
+  "title": "El puesto en silencio",
   "paragraphs": [
    {
-    "en": "Mafe calls South Station. Nobody answers.",
-    "es": "Mafe llama a la Estación Sur. Nadie contesta."
+    "en": "Mafe calls South Outpost by radio. Nobody answers.",
+    "es": "Mafe llama al Puesto Sur por radio. Nadie contesta."
    },
    {
-    "en": "She leaves a voicemail and sends an email marked urgent.",
-    "es": "Deja un mensaje de voz y envía un correo marcado como urgente."
+    "en": "She leaves a message and sends an email marked urgent.",
+    "es": "Deja un mensaje y envía un correo marcado como urgente."
    },
    {
     "en": "Two hours later, a reply arrives: \"Everything is fine. Don't come.\"",
     "es": "Dos horas después llega una respuesta: \"Todo está bien. No vengan.\""
    },
    {
-    "en": "Mafe reads it twice. The email has no signature. She books a flight.",
-    "es": "Mafe lo lee dos veces. El correo no tiene firma. Reserva un vuelo."
+    "en": "Mafe reads it twice. The email has no signature. She prepares a truck and a team.",
+    "es": "Mafe lo lee dos veces. El correo no tiene firma. Prepara un camión y un equipo."
    }
   ],
   "questions": [
    {
-    "q": "Does anybody answer the phone?",
+    "q": "Does anybody answer the radio?",
     "options": [
      "Yes",
      "No",
@@ -45,8 +45,8 @@
     "q": "What does Mafe do?",
     "options": [
      "Ignores it",
-     "Books a flight",
-     "Calls the police"
+     "Prepares a truck and a team",
+     "Goes to sleep"
     ],
     "answer": 1
    }

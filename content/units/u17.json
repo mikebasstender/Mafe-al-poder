@@ -6,29 +6,34 @@
   "title": "Evacuación",
   "paragraphs": [
    {
-    "en": "The helicopter lands at 9 a.m. The wind is strong.",
-    "es": "El helicóptero aterriza a las 9 a.m. El viento es fuerte."
+    "en": "The helicopter lands at 9 a.m. The noise is terrible. Zombies come running from the trees.",
+    "es": "El helicóptero aterriza a las 9 a.m. El ruido es terrible. Los zombis salen corriendo de los árboles."
    },
    {
-    "en": "Mafe counts everyone: Chief Ortiz, Dr. Kim, Laura, Sam. Five people. All safe.",
-    "es": "Mafe cuenta a todos: el jefe Ortiz, el Dr. Kim, Laura, Sam. Cinco personas. Todos a salvo."
+    "en": "Mafe stays calm and follows the plan. She counts everyone: Chief Ortiz, Dr. Kim, Laura, Sam. Five people. All on board.",
+    "es": "Mafe mantiene la calma y sigue el plan. Cuenta a todos: el jefe Ortiz, la doctora Kim, Laura, Sam. Cinco personas. Todos a bordo."
    },
    {
-    "en": "The pilot says: \"The director wants to meet you, Mafe.\"",
-    "es": "El piloto dice: \"El director quiere conocerte, Mafe.\""
+    "en": "The helicopter takes off. Below them, the station disappears in the snow.",
+    "es": "El helicóptero despega. Abajo, la estación desaparece en la nieve."
    },
    {
-    "en": "\"Me? Why?\" \"He wants to offer you a job. But first, an interview.\"",
-    "es": "\"¿Yo? ¿Por qué?\" \"Quiere ofrecerte un trabajo. Pero primero, una entrevista.\""
-   },
-   {
-    "en": "Mafe looks at the station one last time and smiles.",
-    "es": "Mafe mira la estación una última vez y sonríe."
+    "en": "The pilot says: \"The Director wants to meet you, Mafe. He wants to offer you a job. But first, an interview.\"",
+    "es": "El piloto dice: \"El director quiere conocerte, Mafe. Quiere ofrecerte un trabajo. Pero primero, una entrevista.\""
    }
   ],
   "questions": [
    {
-    "q": "How many people are there?",
+    "q": "What time does the helicopter land?",
+    "options": [
+     "9 a.m.",
+     "9 p.m.",
+     "Noon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many people are on board?",
     "options": [
      "Four",
      "Five",
@@ -37,22 +42,13 @@
     "answer": 1
    },
    {
-    "q": "Who wants to meet Mafe?",
+    "q": "What does the Director want?",
     "options": [
-     "The pilot",
-     "The director",
-     "Sam"
+     "A report",
+     "To offer her a job",
+     "The cure"
     ],
     "answer": 1
-   },
-   {
-    "q": "What does the director want?",
-    "options": [
-     "To offer her a job",
-     "To close the station",
-     "A report"
-    ],
-    "answer": 0
    }
   ]
  },

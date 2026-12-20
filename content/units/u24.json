@@ -3,23 +3,23 @@
  "title": "Series and movies",
  "chapter": {
   "kicker": "Season 2, Chapter 4",
-  "title": "The recording",
+  "title": "La grabación",
   "paragraphs": [
    {
-    "en": "Mafe finds a video in the station's computer.",
-    "es": "Mafe encuentra un video en el computador de la estación."
+    "en": "Mafe finds a video on the outpost's computer.",
+    "es": "Mafe encuentra un video en el computador del puesto."
    },
    {
-    "en": "In the video, the station manager is speaking quickly and looks nervous.",
-    "es": "En el video, el gerente de la estación habla rápido y se ve nervioso."
+    "en": "In the video, the outpost manager is speaking quickly and looks nervous.",
+    "es": "En el video, el gerente del puesto habla rápido y se ve nervioso."
    },
    {
-    "en": "\"If anyone watches this, we have hidden the samples in the basement.\"",
-    "es": "\"Si alguien ve esto, escondimos las muestras en el sótano.\""
+    "en": "\"If anyone watches this: the zombies in the cages are for research. We have hidden a stronger cure in the basement.\"",
+    "es": "\"Si alguien ve esto: los zombis de las jaulas son para investigación. Escondimos una cura más fuerte en el sótano.\""
    },
    {
-    "en": "Mafe turns on the subtitles and watches it again, slowly.",
-    "es": "Mafe activa los subtítulos y lo vuelve a ver, despacio."
+    "en": "Mafe turns on the subtitles and watches it again, slowly. Then she goes down to the basement.",
+    "es": "Mafe activa los subtítulos y lo vuelve a ver, despacio. Luego baja al sótano."
    }
   ],
   "questions": [
@@ -33,20 +33,20 @@
     "answer": 1
    },
    {
-    "q": "How does the manager look?",
+    "q": "Why are the zombies in cages?",
     "options": [
-     "Happy",
-     "Nervous",
-     "Tired"
+     "For research",
+     "For food",
+     "For fun"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
-    "q": "Where are the samples?",
+    "q": "Where is the cure?",
     "options": [
      "In the basement",
      "In the lab",
-     "In the car"
+     "In the truck"
     ],
     "answer": 0
    }

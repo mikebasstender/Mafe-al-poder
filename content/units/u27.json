@@ -3,27 +3,27 @@
  "title": "B1 review",
  "chapter": {
   "kicker": "Season 2, Chapter 7",
-  "title": "Exam day",
+  "title": "Día de examen",
   "paragraphs": [
    {
-    "en": "Mafe has decided to take the B1 exam to get a certificate.",
-    "es": "Mafe decidió presentar el examen B1 para obtener un certificado."
+    "en": "Radio contact with other safe zones is in English. Haven needs certified operators.",
+    "es": "El contacto por radio con otras zonas seguras es en inglés. Haven necesita operadores certificados."
    },
    {
-    "en": "The night before, she reviews her notes and goes to bed early.",
-    "es": "La noche anterior repasa sus notas y se acuesta temprano."
+    "en": "Mafe decides to take the B1 exam. The night before, she reviews her notes and goes to bed early.",
+    "es": "Mafe decide presentar el examen B1. La noche anterior repasa sus notas y se acuesta temprano."
    },
    {
-    "en": "In the speaking test, the examiner asks about her job. She smiles. She's ready.",
-    "es": "En la prueba oral, el examinador pregunta por su trabajo. Ella sonríe. Está lista."
+    "en": "In the speaking test, the examiner asks about her job. She smiles. She has survived zombies. She can survive this.",
+    "es": "En la prueba oral, el examinador pregunta por su trabajo. Ella sonríe. Sobrevivió a zombis. Puede sobrevivir a esto."
    }
   ],
   "questions": [
    {
-    "q": "Why does Mafe take the exam?",
+    "q": "Why does Haven need English?",
     "options": [
-     "To get a certificate",
-     "To travel",
+     "For radio contact with other safe zones",
+     "For movies",
      "For fun"
     ],
     "answer": 0

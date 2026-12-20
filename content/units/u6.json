@@ -6,53 +6,49 @@
   "title": "El mapa de la estación",
   "paragraphs": [
    {
-    "en": "Mafe draws a map of the station.",
-    "es": "Mafe dibuja un mapa de la estación."
-   },
-   {
-    "en": "There is a lab, a kitchen, a garage and twelve rooms.",
-    "es": "Hay un laboratorio, una cocina, un garaje y doce cuartos."
+    "en": "Mafe draws a map of the station. There is a lab, a kitchen, a garage and twelve rooms.",
+    "es": "Mafe dibuja un mapa de la estación. Hay un laboratorio, una cocina, un garaje y doce cuartos."
    },
    {
     "en": "The garage is next to the kitchen. That is a problem.",
     "es": "El garaje está al lado de la cocina. Eso es un problema."
    },
    {
-    "en": "There are two exits, but one exit is behind the garage.",
-    "es": "Hay dos salidas, pero una salida está detrás del garaje."
+    "en": "Outside, there is a fence. Behind the fence, there are zombies. Five, maybe six.",
+    "es": "Afuera hay una cerca. Detrás de la cerca hay zombis. Cinco, tal vez seis."
    },
    {
-    "en": "\"We need a new plan,\" says Mafe.",
-    "es": "\"Necesitamos un plan nuevo\", dice Mafe."
+    "en": "There are two exits, but one exit is behind the garage. \"We need a new plan,\" says Mafe.",
+    "es": "Hay dos salidas, pero una está detrás del garaje. \"Necesitamos un plan nuevo\", dice Mafe."
    }
   ],
   "questions": [
    {
-    "q": "¿Qué está al lado de la cocina?",
+    "q": "Where is the garage?",
     "options": [
-     "El laboratorio",
-     "El garaje",
-     "La salida"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "¿Cuántas salidas hay?",
-    "options": [
-     "Una",
-     "Dos",
-     "Tres"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "¿Dónde está una de las salidas?",
-    "options": [
-     "Detrás del garaje",
-     "En la cocina",
-     "En el laboratorio"
+     "Next to the kitchen",
+     "Next to the lab",
+     "Outside"
     ],
     "answer": 0
+   },
+   {
+    "q": "What is behind the fence?",
+    "options": [
+     "Trees",
+     "Zombies",
+     "A car"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many exits are there?",
+    "options": [
+     "One",
+     "Two",
+     "Three"
+    ],
+    "answer": 1
    }
   ]
  },

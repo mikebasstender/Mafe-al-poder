@@ -10,49 +10,45 @@
     "es": "El jefe convoca una reunión. \"Debemos protegernos.\""
    },
    {
-    "en": "Mafe explains the rules. Everyone must wear gloves and goggles.",
-    "es": "Mafe explica las reglas. Todos deben usar guantes y gafas."
+    "en": "Mafe explains the rules. Everyone must wear gloves, goggles and long sleeves. A bite can't go through thick fabric.",
+    "es": "Mafe explica las reglas. Todos deben usar guantes, gafas y manga larga. Una mordida no atraviesa tela gruesa."
    },
    {
-    "en": "\"You mustn't go to the garage alone,\" she says.",
-    "es": "\"No deben ir solos al garaje\", dice ella."
+    "en": "\"You mustn't go outside alone,\" she says. Dr. Kim has to wear a mask in the lab all the time.",
+    "es": "\"No deben salir solos\", dice. La doctora Kim tiene que usar mascarilla en el laboratorio todo el tiempo."
    },
    {
-    "en": "Dr. Kim has to wear a mask in the lab all the time.",
-    "es": "El Dr. Kim tiene que usar mascarilla en el laboratorio todo el tiempo."
-   },
-   {
-    "en": "Nobody complains. They saw Sam's eyes on the camera.",
-    "es": "Nadie se queja. Vieron los ojos de Sam en la cámara."
+    "en": "Nobody complains. They saw Sam's eyes on the camera. They were white.",
+    "es": "Nadie se queja. Vieron los ojos de Sam en la cámara. Eran blancos."
    }
   ],
   "questions": [
    {
-    "q": "¿Qué deben usar todos?",
+    "q": "What must everyone wear?",
     "options": [
-     "Guantes y gafas",
-     "Botas",
-     "Cascos"
+     "Gloves, goggles and long sleeves",
+     "Shorts",
+     "Nothing new"
     ],
     "answer": 0
    },
    {
-    "q": "¿Qué está prohibido?",
+    "q": "What mustn't they do?",
     "options": [
-     "Comer en el laboratorio",
-     "Ir solos al garaje",
-     "Usar el radio"
+     "Eat together",
+     "Go outside alone",
+     "Use the radio"
     ],
     "answer": 1
    },
    {
-    "q": "¿Qué tiene que usar el Dr. Kim?",
+    "q": "What color were Sam's eyes?",
     "options": [
-     "Guantes",
-     "Mascarilla",
-     "Casco"
+     "Blue",
+     "Red",
+     "White"
     ],
-    "answer": 1
+    "answer": 2
    }
   ]
  },

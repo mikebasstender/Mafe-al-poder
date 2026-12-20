@@ -2,9 +2,16 @@
 import json, importlib.util, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 course = json.loads((root / 'content/course.json').read_text())
+_sp = importlib.util.spec_from_file_location('story', root / 'content-src/story.py'); story = importlib.util.module_from_spec(_sp)
+import sys; sys.path.insert(0, str(root / 'content-src')); _sp.loader.exec_module(story)
+# u1 y u2 se escribieron a mano en JSON: solo se les cambia el capítulo
+for uid in ('u1', 'u2'):
+    f = root / f'content/units/{uid}.json'; u = json.loads(f.read_text()); u['chapter'] = story.C[uid]
+    f.write_text(json.dumps(u, ensure_ascii=False, indent=1))
 for f in sorted((root / 'content-src').glob('u*.py')):
     spec = importlib.util.spec_from_file_location(f.stem, f); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     for u in m.UNITS:
+        if u['id'] in story.C: u['chapter'] = story.C[u['id']]
         (root / f"content/units/{u['id']}.json").write_text(json.dumps(u, ensure_ascii=False, indent=1))
         course['units'].setdefault(u['id'], {"week": 0, "title": u['title']})
         course['units'][u['id']]['file'] = f"content/units/{u['id']}.json"

@@ -75,11 +75,17 @@ Las unidades de B1 y B2 tienen 4 lecciones cada una. Como duran 5 semanas, el re
 
 La inmersión es automática: en la semana 1 hay apoyo en español, de la 2 a la 10 instrucciones en inglés con traducción al tocar, y desde la 11 casi todo en inglés.
 
-## 5. Copias de seguridad
+## 5. Evaluación
+
+- Cada sesión tiene marcador en vivo (aciertos y errores) y una persecución: cada error acerca al zombi.
+- Al terminar todas las lecciones de una unidad aparece en Hoy el **Examen de unidad** (12 preguntas, se aprueba con 70%). Si no aprueba, el examen sigue apareciendo.
+- Las notas salen en Progreso, en la Ruta y en el reporte de WhatsApp que te envía.
+
+## 6. Copias de seguridad
 
 El progreso de Mafe vive en su iPhone. En **Progreso > Copia de seguridad** puede copiar un código y guardarlo (por ejemplo, enviártelo por WhatsApp). Si cambia de teléfono o borra Safari, se restaura pegando ese código.
 
-## 6. Si algo falla
+## 7. Si algo falla
 
 1. Revisa que el último archivo que editaste sea JSON válido (jsonlint.com).
 2. En GitHub, en la pestaña **Commits**, puedes ver el cambio anterior y deshacerlo copiando el contenido viejo.

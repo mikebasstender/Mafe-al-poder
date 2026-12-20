@@ -3,40 +3,40 @@
  "title": "Opinions and debate",
  "chapter": {
   "kicker": "Season 3, Chapter 1",
-  "title": "The conference",
+  "title": "La conferencia",
   "paragraphs": [
    {
-    "en": "Mafe is invited to speak at an international safety conference in Madrid.",
-    "es": "Invitan a Mafe a hablar en una conferencia internacional de seguridad en Madrid."
+    "en": "Survivors from twelve safe zones meet on a ship in the Atlantic. Mafe is invited to speak.",
+    "es": "Sobrevivientes de doce zonas seguras se reúnen en un barco en el Atlántico. Invitan a Mafe a hablar."
    },
    {
-    "en": "The topic is controversial: should companies use cameras to monitor workers?",
-    "es": "El tema es polémico: ¿deberían las empresas usar cámaras para vigilar a los trabajadores?"
+    "en": "The topic is controversial: should people who have been bitten be locked up immediately?",
+    "es": "El tema es polémico: ¿deberían encerrar de inmediato a las personas mordidas?"
    },
    {
-    "en": "A speaker from another company argues that cameras save lives.",
-    "es": "Un expositor de otra empresa argumenta que las cámaras salvan vidas."
+    "en": "A speaker from another zone argues that strict control saves lives.",
+    "es": "Un expositor de otra zona argumenta que el control estricto salva vidas."
    },
    {
-    "en": "Mafe partly agrees, but she believes trust matters more than control.",
-    "es": "Mafe está parcialmente de acuerdo, pero cree que la confianza importa más que el control."
+    "en": "Mafe partly agrees, but she believes that if people fear being locked up, they'll hide their bites.",
+    "es": "Mafe está parcialmente de acuerdo, pero cree que si la gente teme ser encerrada, esconderá sus mordidas."
    }
   ],
   "questions": [
    {
-    "q": "Where is the conference?",
+    "q": "Where do the survivors meet?",
     "options": [
-     "Madrid",
-     "Toronto",
-     "Bogotá"
+     "On a ship",
+     "In Haven",
+     "In London"
     ],
     "answer": 0
    },
    {
     "q": "What is the debate about?",
     "options": [
-     "Salaries",
-     "Cameras to monitor workers",
+     "Food",
+     "Locking up bitten people",
      "Holidays"
     ],
     "answer": 1
@@ -44,8 +44,8 @@
    {
     "q": "What does Mafe believe?",
     "options": [
-     "Trust matters more than control",
-     "Cameras are always bad",
+     "People will hide their bites",
+     "Control is always good",
      "Nothing"
     ],
     "answer": 0

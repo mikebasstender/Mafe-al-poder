@@ -3,15 +3,15 @@
  "title": "B2 exam skills",
  "chapter": {
   "kicker": "Season 3, Chapter 7",
-  "title": "The night before",
+  "title": "La noche antes",
   "paragraphs": [
    {
-    "en": "Tomorrow is the B2 exam. Mafe's phone buzzes. It's a message from Mike.",
-    "es": "Mañana es el examen B2. Suena el celular de Mafe. Es un mensaje de Mike."
+    "en": "Tomorrow is the B2 exam. The cure trucks leave Haven at dawn, and Mafe leads the convoy right after the test.",
+    "es": "Mañana es el examen B2. Los camiones de la cura salen de Haven al amanecer, y Mafe dirige el convoy justo después de la prueba."
    },
    {
-    "en": "\"You've practiced for two years. You're ready. Sleep well.\"",
-    "es": "\"Has practicado dos años. Estás lista. Duerme bien.\""
+    "en": "Her phone buzzes. It's a message from Mike: \"You've practiced for two years. You're ready. Sleep well.\"",
+    "es": "Suena su celular. Es un mensaje de Mike: \"Has practicado dos años. Estás lista. Duerme bien.\""
    },
    {
     "en": "She closes the app, puts on her favorite song, and falls asleep.",
@@ -24,7 +24,7 @@
     "options": [
      "The B2 exam",
      "Her birthday",
-     "A meeting"
+     "A party"
     ],
     "answer": 0
    },

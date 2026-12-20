@@ -1,6 +1,6 @@
 import * as store from './store.js';
 import { runSession, esc } from './engine.js';
-import { speak, canRecord, startRecording, stopRecording, playBlob } from './speech.js';
+import { speak, canRecord, startRecording, stopRecording, playBlob, englishVoices, setVoice } from './speech.js';
 import { heroStation } from './art.js';
 
 const $ = s => document.querySelector(s);
@@ -51,7 +51,7 @@ const views = {
       ${s.units.map(id => {
         const u = units[id], meta = course.units[id], pct = unitProgress(id);
         return `<div class="unit ${u ? (pct < 1 ? 'on' : '') : 'lock'}"><span class="n">${esc(meta.week)}</span>
-          <div><b>${esc(meta.title)}</b>${u ? `<div class="meter"><i style="width:${pct * 100}%"></i></div>` : '<p class="small mute">Se abre más adelante</p>'}</div>
+          <div><b>${esc(meta.title)}</b>${u ? `<div class="meter"><i style="width:${pct * 100}%"></i></div>${examOf(id) != null ? `<p class="small mute">Examen: ${examOf(id)}%, ${gradeLabel(examOf(id)).toLowerCase()}</p>` : ''}` : '<p class="small mute">Se abre más adelante</p>'}</div>
           ${u ? `<a class="btn sec" style="min-height:40px;padding:0 12px" href="#leccion-${esc((u.lessons.find(l => !d[l.id]) || u.lessons[0]).id)}">${pct >= 1 ? 'Repasar' : 'Abrir'}</a>` : ''}</div>`;
       }).join('')}</div>`).join('')}</main>`;
   },
@@ -69,8 +69,12 @@ const views = {
       <a class="btn pri wide" style="margin:12px 0 4px" href="https://wa.me/?text=${encodeURIComponent(report())}" target="_blank" rel="noopener">Enviar reporte al profe</a>
       <p class="small mute">Se abre WhatsApp con tu resumen de la semana listo para enviar.</p>
       <div class="stats"><div><b>${store.streak()}</b><span>días seguidos</span></div><div><b>${t.minutes}</b><span>minutos</span></div><div><b>${t.learned}</b><span>frases firmes</span></div></div>
-      <h3>Frases que te cuestan</h3>
+      <h3>Tus notas</h3>${grades()}
+      <h3 style="margin-top:28px">Frases que te cuestan</h3>
       ${hard.length ? `<div class="word-list" style="margin-top:10px">${hard.map(id => `<span>${esc(bank[id]?.en || id)}</span>`).join('')}</div>` : '<p class="mute" style="margin-top:6px">Aún nada. Aparecerán aquí las que falles.</p>'}
+      <h3 style="margin-top:28px">Voz</h3>
+      <p class="mute small" style="margin:6px 0 12px">Elige la voz que suene más natural. Para voces más humanas, descárgalas en el iPhone: Ajustes > Accesibilidad > Contenido leído > Voces > Inglés, y elige una que diga Mejorada o Premium (por ejemplo Ava o Zoe). Luego cierra y abre la app.</p>
+      <div id="voices" class="opts" style="padding:0"></div>
       <h3 style="margin-top:28px">Copia de seguridad</h3>
       <p class="mute small" style="margin:6px 0 12px">Guarda tu progreso si vas a cambiar de celular.</p>
       <div class="btns"><button class="sec" id="bk">Copiar código</button><button class="sec" id="rs">Restaurar</button></div>
@@ -84,6 +88,12 @@ const dueLabel = iso => { if (!iso) return 'Pendiente'; const [y, m, d] = iso.sp
 const GIFT_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--or)"/><path d="M14 22h20v14H14zM12 17h24v5H12zM24 17v19M24 17c-3-6-9-4-6 0M24 17c3-6 9-4 6 0" stroke="#fff" stroke-width="2.2" fill="none" stroke-linejoin="round"/></svg>';
 const NOTE_ICON = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--or)"/><path d="M20 32a4 4 0 1 1-4-4h4V14l12-3v15a4 4 0 1 1-4-4h4" stroke="#fff" stroke-width="2.5" fill="none"/></svg>';
 const PLAY_SM = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/></svg>';
+const PASS = 70;
+const examId = uid => 'examen-' + uid;
+const examOf = uid => store.get().lessons[examId(uid)]?.best;
+const gradeLabel = n => n >= 90 ? 'Excelente' : n >= 80 ? 'Muy bien' : n >= PASS ? 'Aprobado' : 'Por repetir';
+const examLesson = uid => { const u = units[uid]; return u && { id: examId(uid), title: 'Unit test: ' + u.title, minutes: 8, exam: true, unit: u, phrases: u.lessons.flatMap(l => l.phrases) }; };
+const pendingExam = () => Object.keys(units).find(id => unitProgress(id) >= 1 && !(examOf(id) >= PASS));
 const currentWeek = () => { const done = store.get().lessons; let w = 1; for (const id of Object.keys(units)) if (units[id].lessons.some(l => done[l.id])) w = Math.max(w, course.units[id].week); return w; };
 
 function song(id) {
@@ -202,6 +212,22 @@ function challenge() {
   };
 }
 
+function grades() {
+  const s = store.get().lessons, recent = Object.entries(s).filter(([k]) => !k.startsWith('examen-') && !k.startsWith('tarea-')).sort((a, b) => (b[1].date || '').localeCompare(a[1].date || '')).slice(0, 10);
+  const avg = recent.length ? Math.round(recent.reduce((a, [, v]) => a + v.best, 0) / recent.length) : null;
+  const exams = Object.keys(units).filter(id => examOf(id) != null);
+  return `<div class="stats" style="margin-top:10px;grid-template-columns:1fr 1fr"><div><b>${avg ?? '–'}${avg != null ? '%' : ''}</b><span>promedio últimas lecciones</span></div><div><b>${exams.length}</b><span>exámenes presentados</span></div></div>
+    ${exams.length ? `<div class="chat" style="padding:0">${exams.map(id => `<div class="line"><b>${esc(units[id].title)}</b><small>${examOf(id)}% · ${gradeLabel(examOf(id))}</small></div>`).join('')}</div>` : '<p class="mute small">Al terminar cada unidad aparece su examen en Hoy.</p>'}`;
+}
+function wireVoices() {
+  const box = view.querySelector('#voices'); if (!box) return;
+  const draw = () => {
+    const list = englishVoices().slice(0, 8), cur = store.get().settings.voice || list[0]?.name;
+    box.innerHTML = list.length ? list.map(v => `<button class="sec${v.name === cur ? ' ok' : ''}" data-v="${esc(v.name)}">${esc(v.name)} <span class="mute small">&nbsp;${esc(v.lang)}</span></button>`).join('') : '<p class="mute small">Este navegador no muestra voces todavía.</p>';
+    box.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { setVoice(b.dataset.v); speak('Hi Mafe, this is how I sound.'); draw(); });
+  };
+  draw(); setTimeout(draw, 600);
+}
 function report() {
   const s = store.get(), dates = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - i); return store.today(d); });
   const wkDays = dates.map(d => s.days[d]).filter(Boolean);
@@ -214,6 +240,7 @@ function report() {
     `Aciertos: ${r + w ? Math.round(r / (r + w) * 100) : 0}% (${r} de ${r + w})`,
     `Racha: ${store.streak()} días · Semana del curso: ${wk}`,
     `Reto semanal: ${s.challenges?.[wk] ?? 'sin jugar'}`,
+    Object.keys(units).some(id => examOf(id) != null) ? `Exámenes:\n${Object.keys(units).filter(id => examOf(id) != null).map(id => `${units[id].title}: ${examOf(id)}% (${gradeLabel(examOf(id))})`).join('\n')}` : '',
     tasks.length ? `Tareas:\n${tasks.join('\n')}` : '',
     hard.length ? `Le cuestan:\n- ${hard.join('\n- ')}` : 'Sin frases difíciles esta semana'].filter(Boolean).join('\n');
 }
@@ -255,14 +282,15 @@ function extras() {
   const reto = `<a class="item" href="#reto">${CHAL_ICON}<div><h3>Reto semanal</h3><p>${best == null ? '60 segundos contra el profe' : 'Tú contra el profe'}</p></div><div class="score">${best ?? '–'} <span>${mike ?? '–'}</span></div></a>`;
   const sp = activeSpecial();
   const spItem = sp ? `<a class="item" href="#leccion-${esc(sp.id)}" style="border:2px solid var(--or)">${GIFT_ICON}<div><h3>${esc(sp.title)}</h3><p>${esc(sp.card)}</p></div><span class="tag">Abrir</span></a>` : '';
-  return spItem + tasks + chap + reto + songItem + (t.items || []).map(x => `<div class="item"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M15 13h18v24H15z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M19 20h10M19 25h10M19 30h6" stroke="var(--ink)" stroke-width="2.5"/></svg>
+  const pe = pendingExam(), exItem = pe ? `<a class="item" href="#leccion-${esc(examId(pe))}" style="border:2px solid var(--ink)">${CHAL_ICON}<div><h3>Examen de unidad</h3><p>${esc(units[pe].title)}${examOf(pe) != null ? ` · última nota ${examOf(pe)}%` : ''}</p></div><span class="tag">12 preguntas</span></a>` : '';
+  return spItem + exItem + tasks + chap + reto + songItem + (t.items || []).map(x => `<div class="item"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M15 13h18v24H15z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M19 20h10M19 25h10M19 30h6" stroke="var(--ink)" stroke-width="2.5"/></svg>
     <div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>${x.tag ? `<span class="tag">${esc(x.tag)}</span>` : '<span></span>'}</div>`).join('');
 }
 
 const activeSpecial = () => { const t = store.today(); return (course.specials || []).find(sp => sp.from <= t && t <= sp.to && !store.get().lessons[sp.id]); };
 
 function lesson(id) {
-  const l = allLessons().find(x => x.id === id) || (course.specials || []).find(x => x.id === id);
+  const l = allLessons().find(x => x.id === id) || (course.specials || []).find(x => x.id === id) || (id.startsWith('examen-') && examLesson(id.slice(7)));
   if (!l) { location.hash = '#hoy'; return; }
   app.classList.add('focus');
   const wk = l.unit ? course.units[l.unit.id].week : 2;
@@ -270,13 +298,21 @@ function lesson(id) {
     lesson: l, bank, level: wk <= 1 ? 0 : wk <= 10 ? 1 : 2,
     onExit: () => { location.hash = '#hoy'; },
     onDone: r => {
-      view.innerHTML = `<div class="done-screen"><p class="mute">Sesión completa</p><div class="big">${r.score}%</div>
-        <h2 style="margin-top:8px">${r.score >= 85 ? 'Excelente trabajo' : r.score >= 60 ? 'Buen avance' : 'Hoy costó, mañana sale mejor'}</h2>
+      const ex = !!l.exam, next = !ex && l.unit && unitProgress(l.unit.id) >= 1 && !(examOf(l.unit.id) >= PASS);
+      view.innerHTML = `<div class="done-screen"><p class="mute">${ex ? 'Examen de unidad' : 'Sesión completa'}</p><div class="big">${r.score}%</div><span class="grade">${gradeLabel(r.score)}</span>
+        <h2 style="margin-top:12px">${ex ? (r.score >= PASS ? 'Unidad aprobada' : 'Repasa y vuelve a intentarlo') : r.caught ? 'El zombi te alcanzó. Mañana corres más' : r.score >= 85 ? 'Excelente trabajo, el zombi quedó atrás' : r.score >= 60 ? 'Buen avance' : 'Hoy costó, mañana sale mejor'}</h2>
+        ${next ? `<a class="btn sec wide" style="margin-top:16px" href="#leccion-${esc(examId(l.unit.id))}">Terminaste la unidad: presentar el examen</a>` : ''}
         <div class="stats"><div><b>${r.right}/${r.total}</b><span>aciertos</span></div><div><b>${r.minutes}</b><span>minutos</span></div><div><b>${store.streak()}</b><span>días seguidos</span></div></div>
         ${r.missed.length ? `<p class="mute small" style="text-align:left">Vuelven mañana en el repaso:</p><div class="word-list" style="margin:8px 0 24px">${[...new Set(r.missed.map(p => p.en))].map(e => `<span>${esc(e)}</span>`).join('')}</div>` : ''}
         <a class="btn pri wide" href="#hoy">Volver al inicio</a></div>`;
+      countUp(view.querySelector('.big'), r.score);
     }
   });
+}
+function countUp(el, to) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const t0 = performance.now(), tick = now => { const k = Math.min(1, (now - t0) / 900); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))) + '%'; if (k < 1) requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
 }
 
 // ---------- Router ----------
@@ -293,7 +329,7 @@ function route() {
   const en = currentWeek() > 1, names = { hoy: ['Hoy', 'Today'], ruta: ['Ruta', 'Path'], canciones: ['Canciones', 'Songs'], progreso: ['Progreso', 'Progress'] };
   document.querySelectorAll('#nav a').forEach(a => { a.toggleAttribute('aria-current', a.dataset.v === v); a.lastChild.textContent = names[a.dataset.v][en ? 1 : 0]; });
   window.scrollTo(0, 0);
-  if (v === 'progreso') wireBackup();
+  if (v === 'progreso') { wireBackup(); wireVoices(); }
 }
 
 function wireBackup() {

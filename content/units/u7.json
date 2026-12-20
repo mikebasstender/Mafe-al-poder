@@ -10,47 +10,43 @@
     "es": "Mafe recorre la estación con una lista de chequeo."
    },
    {
-    "en": "In the kitchen there are wet floors and hot oil.",
-    "es": "En la cocina hay pisos mojados y aceite caliente."
+    "en": "In the kitchen there are wet floors and hot oil. In the lab there are chemicals without labels.",
+    "es": "En la cocina hay pisos mojados y aceite caliente. En el laboratorio hay químicos sin etiqueta."
    },
    {
-    "en": "In the lab there are chemicals without labels. That's a high risk.",
-    "es": "En el laboratorio hay químicos sin etiquetas. Es un riesgo alto."
+    "en": "At the fence, a zombie is pushing. The fence is old. That's a high risk.",
+    "es": "En la cerca, un zombi está empujando. La cerca es vieja. Eso es un riesgo alto."
    },
    {
-    "en": "In the garage she hears a noise. Something can't open the door. Yet.",
-    "es": "En el garaje oye un ruido. Algo no puede abrir la puerta. Todavía."
-   },
-   {
-    "en": "She writes: Garage, risk level: very high.",
-    "es": "Escribe: Garaje, nivel de riesgo: muy alto."
+    "en": "In the garage she hears a noise. Something can't open the door. Yet. She writes: Garage, risk level: extreme.",
+    "es": "En el garaje oye un ruido. Algo no puede abrir la puerta. Todavía. Escribe: Garaje, nivel de riesgo: extremo."
    }
   ],
   "questions": [
    {
-    "q": "¿Qué hay en la cocina?",
+    "q": "What is in the lab?",
     "options": [
-     "Químicos",
-     "Pisos mojados y aceite caliente",
-     "Cables"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "¿Qué problema tienen los químicos?",
-    "options": [
-     "No tienen etiquetas",
-     "Están vencidos",
-     "Están abiertos"
+     "Chemicals without labels",
+     "Food",
+     "Zombies"
     ],
     "answer": 0
    },
    {
-    "q": "¿Qué nivel de riesgo tiene el garaje?",
+    "q": "Why is the fence a high risk?",
     "options": [
-     "Bajo",
-     "Medio",
-     "Muy alto"
+     "It's new",
+     "It's old and a zombie is pushing",
+     "It's red"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the risk level of the garage?",
+    "options": [
+     "Low",
+     "Medium",
+     "Extreme"
     ],
     "answer": 2
    }

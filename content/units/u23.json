@@ -3,35 +3,26 @@
  "title": "Telling stories",
  "chapter": {
   "kicker": "Season 2, Chapter 3",
-  "title": "South Station",
+  "title": "El Puesto Sur",
   "paragraphs": [
    {
     "en": "When Mafe arrived, the wind was blowing and the lights were flickering.",
     "es": "Cuando Mafe llegó, el viento soplaba y las luces parpadeaban."
    },
    {
-    "en": "A man was waiting at the door. He was holding a shovel.",
-    "es": "Un hombre esperaba en la puerta. Sostenía una pala."
+    "en": "A man was waiting at the gate. He was holding a shovel. \"We were cleaning the snow,\" he said.",
+    "es": "Un hombre esperaba en la puerta. Sostenía una pala. \"Estábamos limpiando la nieve\", dijo."
    },
    {
-    "en": "\"We were cleaning the snow,\" he said. But there was no snow on the shovel.",
-    "es": "\"Estábamos limpiando la nieve\", dijo. Pero no había nieve en la pala."
+    "en": "But there was no snow on the shovel. There was blood.",
+    "es": "Pero no había nieve en la pala. Había sangre."
    },
    {
-    "en": "While he was talking, Mafe noticed a red light inside.",
-    "es": "Mientras él hablaba, Mafe notó una luz roja adentro."
+    "en": "While he was talking, Mafe noticed something behind him: a room full of zombies in cages. Someone had been keeping them.",
+    "es": "Mientras él hablaba, Mafe notó algo detrás de él: un cuarto lleno de zombis en jaulas. Alguien los había estado guardando."
    }
   ],
   "questions": [
-   {
-    "q": "What was the weather like?",
-    "options": [
-     "Sunny",
-     "Windy",
-     "Hot"
-    ],
-    "answer": 1
-   },
    {
     "q": "What was the man holding?",
     "options": [
@@ -42,9 +33,18 @@
     "answer": 1
    },
    {
+    "q": "What was on the shovel?",
+    "options": [
+     "Snow",
+     "Blood",
+     "Nothing"
+    ],
+    "answer": 1
+   },
+   {
     "q": "What did Mafe notice?",
     "options": [
-     "A red light",
+     "Zombies in cages",
      "A helicopter",
      "A dog"
     ],

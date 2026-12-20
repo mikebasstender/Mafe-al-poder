@@ -6,35 +6,40 @@
   "title": "El plan de rescate",
   "paragraphs": [
    {
-    "en": "The base calls: \"A helicopter is going to arrive in ten days.\"",
-    "es": "La base llama: \"Un helicóptero va a llegar en diez días.\""
+    "en": "The base calls: \"A helicopter is going to arrive in ten days. It will take you to Haven, a safe zone.\"",
+    "es": "La base llama: \"Un helicóptero va a llegar en diez días. Los llevará a Haven, una zona segura.\""
    },
    {
-    "en": "Mafe makes a plan. \"We are going to clear the landing zone.\"",
-    "es": "Mafe hace un plan. \"Vamos a despejar la zona de aterrizaje.\""
+    "en": "Mafe makes a plan. \"We are going to clear the landing zone. The zombies will hear the helicopter.\"",
+    "es": "Mafe hace un plan. \"Vamos a despejar la zona de aterrizaje. Los zombis oirán el helicóptero.\""
    },
    {
-    "en": "\"I will help,\" says Laura. \"I'll bring the tools.\"",
-    "es": "\"Yo ayudaré\", dice Laura. \"Traeré las herramientas.\""
+    "en": "\"I'll help,\" says Laura. \"I'll bring the tools.\"",
+    "es": "\"Yo ayudo\", dice Laura. \"Yo traigo las herramientas.\""
    },
    {
-    "en": "Dr. Kim is going to finish the cure before the helicopter comes.",
-    "es": "El Dr. Kim va a terminar la cura antes de que llegue el helicóptero."
-   },
-   {
-    "en": "For the first time in weeks, they smile.",
-    "es": "Por primera vez en semanas, sonríen."
+    "en": "Dr. Kim is going to finish the cure before the helicopter comes. For the first time in weeks, everyone smiles.",
+    "es": "La doctora Kim va a terminar la cura antes de que llegue el helicóptero. Por primera vez en semanas, todos sonríen."
    }
   ],
   "questions": [
    {
     "q": "When is the helicopter going to arrive?",
     "options": [
-     "In two days",
+     "Tomorrow",
      "In ten days",
-     "Tomorrow"
+     "Never"
     ],
     "answer": 1
+   },
+   {
+    "q": "What is Haven?",
+    "options": [
+     "A safe zone",
+     "A hospital",
+     "A city on fire"
+    ],
+    "answer": 0
    },
    {
     "q": "What will Laura bring?",
@@ -42,15 +47,6 @@
      "Food",
      "The tools",
      "The radio"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What is Dr. Kim going to finish?",
-    "options": [
-     "The report",
-     "The cure",
-     "The map"
     ],
     "answer": 1
    }

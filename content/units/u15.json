@@ -6,51 +6,47 @@
   "title": "La prueba",
   "paragraphs": [
    {
-    "en": "Dr. Kim gives Sam the cure. Everyone waits.",
-    "es": "El Dr. Kim le da la cura a Sam. Todos esperan."
+    "en": "Mafe holds Sam with a long pole. Dr. Kim gives him the cure. Everyone waits.",
+    "es": "Mafe sostiene a Sam con una vara larga. La doctora Kim le aplica la cura. Todos esperan."
    },
    {
-    "en": "One hour later, Sam opens his eyes. \"Is there coffee?\" he asks.",
-    "es": "Una hora después, Sam abre los ojos. \"¿Hay café?\", pregunta."
+    "en": "One hour later, Sam opens his eyes. They aren't white. \"Is there coffee?\" he asks. Everyone laughs and cries.",
+    "es": "Una hora después, Sam abre los ojos. No están blancos. \"¿Hay café?\", pregunta. Todos ríen y lloran."
    },
    {
-    "en": "But there is a new problem: the generator is failing.",
-    "es": "Pero hay un problema nuevo: el generador está fallando."
+    "en": "But there is a new problem: the generator is failing, and its noise brings more zombies to the fence.",
+    "es": "Pero hay un problema nuevo: el generador está fallando, y su ruido atrae más zombis a la cerca."
    },
    {
-    "en": "\"We should turn off the lab,\" Mafe suggests. \"It uses too much power.\"",
-    "es": "\"Deberíamos apagar el laboratorio\", sugiere Mafe. \"Usa demasiada energía.\""
-   },
-   {
-    "en": "The solution works. The lights stay on.",
-    "es": "La solución funciona. Las luces siguen encendidas."
+    "en": "\"We should turn off the lab,\" Mafe suggests. \"It uses too much power.\" The solution works. The lights stay on.",
+    "es": "\"Deberíamos apagar el laboratorio\", sugiere Mafe. \"Usa demasiada energía.\" La solución funciona. Las luces siguen encendidas."
    }
   ],
   "questions": [
+   {
+    "q": "Did the cure work?",
+    "options": [
+     "Yes",
+     "No",
+     "Nobody knows"
+    ],
+    "answer": 0
+   },
    {
     "q": "What does Sam ask for?",
     "options": [
      "Water",
      "Coffee",
-     "Food"
+     "His radio"
     ],
     "answer": 1
    },
    {
-    "q": "What is the new problem?",
+    "q": "Why is the generator a problem?",
     "options": [
-     "The radio",
-     "The generator",
-     "The door"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What does Mafe suggest?",
-    "options": [
-     "Turn off the lab",
-     "Call the base",
-     "Leave the station"
+     "Its noise brings zombies",
+     "It's too cold",
+     "It's new"
     ],
     "answer": 0
    }

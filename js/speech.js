@@ -11,10 +11,17 @@ let voices = [];
 const loadVoices = () => { try { voices = speechSynthesis.getVoices(); } catch { voices = []; } };
 if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
 
+// Voces de juguete de Apple que suenan robóticas: nunca se eligen solas.
+const NOVELTY = /albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|grandma|grandpa|rocko|eddy|flo|reed|sandy|shelley/i;
+const rank = v => (/premium/i.test(v.name) ? 40 : /enhanced|mejorad|natural|neural/i.test(v.name) ? 30 : 0)
+  + (/samantha|ava|zoe|evan|nathan|daniel|serena|karen|lee|tom|allison|susan|google/i.test(v.name) ? 10 : 0) + (v.localService ? 1 : 0);
+export const englishVoices = () => voices.filter(v => /^en[-_]/i.test(v.lang) && !NOVELTY.test(v.name)).sort((a, b) => rank(b) - rank(a));
 const pickVoice = lang => {
-  const list = voices.filter(v => v.lang.replace('_', '-') === lang);
-  return list.find(v => /enhanced|premium|natural/i.test(v.name)) || list.find(v => v.localService) || list[0];
+  const chosen = get().settings.voice;
+  if (chosen && (!lang || lang === get().settings.accent)) { const v = voices.find(x => x.name === chosen); if (v) return v; }
+  return englishVoices().filter(v => v.lang.replace('_', '-') === lang)[0];
 };
+export function setVoice(name) { const s = get().settings; s.voice = name; const v = voices.find(x => x.name === name); if (v) s.accent = v.lang.replace('_', '-'); save(); }
 
 export function speak(text, { lang, rate } = {}) {
   if (!('speechSynthesis' in window)) return Promise.resolve();
@@ -24,7 +31,8 @@ export function speak(text, { lang, rate } = {}) {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = lang || s.accent; u.rate = rate || s.rate;
     const v = pickVoice(u.lang); if (v) u.voice = v;
-    u.onend = u.onerror = res;
+    document.body.classList.add('speaking');
+    u.onend = u.onerror = () => { document.body.classList.remove('speaking'); res(); };
     speechSynthesis.speak(u);
   });
 }

@@ -3,54 +3,50 @@
  "title": "My experience",
  "chapter": {
   "kicker": "Chapter 11, Lockdown",
-  "title": "Lockdown",
+  "title": "Encierro total",
   "paragraphs": [
    {
-    "en": "The base says: \"The station is in lockdown. Nobody can leave.\"",
-    "es": "La base dice: \"La estación está en cuarentena. Nadie puede salir.\""
+    "en": "The base says: \"The station is in lockdown. Nobody can leave. There are thousands of zombies on the roads.\"",
+    "es": "La base dice: \"La estación está en encierro. Nadie puede salir. Hay miles de zombis en las carreteras.\""
    },
    {
-    "en": "Mafe has worked in safety for years, but she has never seen this.",
-    "es": "Mafe ha trabajado en seguridad por años, pero nunca ha visto esto."
+    "en": "Mafe has worked in safety for years, but she has never seen anything like this.",
+    "es": "Mafe ha trabajado en seguridad por años, pero nunca ha visto algo así."
    },
    {
-    "en": "Dr. Kim has studied the virus for three weeks.",
-    "es": "El Dr. Kim ha estudiado el virus por tres semanas."
+    "en": "Dr. Kim has studied the virus for three weeks. \"Have you found a cure?\" Mafe asks. \"Not yet,\" she says.",
+    "es": "La doctora Kim ha estudiado el virus por tres semanas. \"¿Has encontrado una cura?\", pregunta Mafe. \"Todavía no\", responde."
    },
    {
-    "en": "\"Have you found a cure?\" Mafe asks. \"Not yet,\" he says.",
-    "es": "\"¿Has encontrado una cura?\", pregunta Mafe. \"Todavía no\", dice él."
-   },
-   {
-    "en": "Mafe makes a list of everything they have done. It's a long list.",
-    "es": "Mafe hace una lista de todo lo que han hecho. Es una lista larga."
+    "en": "Mafe makes a list of everything they have: food, water, fuel, and four tired people.",
+    "es": "Mafe hace una lista de todo lo que tienen: comida, agua, combustible y cuatro personas cansadas."
    }
   ],
   "questions": [
    {
-    "q": "What does the base say?",
+    "q": "Can they leave the station?",
     "options": [
-     "Nobody can leave",
-     "Everyone must leave",
-     "Help is coming"
+     "Yes",
+     "No",
+     "Only at night"
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "How long has Dr. Kim studied the virus?",
     "options": [
      "Three days",
      "Three weeks",
-     "Three months"
+     "Three years"
     ],
     "answer": 1
    },
    {
-    "q": "Has Dr. Kim found a cure?",
+    "q": "Has she found a cure?",
     "options": [
      "Yes",
      "Not yet",
-     "He doesn't want to"
+     "She stopped"
     ],
     "answer": 1
    }

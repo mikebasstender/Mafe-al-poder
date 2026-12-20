@@ -3,23 +3,23 @@
  "title": "Fluency: long answers",
  "chapter": {
   "kicker": "Season 3, Chapter 6",
-  "title": "The podcast",
+  "title": "En la radio",
   "paragraphs": [
    {
-    "en": "A popular safety podcast invites Mafe for a one-hour interview.",
-    "es": "Un podcast popular de seguridad invita a Mafe a una entrevista de una hora."
+    "en": "A radio show that reaches every safe zone invites Mafe for a one-hour interview.",
+    "es": "Un programa de radio que llega a todas las zonas seguras invita a Mafe a una entrevista de una hora."
    },
    {
     "en": "There's no script. Just questions and her answers.",
     "es": "No hay guion. Solo preguntas y sus respuestas."
    },
    {
-    "en": "She tells her story: from beginner to Head of Safety, in English.",
-    "es": "Cuenta su historia: de principiante a jefa de seguridad, en inglés."
+    "en": "She tells her story: from a cold station on Day Zero to Head of Safety of Haven, in English.",
+    "es": "Cuenta su historia: desde una estación fría en el Día Cero hasta jefa de seguridad de Haven, en inglés."
    },
    {
-    "en": "At the end, the host says: \"Your English is amazing.\" She laughs: \"Two years ago, I couldn't say hello.\"",
-    "es": "Al final, el presentador dice: \"Tu inglés es increíble\". Ella ríe: \"Hace dos años no sabía decir hola\"."
+    "en": "At the end, the host says: \"Your English is amazing.\" She laughs: \"On Day Zero, I couldn't say hello.\"",
+    "es": "Al final, el presentador dice: \"Tu inglés es increíble\". Ella ríe: \"En el Día Cero no sabía decir hola\"."
    }
   ],
   "questions": [
@@ -44,7 +44,7 @@
    {
     "q": "What does Mafe say at the end?",
     "options": [
-     "Two years ago, I couldn't say hello",
+     "On Day Zero, I couldn't say hello",
      "I'm tired",
      "Thank you, goodbye"
     ],

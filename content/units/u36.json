@@ -3,8 +3,12 @@
  "title": "B2 mock exam",
  "chapter": {
   "kicker": "Season 3, Chapter 8",
-  "title": "Day Two Thousand",
+  "title": "Día dos mil",
   "paragraphs": [
+   {
+    "en": "Day Two Thousand. The cure has reached every city. The last zombies are walking slowly into treatment centers, and walking out as people.",
+    "es": "Día dos mil. La cura llegó a todas las ciudades. Los últimos zombis entran despacio a los centros de tratamiento, y salen como personas."
+   },
    {
     "en": "The email arrives on a Monday. B2. Passed.",
     "es": "El correo llega un lunes. B2. Aprobado."
@@ -14,30 +18,26 @@
     "es": "Mafe llama primero a Mike. Luego a su mamá. Luego grita un poquito."
    },
    {
-    "en": "That night, she opens the app one more time. Day Zero seems so long ago.",
-    "es": "Esa noche abre la app una vez más. El Día Cero parece tan lejano."
-   },
-   {
-    "en": "She types her last sentence: \"I did it. Mafe al poder.\"",
-    "es": "Escribe su última frase: \"Lo logré. Mafe al poder\"."
+    "en": "That night, she types her last sentence in the app: \"I did it. Mafe al poder.\"",
+    "es": "Esa noche escribe su última frase en la app: \"Lo logré. Mafe al poder\"."
    }
   ],
   "questions": [
+   {
+    "q": "What has happened to the zombies?",
+    "options": [
+     "The cure has reached them",
+     "They won",
+     "Nothing"
+    ],
+    "answer": 0
+   },
    {
     "q": "What level does she pass?",
     "options": [
      "B1",
      "B2",
      "C2"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "Who does she call first?",
-    "options": [
-     "Her mother",
-     "Mike",
-     "Priya"
     ],
     "answer": 1
    },

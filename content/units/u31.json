@@ -3,23 +3,23 @@
  "title": "Leadership and difficult conversations",
  "chapter": {
   "kicker": "Season 3, Chapter 3",
-  "title": "The hard talk",
+  "title": "La conversación difícil",
   "paragraphs": [
    {
-    "en": "One of Mafe's supervisors, Ray, keeps ignoring the safety checks.",
-    "es": "Uno de los supervisores de Mafe, Ray, sigue ignorando las revisiones de seguridad."
+    "en": "One of Mafe's supervisors, Ray, keeps skipping the bite checks at the gate.",
+    "es": "Uno de los supervisores de Mafe, Ray, sigue saltándose la revisión de mordidas en la puerta."
    },
    {
     "en": "Mafe could shout. Instead, she invites him for coffee.",
     "es": "Mafe podría gritar. En lugar de eso, lo invita a un café."
    },
    {
-    "en": "\"Help me understand what's going on,\" she says. Ray is quiet. Then he tells her about his problems at home.",
-    "es": "\"Ayúdame a entender qué está pasando\", dice. Ray se queda callado. Luego le cuenta sus problemas en casa."
+    "en": "\"Help me understand what's going on,\" she says. Ray is quiet. Then he tells her: his brother is still out there, among the zombies.",
+    "es": "\"Ayúdame a entender qué está pasando\", dice. Ray se queda callado. Luego le cuenta: su hermano sigue allá afuera, entre los zombis."
    },
    {
-    "en": "They agree on a plan. Ray leaves the café with a small smile.",
-    "es": "Acuerdan un plan. Ray sale del café con una pequeña sonrisa."
+    "en": "They agree on a plan: a rescue team, and strict checks at the gate. Ray leaves with a small smile.",
+    "es": "Acuerdan un plan: un equipo de rescate y revisiones estrictas en la puerta. Ray sale con una pequeña sonrisa."
    }
   ],
   "questions": [
@@ -27,19 +27,19 @@
     "q": "What is Ray's problem at work?",
     "options": [
      "He's late",
-     "He ignores safety checks",
+     "He skips the bite checks",
      "He's rude"
     ],
     "answer": 1
    },
    {
-    "q": "What does Mafe do?",
+    "q": "Where is Ray's brother?",
     "options": [
-     "Shouts",
-     "Invites him for coffee",
-     "Fires him"
+     "Outside, among the zombies",
+     "In London",
+     "In the lab"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
     "q": "How does it end?",

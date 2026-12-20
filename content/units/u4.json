@@ -6,51 +6,47 @@
   "title": "El código de la puerta",
   "paragraphs": [
    {
-    "en": "The lab door has a code. Dr. Kim says the numbers fast.",
-    "es": "La puerta del laboratorio tiene un código. El Dr. Kim dice los números rápido."
+    "en": "The lab door has a code. Dr. Kim says the numbers fast: \"Four, seven, thirteen, ninety.\"",
+    "es": "La puerta del laboratorio tiene un código. La doctora Kim dice los números rápido: \"Cuatro, siete, trece, noventa\"."
    },
    {
-    "en": "\"Four, seven, thirteen, ninety.\"",
-    "es": "\"Cuatro, siete, trece, noventa.\""
+    "en": "\"Thirteen or thirty?\" Mafe asks. \"Thirteen. One, three.\"",
+    "es": "\"¿Trece o treinta?\", pregunta Mafe. \"Trece. Uno, tres.\""
    },
    {
-    "en": "\"Thirteen or thirty?\" Mafe asks.",
-    "es": "\"¿Trece o treinta?\", pregunta Mafe."
+    "en": "The door opens at 11:45 p.m. Inside, the calendar says January 3rd. Someone wrote: DAY ZERO.",
+    "es": "La puerta se abre a las 11:45 p.m. Adentro, el calendario dice 3 de enero. Alguien escribió: DÍA CERO."
    },
    {
-    "en": "\"Thirteen. One, three.\" The door opens at 11:45 p.m.",
-    "es": "\"Trece. Uno, tres.\" La puerta se abre a las 11:45 p.m."
-   },
-   {
-    "en": "Inside, the calendar says January 3rd. Someone wrote: DAY ZERO.",
-    "es": "Adentro, el calendario dice 3 de enero. Alguien escribió: DÍA CERO."
+    "en": "On the TV, a city is on fire. Thousands of zombies walk in the streets.",
+    "es": "En el televisor, una ciudad está en llamas. Miles de zombis caminan por las calles."
    }
   ],
   "questions": [
    {
-    "q": "¿Qué número confunde Mafe?",
+    "q": "What is the third number?",
     "options": [
-     "13 o 30",
-     "4 o 14",
-     "7 o 70"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "¿A qué hora se abre la puerta?",
-    "options": [
-     "11:15",
-     "11:45",
-     "12:45"
+     "Thirty",
+     "Thirteen",
+     "Three"
     ],
     "answer": 1
    },
    {
-    "q": "¿Qué escribieron en el calendario?",
+    "q": "What time does the door open?",
     "options": [
-     "Help",
-     "Day zero",
-     "Exit"
+     "11:45 p.m.",
+     "9:00 a.m.",
+     "1:00 p.m."
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is on the TV?",
+    "options": [
+     "A football game",
+     "A city on fire",
+     "A movie"
     ],
     "answer": 1
    }

@@ -6,36 +6,23 @@
   "title": "El comité",
   "paragraphs": [
    {
-    "en": "Every morning the team has a meeting in the kitchen.",
-    "es": "Cada mañana el equipo tiene una reunión en la cocina."
+    "en": "Every morning the team has a meeting in the kitchen. Mafe opens: \"Let's start. First item: food.\"",
+    "es": "Cada mañana el equipo se reúne en la cocina. Mafe abre: \"Empecemos. Primer punto: comida.\""
    },
    {
-    "en": "Mafe opens: \"Let's start. First item: food.\"",
-    "es": "Mafe abre: \"Empecemos. Primer punto: comida.\""
-   },
-   {
-    "en": "Laura says: \"In my opinion, we have food for ten days.\"",
-    "es": "Laura dice: \"En mi opinión, tenemos comida para diez días.\""
+    "en": "Laura says: \"In my opinion, we have food for ten days.\" Chief Ortiz counts the zombies at the fence: twenty-three.",
+    "es": "Laura dice: \"En mi opinión, tenemos comida para diez días.\" El jefe Ortiz cuenta los zombis en la cerca: veintitrés."
    },
    {
     "en": "Dr. Kim interrupts: \"Sorry to interrupt, but I need more time in the lab.\"",
-    "es": "El Dr. Kim interrumpe: \"Perdón por interrumpir, pero necesito más tiempo en el laboratorio.\""
+    "es": "La doctora Kim interrumpe: \"Perdón por interrumpir, pero necesito más tiempo en el laboratorio.\""
    },
    {
-    "en": "They agree on a plan. Mafe writes the action items.",
-    "es": "Acuerdan un plan. Mafe escribe las tareas."
+    "en": "They agree on a plan. Mafe writes the minutes. Nobody fights. That's rare in an apocalypse.",
+    "es": "Acuerdan un plan. Mafe escribe el acta. Nadie pelea. Eso es raro en un apocalipsis."
    }
   ],
   "questions": [
-   {
-    "q": "Where is the meeting?",
-    "options": [
-     "In the lab",
-     "In the kitchen",
-     "In the garage"
-    ],
-    "answer": 1
-   },
    {
     "q": "How many days of food do they have?",
     "options": [
@@ -46,11 +33,20 @@
     "answer": 1
    },
    {
-    "q": "What does Dr. Kim need?",
+    "q": "How many zombies are at the fence?",
     "options": [
-     "More food",
-     "More time in the lab",
-     "A radio"
+     "Three",
+     "Twenty-three",
+     "A hundred"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Mafe write?",
+    "options": [
+     "A song",
+     "The minutes",
+     "A letter"
     ],
     "answer": 1
    }

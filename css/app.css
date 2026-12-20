@@ -66,6 +66,14 @@ header.hi{display:flex;justify-content:space-between;align-items:center;padding:
 .top button{min-height:44px;width:44px;padding:0;background:var(--card)}
 .bar{flex:1;height:8px;background:var(--card);border-radius:4px;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--or);transition:width .3s}
+.chase{flex:1;position:relative;height:34px;display:flex;align-items:center}
+.chase .bar{width:100%}
+.chase .bar i{width:var(--p);transition:width .6s cubic-bezier(.3,1.4,.5,1)}
+.chase svg{position:absolute;top:1px;width:32px;height:32px;transition:left .6s cubic-bezier(.3,1.3,.5,1)}
+.chase .runner{left:calc(var(--p) - 16px);z-index:2}
+.chase .zombie{left:max(-8px,calc(var(--p) - var(--gap) - 16px))}
+.live{display:flex;gap:8px;font-size:14px;font-variant-numeric:tabular-nums}
+.live .g{color:var(--ok)}.live .b{color:var(--bad)}
 .phase{font-size:14px;font-weight:600;color:var(--mute);padding:0 18px}
 .prompt{padding:6px 18px 0}
 .prompt p{color:var(--mute);font-size:15px;margin-top:6px}
@@ -114,6 +122,19 @@ header.hi{display:flex;justify-content:space-between;align-items:center;padding:
 .word-list span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px}
 .empty{padding:40px 18px;color:var(--mute)}
 @media(prefers-reduced-motion:no-preference){.today{animation:up .5s ease both}@keyframes up{from{transform:translateY(16px);opacity:0}}}
+@media(prefers-reduced-motion:no-preference){
+ .enter{animation:enter .35s ease-out both}@keyframes enter{from{opacity:0;transform:translateX(24px)}}
+ .chase.nice .runner{animation:hop .45s ease-out}@keyframes hop{40%{transform:translateY(-9px) rotate(-8deg)}}
+ .chase.hit .zombie{animation:lurch .5s ease-out}@keyframes lurch{30%{transform:scale(1.25) rotate(-12deg)}60%{transform:scale(1.1) rotate(8deg)}}
+ .chase.hit .runner{animation:shake .4s}
+ .no{animation:shake .4s}@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+ .ok{animation:pop .35s ease-out}@keyframes pop{50%{transform:scale(1.03)}}
+ .fb{animation:rise .3s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+ .done-screen .big{animation:stamp .5s cubic-bezier(.3,1.6,.5,1) both}@keyframes stamp{from{transform:scale(2.2);opacity:0}}
+ .done-screen .scene svg{animation:enter .6s .3s ease-out both}
+ .speaking .say .play{animation:pulse 1s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 10px color-mix(in srgb,var(--or) 25%,transparent)}}
+}
+.grade{display:inline-block;margin-top:10px;padding:4px 12px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:14px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .line small[hidden]{display:none}
 .btns button:disabled,button.wide:disabled{opacity:.45}

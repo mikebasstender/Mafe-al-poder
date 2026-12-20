@@ -6,27 +6,32 @@
   "title": "El director",
   "paragraphs": [
    {
-    "en": "The director's office is big and quiet.",
-    "es": "La oficina del director es grande y tranquila."
+    "en": "Haven is a city behind high walls. Inside, people work, study and grow food.",
+    "es": "Haven es una ciudad detrás de muros altos. Adentro, la gente trabaja, estudia y cultiva comida."
    },
    {
-    "en": "\"What are your strengths?\" he asks.",
-    "es": "\"¿Cuáles son sus fortalezas?\", pregunta."
+    "en": "The Director's office is big and quiet. \"What are your strengths?\" he asks.",
+    "es": "La oficina del director es grande y silenciosa. \"¿Cuáles son sus fortalezas?\", pregunta."
    },
    {
-    "en": "\"I stay calm in emergencies. You can ask my team.\"",
-    "es": "\"Mantengo la calma en emergencias. Puede preguntarle a mi equipo.\""
+    "en": "\"I stay calm in emergencies. Five people survived a zombie outbreak with me. You can ask my team.\"",
+    "es": "\"Mantengo la calma en emergencias. Cinco personas sobrevivieron a un brote zombi conmigo. Puede preguntarle a mi equipo.\""
    },
    {
-    "en": "\"And your weaknesses?\" Mafe smiles. \"My English. But I'm working on it every day.\"",
-    "es": "\"¿Y sus debilidades?\" Mafe sonríe. \"Mi inglés. Pero trabajo en eso todos los días.\""
-   },
-   {
-    "en": "The director laughs. \"Your English is very good.\"",
-    "es": "El director se ríe. \"Su inglés es muy bueno.\""
+    "en": "\"And your weaknesses?\" Mafe smiles. \"My English. But I'm working on it every day.\" The Director laughs. \"Your English is very good.\"",
+    "es": "\"¿Y sus debilidades?\" Mafe sonríe. \"Mi inglés. Pero trabajo en él cada día.\" El director ríe. \"Su inglés es muy bueno.\""
    }
   ],
   "questions": [
+   {
+    "q": "What is Haven?",
+    "options": [
+     "A city behind walls",
+     "A station",
+     "A hospital"
+    ],
+    "answer": 0
+   },
    {
     "q": "What is Mafe's strength?",
     "options": [
@@ -37,22 +42,13 @@
     "answer": 0
    },
    {
-    "q": "What weakness does she say?",
+    "q": "What is her weakness, she says?",
     "options": [
-     "Time",
      "Her English",
-     "Math"
+     "Her team",
+     "Zombies"
     ],
-    "answer": 1
-   },
-   {
-    "q": "What does the director think of her English?",
-    "options": [
-     "It's bad",
-     "It's very good",
-     "It's OK"
-    ],
-    "answer": 1
+    "answer": 0
    }
   ]
  },

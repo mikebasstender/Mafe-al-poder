@@ -6,53 +6,49 @@
   "title": "La votación",
   "paragraphs": [
    {
-    "en": "Dr. Kim wants to test the cure on Sam.",
-    "es": "El Dr. Kim quiere probar la cura en Sam."
+    "en": "Dr. Kim wants to test the cure on Sam. He is still locked in the garage.",
+    "es": "La doctora Kim quiere probar la cura en Sam. Sigue encerrado en el garaje."
    },
    {
-    "en": "Laura disagrees: \"I think it's too dangerous.\"",
-    "es": "Laura no está de acuerdo: \"Creo que es demasiado peligroso.\""
+    "en": "Laura disagrees: \"I think it's too dangerous. He's a zombie now.\"",
+    "es": "Laura no está de acuerdo: \"Creo que es demasiado peligroso. Ahora es un zombi.\""
    },
    {
-    "en": "Chief Ortiz says: \"On the other hand, Sam needs help.\"",
-    "es": "El jefe Ortiz dice: \"Por otro lado, Sam necesita ayuda.\""
+    "en": "Chief Ortiz says: \"On the other hand, Sam is our friend. He needs help.\"",
+    "es": "El jefe Ortiz dice: \"Por otro lado, Sam es nuestro amigo. Necesita ayuda.\""
    },
    {
-    "en": "Mafe listens to everyone. \"Let's vote,\" she says.",
-    "es": "Mafe escucha a todos. \"Votemos\", dice."
-   },
-   {
-    "en": "Three votes for yes, one for no. Tomorrow they will try.",
-    "es": "Tres votos por el sí, uno por el no. Mañana lo intentarán."
+    "en": "Mafe listens to everyone. \"Let's vote,\" she says. Three votes for yes, one for no. Tomorrow they will try.",
+    "es": "Mafe escucha a todos. \"Votemos\", dice. Tres votos por el sí, uno por el no. Mañana lo intentarán."
    }
   ],
   "questions": [
    {
-    "q": "What does Dr. Kim want?",
+    "q": "Where is Sam?",
     "options": [
-     "To leave",
-     "To test the cure on Sam",
-     "To call the base"
+     "In the garage",
+     "In the lab",
+     "Outside"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
-    "q": "Who disagrees?",
+    "q": "Who thinks it's too dangerous?",
     "options": [
      "Laura",
      "Chief Ortiz",
-     "Mafe"
+     "Dr. Kim"
     ],
     "answer": 0
    },
    {
     "q": "What is the result of the vote?",
     "options": [
-     "Three yes, one no",
-     "Two yes, two no",
-     "All no"
+     "One for yes",
+     "Three for yes, one for no",
+     "Nobody votes"
     ],
-    "answer": 0
+    "answer": 1
    }
   ]
  },

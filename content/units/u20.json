@@ -10,47 +10,43 @@
     "es": "Una semana después, Mafe recibe un correo: \"¡Felicitaciones! Obtuvo el trabajo.\""
    },
    {
-    "en": "She is the new Head of Safety for all the stations.",
-    "es": "Es la nueva jefa de seguridad de todas las estaciones."
+    "en": "She is the new Head of Safety of Haven, the largest safe zone in the country.",
+    "es": "Es la nueva jefa de seguridad de Haven, la zona segura más grande del país."
    },
    {
     "en": "Her team is waiting: Chief Ortiz, Laura, Dr. Kim and Sam.",
-    "es": "Su equipo la espera: el jefe Ortiz, Laura, el Dr. Kim y Sam."
+    "es": "Su equipo la espera: el jefe Ortiz, Laura, la doctora Kim y Sam."
    },
    {
-    "en": "\"Good morning, everyone. Let's get started,\" she says. In English.",
-    "es": "\"Buenos días a todos. Empecemos\", dice. En inglés."
-   },
-   {
-    "en": "Day Zero is over. Day One begins.",
-    "es": "El Día Cero terminó. Empieza el Día Uno."
+    "en": "\"Good morning, everyone. Let's get started,\" she says. In English. Day Zero is over. Day One begins.",
+    "es": "\"Buenos días a todos. Empecemos\", dice. En inglés. El Día Cero terminó. Empieza el Día Uno."
    }
   ],
   "questions": [
    {
-    "q": "What does the email say?",
+    "q": "What is Mafe's new job?",
     "options": [
-     "You got the job",
-     "Try again",
-     "Come back tomorrow"
+     "Head of Safety of Haven",
+     "Pilot",
+     "Scientist"
     ],
     "answer": 0
    },
    {
-    "q": "What is Mafe's new job?",
+    "q": "Who is waiting for her?",
     "options": [
-     "Scientist",
-     "Head of Safety",
-     "Pilot"
+     "Her team",
+     "The Director",
+     "Zombies"
     ],
-    "answer": 1
+    "answer": 0
    },
    {
-    "q": "What begins?",
+    "q": "What language does she speak?",
     "options": [
-     "Day Zero",
-     "Day One",
-     "The lockdown"
+     "Spanish",
+     "English",
+     "French"
     ],
     "answer": 1
    }

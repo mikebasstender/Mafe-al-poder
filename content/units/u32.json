@@ -3,26 +3,26 @@
  "title": "Reports and formal writing",
  "chapter": {
   "kicker": "Season 3, Chapter 4",
-  "title": "The final report",
+  "title": "El reporte mundial",
   "paragraphs": [
    {
-    "en": "The government asks Mafe for a full report on the South Station case.",
-    "es": "El gobierno le pide a Mafe un reporte completo del caso de la Estación Sur."
+    "en": "The World Council of Safe Zones asks Mafe for a full report on the cure.",
+    "es": "El Consejo Mundial de Zonas Seguras le pide a Mafe un reporte completo sobre la cura."
    },
    {
     "en": "She writes it in formal English: findings, causes, recommendations.",
     "es": "Lo escribe en inglés formal: hallazgos, causas, recomendaciones."
    },
    {
-    "en": "Her report is used to write a new national safety law.",
-    "es": "Su reporte se usa para redactar una nueva ley nacional de seguridad."
+    "en": "Her report is used to write the first global safety law since Day Zero.",
+    "es": "Su reporte se usa para redactar la primera ley global de seguridad desde el Día Cero."
    }
   ],
   "questions": [
    {
     "q": "Who asks for the report?",
     "options": [
-     "The government",
+     "The World Council",
      "Her boss",
      "Priya"
     ],
@@ -40,7 +40,7 @@
    {
     "q": "What is the report used for?",
     "options": [
-     "A new law",
+     "A global law",
      "A movie",
      "Nothing"
     ],

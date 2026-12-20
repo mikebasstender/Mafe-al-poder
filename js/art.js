@@ -1,5 +1,6 @@
 // Ilustraciones originales en SVG.
-export const heroStation = `<svg viewBox="0 0 440 300" role="img" aria-label="Mafe con casco y chaleco de seguridad frente a la estación, al atardecer">
+export const heroStation = `<svg viewBox="0 0 440 300" role="img" aria-label="Mafe con casco y chaleco de seguridad frente a la estación; detrás de la cerca acechan zombis">
+  <style>@media(prefers-reduced-motion:no-preference){.zb{animation:sway 3.2s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}@keyframes sway{to{rotate:6deg}}}</style>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3a4f"/><stop offset="1" stop-color="#f08a4b"/></linearGradient>
     <linearGradient id="hat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a3a"/><stop offset="1" stop-color="#e24808"/></linearGradient>
@@ -16,6 +17,10 @@ export const heroStation = `<svg viewBox="0 0 440 300" role="img" aria-label="Ma
   <rect x="300" y="200" width="56" height="50" fill="#15171a"/>
   <rect x="235" y="232" width="190" height="18" fill="url(#haz)"/>
   <rect x="380" y="95" width="6" height="45" fill="#3a3f48"/><circle cx="383" cy="92" r="6" fill="#ff5b14"/>
+  <!-- zombis detrás de la cerca -->
+  <g class="zb" style="animation-delay:0s" transform="translate(30 250) scale(1)"><path d="M-9 0 Q-11 -26 -6 -38 L6 -38 Q11 -26 9 0Z" fill="#2b3328"/><circle cx="0" cy="-46" r="9" fill="#3d4a36"/><path d="M-5 -32 L-22 -30 M5 -32 L22 -29" stroke="#3d4a36" stroke-width="5" stroke-linecap="round"/><circle cx="-3" cy="-47" r="1.6" fill="#d7f27a"/><circle cx="3.5" cy="-47" r="1.6" fill="#d7f27a"/></g><g class="zb" style="animation-delay:0.7s" transform="translate(62 250) scale(0.85)"><path d="M-9 0 Q-11 -26 -6 -38 L6 -38 Q11 -26 9 0Z" fill="#2b3328"/><circle cx="0" cy="-46" r="9" fill="#3d4a36"/><path d="M-5 -32 L-22 -30 M5 -32 L22 -29" stroke="#3d4a36" stroke-width="5" stroke-linecap="round"/><circle cx="-3" cy="-47" r="1.6" fill="#d7f27a"/><circle cx="3.5" cy="-47" r="1.6" fill="#d7f27a"/></g><g class="zb" style="animation-delay:1.3s" transform="translate(210 250) scale(0.8)"><path d="M-9 0 Q-11 -26 -6 -38 L6 -38 Q11 -26 9 0Z" fill="#2b3328"/><circle cx="0" cy="-46" r="9" fill="#3d4a36"/><path d="M-5 -32 L-22 -30 M5 -32 L22 -29" stroke="#3d4a36" stroke-width="5" stroke-linecap="round"/><circle cx="-3" cy="-47" r="1.6" fill="#d7f27a"/><circle cx="3.5" cy="-47" r="1.6" fill="#d7f27a"/></g>
+  <g stroke="#9aa0a8" stroke-width="2.5" opacity=".9"><path d="M0 214H235M0 232H235"/><path d="M8 208V250"/><path d="M30 208V250"/><path d="M52 208V250"/><path d="M74 208V250"/><path d="M96 208V250"/><path d="M118 208V250"/><path d="M140 208V250"/><path d="M162 208V250"/><path d="M184 208V250"/><path d="M206 208V250"/><path d="M228 208V250"/></g>
+  <path d="M0 214l11 6 l11 -6l11 6 l11 -6l11 6 l11 -6l11 6 l11 -6l11 6 l11 -6l11 6 l11 -6l11 6 l11 -6l11 6 l11 -6l11 6 l11 -6l11 6 l11 -6l11 6 l11 -6" stroke="#c0c5cc" stroke-width="1.5" fill="none" opacity=".7"/>
   <!-- ground -->
   <rect y="250" width="440" height="50" fill="#1a1b1f"/>
   <ellipse cx="135" cy="258" rx="70" ry="8" fill="#000" opacity=".35"/>

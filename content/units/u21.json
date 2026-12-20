@@ -3,32 +3,32 @@
  "title": "First weeks at a new job",
  "chapter": {
   "kicker": "Season 2, Chapter 1",
-  "title": "New office, new rules",
+  "title": "Nuevas reglas en Haven",
   "paragraphs": [
    {
-    "en": "Mafe's new office is in Toronto. It's snowing.",
-    "es": "La nueva oficina de Mafe está en Toronto. Está nevando."
+    "en": "Haven has three walls, forty thousand people and one big rule: nobody goes out at night.",
+    "es": "Haven tiene tres muros, cuarenta mil personas y una gran regla: nadie sale de noche."
    },
    {
-    "en": "Her assistant, Priya, shows her around and introduces the team.",
-    "es": "Su asistente, Priya, le muestra el lugar y le presenta al equipo."
+    "en": "Mafe's new assistant, Priya, shows her around and introduces the team of guards.",
+    "es": "Su nueva asistente, Priya, le muestra el lugar y le presenta al equipo de guardias."
    },
    {
-    "en": "Everyone speaks fast, but Mafe doesn't panic. She asks questions.",
-    "es": "Todos hablan rápido, pero Mafe no entra en pánico. Hace preguntas."
+    "en": "Everyone speaks fast, but Mafe doesn't panic. She asks questions and takes notes.",
+    "es": "Todos hablan rápido, pero Mafe no entra en pánico. Hace preguntas y toma notas."
    },
    {
-    "en": "At the end of the day, she has a list of twenty names and one mystery: the South Station stopped reporting.",
-    "es": "Al final del día tiene una lista de veinte nombres y un misterio: la Estación Sur dejó de reportar."
+    "en": "At the end of the day, she has a list of twenty names and one mystery: South Outpost stopped reporting three days ago.",
+    "es": "Al final del día tiene una lista de veinte nombres y un misterio: el Puesto Sur dejó de reportar hace tres días."
    }
   ],
   "questions": [
    {
-    "q": "Where is the new office?",
+    "q": "What is Haven's big rule?",
     "options": [
-     "Toronto",
-     "London",
-     "Bogotá"
+     "Nobody goes out at night",
+     "No music",
+     "No phones"
     ],
     "answer": 0
    },
@@ -37,7 +37,7 @@
     "options": [
      "Her boss",
      "Her assistant",
-     "A scientist"
+     "A zombie"
     ],
     "answer": 1
    },
@@ -45,8 +45,8 @@
     "q": "What is the mystery?",
     "options": [
      "A missing helicopter",
-     "South Station stopped reporting",
-     "A broken door"
+     "South Outpost stopped reporting",
+     "A broken wall"
     ],
     "answer": 1
    }

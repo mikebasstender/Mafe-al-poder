@@ -3,41 +3,41 @@
  "title": "Idioms and natural English",
  "chapter": {
   "kicker": "Season 3, Chapter 5",
-  "title": "Small talk",
+  "title": "Charla en Londres",
   "paragraphs": [
    {
-    "en": "At a dinner in London, Mafe sits next to a British engineer named Oliver.",
-    "es": "En una cena en Londres, Mafe se sienta junto a un ingeniero británico llamado Oliver."
+    "en": "At a dinner in London Safe Zone, Mafe sits next to a British engineer named Oliver.",
+    "es": "En una cena en la Zona Segura de Londres, Mafe se sienta junto a un ingeniero británico llamado Oliver."
    },
    {
     "en": "He uses idioms all the time: \"piece of cake\", \"under the weather\", \"call it a day\".",
     "es": "Usa modismos todo el tiempo: \"pan comido\", \"indispuesto\", \"dar por terminado\"."
    },
    {
-    "en": "Mafe understands most of them. When she doesn't, she just asks.",
-    "es": "Mafe entiende la mayoría. Cuando no, simplemente pregunta."
+    "en": "He tells her how London survived: they ran out of food twice, and came up with a plan to farm on the roofs.",
+    "es": "Le cuenta cómo sobrevivió Londres: se quedaron sin comida dos veces e idearon un plan para cultivar en los techos."
    },
    {
-    "en": "By dessert, they're laughing like old friends.",
-    "es": "Para el postre, se ríen como viejos amigos."
+    "en": "Mafe understands most of it. When she doesn't, she just asks. By dessert, they're laughing like old friends.",
+    "es": "Mafe entiende casi todo. Cuando no, simplemente pregunta. Para el postre, se ríen como viejos amigos."
    }
   ],
   "questions": [
    {
     "q": "Where is the dinner?",
     "options": [
-     "London",
-     "Madrid",
-     "Toronto"
+     "London Safe Zone",
+     "Haven",
+     "On a ship"
     ],
     "answer": 0
    },
    {
-    "q": "What does Oliver use a lot?",
+    "q": "What did London come up with?",
     "options": [
-     "Idioms",
-     "Numbers",
-     "Spanish"
+     "Farms on the roofs",
+     "A new wall",
+     "A helicopter"
     ],
     "answer": 0
    },
