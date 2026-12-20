@@ -1,5 +1,5 @@
 // Funciona sin internet: primero intenta la red (para recibir actualizaciones) y si falla usa la copia guardada.
-const CACHE = 'mafe-v16';
+const CACHE = 'mafe-v17';
 const ASR = 'mafe-asr-v1'; // modelo de voz: se guarda una vez y no se vuelve a bajar
 const CORE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/engine.js', 'js/store.js', 'js/speech.js', 'js/art.js', 'content/course.json', 'content/songs.json', 'content/teacher.json', 'content/units/u1.json', 'content/units/u2.json', 'manifest.webmanifest', 'icons/icon.svg'];
 

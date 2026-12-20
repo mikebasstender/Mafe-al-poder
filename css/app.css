@@ -150,3 +150,21 @@ button.hold.on{transform:scale(1.04);box-shadow:0 0 0 6px rgba(255,91,20,.25)}
 .review .pct{font-family:'Barlow Condensed',sans-serif;font-size:28px;margin-right:6px;vertical-align:-3px}
 .review.good .pct{color:#1f9d6b}.review.mid .pct{color:#e0a100}.review.low .pct{color:#ff5b14}
 .foot button.suggest{box-shadow:0 0 0 3px rgba(255,91,20,.45)}
+/* Cuaderno de vocabulario */
+.keep{flex:none;margin-left:auto;width:44px;min-height:44px;padding:0;border-radius:12px;background:transparent;color:var(--ink);display:inline-grid;place-items:center}
+.keep svg path{fill:none;transition:fill .15s}
+.keep.on svg path{fill:currentColor}
+.keep.on{color:var(--or)}
+.line .keep{width:36px;min-height:36px;margin-left:2px}
+.fb .keeprow{display:flex;align-items:center;gap:6px;margin-top:6px}
+.fb .keeprow .keep{margin-left:0;color:inherit}
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:600;z-index:50;pointer-events:none;white-space:nowrap}
+.nbq{display:block;width:100%;margin-top:18px;padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:inherit;font:inherit;font-size:17px}
+.nbl{margin-top:8px}
+.nbi{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+.nbi>div{flex:1;min-width:0}
+.nbi b{display:block;font-size:17px}
+.nbi small{display:block;margin-top:2px;color:var(--mute)}
+.nbi small.src{font-size:12px;margin-top:6px;text-transform:none}
+.nbi .play.sm{width:40px;min-height:40px;padding:0;border-radius:50%;flex:none;background:var(--ink);color:var(--bg);display:grid;place-items:center}
+.nbi .del{width:36px;min-height:36px;padding:0;flex:none;background:transparent;color:var(--mute);font-size:22px}

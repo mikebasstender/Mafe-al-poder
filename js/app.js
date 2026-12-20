@@ -1,5 +1,5 @@
 import * as store from './store.js';
-import { runSession, esc } from './engine.js';
+import { runSession, esc, noteBtn } from './engine.js';
 import { speak, canRecord, startRecording, stopRecording, playBlob, englishVoices, setVoice, usesHuman } from './speech.js';
 import { heroStation } from './art.js';
 
@@ -109,7 +109,7 @@ function song(id) {
       <a class="btn sec" href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener">Spotify</a></div>
     <p class="small mute" style="margin-top:8px">La letra completa la ves en Apple Music o Spotify, que tienen la licencia.</p></div>
     <main>
-    <div class="stage"><h2>Antes de escuchar</h2><div class="chat" style="padding:0;margin-top:12px">${g.vocab.map(v => `<div class="line"><b>${esc(v.en)}</b><button data-say="${esc(v.en)}" aria-label="Escuchar">${PLAY_SM}</button><small>${esc(v.es)}</small></div>`).join('')}</div></div>
+    <div class="stage"><h2>Antes de escuchar</h2><div class="chat" style="padding:0;margin-top:12px">${g.vocab.map(v => `<div class="line"><b>${esc(v.en)}</b><button data-say="${esc(v.en)}" aria-label="Escuchar">${PLAY_SM}</button><small>${esc(v.es)}</small>${noteBtn({ id: `song-${g.id}-${v.en}`.toLowerCase().replace(/[^a-z0-9]+/g, '-'), en: v.en, es: v.es }, g.title)}</div>`).join('')}</div></div>
     <div class="stage"><h2>Expresiones</h2>${g.expressions.map(x => `<div class="tip" style="margin:12px 0"><p><b>${esc(x.en)}</b> <button class="sec" style="min-height:32px;padding:0 8px" data-say="${esc(x.en)}" aria-label="Escuchar">${PLAY_SM}</button><br>${esc(x.es)}</p><p class="mute small" style="margin-top:4px">${esc(x.note)}</p></div>`).join('')}</div>
     <div class="stage"><h2>Mientras escuchas</h2><p class="mute small" style="margin:4px 0 12px">Toca cada palabra cuando la oigas.</p>
       <div class="tiles" style="padding:0" id="hunt">${g.hunt.map(w => `<button class="${heard.includes(w) ? 'pri' : 'sec'}" data-w="${esc(w)}" aria-pressed="${heard.includes(w)}">${esc(w)}</button>`).join('')}</div>
@@ -285,7 +285,9 @@ function extras() {
   const sp = activeSpecial();
   const spItem = sp ? `<a class="item" href="#leccion-${esc(sp.id)}" style="border:2px solid var(--or)">${GIFT_ICON}<div><h3>${esc(sp.title)}</h3><p>${esc(sp.card)}</p></div><span class="tag">Abrir</span></a>` : '';
   const pe = pendingExam(), exItem = pe ? `<a class="item" href="#leccion-${esc(examId(pe))}" style="border:2px solid var(--ink)">${CHAL_ICON}<div><h3>Examen de unidad</h3><p>${esc(units[pe].title)}${examOf(pe) != null ? ` · última nota ${examOf(pe)}%` : ''}</p></div><span class="tag">12 preguntas</span></a>` : '';
-  return spItem + exItem + tasks + chap + reto + songItem + (t.items || []).map(x => `<div class="item"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M15 13h18v24H15z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M19 20h10M19 25h10M19 30h6" stroke="var(--ink)" stroke-width="2.5"/></svg>
+  const nn = Object.keys(store.notes()).length;
+  const nbItem = `<a class="item" href="#cuaderno"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M16 12h16v25l-8-6-8 6z" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/></svg><div><h3>Mi cuaderno</h3><p>${nn ? `${nn} ${nn === 1 ? 'frase guardada' : 'frases y palabras guardadas'}` : 'Guarda frases con el marcador'}</p></div><span class="tag">${nn >= 4 ? 'Practicar' : 'Abrir'}</span></a>`;
+  return spItem + exItem + tasks + chap + reto + nbItem + songItem + (t.items || []).map(x => `<div class="item"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--yel)"/><path d="M15 13h18v24H15z" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M19 20h10M19 25h10M19 30h6" stroke="var(--ink)" stroke-width="2.5"/></svg>
     <div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>${x.tag ? `<span class="tag">${esc(x.tag)}</span>` : '<span></span>'}</div>`).join('');
 }
 
@@ -317,6 +319,42 @@ function countUp(el, to) {
   requestAnimationFrame(tick);
 }
 
+// ---------- Cuaderno de vocabulario ----------
+function notebook() {
+  const list = () => Object.values(store.notes()).sort((a, b) => (b.added || '').localeCompare(a.added || ''));
+  const all = list();
+  view.innerHTML = `<div class="top"><a class="btn sec" href="#hoy" aria-label="Volver" style="min-height:44px;width:44px;padding:0">‹</a><span class="small mute">${all.length} guardadas</span></div>
+    <div class="pad" style="padding-top:0"><h1>Mi cuaderno</h1>
+    <p class="mute" style="margin-top:6px">Toca el marcador en cualquier frase o palabra para guardarla aquí.</p>
+    ${all.length ? `<input id="nbq" class="nbq" type="search" placeholder="Buscar en inglés o español" autocomplete="off" autocapitalize="off">
+    <button class="btn pri wide" id="nbgo" style="margin:12px 0 4px" ${all.length < 4 ? 'disabled' : ''}>${all.length < 4 ? 'Guarda 4 o más para practicar' : `Practicar ${Math.min(12, all.length)} al azar`}</button>
+    <div id="nbl" class="nbl"></div>` : '<div class="empty" style="margin-top:24px">Tu cuaderno está vacío. En las lecciones, toca el marcador junto a una frase para guardarla.</div>'}</div>`;
+  if (!all.length) return;
+  const box = view.querySelector('#nbl'), q = view.querySelector('#nbq');
+  const fold = x => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const draw = () => {
+    const f = fold(q.value.trim()), items = list().filter(n => !f || fold(n.en + ' ' + n.es).includes(f));
+    box.innerHTML = items.length ? items.map(n => `<div class="nbi"><button class="play sm" data-say="${esc(n.en)}" aria-label="Escuchar">${PLAY_SM}</button>
+      <div><b>${esc(n.en)}</b><small>${esc(n.es)}</small>${n.note ? `<small class="mute">${esc(n.note)}</small>` : ''}${n.src ? `<small class="src">${esc(n.src)}</small>` : ''}</div>
+      <button class="del" data-del="${esc(n.id)}" aria-label="Quitar del cuaderno">×</button></div>`).join('') : '<p class="mute" style="margin-top:12px">Nada coincide con la búsqueda.</p>';
+  };
+  draw();
+  q.oninput = draw;
+  box.onclick = e => {
+    const s = e.target.closest('[data-say]'); if (s) return speak(s.dataset.say);
+    const d = e.target.closest('[data-del]'); if (d) { store.toggleNote({ id: d.dataset.del }); notebookCount(); draw(); }
+  };
+  const notebookCount = () => { const n = list().length; view.querySelector('.top .small').textContent = `${n} guardadas`; const g = view.querySelector('#nbgo'); g.disabled = n < 4; g.textContent = n < 4 ? 'Guarda 4 o más para practicar' : `Practicar ${Math.min(12, n)} al azar`; };
+  view.querySelector('#nbgo').onclick = () => {
+    const phrases = list(); for (const p of phrases) bank[p.id] = bank[p.id] || p;
+    runSession(view, { lesson: { id: 'cuaderno', title: 'Mi cuaderno', practice: true, phrases }, bank, level: currentWeek() <= 1 ? 0 : 1,
+      onExit: () => { location.hash = '#cuaderno'; notebook(); },
+      onDone: r => { view.innerHTML = `<div class="done-screen"><p class="mute">Práctica del cuaderno</p><div class="big">${r.score}%</div><span class="grade">${gradeLabel(r.score)}</span>
+        <div class="stats"><div><b>${r.right}/${r.total}</b><span>aciertos</span></div><div><b>${r.minutes}</b><span>minutos</span></div><div><b>${store.streak()}</b><span>días seguidos</span></div></div>
+        <button class="btn pri wide" id="nbback">Volver al cuaderno</button></div>`; view.querySelector('#nbback').onclick = notebook; countUp(view.querySelector('.big'), r.score); } });
+  };
+}
+
 // ---------- Router ----------
 function route() {
   const h = (location.hash || '#hoy').slice(1);
@@ -325,6 +363,7 @@ function route() {
   if (h.startsWith('tarea-')) { app.classList.add('focus'); window.scrollTo(0, 0); return task(h.slice(6)); }
   if (h === 'reto') { app.classList.add('focus'); window.scrollTo(0, 0); return challenge(); }
   if (h.startsWith('cancion-')) { app.classList.add('focus'); window.scrollTo(0, 0); return song(h.slice(8)); }
+  if (h === 'cuaderno') { app.classList.add('focus'); window.scrollTo(0, 0); return notebook(); }
   if (h.startsWith('capitulo-')) { app.classList.add('focus'); window.scrollTo(0, 0); return chapter(h.slice(9)); }
   const v = views[h] ? h : 'hoy';
   view.innerHTML = views[v]();

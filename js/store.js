@@ -75,6 +75,15 @@ export function totals() {
 }
 
 // Copia de seguridad: texto que se puede guardar en Notas o enviar por WhatsApp
+// Cuaderno de vocabulario: frases y palabras que ella guarda
+export const notes = () => get().notebook || {};
+export const isNoted = id => !!notes()[id];
+export function toggleNote(p, src = '') {
+  const s = get(), nb = s.notebook || (s.notebook = {});
+  if (nb[p.id]) delete nb[p.id]; else nb[p.id] = { id: p.id, en: p.en, es: p.es || '', note: p.note || '', gap: p.gap || '', src, added: today() };
+  save(); return !!nb[p.id];
+}
+
 export const exportData = () => btoa(unescape(encodeURIComponent(JSON.stringify(get()))));
 export function importData(text) {
   const data = JSON.parse(decodeURIComponent(escape(atob(text.trim()))));

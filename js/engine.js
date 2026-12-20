@@ -21,8 +21,10 @@ export function buildSession(lesson, bank) {
   const steps = [];
   const pool = lesson.phrases;
   const others = id => shuffle(Object.values(bank).filter(p => p.id !== id));
-  if (lesson.exam) { // examen de unidad: solo preguntas calificadas, sin fase de aprendizaje
-    shuffle(pool).slice(0, 12).forEach((p, i) => steps.push({ phase: 5, type: ['listen', 'choose', 'build', 'gap'][i % 4], p, others: others(p.id) }));
+  if (lesson.exam || lesson.practice) { // examen de unidad o práctica del cuaderno: solo preguntas calificadas
+    shuffle(pool).slice(0, 12).forEach((p, i) => { let type = ['listen', 'choose', 'build', 'gap'][i % 4];
+      if (lesson.practice && (type === 'gap' && !p.gap || type === 'build' && p.en.split(' ').length < 3)) type = 'listen';
+      steps.push({ phase: lesson.exam ? 5 : 4, type, p, others: others(p.id) }); });
     return steps;
   }
 
@@ -45,7 +47,7 @@ export function buildSession(lesson, bank) {
 
 // ---------- Reproductor de sesión ----------
 export function runSession(root, { lesson, bank, onExit, onDone, level = 0 }) {
-  LV = level;
+  LV = level; curSrc = lesson.unit?.title || lesson.title || '';
   const steps = buildSession(lesson, bank);
   const t0 = Date.now();
   let i = 0, right = 0, total = 0, missed = [];
@@ -100,7 +102,26 @@ const ZOMBIE = '<svg class="zombie" viewBox="0 0 32 32"><circle cx="16" cy="16" 
 
 // ---------- Piezas comunes ----------
 const sayBox = (p, showEs) => `<div class="say"><button class="play" data-say="${esc(p.en)}" aria-label="Escuchar">${ICON_PLAY}</button>
-  <div><strong>${esc(p.en)}</strong>${showEs ? trans(p.es) : ''}</div></div>`;
+  <div><strong>${esc(p.en)}</strong>${showEs ? trans(p.es) : ''}</div>${noteBtn(p)}</div>`;
+
+// Botón para guardar en el cuaderno (marcador)
+const NOTE_SVG = '<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+let noteMap = {};
+export const noteBtn = (p, src = '') => { if (!p?.id) return ''; noteMap[p.id] = [p, src]; const on = store.isNoted(p.id);
+  return `<button class="keep${on ? ' on' : ''}" type="button" data-note="${esc(p.id)}" aria-pressed="${on}" aria-label="Guardar en mi cuaderno">${NOTE_SVG}</button>`; };
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-note]'); if (!b) return;
+  const [p, src] = noteMap[b.dataset.note] || []; if (!p) return;
+  const on = store.toggleNote(p, src || curSrc);
+  document.querySelectorAll(`[data-note="${CSS.escape(p.id)}"]`).forEach(x => { x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+  toast(on ? 'Guardada en tu cuaderno' : 'Quitada del cuaderno');
+});
+let curSrc = '';
+function toast(msg) {
+  document.querySelector('.toast')?.remove();
+  const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = msg;
+  document.body.append(d); setTimeout(() => d.remove(), 1600);
+}
 
 function wirePlay(el) { el.querySelectorAll('[data-say]').forEach(b => b.onclick = () => voice.speak(b.dataset.say)); }
 
@@ -111,7 +132,7 @@ function feedback(el, ok, p, extra = '') {
   box.className = 'fb ' + (ok ? 'good' : 'bad');
   box.innerHTML = ok
     ? `<h3>${t('Correcto', 'Correct')}</h3>${p?.note ? `<p>${esc(p.note)}</p>` : ''}${extra}`
-    : `<h3>${t('Así no', 'Not quite')}</h3>${extra}<p>${t('Correcto', 'Answer')}: <b>${esc(p.en)}</b><br><span class="mute">${esc(p.es)}</span></p>${p.note ? `<p>${esc(p.note)}</p>` : ''}`;
+    : `<h3>${t('Así no', 'Not quite')}</h3>${extra}<p>${t('Correcto', 'Answer')}: <b>${esc(p.en)}</b><br><span class="mute">${esc(p.es)}</span></p>${p.note ? `<p>${esc(p.note)}</p>` : ''}${p.id ? `<p class="keeprow">${noteBtn(p)} <span>Guárdala en tu cuaderno</span></p>` : ''}`;
   el.append(box);
 }
 
