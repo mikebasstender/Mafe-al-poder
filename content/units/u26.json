@@ -1,0 +1,502 @@
+{
+ "id": "u26",
+ "title": "Rules and negotiation",
+ "chapter": {
+  "kicker": "Season 2, Chapter 6",
+  "title": "The deal",
+  "paragraphs": [
+   {
+    "en": "The board wants to cut the safety budget by thirty percent.",
+    "es": "La junta quiere recortar el presupuesto de seguridad un treinta por ciento."
+   },
+   {
+    "en": "Mafe prepares her arguments. Every rule was written for a reason.",
+    "es": "Mafe prepara sus argumentos. Cada regla fue escrita por una razón."
+   },
+   {
+    "en": "\"If you cut training, accidents will increase. I can offer a ten percent cut.\"",
+    "es": "\"Si recortan la capacitación, los accidentes aumentarán. Puedo ofrecer un recorte del diez por ciento.\""
+   },
+   {
+    "en": "After two hours, they reach an agreement: fifteen percent.",
+    "es": "Después de dos horas, llegan a un acuerdo: quince por ciento."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does the board want to cut?",
+    "options": [
+     "Salaries",
+     "The safety budget",
+     "Flights"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Mafe offer first?",
+    "options": [
+     "10%",
+     "15%",
+     "30%"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the final agreement?",
+    "options": [
+     "10%",
+     "15%",
+     "30%"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Passive voice in rules",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Helmets must be worn at all times.",
+     "es": "Se debe usar casco en todo momento.",
+     "note": "must be + participle.",
+     "gap": "worn",
+     "id": "u26-helmets-must-be-worn"
+    },
+    {
+     "en": "Smoking is not allowed.",
+     "es": "No se permite fumar.",
+     "note": "is not allowed.",
+     "gap": "allowed",
+     "id": "u26-smoking-is-not-allowed"
+    },
+    {
+     "en": "All incidents must be reported within 24 hours.",
+     "es": "Todos los incidentes se deben reportar en 24 horas.",
+     "note": "within = dentro de.",
+     "gap": "within",
+     "id": "u26-all-incidents-must-be"
+    },
+    {
+     "en": "The equipment is inspected every month.",
+     "es": "El equipo se inspecciona cada mes.",
+     "note": "Present passive.",
+     "gap": "inspected",
+     "id": "u26-the-equipment-is-inspected"
+    },
+    {
+     "en": "Visitors are required to sign in.",
+     "es": "Se exige que los visitantes se registren.",
+     "note": "be required to.",
+     "gap": "required",
+     "id": "u26-visitors-are-required-to"
+    },
+    {
+     "en": "This area is restricted to authorized personnel.",
+     "es": "Esta área es restringida a personal autorizado.",
+     "note": "Formal sign language.",
+     "gap": "restricted",
+     "id": "u26-this-area-is-restricted"
+    }
+   ],
+   "tip": {
+    "title": "Passive in procedures",
+    "body": [
+     "Procedures use passive: is checked, must be worn, are required.",
+     "Focus on the action, not the person."
+    ],
+    "examples": [
+     {
+      "en": "Gloves must be worn.",
+      "es": "Se deben usar guantes."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Writing a procedure",
+    "setting": "You rewrite a rule with Priya.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "How do we write 'wear helmets always'?",
+      "es": "¿Cómo escribimos 'usar casco siempre'?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Helmets must be worn at all times.",
+      "es": "Se debe usar casco en todo momento.",
+      "choices": [
+       {
+        "en": "Helmets must be worn at all times.",
+        "ok": true,
+        "why": "Formal passive."
+       },
+       {
+        "en": "Helmets must be wear at all times.",
+        "ok": false,
+        "why": "must be worn."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "And for incidents?",
+      "es": "¿Y para incidentes?"
+     },
+     {
+      "who": "Mafe",
+      "en": "All incidents must be reported within 24 hours.",
+      "es": "Todos los incidentes se deben reportar en 24 horas.",
+      "choices": [
+       {
+        "en": "All incidents must be reported within 24 hours.",
+        "ok": true,
+        "why": "Passive + within."
+       },
+       {
+        "en": "All incidents must reported in 24 hours.",
+        "ok": false,
+        "why": "must be reported within."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u26l1"
+  },
+  {
+   "title": "Negotiating",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What if we met halfway?",
+     "es": "¿Y si nos encontramos a mitad de camino?",
+     "note": "meet halfway = ceder ambos.",
+     "gap": "halfway",
+     "id": "u26-what-if-we-met"
+    },
+    {
+     "en": "I can offer a ten percent discount.",
+     "es": "Puedo ofrecer un descuento del diez por ciento.",
+     "note": "offer.",
+     "gap": "offer",
+     "id": "u26-i-can-offer-a"
+    },
+    {
+     "en": "That's not acceptable for us.",
+     "es": "Eso no es aceptable para nosotros.",
+     "note": "Firm.",
+     "gap": "acceptable",
+     "id": "u26-that-s-not-acceptable"
+    },
+    {
+     "en": "Would you be willing to extend the deadline?",
+     "es": "¿Estaría dispuesto a extender el plazo?",
+     "note": "be willing to.",
+     "gap": "willing",
+     "id": "u26-would-you-be-willing"
+    },
+    {
+     "en": "We have a deal.",
+     "es": "Tenemos un trato.",
+     "note": "deal = trato.",
+     "gap": "deal",
+     "id": "u26-we-have-a-deal"
+    },
+    {
+     "en": "Let me check with my team and get back to you.",
+     "es": "Déjeme consultar con mi equipo y le respondo.",
+     "note": "Buy time.",
+     "gap": "check",
+     "id": "u26-let-me-check-with"
+    }
+   ],
+   "tip": {
+    "title": "Being firm but polite",
+    "body": [
+     "I'm afraid that's not acceptable. / Would you be willing to...? / What if...?"
+    ],
+    "examples": [
+     {
+      "en": "Would you be willing to wait?",
+      "es": "¿Estaría dispuesto a esperar?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Budget negotiation",
+    "setting": "The finance director wants cuts.",
+    "lines": [
+     {
+      "who": "Finance",
+      "en": "We need to cut your budget by thirty percent.",
+      "es": "Necesitamos recortar su presupuesto un treinta por ciento."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm afraid that's not acceptable. I can offer a ten percent cut.",
+      "es": "Me temo que no es aceptable. Puedo ofrecer un recorte del diez por ciento.",
+      "choices": [
+       {
+        "en": "I'm afraid that's not acceptable. I can offer a ten percent cut.",
+        "ok": true,
+        "why": "Firm and polite."
+       },
+       {
+        "en": "No. Impossible.",
+        "ok": false,
+        "why": "Too direct for negotiation."
+       }
+      ]
+     },
+     {
+      "who": "Finance",
+      "en": "Twenty?",
+      "es": "¿Veinte?"
+     },
+     {
+      "who": "Mafe",
+      "en": "What if we met halfway? Fifteen percent.",
+      "es": "¿Y si nos encontramos a mitad de camino? Quince por ciento.",
+      "choices": [
+       {
+        "en": "What if we met halfway? Fifteen percent.",
+        "ok": true,
+        "why": "Compromise."
+       },
+       {
+        "en": "What if we meet in the half?",
+        "ok": false,
+        "why": "met halfway."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u26l2"
+  },
+  {
+   "title": "Persuading",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The evidence shows that training saves money.",
+     "es": "La evidencia muestra que la capacitación ahorra dinero.",
+     "note": "evidence.",
+     "gap": "evidence",
+     "id": "u26-the-evidence-shows-that"
+    },
+    {
+     "en": "In the long run, it's cheaper.",
+     "es": "A largo plazo es más barato.",
+     "note": "in the long run.",
+     "gap": "long",
+     "id": "u26-in-the-long-run"
+    },
+    {
+     "en": "Consider the cost of one serious accident.",
+     "es": "Considere el costo de un accidente grave.",
+     "note": "Imperative to persuade.",
+     "gap": "Consider",
+     "id": "u26-consider-the-cost-of"
+    },
+    {
+     "en": "I strongly believe this is the right decision.",
+     "es": "Creo firmemente que es la decisión correcta.",
+     "note": "strongly believe.",
+     "gap": "strongly",
+     "id": "u26-i-strongly-believe-this"
+    },
+    {
+     "en": "It's a win-win situation.",
+     "es": "Es una situación en la que todos ganan.",
+     "note": "win-win.",
+     "gap": "situation",
+     "id": "u26-it-s-a-win"
+    },
+    {
+     "en": "The risks outweigh the savings.",
+     "es": "Los riesgos superan los ahorros.",
+     "note": "outweigh = pesar más que.",
+     "gap": "outweigh",
+     "id": "u26-the-risks-outweigh-the"
+    }
+   ],
+   "tip": {
+    "title": "Persuasive structure",
+    "body": [
+     "Claim → evidence → benefit: I believe... The evidence shows... In the long run..."
+    ],
+    "examples": [
+     {
+      "en": "In the long run, it pays off.",
+      "es": "A largo plazo vale la pena."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Convince the board",
+    "setting": "You defend training.",
+    "lines": [
+     {
+      "who": "Board",
+      "en": "Why should we keep the training budget?",
+      "es": "¿Por qué mantener el presupuesto de capacitación?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The evidence shows that training saves money in the long run.",
+      "es": "La evidencia muestra que la capacitación ahorra dinero a largo plazo.",
+      "choices": [
+       {
+        "en": "The evidence shows that training saves money in the long run.",
+        "ok": true,
+        "why": "Evidence + benefit."
+       },
+       {
+        "en": "The evidences show that training save money.",
+        "ok": false,
+        "why": "evidence shows / training saves."
+       }
+      ]
+     },
+     {
+      "who": "Board",
+      "en": "But it's expensive now.",
+      "es": "Pero ahora es caro."
+     },
+     {
+      "who": "Mafe",
+      "en": "Consider the cost of one serious accident. The risks outweigh the savings.",
+      "es": "Considere el costo de un accidente grave. Los riesgos superan los ahorros.",
+      "choices": [
+       {
+        "en": "Consider the cost of one serious accident. The risks outweigh the savings.",
+        "ok": true,
+        "why": "Strong argument."
+       },
+       {
+        "en": "Consider the cost of one serious accident. The risks are more weight.",
+        "ok": false,
+        "why": "outweigh."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u26l3"
+  },
+  {
+   "title": "Reaching agreement",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I think we're on the same page.",
+     "es": "Creo que estamos de acuerdo.",
+     "note": "on the same page.",
+     "gap": "page",
+     "id": "u26-i-think-we-re"
+    },
+    {
+     "en": "So, to confirm, we agreed on fifteen percent.",
+     "es": "Entonces, para confirmar, acordamos quince por ciento.",
+     "note": "agree on.",
+     "gap": "agreed",
+     "id": "u26-so-to-confirm-we"
+    },
+    {
+     "en": "I'll put it in writing.",
+     "es": "Lo pondré por escrito.",
+     "note": "put in writing.",
+     "gap": "writing",
+     "id": "u26-i-ll-put-it"
+    },
+    {
+     "en": "Let's shake on it.",
+     "es": "Démonos la mano.",
+     "note": "shake on it = close a deal.",
+     "gap": "shake",
+     "id": "u26-let-s-shake-on"
+    },
+    {
+     "en": "Thank you for your flexibility.",
+     "es": "Gracias por su flexibilidad.",
+     "note": "Polite closing.",
+     "gap": "flexibility",
+     "id": "u26-thank-you-for-your"
+    },
+    {
+     "en": "I'm glad we found a solution.",
+     "es": "Me alegra que encontráramos una solución.",
+     "note": "glad.",
+     "gap": "solution",
+     "id": "u26-i-m-glad-we"
+    }
+   ],
+   "tip": {
+    "title": "Agree on / agree with / agree to",
+    "body": [
+     "agree with a person, agree on a topic, agree to a proposal."
+    ],
+    "examples": [
+     {
+      "en": "We agreed on the price.",
+      "es": "Acordamos el precio."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Close the deal",
+    "setting": "Finance accepts.",
+    "lines": [
+     {
+      "who": "Finance",
+      "en": "Fifteen percent works for us.",
+      "es": "Quince por ciento nos sirve."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great. So, to confirm, we agreed on fifteen percent. I'll put it in writing.",
+      "es": "Perfecto. Para confirmar, acordamos quince por ciento. Lo pondré por escrito.",
+      "choices": [
+       {
+        "en": "Great. So, to confirm, we agreed on fifteen percent. I'll put it in writing.",
+        "ok": true,
+        "why": "Confirm + next step."
+       },
+       {
+        "en": "Great. So, we agreed in fifteen percent.",
+        "ok": false,
+        "why": "agreed on."
+       }
+      ]
+     },
+     {
+      "who": "Finance",
+      "en": "Deal.",
+      "es": "Trato hecho."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thank you for your flexibility.",
+      "es": "Gracias por su flexibilidad.",
+      "choices": [
+       {
+        "en": "Thank you for your flexibility.",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "Thank you for your flexible.",
+        "ok": false,
+        "why": "flexibility (noun)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u26l4"
+  }
+ ]
+}

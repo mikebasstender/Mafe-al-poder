@@ -1,0 +1,497 @@
+{
+ "id": "u25",
+ "title": "Presentations",
+ "chapter": {
+  "kicker": "Season 2, Chapter 5",
+  "title": "The presentation",
+  "paragraphs": [
+   {
+    "en": "Mafe has to present the South Station case to the board.",
+    "es": "Mafe tiene que presentar el caso de la Estación Sur a la junta."
+   },
+   {
+    "en": "She has prepared ten slides and practiced three times.",
+    "es": "Preparó diez diapositivas y practicó tres veces."
+   },
+   {
+    "en": "\"Good morning. Today I'd like to talk about what happened at South Station.\"",
+    "es": "\"Buenos días. Hoy quisiera hablar de lo que pasó en la Estación Sur.\""
+   },
+   {
+    "en": "Twenty minutes later, the board applauds. They approve her new safety plan.",
+    "es": "Veinte minutos después, la junta aplaude. Aprueban su nuevo plan de seguridad."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who does Mafe present to?",
+    "options": [
+     "The board",
+     "Her team",
+     "Students"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many times did she practice?",
+    "options": [
+     "Once",
+     "Twice",
+     "Three times"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the board approve?",
+    "options": [
+     "Her vacation",
+     "Her safety plan",
+     "A new office"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Opening a presentation",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Today I'd like to talk about our safety results.",
+     "es": "Hoy quisiera hablar de nuestros resultados de seguridad.",
+     "note": "Standard opening.",
+     "gap": "results",
+     "id": "u25-today-i-d-like"
+    },
+    {
+     "en": "My presentation is divided into three parts.",
+     "es": "Mi presentación está dividida en tres partes.",
+     "note": "Structure.",
+     "gap": "divided",
+     "id": "u25-my-presentation-is-divided"
+    },
+    {
+     "en": "First, I'll give you some background.",
+     "es": "Primero, les daré algo de contexto.",
+     "note": "background = contexto.",
+     "gap": "background",
+     "id": "u25-first-i-ll-give"
+    },
+    {
+     "en": "Please feel free to interrupt me.",
+     "es": "Con confianza interrúmpanme.",
+     "note": "Optional.",
+     "gap": "interrupt",
+     "id": "u25-please-feel-free-to"
+    },
+    {
+     "en": "I'll take questions at the end.",
+     "es": "Recibiré preguntas al final.",
+     "note": "Alternative.",
+     "gap": "questions",
+     "id": "u25-i-ll-take-questions"
+    },
+    {
+     "en": "Let's begin with a question.",
+     "es": "Empecemos con una pregunta.",
+     "note": "Engaging start.",
+     "gap": "begin",
+     "id": "u25-let-s-begin-with"
+    }
+   ],
+   "tip": {
+    "title": "Signposting",
+    "body": [
+     "Tell people where you are: First... Now let's move on to... To sum up..."
+    ],
+    "examples": [
+     {
+      "en": "Let's move on to the results.",
+      "es": "Pasemos a los resultados."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Start your talk",
+    "setting": "The board is ready.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "The floor is yours.",
+      "es": "Tiene la palabra."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thank you. Today I'd like to talk about our safety results.",
+      "es": "Gracias. Hoy quisiera hablar de nuestros resultados.",
+      "choices": [
+       {
+        "en": "Thank you. Today I'd like to talk about our safety results.",
+        "ok": true,
+        "why": "Strong opening."
+       },
+       {
+        "en": "Thank you. Today I want talk about results.",
+        "ok": false,
+        "why": "I'd like to talk about."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "How long will it take?",
+      "es": "¿Cuánto durará?"
+     },
+     {
+      "who": "Mafe",
+      "en": "About twenty minutes. My presentation is divided into three parts.",
+      "es": "Unos veinte minutos. Está dividida en tres partes.",
+      "choices": [
+       {
+        "en": "About twenty minutes. My presentation is divided into three parts.",
+        "ok": true,
+        "why": "Clear structure."
+       },
+       {
+        "en": "About twenty minutes. Is divided in three parts.",
+        "ok": false,
+        "why": "It's divided into."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u25l1"
+  },
+  {
+   "title": "Describing data",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "As you can see on this slide,...",
+     "es": "Como pueden ver en esta diapositiva,...",
+     "note": "Pointing to data.",
+     "gap": "slide",
+     "id": "u25-as-you-can-see"
+    },
+    {
+     "en": "This chart shows the number of incidents.",
+     "es": "Este gráfico muestra el número de incidentes.",
+     "note": "chart = gráfico.",
+     "gap": "chart",
+     "id": "u25-this-chart-shows-the"
+    },
+    {
+     "en": "Incidents went down sharply in March.",
+     "es": "Los incidentes bajaron bruscamente en marzo.",
+     "note": "go down sharply.",
+     "gap": "sharply",
+     "id": "u25-incidents-went-down-sharply"
+    },
+    {
+     "en": "Costs rose slightly.",
+     "es": "Los costos subieron ligeramente.",
+     "note": "rise → rose. slightly = ligeramente.",
+     "gap": "slightly",
+     "id": "u25-costs-rose-slightly"
+    },
+    {
+     "en": "The numbers remained stable.",
+     "es": "Las cifras se mantuvieron estables.",
+     "note": "remain stable.",
+     "gap": "stable",
+     "id": "u25-the-numbers-remained-stable"
+    },
+    {
+     "en": "This is a significant improvement.",
+     "es": "Esta es una mejora significativa.",
+     "note": "significant.",
+     "gap": "improvement",
+     "id": "u25-this-is-a-significant"
+    }
+   ],
+   "tip": {
+    "title": "Trends",
+    "body": [
+     "go up / rise / increase — go down / fall / decrease — remain stable.",
+     "sharply (mucho), slightly (poco), steadily (constante)."
+    ],
+    "examples": [
+     {
+      "en": "Sales rose steadily.",
+      "es": "Las ventas subieron de forma constante."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The chart",
+    "setting": "A board member asks about data.",
+    "lines": [
+     {
+      "who": "Board member",
+      "en": "What does this chart show?",
+      "es": "¿Qué muestra este gráfico?"
+     },
+     {
+      "who": "Mafe",
+      "en": "This chart shows the number of incidents. As you can see, they went down sharply.",
+      "es": "Muestra el número de incidentes. Como ven, bajaron bruscamente.",
+      "choices": [
+       {
+        "en": "This chart shows the number of incidents. As you can see, they went down sharply.",
+        "ok": true,
+        "why": "Data language."
+       },
+       {
+        "en": "This chart show the number of incidents.",
+        "ok": false,
+        "why": "chart shows."
+       }
+      ]
+     },
+     {
+      "who": "Board member",
+      "en": "And costs?",
+      "es": "¿Y los costos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Costs rose slightly, but this is a significant improvement.",
+      "es": "Los costos subieron un poco, pero es una mejora significativa.",
+      "choices": [
+       {
+        "en": "Costs rose slightly, but this is a significant improvement.",
+        "ok": true,
+        "why": "Balanced."
+       },
+       {
+        "en": "Costs raised slightly.",
+        "ok": false,
+        "why": "rise → rose."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u25l2"
+  },
+  {
+   "title": "Handling questions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "That's a great question.",
+     "es": "Excelente pregunta.",
+     "note": "Buy time.",
+     "gap": "great",
+     "id": "u25-that-s-a-great"
+    },
+    {
+     "en": "If I understand correctly, you're asking about...",
+     "es": "Si entiendo bien, me pregunta por...",
+     "note": "Clarify.",
+     "gap": "correctly",
+     "id": "u25-if-i-understand-correctly"
+    },
+    {
+     "en": "I don't have that information right now.",
+     "es": "No tengo ese dato en este momento.",
+     "note": "Honest.",
+     "gap": "information",
+     "id": "u25-i-don-t-have"
+    },
+    {
+     "en": "I'll get back to you on that.",
+     "es": "Le respondo eso después.",
+     "note": "get back to = responder luego.",
+     "gap": "back",
+     "id": "u25-i-ll-get-back"
+    },
+    {
+     "en": "Does that answer your question?",
+     "es": "¿Eso responde su pregunta?",
+     "note": "Check.",
+     "gap": "answer",
+     "id": "u25-does-that-answer-your"
+    },
+    {
+     "en": "Are there any other questions?",
+     "es": "¿Hay otras preguntas?",
+     "note": "Close Q&A.",
+     "gap": "other",
+     "id": "u25-are-there-any-other"
+    }
+   ],
+   "tip": {
+    "title": "When you don't know",
+    "body": [
+     "Never invent. Say: I'll get back to you on that."
+    ],
+    "examples": [
+     {
+      "en": "I'll get back to you.",
+      "es": "Le respondo después."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Q&A",
+    "setting": "A difficult question.",
+    "lines": [
+     {
+      "who": "Board member",
+      "en": "How much will the new plan cost per station?",
+      "es": "¿Cuánto costará el plan por estación?"
+     },
+     {
+      "who": "Mafe",
+      "en": "That's a great question. I don't have that information right now, but I'll get back to you on that.",
+      "es": "Excelente pregunta. No tengo el dato ahora, pero le respondo después.",
+      "choices": [
+       {
+        "en": "That's a great question. I don't have that information right now, but I'll get back to you on that.",
+        "ok": true,
+        "why": "Honest and professional."
+       },
+       {
+        "en": "I think about one million, maybe.",
+        "ok": false,
+        "why": "Don't guess numbers."
+       }
+      ]
+     },
+     {
+      "who": "Board member",
+      "en": "Fine.",
+      "es": "Bien."
+     },
+     {
+      "who": "Mafe",
+      "en": "Does that answer your question?",
+      "es": "¿Eso responde su pregunta?",
+      "choices": [
+       {
+        "en": "Does that answer your question?",
+        "ok": true,
+        "why": "Check."
+       },
+       {
+        "en": "Is that answer your question?",
+        "ok": false,
+        "why": "Does that answer..."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u25l3"
+  },
+  {
+   "title": "Closing a presentation",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "To sum up, we've made great progress.",
+     "es": "En resumen, hemos avanzado mucho.",
+     "note": "To sum up.",
+     "gap": "progress",
+     "id": "u25-to-sum-up-we"
+    },
+    {
+     "en": "The key takeaway is that prevention works.",
+     "es": "La idea clave es que la prevención funciona.",
+     "note": "takeaway = idea clave.",
+     "gap": "takeaway",
+     "id": "u25-the-key-takeaway-is"
+    },
+    {
+     "en": "I'd like to thank my team.",
+     "es": "Quisiera agradecer a mi equipo.",
+     "note": "Credit the team.",
+     "gap": "thank",
+     "id": "u25-i-d-like-to"
+    },
+    {
+     "en": "Thank you for your attention.",
+     "es": "Gracias por su atención.",
+     "note": "Closing.",
+     "gap": "attention",
+     "id": "u25-thank-you-for-your"
+    },
+    {
+     "en": "I'm happy to take any questions.",
+     "es": "Con gusto respondo preguntas.",
+     "note": "Open Q&A.",
+     "gap": "happy",
+     "id": "u25-i-m-happy-to"
+    },
+    {
+     "en": "The slides will be shared after the meeting.",
+     "es": "Las diapositivas se compartirán después.",
+     "note": "Passive future.",
+     "gap": "shared",
+     "id": "u25-the-slides-will-be"
+    }
+   ],
+   "tip": {
+    "title": "Passive future",
+    "body": [
+     "will be + participle: The slides will be shared."
+    ],
+    "examples": [
+     {
+      "en": "It will be done.",
+      "es": "Se hará."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "End of the talk",
+    "setting": "You close the presentation.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "To sum up, we've made great progress. The key takeaway is that prevention works.",
+      "es": "En resumen, hemos avanzado mucho. La idea clave es que la prevención funciona.",
+      "choices": [
+       {
+        "en": "To sum up, we've made great progress. The key takeaway is that prevention works.",
+        "ok": true,
+        "why": "Clear closing."
+       },
+       {
+        "en": "To sum up, we've made a great progresses.",
+        "ok": false,
+        "why": "progress is uncountable."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Excellent work.",
+      "es": "Excelente trabajo."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thank you. I'd like to thank my team. I'm happy to take any questions.",
+      "es": "Gracias. Quisiera agradecer a mi equipo. Con gusto respondo preguntas.",
+      "choices": [
+       {
+        "en": "Thank you. I'd like to thank my team. I'm happy to take any questions.",
+        "ok": true,
+        "why": "Professional."
+       },
+       {
+        "en": "Thank you. I'd like thank my team.",
+        "ok": false,
+        "why": "I'd like to thank."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u25l4"
+  }
+ ]
+}

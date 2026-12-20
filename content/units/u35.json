@@ -1,0 +1,498 @@
+{
+ "id": "u35",
+ "title": "B2 exam skills",
+ "chapter": {
+  "kicker": "Season 3, Chapter 7",
+  "title": "The night before",
+  "paragraphs": [
+   {
+    "en": "Tomorrow is the B2 exam. Mafe's phone buzzes. It's a message from Mike.",
+    "es": "Mañana es el examen B2. Suena el celular de Mafe. Es un mensaje de Mike."
+   },
+   {
+    "en": "\"You've practiced for two years. You're ready. Sleep well.\"",
+    "es": "\"Has practicado dos años. Estás lista. Duerme bien.\""
+   },
+   {
+    "en": "She closes the app, puts on her favorite song, and falls asleep.",
+    "es": "Cierra la app, pone su canción favorita y se duerme."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is tomorrow?",
+    "options": [
+     "The B2 exam",
+     "Her birthday",
+     "A meeting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who sends a message?",
+    "options": [
+     "Priya",
+     "Mike",
+     "Oliver"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does she do?",
+    "options": [
+     "Studies all night",
+     "Listens to music and sleeps",
+     "Goes out"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Advanced grammar",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Hardly had I arrived when the alarm went off.",
+     "es": "Apenas había llegado cuando sonó la alarma.",
+     "note": "Inversion (formal).",
+     "gap": "arrived",
+     "id": "u35-hardly-had-i-arrived"
+    },
+    {
+     "en": "The report, which was published last week, is excellent.",
+     "es": "El reporte, que se publicó la semana pasada, es excelente.",
+     "note": "Non-defining relative clause.",
+     "gap": "which",
+     "id": "u35-the-report-which-was"
+    },
+    {
+     "en": "Having finished the audit, we went home.",
+     "es": "Después de terminar la auditoría, fuimos a casa.",
+     "note": "Participle clause.",
+     "gap": "Having",
+     "id": "u35-having-finished-the-audit"
+    },
+    {
+     "en": "She must have forgotten the meeting.",
+     "es": "Debió haber olvidado la reunión.",
+     "note": "Past deduction.",
+     "gap": "forgotten",
+     "id": "u35-she-must-have-forgotten"
+    },
+    {
+     "en": "I'd rather have stayed at home.",
+     "es": "Hubiera preferido quedarme en casa.",
+     "note": "would rather have.",
+     "gap": "rather",
+     "id": "u35-i-d-rather-have"
+    },
+    {
+     "en": "The building is said to be unsafe.",
+     "es": "Se dice que el edificio es inseguro.",
+     "note": "Reporting passive.",
+     "gap": "said",
+     "id": "u35-the-building-is-said"
+    }
+   ],
+   "tip": {
+    "title": "Past deduction",
+    "body": [
+     "must have (seguro que sí), can't have (seguro que no), might have (quizás)."
+    ],
+    "examples": [
+     {
+      "en": "He can't have seen it.",
+      "es": "No puede haberlo visto."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam practice",
+    "setting": "Mike tests advanced grammar.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Your colleague isn't here. Make a deduction.",
+      "es": "Tu colega no está. Haz una deducción."
+     },
+     {
+      "who": "Mafe",
+      "en": "She must have forgotten the meeting.",
+      "es": "Debió haber olvidado la reunión.",
+      "choices": [
+       {
+        "en": "She must have forgotten the meeting.",
+        "ok": true,
+        "why": "Past deduction."
+       },
+       {
+        "en": "She must forgot the meeting.",
+        "ok": false,
+        "why": "must have forgotten."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Now a formal passive: people say the building is unsafe.",
+      "es": "Ahora pasiva formal: la gente dice que el edificio es inseguro."
+     },
+     {
+      "who": "Mafe",
+      "en": "The building is said to be unsafe.",
+      "es": "Se dice que el edificio es inseguro.",
+      "choices": [
+       {
+        "en": "The building is said to be unsafe.",
+        "ok": true,
+        "why": "Reporting passive."
+       },
+       {
+        "en": "The building is said that unsafe.",
+        "ok": false,
+        "why": "is said to be."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u35l1"
+  },
+  {
+   "title": "Essay writing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "This essay will discuss the advantages and disadvantages.",
+     "es": "Este ensayo discutirá las ventajas y desventajas.",
+     "note": "Introduction.",
+     "gap": "discuss",
+     "id": "u35-this-essay-will-discuss"
+    },
+    {
+     "en": "It is often argued that technology makes us safer.",
+     "es": "A menudo se argumenta que la tecnología nos hace más seguros.",
+     "note": "Present a view.",
+     "gap": "argued",
+     "id": "u35-it-is-often-argued"
+    },
+    {
+     "en": "Nevertheless, there are serious drawbacks.",
+     "es": "No obstante, hay serias desventajas.",
+     "note": "drawback = disadvantage.",
+     "gap": "drawbacks",
+     "id": "u35-nevertheless-there-are-serious"
+    },
+    {
+     "en": "Furthermore, costs continue to rise.",
+     "es": "Además, los costos siguen subiendo.",
+     "note": "Furthermore.",
+     "gap": "Furthermore",
+     "id": "u35-furthermore-costs-continue-to"
+    },
+    {
+     "en": "Whereas cameras record, people prevent.",
+     "es": "Mientras que las cámaras graban, las personas previenen.",
+     "note": "Contrast.",
+     "gap": "Whereas",
+     "id": "u35-whereas-cameras-record-people"
+    },
+    {
+     "en": "On balance, I believe the benefits outweigh the risks.",
+     "es": "En balance, creo que los beneficios superan los riesgos.",
+     "note": "Conclusion.",
+     "gap": "balance",
+     "id": "u35-on-balance-i-believe"
+    }
+   ],
+   "tip": {
+    "title": "Essay plan",
+    "body": [
+     "Intro (topic + plan) → For → Against → Your opinion (On balance...).",
+     "Use formal linkers: furthermore, nevertheless, whereas, on balance."
+    ],
+    "examples": [
+     {
+      "en": "Nevertheless, it is worth it.",
+      "es": "No obstante, vale la pena."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Plan an essay",
+    "setting": "Mike gives you a topic.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Topic: Should all workers learn English?",
+      "es": "Tema: ¿Todos los trabajadores deberían aprender inglés?"
+     },
+     {
+      "who": "Mafe",
+      "en": "This essay will discuss the advantages and disadvantages. It is often argued that English opens doors.",
+      "es": "Este ensayo discutirá ventajas y desventajas. A menudo se argumenta que el inglés abre puertas.",
+      "choices": [
+       {
+        "en": "This essay will discuss the advantages and disadvantages. It is often argued that English opens doors.",
+        "ok": true,
+        "why": "Formal intro."
+       },
+       {
+        "en": "In this essay I go to talk about it.",
+        "ok": false,
+        "why": "This essay will discuss."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Conclusion?",
+      "es": "¿Conclusión?"
+     },
+     {
+      "who": "Mafe",
+      "en": "On balance, I believe the benefits outweigh the costs.",
+      "es": "En balance, creo que los beneficios superan los costos.",
+      "choices": [
+       {
+        "en": "On balance, I believe the benefits outweigh the costs.",
+        "ok": true,
+        "why": "Formal conclusion."
+       },
+       {
+        "en": "In balance, I believe the benefits are more.",
+        "ok": false,
+        "why": "On balance... outweigh."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u35l2"
+  },
+  {
+   "title": "Listening for attitude",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The speaker sounds skeptical.",
+     "es": "El hablante suena escéptico.",
+     "note": "skeptical.",
+     "gap": "skeptical",
+     "id": "u35-the-speaker-sounds-skeptical"
+    },
+    {
+     "en": "She's being sarcastic.",
+     "es": "Está siendo sarcástica.",
+     "note": "sarcastic.",
+     "gap": "sarcastic",
+     "id": "u35-she-s-being-sarcastic"
+    },
+    {
+     "en": "He implies that the plan will fail.",
+     "es": "Él da a entender que el plan fallará.",
+     "note": "imply = insinuar.",
+     "gap": "implies",
+     "id": "u35-he-implies-that-the"
+    },
+    {
+     "en": "They seem to be reluctant.",
+     "es": "Parecen estar reacios.",
+     "note": "reluctant = unwilling.",
+     "gap": "reluctant",
+     "id": "u35-they-seem-to-be"
+    },
+    {
+     "en": "Her tone is quite optimistic.",
+     "es": "Su tono es bastante optimista.",
+     "note": "tone.",
+     "gap": "tone",
+     "id": "u35-her-tone-is-quite"
+    },
+    {
+     "en": "The main purpose of the talk is to persuade.",
+     "es": "El propósito principal es persuadir.",
+     "note": "purpose.",
+     "gap": "purpose",
+     "id": "u35-the-main-purpose-of"
+    }
+   ],
+   "tip": {
+    "title": "Attitude words",
+    "body": [
+     "skeptical, enthusiastic, reluctant, critical, optimistic, sarcastic, neutral."
+    ],
+    "examples": [
+     {
+      "en": "He sounds enthusiastic.",
+      "es": "Suena entusiasmado."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "After the audio",
+    "setting": "Mike asks about the speaker.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "How does the speaker feel about the plan?",
+      "es": "¿Cómo se siente el hablante sobre el plan?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He sounds skeptical. He implies that the plan will fail.",
+      "es": "Suena escéptico. Da a entender que el plan fallará.",
+      "choices": [
+       {
+        "en": "He sounds skeptical. He implies that the plan will fail.",
+        "ok": true,
+        "why": "Attitude + implication."
+       },
+       {
+        "en": "He sounds skeptic. He implicates the plan will fail.",
+        "ok": false,
+        "why": "skeptical / implies."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And the woman?",
+      "es": "¿Y la mujer?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Her tone is quite optimistic.",
+      "es": "Su tono es bastante optimista.",
+      "choices": [
+       {
+        "en": "Her tone is quite optimistic.",
+        "ok": true,
+        "why": "Tone."
+       },
+       {
+        "en": "Her tone is quite optimist.",
+        "ok": false,
+        "why": "optimistic (adjective)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u35l3"
+  },
+  {
+   "title": "Speaking part: discussion",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'd like to build on what you said.",
+     "es": "Quisiera complementar lo que dijiste.",
+     "note": "build on = add to.",
+     "gap": "build",
+     "id": "u35-i-d-like-to"
+    },
+    {
+     "en": "That raises an interesting question.",
+     "es": "Eso plantea una pregunta interesante.",
+     "note": "raise a question.",
+     "gap": "raises",
+     "id": "u35-that-raises-an-interesting"
+    },
+    {
+     "en": "Shall we move on to the next option?",
+     "es": "¿Pasamos a la siguiente opción?",
+     "note": "Manage discussion.",
+     "gap": "move",
+     "id": "u35-shall-we-move-on"
+    },
+    {
+     "en": "What's your take on this?",
+     "es": "¿Cuál es tu opinión sobre esto?",
+     "note": "take = opinion.",
+     "gap": "take",
+     "id": "u35-what-s-your-take"
+    },
+    {
+     "en": "We seem to agree that cost is the key issue.",
+     "es": "Parece que coincidimos en que el costo es el tema clave.",
+     "note": "Summarize.",
+     "gap": "issue",
+     "id": "u35-we-seem-to-agree"
+    },
+    {
+     "en": "Shall we make a decision?",
+     "es": "¿Tomamos una decisión?",
+     "note": "Close.",
+     "gap": "decision",
+     "id": "u35-shall-we-make-a"
+    }
+   ],
+   "tip": {
+    "title": "Interact, don't monologue",
+    "body": [
+     "In the B2 speaking test, ask your partner, build on their ideas and reach a decision together."
+    ],
+    "examples": [
+     {
+      "en": "What's your take on this?",
+      "es": "¿Qué opinas?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Paired speaking test",
+    "setting": "You discuss with another candidate.",
+    "lines": [
+     {
+      "who": "Candidate",
+      "en": "I think training is the most important option.",
+      "es": "Creo que la capacitación es la opción más importante."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'd like to build on what you said. Training also improves morale. What's your take on cost?",
+      "es": "Quisiera complementar. La capacitación también mejora la moral. ¿Qué opinas del costo?",
+      "choices": [
+       {
+        "en": "I'd like to build on what you said. Training also improves morale. What's your take on cost?",
+        "ok": true,
+        "why": "Builds + asks."
+       },
+       {
+        "en": "Yes. Training. OK.",
+        "ok": false,
+        "why": "Too short. Build and ask."
+       }
+      ]
+     },
+     {
+      "who": "Candidate",
+      "en": "It's expensive, but necessary.",
+      "es": "Es caro pero necesario."
+     },
+     {
+      "who": "Mafe",
+      "en": "We seem to agree, then. Shall we make a decision?",
+      "es": "Parece que coincidimos. ¿Tomamos una decisión?",
+      "choices": [
+       {
+        "en": "We seem to agree, then. Shall we make a decision?",
+        "ok": true,
+        "why": "Closes well."
+       },
+       {
+        "en": "We seem agree. Shall we do a decision?",
+        "ok": false,
+        "why": "seem to agree / make a decision."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u35l4"
+  }
+ ]
+}

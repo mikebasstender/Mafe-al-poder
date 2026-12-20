@@ -46,7 +46,7 @@ const views = {
 
   ruta() {
     const d = store.get().lessons;
-    return `<div class="pad"><h1>Tu ruta a mayo</h1><p class="mute">Cuatro etapas, una unidad por semana.</p></div><main>${course.stages.map(s => `
+    return `<div class="pad"><h1>${currentWeek() > 1 ? "Your path to B2" : "Tu ruta a B2"}</h1><p class="mute">${currentWeek() > 1 ? "Up to May: one unit a week. After May: one unit every five weeks." : "Hasta mayo, una unidad por semana. Después, una cada cinco semanas."}</p></div><main>${course.stages.map(s => `
       <div class="stage"><h2>${esc(s.title)}</h2><p class="mute small">Semanas ${esc(s.weeks)} · ${esc(s.level)}. ${esc(s.goal)}</p>
       ${s.units.map(id => {
         const u = units[id], meta = course.units[id], pct = unitProgress(id);

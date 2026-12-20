@@ -1,0 +1,500 @@
+{
+ "id": "u21",
+ "title": "First weeks at a new job",
+ "chapter": {
+  "kicker": "Season 2, Chapter 1",
+  "title": "New office, new rules",
+  "paragraphs": [
+   {
+    "en": "Mafe's new office is in Toronto. It's snowing.",
+    "es": "La nueva oficina de Mafe está en Toronto. Está nevando."
+   },
+   {
+    "en": "Her assistant, Priya, shows her around and introduces the team.",
+    "es": "Su asistente, Priya, le muestra el lugar y le presenta al equipo."
+   },
+   {
+    "en": "Everyone speaks fast, but Mafe doesn't panic. She asks questions.",
+    "es": "Todos hablan rápido, pero Mafe no entra en pánico. Hace preguntas."
+   },
+   {
+    "en": "At the end of the day, she has a list of twenty names and one mystery: the South Station stopped reporting.",
+    "es": "Al final del día tiene una lista de veinte nombres y un misterio: la Estación Sur dejó de reportar."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where is the new office?",
+    "options": [
+     "Toronto",
+     "London",
+     "Bogotá"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is Priya?",
+    "options": [
+     "Her boss",
+     "Her assistant",
+     "A scientist"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the mystery?",
+    "options": [
+     "A missing helicopter",
+     "South Station stopped reporting",
+     "A broken door"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Onboarding",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me show you around.",
+     "es": "Déjame mostrarte el lugar.",
+     "note": "show someone around = give a tour.",
+     "gap": "around",
+     "id": "u21-let-me-show-you"
+    },
+    {
+     "en": "This is where you'll be working.",
+     "es": "Aquí es donde vas a trabajar.",
+     "note": "future continuous for a situation.",
+     "gap": "working",
+     "id": "u21-this-is-where-you"
+    },
+    {
+     "en": "Who should I ask if I have a problem?",
+     "es": "¿A quién le pregunto si tengo un problema?",
+     "note": "Useful first-day question.",
+     "gap": "ask",
+     "id": "u21-who-should-i-ask"
+    },
+    {
+     "en": "I'm still getting used to the new system.",
+     "es": "Todavía me estoy acostumbrando al sistema nuevo.",
+     "note": "get used to = acostumbrarse.",
+     "gap": "used",
+     "id": "u21-i-m-still-getting"
+    },
+    {
+     "en": "It's a lot to take in.",
+     "es": "Es mucha información para asimilar.",
+     "note": "take in = absorb information.",
+     "gap": "take",
+     "id": "u21-it-s-a-lot"
+    },
+    {
+     "en": "I'm settling in well.",
+     "es": "Me estoy adaptando bien.",
+     "note": "settle in = adapt to a new place.",
+     "gap": "settling",
+     "id": "u21-i-m-settling-in"
+    }
+   ],
+   "tip": {
+    "title": "Get used to",
+    "body": [
+     "be used to + -ing = estar acostumbrado. get used to + -ing = acostumbrarse (proceso).",
+     "I'm getting used to waking up early."
+    ],
+    "examples": [
+     {
+      "en": "I'm used to the cold.",
+      "es": "Estoy acostumbrada al frío."
+     },
+     {
+      "en": "I'm getting used to it.",
+      "es": "Me estoy acostumbrando."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "First day",
+    "setting": "Priya welcomes you.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Welcome! Let me show you around.",
+      "es": "¡Bienvenida! Déjame mostrarte el lugar."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks! It's a lot to take in, but I'm excited.",
+      "es": "¡Gracias! Es mucha información, pero estoy emocionada.",
+      "choices": [
+       {
+        "en": "Thanks! It's a lot to take in, but I'm excited.",
+        "ok": true,
+        "why": "Natural reaction."
+       },
+       {
+        "en": "Thanks! Is a lot to take in.",
+        "ok": false,
+        "why": "It's a lot."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "How's the new system?",
+      "es": "¿Cómo va con el sistema nuevo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm still getting used to it.",
+      "es": "Todavía me estoy acostumbrando.",
+      "choices": [
+       {
+        "en": "I'm still getting used to it.",
+        "ok": true,
+        "why": "get used to + it."
+       },
+       {
+        "en": "I'm still getting use to it.",
+        "ok": false,
+        "why": "used to."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u21l1"
+  },
+  {
+   "title": "Introducing yourself to a team",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm the new Head of Safety.",
+     "es": "Soy la nueva jefa de seguridad.",
+     "note": "Head of = jefe de.",
+     "gap": "Head",
+     "id": "u21-i-m-the-new"
+    },
+    {
+     "en": "I'm looking forward to working with all of you.",
+     "es": "Espero con gusto trabajar con todos ustedes.",
+     "note": "look forward to + -ing.",
+     "gap": "forward",
+     "id": "u21-i-m-looking-forward"
+    },
+    {
+     "en": "My door is always open.",
+     "es": "Mi puerta siempre está abierta.",
+     "note": "Idiom: you can come and talk.",
+     "gap": "open",
+     "id": "u21-my-door-is-always"
+    },
+    {
+     "en": "Feel free to ask me anything.",
+     "es": "Con confianza pregúntenme lo que sea.",
+     "note": "feel free to = con confianza.",
+     "gap": "free",
+     "id": "u21-feel-free-to-ask"
+    },
+    {
+     "en": "I'd like to get to know each of you.",
+     "es": "Me gustaría conocer a cada uno.",
+     "note": "get to know = conocer (con el tiempo).",
+     "gap": "know",
+     "id": "u21-i-d-like-to"
+    },
+    {
+     "en": "Let's set up one-on-one meetings.",
+     "es": "Organicemos reuniones individuales.",
+     "note": "one-on-one = individual.",
+     "gap": "one",
+     "id": "u21-let-s-set-up"
+    }
+   ],
+   "tip": {
+    "title": "Get to know",
+    "body": [
+     "meet = conocer por primera vez. get to know = conocer mejor con el tiempo."
+    ],
+    "examples": [
+     {
+      "en": "Nice to meet you.",
+      "es": "Mucho gusto."
+     },
+     {
+      "en": "I want to get to know the team.",
+      "es": "Quiero conocer al equipo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Team meeting",
+    "setting": "You introduce yourself to the team.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Hi everyone. I'm the new Head of Safety. My door is always open.",
+      "es": "Hola a todos. Soy la nueva jefa de seguridad. Mi puerta siempre está abierta.",
+      "choices": [
+       {
+        "en": "Hi everyone. I'm the new Head of Safety. My door is always open.",
+        "ok": true,
+        "why": "Warm and professional."
+       },
+       {
+        "en": "Hi everyone. I'm the new Head for Safety.",
+        "ok": false,
+        "why": "Head of Safety."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Great to have you here.",
+      "es": "Qué bueno tenerte aquí."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks. I'd like to get to know each of you, so let's set up one-on-one meetings.",
+      "es": "Gracias. Me gustaría conocer a cada uno, así que organicemos reuniones individuales.",
+      "choices": [
+       {
+        "en": "Thanks. I'd like to get to know each of you, so let's set up one-on-one meetings.",
+        "ok": true,
+        "why": "Clear plan."
+       },
+       {
+        "en": "Thanks. I'd like to meet to each of you.",
+        "ok": false,
+        "why": "get to know each of you."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u21l2"
+  },
+  {
+   "title": "Workplace culture",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Is it OK to work from home on Fridays?",
+     "es": "¿Está bien trabajar desde casa los viernes?",
+     "note": "Asking about rules.",
+     "gap": "home",
+     "id": "u21-is-it-ok-to"
+    },
+    {
+     "en": "What's the dress code?",
+     "es": "¿Cuál es el código de vestimenta?",
+     "note": "dress code.",
+     "gap": "dress",
+     "id": "u21-what-s-the-dress"
+    },
+    {
+     "en": "We usually have lunch together.",
+     "es": "Normalmente almorzamos juntos.",
+     "note": "Culture detail.",
+     "gap": "together",
+     "id": "u21-we-usually-have-lunch"
+    },
+    {
+     "en": "People here are very punctual.",
+     "es": "La gente aquí es muy puntual.",
+     "note": "punctual.",
+     "gap": "punctual",
+     "id": "u21-people-here-are-very"
+    },
+    {
+     "en": "It's common to use first names.",
+     "es": "Es común usar el nombre de pila.",
+     "note": "first name = nombre.",
+     "gap": "common",
+     "id": "u21-it-s-common-to"
+    },
+    {
+     "en": "I'm not familiar with that tool.",
+     "es": "No conozco bien esa herramienta.",
+     "note": "familiar with.",
+     "gap": "familiar",
+     "id": "u21-i-m-not-familiar"
+    }
+   ],
+   "tip": {
+    "title": "It's + adjective + to",
+    "body": [
+     "It's common to..., It's important to..., It's OK to..."
+    ],
+    "examples": [
+     {
+      "en": "It's important to be on time.",
+      "es": "Es importante ser puntual."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Coffee break",
+    "setting": "Tom explains the office culture.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Any questions about how we work?",
+      "es": "¿Preguntas sobre cómo trabajamos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. Is it OK to work from home on Fridays?",
+      "es": "Sí. ¿Está bien trabajar desde casa los viernes?",
+      "choices": [
+       {
+        "en": "Yes. Is it OK to work from home on Fridays?",
+        "ok": true,
+        "why": "Polite question."
+       },
+       {
+        "en": "Yes. Is OK work from home?",
+        "ok": false,
+        "why": "Is it OK to work..."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Sure. And people use first names here.",
+      "es": "Claro. Y aquí usamos nombres de pila."
+     },
+     {
+      "who": "Mafe",
+      "en": "Good to know. I'm not familiar with the reporting tool yet.",
+      "es": "Bueno saberlo. Todavía no conozco la herramienta de reportes.",
+      "choices": [
+       {
+        "en": "Good to know. I'm not familiar with the reporting tool yet.",
+        "ok": true,
+        "why": "familiar with."
+       },
+       {
+        "en": "I'm not familiar of the tool.",
+        "ok": false,
+        "why": "familiar with."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u21l3"
+  },
+  {
+   "title": "Asking for help",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Could you walk me through the process?",
+     "es": "¿Me podrías explicar el proceso paso a paso?",
+     "note": "walk through = explicar paso a paso.",
+     "gap": "walk",
+     "id": "u21-could-you-walk-me"
+    },
+    {
+     "en": "I'd appreciate your advice.",
+     "es": "Agradecería tu consejo.",
+     "note": "advice is uncountable.",
+     "gap": "advice",
+     "id": "u21-i-d-appreciate-your"
+    },
+    {
+     "en": "Would you mind checking this?",
+     "es": "¿Te molestaría revisar esto?",
+     "note": "Would you mind + -ing.",
+     "gap": "mind",
+     "id": "u21-would-you-mind-checking"
+    },
+    {
+     "en": "Sorry to bother you.",
+     "es": "Perdón por molestarte.",
+     "note": "bother = molestar.",
+     "gap": "bother",
+     "id": "u21-sorry-to-bother-you"
+    },
+    {
+     "en": "Whenever you have a minute.",
+     "es": "Cuando tengas un minuto.",
+     "note": "Polite, no pressure.",
+     "gap": "minute",
+     "id": "u21-whenever-you-have-a"
+    },
+    {
+     "en": "That's really helpful, thanks.",
+     "es": "Eso me ayuda mucho, gracias.",
+     "note": "helpful.",
+     "gap": "helpful",
+     "id": "u21-that-s-really-helpful"
+    }
+   ],
+   "tip": {
+    "title": "Would you mind + -ing",
+    "body": [
+     "Very polite request: Would you mind sending it? (¿Te molestaría enviarlo?)"
+    ],
+    "examples": [
+     {
+      "en": "Would you mind waiting?",
+      "es": "¿Te molestaría esperar?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Ask Priya",
+    "setting": "You need help with a report.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Sorry to bother you. Would you mind checking this report?",
+      "es": "Perdón por molestarte. ¿Te molestaría revisar este reporte?",
+      "choices": [
+       {
+        "en": "Sorry to bother you. Would you mind checking this report?",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "Sorry to bother you. Would you mind to check this?",
+        "ok": false,
+        "why": "mind checking."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Sure. What do you need?",
+      "es": "Claro. ¿Qué necesitas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Could you walk me through the process? Whenever you have a minute.",
+      "es": "¿Me explicas el proceso? Cuando tengas un minuto.",
+      "choices": [
+       {
+        "en": "Could you walk me through the process? Whenever you have a minute.",
+        "ok": true,
+        "why": "Natural request."
+       },
+       {
+        "en": "Could you walk me the process?",
+        "ok": false,
+        "why": "walk me through."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u21l4"
+  }
+ ]
+}

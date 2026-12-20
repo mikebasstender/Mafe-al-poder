@@ -1,0 +1,502 @@
+{
+ "id": "u29",
+ "title": "Opinions and debate",
+ "chapter": {
+  "kicker": "Season 3, Chapter 1",
+  "title": "The conference",
+  "paragraphs": [
+   {
+    "en": "Mafe is invited to speak at an international safety conference in Madrid.",
+    "es": "Invitan a Mafe a hablar en una conferencia internacional de seguridad en Madrid."
+   },
+   {
+    "en": "The topic is controversial: should companies use cameras to monitor workers?",
+    "es": "El tema es polémico: ¿deberían las empresas usar cámaras para vigilar a los trabajadores?"
+   },
+   {
+    "en": "A speaker from another company argues that cameras save lives.",
+    "es": "Un expositor de otra empresa argumenta que las cámaras salvan vidas."
+   },
+   {
+    "en": "Mafe partly agrees, but she believes trust matters more than control.",
+    "es": "Mafe está parcialmente de acuerdo, pero cree que la confianza importa más que el control."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where is the conference?",
+    "options": [
+     "Madrid",
+     "Toronto",
+     "Bogotá"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the debate about?",
+    "options": [
+     "Salaries",
+     "Cameras to monitor workers",
+     "Holidays"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Mafe believe?",
+    "options": [
+     "Trust matters more than control",
+     "Cameras are always bad",
+     "Nothing"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Giving opinions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "As far as I'm concerned, safety comes first.",
+     "es": "En lo que a mí respecta, la seguridad es primero.",
+     "note": "Formal opinion.",
+     "gap": "concerned",
+     "id": "u29-as-far-as-i"
+    },
+    {
+     "en": "I'm convinced that prevention is cheaper.",
+     "es": "Estoy convencida de que prevenir es más barato.",
+     "note": "Strong opinion.",
+     "gap": "convinced",
+     "id": "u29-i-m-convinced-that"
+    },
+    {
+     "en": "I'd say it depends on the situation.",
+     "es": "Yo diría que depende de la situación.",
+     "note": "Softer opinion.",
+     "gap": "depends",
+     "id": "u29-i-d-say-it"
+    },
+    {
+     "en": "From my point of view, it's unfair.",
+     "es": "Desde mi punto de vista, es injusto.",
+     "note": "point of view.",
+     "gap": "point",
+     "id": "u29-from-my-point-of"
+    },
+    {
+     "en": "I tend to think that rules alone don't work.",
+     "es": "Tiendo a pensar que las reglas solas no funcionan.",
+     "note": "tend to = soft.",
+     "gap": "tend",
+     "id": "u29-i-tend-to-think"
+    },
+    {
+     "en": "It seems to me that we need more training.",
+     "es": "Me parece que necesitamos más capacitación.",
+     "note": "It seems to me.",
+     "gap": "seems",
+     "id": "u29-it-seems-to-me"
+    }
+   ],
+   "tip": {
+    "title": "Strong vs soft opinions",
+    "body": [
+     "Strong: I'm convinced that..., I firmly believe...",
+     "Soft: I'd say..., I tend to think..., It seems to me..."
+    ],
+    "examples": [
+     {
+      "en": "I'd say it's too early.",
+      "es": "Yo diría que es muy pronto."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Panel question",
+    "setting": "The moderator asks you.",
+    "lines": [
+     {
+      "who": "Moderator",
+      "en": "Mafe, are cameras the answer?",
+      "es": "Mafe, ¿las cámaras son la respuesta?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'd say it depends on the situation. From my point of view, trust is more important.",
+      "es": "Yo diría que depende. Desde mi punto de vista, la confianza es más importante.",
+      "choices": [
+       {
+        "en": "I'd say it depends on the situation. From my point of view, trust is more important.",
+        "ok": true,
+        "why": "Nuanced."
+       },
+       {
+        "en": "I say depends of the situation.",
+        "ok": false,
+        "why": "I'd say it depends on."
+       }
+      ]
+     },
+     {
+      "who": "Moderator",
+      "en": "So you're against them?",
+      "es": "¿Entonces está en contra?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Not exactly. I tend to think that cameras alone don't work.",
+      "es": "No exactamente. Tiendo a pensar que las cámaras solas no funcionan.",
+      "choices": [
+       {
+        "en": "Not exactly. I tend to think that cameras alone don't work.",
+        "ok": true,
+        "why": "Soft and precise."
+       },
+       {
+        "en": "Not exactly. I tend think cameras alone don't work.",
+        "ok": false,
+        "why": "tend to think."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u29l1"
+  },
+  {
+   "title": "Agreeing and disagreeing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I see your point, but...",
+     "es": "Entiendo tu punto, pero...",
+     "note": "Polite disagreement.",
+     "gap": "point",
+     "id": "u29-i-see-your-point"
+    },
+    {
+     "en": "I couldn't agree more.",
+     "es": "Totalmente de acuerdo.",
+     "note": "Strong agreement.",
+     "gap": "agree",
+     "id": "u29-i-couldn-t-agree"
+    },
+    {
+     "en": "I'm not sure I agree with that.",
+     "es": "No estoy segura de estar de acuerdo.",
+     "note": "Soft disagreement.",
+     "gap": "sure",
+     "id": "u29-i-m-not-sure"
+    },
+    {
+     "en": "That's true to some extent.",
+     "es": "Eso es cierto hasta cierto punto.",
+     "note": "Partial agreement.",
+     "gap": "extent",
+     "id": "u29-that-s-true-to"
+    },
+    {
+     "en": "With all due respect, I disagree.",
+     "es": "Con todo respeto, no estoy de acuerdo.",
+     "note": "Formal.",
+     "gap": "respect",
+     "id": "u29-with-all-due-respect"
+    },
+    {
+     "en": "Fair enough.",
+     "es": "Es justo / Vale.",
+     "note": "Accept a point.",
+     "gap": "Fair",
+     "id": "u29-fair-enough"
+    }
+   ],
+   "tip": {
+    "title": "Disagree politely",
+    "body": [
+     "Acknowledge first, then disagree: I see your point, but... / That's true to some extent, however..."
+    ],
+    "examples": [
+     {
+      "en": "I see your point, but the data says otherwise.",
+      "es": "Entiendo, pero los datos dicen otra cosa."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Debate",
+    "setting": "Another speaker challenges you.",
+    "lines": [
+     {
+      "who": "Speaker",
+      "en": "Cameras reduce accidents by forty percent.",
+      "es": "Las cámaras reducen los accidentes un cuarenta por ciento."
+     },
+     {
+      "who": "Mafe",
+      "en": "That's true to some extent, but people feel watched and stop reporting problems.",
+      "es": "Es cierto hasta cierto punto, pero la gente se siente vigilada y deja de reportar.",
+      "choices": [
+       {
+        "en": "That's true to some extent, but people feel watched and stop reporting problems.",
+        "ok": true,
+        "why": "Partial agreement + counter."
+       },
+       {
+        "en": "Is true in some extent.",
+        "ok": false,
+        "why": "to some extent."
+       }
+      ]
+     },
+     {
+      "who": "Speaker",
+      "en": "So what do you suggest?",
+      "es": "¿Entonces qué sugiere?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I see your point, but I'd combine technology with trust.",
+      "es": "Entiendo su punto, pero combinaría tecnología con confianza.",
+      "choices": [
+       {
+        "en": "I see your point, but I'd combine technology with trust.",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "I see your point but I'd combinate.",
+        "ok": false,
+        "why": "combine."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u29l2"
+  },
+  {
+   "title": "Hedging and nuance",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It's likely to cause problems.",
+     "es": "Es probable que cause problemas.",
+     "note": "be likely to.",
+     "gap": "likely",
+     "id": "u29-it-s-likely-to"
+    },
+    {
+     "en": "There's a chance it won't work.",
+     "es": "Existe la posibilidad de que no funcione.",
+     "note": "There's a chance.",
+     "gap": "chance",
+     "id": "u29-there-s-a-chance"
+    },
+    {
+     "en": "Generally speaking, people prefer flexibility.",
+     "es": "En general, la gente prefiere flexibilidad.",
+     "note": "Generally speaking.",
+     "gap": "Generally",
+     "id": "u29-generally-speaking-people-prefer"
+    },
+    {
+     "en": "It could be argued that it's too expensive.",
+     "es": "Se podría argumentar que es demasiado caro.",
+     "note": "Academic hedge.",
+     "gap": "argued",
+     "id": "u29-it-could-be-argued"
+    },
+    {
+     "en": "To a large extent, it worked.",
+     "es": "En gran medida, funcionó.",
+     "note": "To a large extent.",
+     "gap": "large",
+     "id": "u29-to-a-large-extent"
+    },
+    {
+     "en": "This isn't always the case.",
+     "es": "No siempre es así.",
+     "note": "the case = así.",
+     "gap": "case",
+     "id": "u29-this-isn-t-always"
+    }
+   ],
+   "tip": {
+    "title": "Hedging",
+    "body": [
+     "B2 speakers avoid absolute claims: likely, tend to, generally, to some extent, it could be argued."
+    ],
+    "examples": [
+     {
+      "en": "It's unlikely to change.",
+      "es": "Es poco probable que cambie."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Interview with a journalist",
+    "setting": "A journalist asks about the future.",
+    "lines": [
+     {
+      "who": "Journalist",
+      "en": "Will robots replace safety officers?",
+      "es": "¿Los robots reemplazarán a los oficiales de seguridad?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's unlikely. Generally speaking, safety needs human judgment.",
+      "es": "Es poco probable. En general, la seguridad necesita criterio humano.",
+      "choices": [
+       {
+        "en": "It's unlikely. Generally speaking, safety needs human judgment.",
+        "ok": true,
+        "why": "Hedged answer."
+       },
+       {
+        "en": "No, never, impossible.",
+        "ok": false,
+        "why": "Too absolute for B2."
+       }
+      ]
+     },
+     {
+      "who": "Journalist",
+      "en": "But robots are cheaper.",
+      "es": "Pero los robots son más baratos."
+     },
+     {
+      "who": "Mafe",
+      "en": "This isn't always the case. It could be argued that mistakes are more expensive.",
+      "es": "No siempre es así. Se podría argumentar que los errores salen más caros.",
+      "choices": [
+       {
+        "en": "This isn't always the case. It could be argued that mistakes are more expensive.",
+        "ok": true,
+        "why": "Nuance."
+       },
+       {
+        "en": "This is not always the true.",
+        "ok": false,
+        "why": "the case."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u29l3"
+  },
+  {
+   "title": "Debate language",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me finish my point.",
+     "es": "Déjame terminar mi idea.",
+     "note": "Keep the floor.",
+     "gap": "finish",
+     "id": "u29-let-me-finish-my"
+    },
+    {
+     "en": "Can I just add something?",
+     "es": "¿Puedo agregar algo?",
+     "note": "Interrupt politely.",
+     "gap": "add",
+     "id": "u29-can-i-just-add"
+    },
+    {
+     "en": "That's beside the point.",
+     "es": "Eso no viene al caso.",
+     "note": "beside the point.",
+     "gap": "beside",
+     "id": "u29-that-s-beside-the"
+    },
+    {
+     "en": "Let's get back to the main issue.",
+     "es": "Volvamos al tema principal.",
+     "note": "Redirect.",
+     "gap": "issue",
+     "id": "u29-let-s-get-back"
+    },
+    {
+     "en": "On the one hand..., on the other hand...",
+     "es": "Por un lado..., por otro lado...",
+     "note": "Balance.",
+     "id": "u29-on-the-one-hand"
+    },
+    {
+     "en": "All things considered, I'd go for option B.",
+     "es": "Considerando todo, yo iría por la opción B.",
+     "note": "Conclusion.",
+     "gap": "considered",
+     "id": "u29-all-things-considered-i"
+    }
+   ],
+   "tip": {
+    "title": "Interrupting and holding the floor",
+    "body": [
+     "Interrupt: Can I just add...? / Sorry to interrupt, but...",
+     "Hold: Let me finish my point."
+    ],
+    "examples": [
+     {
+      "en": "Sorry to interrupt, but...",
+      "es": "Perdón por interrumpir, pero..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Heated debate",
+    "setting": "Someone interrupts you.",
+    "lines": [
+     {
+      "who": "Speaker",
+      "en": "But the cost...",
+      "es": "Pero el costo..."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, let me finish my point. Cost is important, but that's beside the point now.",
+      "es": "Perdón, déjame terminar. El costo importa, pero ahora no viene al caso.",
+      "choices": [
+       {
+        "en": "Sorry, let me finish my point. Cost is important, but that's beside the point now.",
+        "ok": true,
+        "why": "Firm and polite."
+       },
+       {
+        "en": "Wait, wait, I am talking!",
+        "ok": false,
+        "why": "Too aggressive."
+       }
+      ]
+     },
+     {
+      "who": "Moderator",
+      "en": "Any final thoughts?",
+      "es": "¿Reflexiones finales?"
+     },
+     {
+      "who": "Mafe",
+      "en": "All things considered, I'd go for trust plus training.",
+      "es": "Considerando todo, iría por confianza más capacitación.",
+      "choices": [
+       {
+        "en": "All things considered, I'd go for trust plus training.",
+        "ok": true,
+        "why": "Conclusion."
+       },
+       {
+        "en": "All things considering, I go for training.",
+        "ok": false,
+        "why": "All things considered, I'd go for."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u29l4"
+  }
+ ]
+}

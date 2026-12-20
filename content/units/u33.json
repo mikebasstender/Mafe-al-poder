@@ -1,0 +1,501 @@
+{
+ "id": "u33",
+ "title": "Idioms and natural English",
+ "chapter": {
+  "kicker": "Season 3, Chapter 5",
+  "title": "Small talk",
+  "paragraphs": [
+   {
+    "en": "At a dinner in London, Mafe sits next to a British engineer named Oliver.",
+    "es": "En una cena en Londres, Mafe se sienta junto a un ingeniero británico llamado Oliver."
+   },
+   {
+    "en": "He uses idioms all the time: \"piece of cake\", \"under the weather\", \"call it a day\".",
+    "es": "Usa modismos todo el tiempo: \"pan comido\", \"indispuesto\", \"dar por terminado\"."
+   },
+   {
+    "en": "Mafe understands most of them. When she doesn't, she just asks.",
+    "es": "Mafe entiende la mayoría. Cuando no, simplemente pregunta."
+   },
+   {
+    "en": "By dessert, they're laughing like old friends.",
+    "es": "Para el postre, se ríen como viejos amigos."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where is the dinner?",
+    "options": [
+     "London",
+     "Madrid",
+     "Toronto"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Oliver use a lot?",
+    "options": [
+     "Idioms",
+     "Numbers",
+     "Spanish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Mafe do when she doesn't understand?",
+    "options": [
+     "She asks",
+     "She leaves",
+     "She nods"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Everyday idioms",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It was a piece of cake.",
+     "es": "Fue pan comido.",
+     "note": "very easy.",
+     "gap": "cake",
+     "id": "u33-it-was-a-piece"
+    },
+    {
+     "en": "I'm feeling a bit under the weather.",
+     "es": "Me siento un poco indispuesta.",
+     "note": "slightly sick.",
+     "gap": "weather",
+     "id": "u33-i-m-feeling-a"
+    },
+    {
+     "en": "Let's call it a day.",
+     "es": "Dejémoslo por hoy.",
+     "note": "stop working.",
+     "gap": "day",
+     "id": "u33-let-s-call-it"
+    },
+    {
+     "en": "I'll keep an eye on it.",
+     "es": "Le echaré un ojo.",
+     "note": "watch it.",
+     "gap": "eye",
+     "id": "u33-i-ll-keep-an"
+    },
+    {
+     "en": "It costs an arm and a leg.",
+     "es": "Cuesta un ojo de la cara.",
+     "note": "very expensive.",
+     "gap": "arm",
+     "id": "u33-it-costs-an-arm"
+    },
+    {
+     "en": "Break a leg!",
+     "es": "¡Mucha suerte!",
+     "note": "good luck (before a performance).",
+     "gap": "leg",
+     "id": "u33-break-a-leg"
+    }
+   ],
+   "tip": {
+    "title": "Idioms",
+    "body": [
+     "Learn idioms in context and use only the common ones. If you don't know one, ask: What does that mean?"
+    ],
+    "examples": [
+     {
+      "en": "What does 'call it a day' mean?",
+      "es": "¿Qué significa 'call it a day'?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "End of a long day",
+    "setting": "Oliver is tired.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "This audit is killing me.",
+      "es": "Esta auditoría me está matando."
+     },
+     {
+      "who": "Mafe",
+      "en": "Let's call it a day. I'll keep an eye on the last report tomorrow.",
+      "es": "Dejémoslo por hoy. Mañana le echo un ojo al último reporte.",
+      "choices": [
+       {
+        "en": "Let's call it a day. I'll keep an eye on the last report tomorrow.",
+        "ok": true,
+        "why": "Two idioms."
+       },
+       {
+        "en": "Let's call it day.",
+        "ok": false,
+        "why": "call it a day."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "Brilliant. Was the audit hard for you?",
+      "es": "Genial. ¿Te pareció difícil la auditoría?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Honestly? It was a piece of cake.",
+      "es": "¿Honestamente? Fue pan comido.",
+      "choices": [
+       {
+        "en": "Honestly? It was a piece of cake.",
+        "ok": true,
+        "why": "Idiom."
+       },
+       {
+        "en": "It was a cake piece.",
+        "ok": false,
+        "why": "a piece of cake."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u33l1"
+  },
+  {
+   "title": "Phrasal verbs at work",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Can you look into the problem?",
+     "es": "¿Puedes investigar el problema?",
+     "note": "look into = investigate.",
+     "gap": "into",
+     "id": "u33-can-you-look-into"
+    },
+    {
+     "en": "We need to come up with a plan.",
+     "es": "Necesitamos idear un plan.",
+     "note": "come up with = create.",
+     "gap": "come",
+     "id": "u33-we-need-to-come"
+    },
+    {
+     "en": "The meeting was called off.",
+     "es": "La reunión fue cancelada.",
+     "note": "call off = cancel.",
+     "gap": "off",
+     "id": "u33-the-meeting-was-called"
+    },
+    {
+     "en": "Let's put off the decision until Monday.",
+     "es": "Aplacemos la decisión hasta el lunes.",
+     "note": "put off = postpone.",
+     "gap": "put",
+     "id": "u33-let-s-put-off"
+    },
+    {
+     "en": "I ran into Oliver at the airport.",
+     "es": "Me encontré a Oliver en el aeropuerto.",
+     "note": "run into = meet by chance.",
+     "gap": "ran",
+     "id": "u33-i-ran-into-oliver"
+    },
+    {
+     "en": "We've run out of masks.",
+     "es": "Se nos acabaron las mascarillas.",
+     "note": "run out of = no more.",
+     "gap": "run",
+     "id": "u33-we-ve-run-out"
+    }
+   ],
+   "tip": {
+    "title": "Phrasal verbs",
+    "body": [
+     "verb + particle with a new meaning. Learn them as one word: look into = investigate."
+    ],
+    "examples": [
+     {
+      "en": "Figure it out.",
+      "es": "Descúbrelo / Resuélvelo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Morning problems",
+    "setting": "Tom brings bad news.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "We've run out of masks and the supplier meeting was called off.",
+      "es": "Se acabaron las mascarillas y cancelaron la reunión con el proveedor."
+     },
+     {
+      "who": "Mafe",
+      "en": "OK. Can you look into other suppliers? We need to come up with a plan today.",
+      "es": "Bien. ¿Puedes buscar otros proveedores? Necesitamos idear un plan hoy.",
+      "choices": [
+       {
+        "en": "OK. Can you look into other suppliers? We need to come up with a plan today.",
+        "ok": true,
+        "why": "Phrasal verbs."
+       },
+       {
+        "en": "Can you look for into other suppliers?",
+        "ok": false,
+        "why": "look into."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Should we put off the inspection?",
+      "es": "¿Aplazamos la inspección?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No, let's not put it off.",
+      "es": "No, no la aplacemos.",
+      "choices": [
+       {
+        "en": "No, let's not put it off.",
+        "ok": true,
+        "why": "Object in the middle."
+       },
+       {
+        "en": "No, let's not put off it.",
+        "ok": false,
+        "why": "put it off."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u33l2"
+  },
+  {
+   "title": "Small talk",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "So, how do you know the host?",
+     "es": "Entonces, ¿cómo conoces al anfitrión?",
+     "note": "Party opener.",
+     "gap": "host",
+     "id": "u33-so-how-do-you"
+    },
+    {
+     "en": "Have you been here before?",
+     "es": "¿Habías venido antes?",
+     "note": "Easy opener.",
+     "gap": "before",
+     "id": "u33-have-you-been-here"
+    },
+    {
+     "en": "What do you do for fun?",
+     "es": "¿Qué haces para divertirte?",
+     "note": "Personal but safe.",
+     "gap": "fun",
+     "id": "u33-what-do-you-do"
+    },
+    {
+     "en": "That sounds fascinating.",
+     "es": "Suena fascinante.",
+     "note": "Show interest.",
+     "gap": "fascinating",
+     "id": "u33-that-sounds-fascinating"
+    },
+    {
+     "en": "Speaking of travel, have you been to Colombia?",
+     "es": "Hablando de viajes, ¿has ido a Colombia?",
+     "note": "Speaking of = change topic.",
+     "gap": "Speaking",
+     "id": "u33-speaking-of-travel-have"
+    },
+    {
+     "en": "It was lovely talking to you.",
+     "es": "Fue un placer hablar contigo.",
+     "note": "Closing.",
+     "gap": "lovely",
+     "id": "u33-it-was-lovely-talking"
+    }
+   ],
+   "tip": {
+    "title": "Keep it going",
+    "body": [
+     "Answer + add information + ask back: Yes, I love it. And you?"
+    ],
+    "examples": [
+     {
+      "en": "How about you?",
+      "es": "¿Y tú?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Dinner in London",
+    "setting": "You meet Oliver.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "So, how do you know the host?",
+      "es": "Entonces, ¿cómo conoces al anfitrión?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We met at a conference in Madrid. How about you?",
+      "es": "Nos conocimos en una conferencia en Madrid. ¿Y tú?",
+      "choices": [
+       {
+        "en": "We met at a conference in Madrid. How about you?",
+        "ok": true,
+        "why": "Answer + ask back."
+       },
+       {
+        "en": "In Madrid.",
+        "ok": false,
+        "why": "Too short. Add info and ask back."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "We went to university together. Have you been to London before?",
+      "es": "Fuimos juntos a la universidad. ¿Habías venido a Londres?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No, it's my first time. Speaking of travel, have you been to Colombia?",
+      "es": "No, es mi primera vez. Hablando de viajes, ¿has ido a Colombia?",
+      "choices": [
+       {
+        "en": "No, it's my first time. Speaking of travel, have you been to Colombia?",
+        "ok": true,
+        "why": "Topic change."
+       },
+       {
+        "en": "No, is my first time.",
+        "ok": false,
+        "why": "it's my first time."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u33l3"
+  },
+  {
+   "title": "Sounding natural",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "To be honest, I'm not a big fan.",
+     "es": "Para ser honesta, no me encanta.",
+     "note": "Natural softener.",
+     "gap": "honest",
+     "id": "u33-to-be-honest-i"
+    },
+    {
+     "en": "I mean, it's not bad.",
+     "es": "O sea, no está mal.",
+     "note": "I mean = o sea.",
+     "gap": "mean",
+     "id": "u33-i-mean-it-s"
+    },
+    {
+     "en": "You know what I mean?",
+     "es": "¿Sabes a qué me refiero?",
+     "note": "Check.",
+     "gap": "know",
+     "id": "u33-you-know-what-i"
+    },
+    {
+     "en": "Kind of.",
+     "es": "Más o menos.",
+     "note": "kind of = sort of.",
+     "gap": "Kind",
+     "id": "u33-kind-of"
+    },
+    {
+     "en": "I'm on my way.",
+     "es": "Voy en camino.",
+     "note": "on my way.",
+     "gap": "way",
+     "id": "u33-i-m-on-my"
+    },
+    {
+     "en": "No worries.",
+     "es": "Tranquilo / No hay problema.",
+     "note": "Relaxed.",
+     "gap": "worries",
+     "id": "u33-no-worries"
+    }
+   ],
+   "tip": {
+    "title": "Fillers",
+    "body": [
+     "Natural speakers use fillers: well, I mean, you know, kind of. Use them to think, not too often."
+    ],
+    "examples": [
+     {
+      "en": "Well, I mean... kind of.",
+      "es": "Bueno, o sea... más o menos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Text-like chat",
+    "setting": "Priya calls you.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Are you coming to the meeting?",
+      "es": "¿Vienes a la reunión?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I'm on my way. Sorry I'm late.",
+      "es": "Sí, voy en camino. Perdón por la demora.",
+      "choices": [
+       {
+        "en": "Yes, I'm on my way. Sorry I'm late.",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "Yes, I'm in my way.",
+        "ok": false,
+        "why": "on my way."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "No worries. Did you like the new office?",
+      "es": "Tranquila. ¿Te gustó la oficina nueva?"
+     },
+     {
+      "who": "Mafe",
+      "en": "To be honest, kind of. I mean, it's not bad.",
+      "es": "Para ser honesta, más o menos. O sea, no está mal.",
+      "choices": [
+       {
+        "en": "To be honest, kind of. I mean, it's not bad.",
+        "ok": true,
+        "why": "Natural fillers."
+       },
+       {
+        "en": "To be honestly, kind of.",
+        "ok": false,
+        "why": "To be honest."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u33l4"
+  }
+ ]
+}

@@ -1,0 +1,505 @@
+{
+ "id": "u36",
+ "title": "B2 mock exam",
+ "chapter": {
+  "kicker": "Season 3, Chapter 8",
+  "title": "Day Two Thousand",
+  "paragraphs": [
+   {
+    "en": "The email arrives on a Monday. B2. Passed.",
+    "es": "El correo llega un lunes. B2. Aprobado."
+   },
+   {
+    "en": "Mafe calls Mike first. Then she calls her mother. Then she screams a little.",
+    "es": "Mafe llama primero a Mike. Luego a su mamá. Luego grita un poquito."
+   },
+   {
+    "en": "That night, she opens the app one more time. Day Zero seems so long ago.",
+    "es": "Esa noche abre la app una vez más. El Día Cero parece tan lejano."
+   },
+   {
+    "en": "She types her last sentence: \"I did it. Mafe al poder.\"",
+    "es": "Escribe su última frase: \"Lo logré. Mafe al poder\"."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What level does she pass?",
+    "options": [
+     "B1",
+     "B2",
+     "C2"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who does she call first?",
+    "options": [
+     "Her mother",
+     "Mike",
+     "Priya"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does she type?",
+    "options": [
+     "I did it. Mafe al poder.",
+     "Goodbye",
+     "Help"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Interview at B2",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I thrive under pressure.",
+     "es": "Rindo bien bajo presión.",
+     "note": "thrive = prosper.",
+     "gap": "thrive",
+     "id": "u36-i-thrive-under-pressure"
+    },
+    {
+     "en": "I've successfully led a team of fifteen people.",
+     "es": "He liderado exitosamente un equipo de quince personas.",
+     "note": "Achievement.",
+     "gap": "led",
+     "id": "u36-i-ve-successfully-led"
+    },
+    {
+     "en": "One of my greatest achievements was reducing accidents by forty percent.",
+     "es": "Uno de mis mayores logros fue reducir los accidentes un cuarenta por ciento.",
+     "note": "Numbers impress.",
+     "gap": "achievements",
+     "id": "u36-one-of-my-greatest"
+    },
+    {
+     "en": "I'm currently looking for new challenges.",
+     "es": "Actualmente busco nuevos retos.",
+     "note": "currently = actualmente.",
+     "gap": "currently",
+     "id": "u36-i-m-currently-looking"
+    },
+    {
+     "en": "I'm particularly interested in this role because of its international scope.",
+     "es": "Me interesa especialmente este cargo por su alcance internacional.",
+     "note": "Motivation.",
+     "gap": "scope",
+     "id": "u36-i-m-particularly-interested"
+    },
+    {
+     "en": "Where do you see the company in five years?",
+     "es": "¿Dónde ve a la empresa en cinco años?",
+     "note": "Question for them.",
+     "gap": "see",
+     "id": "u36-where-do-you-see"
+    }
+   ],
+   "tip": {
+    "title": "False friend: actually",
+    "body": [
+     "actually = en realidad. Currently = actualmente."
+    ],
+    "examples": [
+     {
+      "en": "Actually, I'm Colombian.",
+      "es": "En realidad, soy colombiana."
+     },
+     {
+      "en": "I'm currently in Bogotá.",
+      "es": "Actualmente estoy en Bogotá."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Senior interview",
+    "setting": "An international company interviews you.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Tell me about your greatest achievement.",
+      "es": "Cuénteme su mayor logro."
+     },
+     {
+      "who": "Mafe",
+      "en": "One of my greatest achievements was reducing accidents by forty percent in two years.",
+      "es": "Uno de mis mayores logros fue reducir los accidentes un cuarenta por ciento en dos años.",
+      "choices": [
+       {
+        "en": "One of my greatest achievements was reducing accidents by forty percent in two years.",
+        "ok": true,
+        "why": "Specific with numbers."
+       },
+       {
+        "en": "I reduced accidents. Many.",
+        "ok": false,
+        "why": "Add numbers and time."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Why this role?",
+      "es": "¿Por qué este cargo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm particularly interested in it because of its international scope. Actually, I've worked with teams in three countries.",
+      "es": "Me interesa especialmente por su alcance internacional. De hecho, he trabajado con equipos en tres países.",
+      "choices": [
+       {
+        "en": "I'm particularly interested in it because of its international scope. Actually, I've worked with teams in three countries.",
+        "ok": true,
+        "why": "Motivation + evidence."
+       },
+       {
+        "en": "Actually I am in Bogotá working.",
+        "ok": false,
+        "why": "currently, not actually."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u36l1"
+  },
+  {
+   "title": "Complex situations",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Had I known, I would have acted differently.",
+     "es": "De haberlo sabido, habría actuado distinto.",
+     "note": "Inverted conditional.",
+     "gap": "known",
+     "id": "u36-had-i-known-i"
+    },
+    {
+     "en": "I'm torn between the two options.",
+     "es": "Estoy dividida entre las dos opciones.",
+     "note": "torn between.",
+     "gap": "torn",
+     "id": "u36-i-m-torn-between"
+    },
+    {
+     "en": "It's a double-edged sword.",
+     "es": "Es un arma de doble filo.",
+     "note": "Idiom.",
+     "gap": "sword",
+     "id": "u36-it-s-a-double"
+    },
+    {
+     "en": "We need to weigh the pros and cons.",
+     "es": "Necesitamos sopesar los pros y contras.",
+     "note": "weigh.",
+     "gap": "weigh",
+     "id": "u36-we-need-to-weigh"
+    },
+    {
+     "en": "There's no easy answer.",
+     "es": "No hay una respuesta fácil.",
+     "note": "Honest.",
+     "gap": "easy",
+     "id": "u36-there-s-no-easy"
+    },
+    {
+     "en": "Ultimately, it's a matter of priorities.",
+     "es": "En última instancia, es cuestión de prioridades.",
+     "note": "ultimately.",
+     "gap": "Ultimately",
+     "id": "u36-ultimately-it-s-a"
+    }
+   ],
+   "tip": {
+    "title": "Ultimately vs finally",
+    "body": [
+     "ultimately = en el fondo / en última instancia. finally = por fin / al final de una secuencia."
+    ],
+    "examples": [
+     {
+      "en": "Ultimately, it's your choice.",
+      "es": "En última instancia, es tu decisión."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Ethical dilemma",
+    "setting": "The examiner gives a dilemma.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "Should a company report a small accident if it damages its reputation?",
+      "es": "¿Debería una empresa reportar un accidente menor si daña su reputación?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There's no easy answer, but we need to weigh the pros and cons.",
+      "es": "No hay respuesta fácil, pero hay que sopesar pros y contras.",
+      "choices": [
+       {
+        "en": "There's no easy answer, but we need to weigh the pros and cons.",
+        "ok": true,
+        "why": "Mature start."
+       },
+       {
+        "en": "Yes, of course, easy.",
+        "ok": false,
+        "why": "B2 shows nuance."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "And your conclusion?",
+      "es": "¿Y su conclusión?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Ultimately, it's a matter of trust. Hiding it is a double-edged sword.",
+      "es": "En última instancia, es cuestión de confianza. Ocultarlo es un arma de doble filo.",
+      "choices": [
+       {
+        "en": "Ultimately, it's a matter of trust. Hiding it is a double-edged sword.",
+        "ok": true,
+        "why": "Strong conclusion."
+       },
+       {
+        "en": "Finally, it's a matter of trust.",
+        "ok": false,
+        "why": "Ultimately (in the end)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u36l2"
+  },
+  {
+   "title": "Error check",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've been living here since 2020.",
+     "es": "Vivo aquí desde 2020.",
+     "note": "since + point in time.",
+     "gap": "since",
+     "id": "u36-i-ve-been-living"
+    },
+    {
+     "en": "The information is very useful.",
+     "es": "La información es muy útil.",
+     "note": "information is uncountable.",
+     "gap": "information",
+     "id": "u36-the-information-is-very"
+    },
+    {
+     "en": "She explained the problem to me.",
+     "es": "Ella me explicó el problema.",
+     "note": "explain something to someone.",
+     "gap": "explained",
+     "id": "u36-she-explained-the-problem"
+    },
+    {
+     "en": "I'm looking forward to meeting you.",
+     "es": "Espero con gusto conocerte.",
+     "note": "to + -ing.",
+     "gap": "meeting",
+     "id": "u36-i-m-looking-forward"
+    },
+    {
+     "en": "It depends on the budget.",
+     "es": "Depende del presupuesto.",
+     "note": "depend on.",
+     "gap": "depends",
+     "id": "u36-it-depends-on-the"
+    },
+    {
+     "en": "I'm married to a wonderful person.",
+     "es": "Estoy casada con una persona maravillosa.",
+     "note": "married to.",
+     "gap": "married",
+     "id": "u36-i-m-married-to"
+    }
+   ],
+   "tip": {
+    "title": "Classic Spanish-speaker errors",
+    "body": [
+     "depend on (not of), married to (not with), explain to me (not explain me), informations ✗."
+    ],
+    "examples": [
+     {
+      "en": "It depends on you.",
+      "es": "Depende de ti."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Spot the mistake",
+    "setting": "Mike gives you sentences to correct.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Correct this: 'It depends of the budget.'",
+      "es": "Corrige: 'It depends of the budget.'"
+     },
+     {
+      "who": "Mafe",
+      "en": "It depends on the budget.",
+      "es": "Depende del presupuesto.",
+      "choices": [
+       {
+        "en": "It depends on the budget.",
+        "ok": true,
+        "why": "depend on."
+       },
+       {
+        "en": "It depend of the budget.",
+        "ok": false,
+        "why": "depends on."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And: 'Explain me the problem.'",
+      "es": "Y: 'Explain me the problem.'"
+     },
+     {
+      "who": "Mafe",
+      "en": "Explain the problem to me.",
+      "es": "Explícame el problema.",
+      "choices": [
+       {
+        "en": "Explain the problem to me.",
+        "ok": true,
+        "why": "explain something to someone."
+       },
+       {
+        "en": "Explain to me me the problem.",
+        "ok": false,
+        "why": "Explain the problem to me."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u36l3"
+  },
+  {
+   "title": "Final review",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I can express myself with confidence.",
+     "es": "Puedo expresarme con confianza.",
+     "note": "Self-assessment.",
+     "gap": "confidence",
+     "id": "u36-i-can-express-myself"
+    },
+    {
+     "en": "I can follow most conversations without subtitles.",
+     "es": "Puedo seguir la mayoría de conversaciones sin subtítulos.",
+     "note": "Listening.",
+     "gap": "follow",
+     "id": "u36-i-can-follow-most"
+    },
+    {
+     "en": "I can write a formal report in English.",
+     "es": "Puedo escribir un reporte formal en inglés.",
+     "note": "Writing.",
+     "gap": "formal",
+     "id": "u36-i-can-write-a"
+    },
+    {
+     "en": "I can handle difficult questions.",
+     "es": "Puedo manejar preguntas difíciles.",
+     "note": "handle.",
+     "gap": "handle",
+     "id": "u36-i-can-handle-difficult"
+    },
+    {
+     "en": "I still make mistakes, and that's OK.",
+     "es": "Todavía cometo errores, y está bien.",
+     "note": "Growth mindset.",
+     "gap": "mistakes",
+     "id": "u36-i-still-make-mistakes"
+    },
+    {
+     "en": "Learning a language never really ends.",
+     "es": "Aprender un idioma nunca termina realmente.",
+     "note": "Final thought.",
+     "gap": "ends",
+     "id": "u36-learning-a-language-never"
+    }
+   ],
+   "tip": {
+    "title": "Can-do",
+    "body": [
+     "B2 = you can interact with fluency and spontaneity, and explain your point of view on most topics."
+    ],
+    "examples": [
+     {
+      "en": "I can do it.",
+      "es": "Puedo hacerlo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The last conversation",
+    "setting": "Mike asks the final question.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "So, how do you feel about your English now?",
+      "es": "Entonces, ¿cómo te sientes con tu inglés ahora?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I can express myself with confidence. I still make mistakes, and that's OK.",
+      "es": "Puedo expresarme con confianza. Todavía me equivoco, y está bien.",
+      "choices": [
+       {
+        "en": "I can express myself with confidence. I still make mistakes, and that's OK.",
+        "ok": true,
+        "why": "Honest and confident."
+       },
+       {
+        "en": "I can express me with confidence.",
+        "ok": false,
+        "why": "express myself."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "What's next?",
+      "es": "¿Qué sigue?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Learning a language never really ends. Maybe C1!",
+      "es": "Aprender un idioma nunca termina realmente. ¡Quizás C1!",
+      "choices": [
+       {
+        "en": "Learning a language never really ends. Maybe C1!",
+        "ok": true,
+        "why": "Growth."
+       },
+       {
+        "en": "Learn a language never ends really.",
+        "ok": false,
+        "why": "Learning a language never really ends."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u36l4"
+  }
+ ]
+}

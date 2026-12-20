@@ -1,0 +1,498 @@
+{
+ "id": "u32",
+ "title": "Reports and formal writing",
+ "chapter": {
+  "kicker": "Season 3, Chapter 4",
+  "title": "The final report",
+  "paragraphs": [
+   {
+    "en": "The government asks Mafe for a full report on the South Station case.",
+    "es": "El gobierno le pide a Mafe un reporte completo del caso de la Estación Sur."
+   },
+   {
+    "en": "She writes it in formal English: findings, causes, recommendations.",
+    "es": "Lo escribe en inglés formal: hallazgos, causas, recomendaciones."
+   },
+   {
+    "en": "Her report is used to write a new national safety law.",
+    "es": "Su reporte se usa para redactar una nueva ley nacional de seguridad."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who asks for the report?",
+    "options": [
+     "The government",
+     "Her boss",
+     "Priya"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the report include?",
+    "options": [
+     "Findings, causes, recommendations",
+     "Photos only",
+     "A song"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the report used for?",
+    "options": [
+     "A new law",
+     "A movie",
+     "Nothing"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Formal register",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I am writing to request further information.",
+     "es": "Escribo para solicitar más información.",
+     "note": "request = ask (formal).",
+     "gap": "request",
+     "id": "u32-i-am-writing-to"
+    },
+    {
+     "en": "Please find attached the incident report.",
+     "es": "Adjunto encontrará el reporte del incidente.",
+     "note": "Formal email.",
+     "gap": "attached",
+     "id": "u32-please-find-attached-the"
+    },
+    {
+     "en": "We would be grateful if you could reply by Monday.",
+     "es": "Le agradeceríamos si pudiera responder antes del lunes.",
+     "note": "Very polite.",
+     "gap": "grateful",
+     "id": "u32-we-would-be-grateful"
+    },
+    {
+     "en": "Should you have any questions, do not hesitate to contact me.",
+     "es": "Si tiene alguna pregunta, no dude en contactarme.",
+     "note": "Should you = if you.",
+     "gap": "hesitate",
+     "id": "u32-should-you-have-any"
+    },
+    {
+     "en": "I look forward to hearing from you.",
+     "es": "Quedo atenta a su respuesta.",
+     "note": "Closing.",
+     "gap": "hearing",
+     "id": "u32-i-look-forward-to"
+    },
+    {
+     "en": "Yours sincerely,",
+     "es": "Atentamente,",
+     "note": "Formal sign-off.",
+     "gap": "sincerely",
+     "id": "u32-yours-sincerely"
+    }
+   ],
+   "tip": {
+    "title": "Formal vs informal",
+    "body": [
+     "ask → request, get → obtain, need → require, help → assist, start → commence."
+    ],
+    "examples": [
+     {
+      "en": "We require assistance.",
+      "es": "Requerimos asistencia."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Formal email",
+    "setting": "You write to the ministry.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "How do you start?",
+      "es": "¿Cómo empiezas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I am writing to request further information about the new regulation.",
+      "es": "Escribo para solicitar más información sobre la nueva norma.",
+      "choices": [
+       {
+        "en": "I am writing to request further information about the new regulation.",
+        "ok": true,
+        "why": "Formal opening."
+       },
+       {
+        "en": "Hi! I want more info about the regulation.",
+        "ok": false,
+        "why": "Too informal for a ministry."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "And the end?",
+      "es": "¿Y el final?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I look forward to hearing from you. Yours sincerely.",
+      "es": "Quedo atenta a su respuesta. Atentamente.",
+      "choices": [
+       {
+        "en": "I look forward to hearing from you. Yours sincerely.",
+        "ok": true,
+        "why": "Formal closing."
+       },
+       {
+        "en": "I look forward to hear from you.",
+        "ok": false,
+        "why": "look forward to + -ing."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u32l1"
+  },
+  {
+   "title": "Report language",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The aim of this report is to analyze the incident.",
+     "es": "El objetivo de este reporte es analizar el incidente.",
+     "note": "Introduction.",
+     "gap": "aim",
+     "id": "u32-the-aim-of-this"
+    },
+    {
+     "en": "The findings suggest that training was insufficient.",
+     "es": "Los hallazgos sugieren que la capacitación fue insuficiente.",
+     "note": "findings.",
+     "gap": "findings",
+     "id": "u32-the-findings-suggest-that"
+    },
+    {
+     "en": "This was mainly due to a lack of maintenance.",
+     "es": "Esto se debió principalmente a la falta de mantenimiento.",
+     "note": "due to / lack of.",
+     "gap": "due",
+     "id": "u32-this-was-mainly-due"
+    },
+    {
+     "en": "It is recommended that all valves be inspected.",
+     "es": "Se recomienda que todas las válvulas sean inspeccionadas.",
+     "note": "Formal recommendation.",
+     "gap": "recommended",
+     "id": "u32-it-is-recommended-that"
+    },
+    {
+     "en": "A total of twelve workers were interviewed.",
+     "es": "Se entrevistó a un total de doce trabajadores.",
+     "note": "Passive + data.",
+     "gap": "interviewed",
+     "id": "u32-a-total-of-twelve"
+    },
+    {
+     "en": "Further research is needed.",
+     "es": "Se necesita más investigación.",
+     "note": "further.",
+     "gap": "Further",
+     "id": "u32-further-research-is-needed"
+    }
+   ],
+   "tip": {
+    "title": "Report structure",
+    "body": [
+     "Introduction (aim) → Findings → Causes → Recommendations → Conclusion."
+    ],
+    "examples": [
+     {
+      "en": "The aim of this report is to...",
+      "es": "El objetivo de este reporte es..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Draft review",
+    "setting": "Mike checks your report.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Why did the pump fail?",
+      "es": "¿Por qué falló la bomba?"
+     },
+     {
+      "who": "Mafe",
+      "en": "This was mainly due to a lack of maintenance.",
+      "es": "Se debió principalmente a falta de mantenimiento.",
+      "choices": [
+       {
+        "en": "This was mainly due to a lack of maintenance.",
+        "ok": true,
+        "why": "Formal cause."
+       },
+       {
+        "en": "It was because of no maintenance mostly.",
+        "ok": false,
+        "why": "mainly due to a lack of."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And what do you recommend?",
+      "es": "¿Y qué recomiendas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It is recommended that all valves be inspected monthly.",
+      "es": "Se recomienda que todas las válvulas se inspeccionen mensualmente.",
+      "choices": [
+       {
+        "en": "It is recommended that all valves be inspected monthly.",
+        "ok": true,
+        "why": "Formal."
+       },
+       {
+        "en": "We recommend inspect valves.",
+        "ok": false,
+        "why": "It is recommended that... be inspected."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u32l2"
+  },
+  {
+   "title": "Cause and effect",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "As a consequence, production stopped.",
+     "es": "Como consecuencia, la producción se detuvo.",
+     "note": "consequence.",
+     "gap": "consequence",
+     "id": "u32-as-a-consequence-production"
+    },
+    {
+     "en": "The delay led to higher costs.",
+     "es": "El retraso llevó a costos más altos.",
+     "note": "lead to → led to.",
+     "gap": "led",
+     "id": "u32-the-delay-led-to"
+    },
+    {
+     "en": "Poor lighting resulted in several falls.",
+     "es": "La mala iluminación resultó en varias caídas.",
+     "note": "result in.",
+     "gap": "resulted",
+     "id": "u32-poor-lighting-resulted-in"
+    },
+    {
+     "en": "The accident was caused by human error.",
+     "es": "El accidente fue causado por error humano.",
+     "note": "caused by.",
+     "gap": "caused",
+     "id": "u32-the-accident-was-caused"
+    },
+    {
+     "en": "Owing to the storm, the inspection was postponed.",
+     "es": "Debido a la tormenta, se aplazó la inspección.",
+     "note": "owing to.",
+     "gap": "Owing",
+     "id": "u32-owing-to-the-storm"
+    },
+    {
+     "en": "Consequently, we changed the procedure.",
+     "es": "Por consiguiente, cambiamos el procedimiento.",
+     "note": "consequently.",
+     "gap": "Consequently",
+     "id": "u32-consequently-we-changed-the"
+    }
+   ],
+   "tip": {
+    "title": "Result in vs result from",
+    "body": [
+     "Cause result in effect: Fatigue resulted in errors.",
+     "Effect result from cause: Errors resulted from fatigue."
+    ],
+    "examples": [
+     {
+      "en": "Delays resulted in losses.",
+      "es": "Los retrasos causaron pérdidas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Root cause analysis",
+    "setting": "You present causes.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "What caused the falls?",
+      "es": "¿Qué causó las caídas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Poor lighting resulted in several falls. Consequently, we installed new lights.",
+      "es": "La mala iluminación resultó en varias caídas. Por consiguiente, instalamos luces nuevas.",
+      "choices": [
+       {
+        "en": "Poor lighting resulted in several falls. Consequently, we installed new lights.",
+        "ok": true,
+        "why": "Cause → effect."
+       },
+       {
+        "en": "Poor lighting resulted from several falls.",
+        "ok": false,
+        "why": "resulted in (cause → effect)."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "And the delay?",
+      "es": "¿Y el retraso?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Owing to the storm, the inspection was postponed.",
+      "es": "Debido a la tormenta, se aplazó la inspección.",
+      "choices": [
+       {
+        "en": "Owing to the storm, the inspection was postponed.",
+        "ok": true,
+        "why": "Formal."
+       },
+       {
+        "en": "Owing the storm, the inspection postponed.",
+        "ok": false,
+        "why": "Owing to... was postponed."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u32l3"
+  },
+  {
+   "title": "Summarizing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "In short, the system works.",
+     "es": "En resumen, el sistema funciona.",
+     "note": "In short.",
+     "gap": "short",
+     "id": "u32-in-short-the-system"
+    },
+    {
+     "en": "The main point is that we need more staff.",
+     "es": "El punto principal es que necesitamos más personal.",
+     "note": "Main point.",
+     "gap": "main",
+     "id": "u32-the-main-point-is"
+    },
+    {
+     "en": "Overall, the results were positive.",
+     "es": "En general, los resultados fueron positivos.",
+     "note": "Overall.",
+     "gap": "Overall",
+     "id": "u32-overall-the-results-were"
+    },
+    {
+     "en": "Briefly, there are three problems.",
+     "es": "Brevemente, hay tres problemas.",
+     "note": "Briefly.",
+     "gap": "Briefly",
+     "id": "u32-briefly-there-are-three"
+    },
+    {
+     "en": "To put it simply, prevention saves lives.",
+     "es": "En pocas palabras, prevenir salva vidas.",
+     "note": "To put it simply.",
+     "gap": "simply",
+     "id": "u32-to-put-it-simply"
+    },
+    {
+     "en": "The bottom line is that we must act now.",
+     "es": "Lo esencial es que debemos actuar ya.",
+     "note": "bottom line.",
+     "gap": "bottom",
+     "id": "u32-the-bottom-line-is"
+    }
+   ],
+   "tip": {
+    "title": "Summary words",
+    "body": [
+     "In short, overall, to sum up, the bottom line is, to put it simply."
+    ],
+    "examples": [
+     {
+      "en": "Overall, it was a success.",
+      "es": "En general fue un éxito."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Elevator summary",
+    "setting": "The CEO has one minute.",
+    "lines": [
+     {
+      "who": "CEO",
+      "en": "I have one minute. What's the report about?",
+      "es": "Tengo un minuto. ¿De qué trata el reporte?"
+     },
+     {
+      "who": "Mafe",
+      "en": "In short, the accident was caused by poor maintenance. The bottom line is that we must act now.",
+      "es": "En resumen, el accidente fue causado por mal mantenimiento. Lo esencial es que debemos actuar ya.",
+      "choices": [
+       {
+        "en": "In short, the accident was caused by poor maintenance. The bottom line is that we must act now.",
+        "ok": true,
+        "why": "Clear summary."
+       },
+       {
+        "en": "Well, so, first of all, let me tell you everything from the beginning...",
+        "ok": false,
+        "why": "Too long for one minute."
+       }
+      ]
+     },
+     {
+      "who": "CEO",
+      "en": "What do you need?",
+      "es": "¿Qué necesita?"
+     },
+     {
+      "who": "Mafe",
+      "en": "To put it simply, more inspectors.",
+      "es": "En pocas palabras, más inspectores.",
+      "choices": [
+       {
+        "en": "To put it simply, more inspectors.",
+        "ok": true,
+        "why": "Direct."
+       },
+       {
+        "en": "To put simply, more inspectors.",
+        "ok": false,
+        "why": "To put it simply."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u32l4"
+  }
+ ]
+}

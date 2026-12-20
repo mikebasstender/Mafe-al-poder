@@ -1,0 +1,492 @@
+{
+ "id": "u31",
+ "title": "Leadership and difficult conversations",
+ "chapter": {
+  "kicker": "Season 3, Chapter 3",
+  "title": "The hard talk",
+  "paragraphs": [
+   {
+    "en": "One of Mafe's supervisors, Ray, keeps ignoring the safety checks.",
+    "es": "Uno de los supervisores de Mafe, Ray, sigue ignorando las revisiones de seguridad."
+   },
+   {
+    "en": "Mafe could shout. Instead, she invites him for coffee.",
+    "es": "Mafe podría gritar. En lugar de eso, lo invita a un café."
+   },
+   {
+    "en": "\"Help me understand what's going on,\" she says. Ray is quiet. Then he tells her about his problems at home.",
+    "es": "\"Ayúdame a entender qué está pasando\", dice. Ray se queda callado. Luego le cuenta sus problemas en casa."
+   },
+   {
+    "en": "They agree on a plan. Ray leaves the café with a small smile.",
+    "es": "Acuerdan un plan. Ray sale del café con una pequeña sonrisa."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is Ray's problem at work?",
+    "options": [
+     "He's late",
+     "He ignores safety checks",
+     "He's rude"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Mafe do?",
+    "options": [
+     "Shouts",
+     "Invites him for coffee",
+     "Fires him"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does it end?",
+    "options": [
+     "With a plan",
+     "With a fight",
+     "With a resignation"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Giving feedback",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Can I give you some feedback?",
+     "es": "¿Te puedo dar retroalimentación?",
+     "note": "Ask first.",
+     "gap": "feedback",
+     "id": "u31-can-i-give-you"
+    },
+    {
+     "en": "I've noticed that the checks aren't being done.",
+     "es": "He notado que no se están haciendo las revisiones.",
+     "note": "Fact, not blame.",
+     "gap": "noticed",
+     "id": "u31-i-ve-noticed-that"
+    },
+    {
+     "en": "Help me understand what's going on.",
+     "es": "Ayúdame a entender qué está pasando.",
+     "note": "Open, curious.",
+     "gap": "understand",
+     "id": "u31-help-me-understand-what"
+    },
+    {
+     "en": "The impact is that the team is at risk.",
+     "es": "El impacto es que el equipo está en riesgo.",
+     "note": "Explain impact.",
+     "gap": "impact",
+     "id": "u31-the-impact-is-that"
+    },
+    {
+     "en": "What could you do differently?",
+     "es": "¿Qué podrías hacer diferente?",
+     "note": "Coaching question.",
+     "gap": "differently",
+     "id": "u31-what-could-you-do"
+    },
+    {
+     "en": "I really appreciate your effort on this.",
+     "es": "Aprecio mucho tu esfuerzo en esto.",
+     "note": "Positive feedback.",
+     "gap": "effort",
+     "id": "u31-i-really-appreciate-your"
+    }
+   ],
+   "tip": {
+    "title": "Feedback model",
+    "body": [
+     "Situation → behavior → impact → next step. Describe facts, not personality."
+    ],
+    "examples": [
+     {
+      "en": "In yesterday's meeting, you interrupted twice.",
+      "es": "En la reunión de ayer interrumpiste dos veces."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Talk with Ray",
+    "setting": "A difficult conversation.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Ray, can I give you some feedback? I've noticed that the checks aren't being done.",
+      "es": "Ray, ¿te puedo dar retroalimentación? He notado que no se están haciendo las revisiones.",
+      "choices": [
+       {
+        "en": "Ray, can I give you some feedback? I've noticed that the checks aren't being done.",
+        "ok": true,
+        "why": "Fact-based."
+       },
+       {
+        "en": "Ray, you are lazy and you don't do the checks.",
+        "ok": false,
+        "why": "Describe behavior, not personality."
+       }
+      ]
+     },
+     {
+      "who": "Ray",
+      "en": "I know. I've been distracted.",
+      "es": "Lo sé. He estado distraído."
+     },
+     {
+      "who": "Mafe",
+      "en": "Help me understand what's going on.",
+      "es": "Ayúdame a entender qué está pasando.",
+      "choices": [
+       {
+        "en": "Help me understand what's going on.",
+        "ok": true,
+        "why": "Curious."
+       },
+       {
+        "en": "Explain me what's going on.",
+        "ok": false,
+        "why": "Help me understand."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u31l1"
+  },
+  {
+   "title": "Motivating a team",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I want to acknowledge everyone's hard work.",
+     "es": "Quiero reconocer el trabajo de todos.",
+     "note": "acknowledge.",
+     "gap": "acknowledge",
+     "id": "u31-i-want-to-acknowledge"
+    },
+    {
+     "en": "We're in this together.",
+     "es": "Estamos juntos en esto.",
+     "note": "Unity.",
+     "gap": "together",
+     "id": "u31-we-re-in-this"
+    },
+    {
+     "en": "I have full confidence in this team.",
+     "es": "Tengo plena confianza en este equipo.",
+     "note": "confidence.",
+     "gap": "confidence",
+     "id": "u31-i-have-full-confidence"
+    },
+    {
+     "en": "Let's keep up the good work.",
+     "es": "Sigamos con el buen trabajo.",
+     "note": "keep up.",
+     "gap": "keep",
+     "id": "u31-let-s-keep-up"
+    },
+    {
+     "en": "Your ideas made a real difference.",
+     "es": "Sus ideas hicieron una verdadera diferencia.",
+     "note": "make a difference.",
+     "gap": "difference",
+     "id": "u31-your-ideas-made-a"
+    },
+    {
+     "en": "What do you need from me?",
+     "es": "¿Qué necesitan de mí?",
+     "note": "Servant leadership.",
+     "gap": "need",
+     "id": "u31-what-do-you-need"
+    }
+   ],
+   "tip": {
+    "title": "Make vs do",
+    "body": [
+     "make: a difference, a decision, a mistake, progress.",
+     "do: your best, a job, research, business."
+    ],
+    "examples": [
+     {
+      "en": "We made a decision.",
+      "es": "Tomamos una decisión."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Monday meeting",
+    "setting": "The team is tired.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Everyone's exhausted after the audit.",
+      "es": "Todos están agotados después de la auditoría."
+     },
+     {
+      "who": "Mafe",
+      "en": "I want to acknowledge everyone's hard work. Your ideas made a real difference.",
+      "es": "Quiero reconocer el trabajo de todos. Sus ideas hicieron una diferencia real.",
+      "choices": [
+       {
+        "en": "I want to acknowledge everyone's hard work. Your ideas made a real difference.",
+        "ok": true,
+        "why": "Recognition."
+       },
+       {
+        "en": "Your ideas did a real difference.",
+        "ok": false,
+        "why": "made a difference."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Thanks. That means a lot.",
+      "es": "Gracias. Significa mucho."
+     },
+     {
+      "who": "Mafe",
+      "en": "What do you need from me this week?",
+      "es": "¿Qué necesitan de mí esta semana?",
+      "choices": [
+       {
+        "en": "What do you need from me this week?",
+        "ok": true,
+        "why": "Supportive."
+       },
+       {
+        "en": "What you need of me?",
+        "ok": false,
+        "why": "What do you need from me?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u31l2"
+  },
+  {
+   "title": "Managing conflict",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let's try to find a solution together.",
+     "es": "Intentemos encontrar una solución juntos.",
+     "note": "Collaborative.",
+     "gap": "solution",
+     "id": "u31-let-s-try-to"
+    },
+    {
+     "en": "I understand why you're frustrated.",
+     "es": "Entiendo por qué estás frustrado.",
+     "note": "Empathy.",
+     "gap": "frustrated",
+     "id": "u31-i-understand-why-you"
+    },
+    {
+     "en": "Let's focus on the facts.",
+     "es": "Enfoquémonos en los hechos.",
+     "note": "Calm.",
+     "gap": "facts",
+     "id": "u31-let-s-focus-on"
+    },
+    {
+     "en": "Both of you have a point.",
+     "es": "Ambos tienen razón en algo.",
+     "note": "Neutral.",
+     "gap": "Both",
+     "id": "u31-both-of-you-have"
+    },
+    {
+     "en": "Can we agree on the next steps?",
+     "es": "¿Podemos acordar los próximos pasos?",
+     "note": "Close.",
+     "gap": "steps",
+     "id": "u31-can-we-agree-on"
+    },
+    {
+     "en": "Let's take a step back.",
+     "es": "Tomemos distancia un momento.",
+     "note": "Pause.",
+     "gap": "step",
+     "id": "u31-let-s-take-a"
+    }
+   ],
+   "tip": {
+    "title": "Stay neutral",
+    "body": [
+     "Empathize, focus on facts, find common ground: I understand... Let's focus on... Both of you..."
+    ],
+    "examples": [
+     {
+      "en": "Let's take a step back.",
+      "es": "Tomemos distancia."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Two supervisors fight",
+    "setting": "Ray and Tom disagree.",
+    "lines": [
+     {
+      "who": "Ray",
+      "en": "Tom always changes the schedule!",
+      "es": "¡Tom siempre cambia el horario!"
+     },
+     {
+      "who": "Mafe",
+      "en": "I understand why you're frustrated. Let's take a step back and focus on the facts.",
+      "es": "Entiendo tu frustración. Tomemos distancia y enfoquémonos en los hechos.",
+      "choices": [
+       {
+        "en": "I understand why you're frustrated. Let's take a step back and focus on the facts.",
+        "ok": true,
+        "why": "Calm."
+       },
+       {
+        "en": "Calm down, Ray!",
+        "ok": false,
+        "why": "Telling someone to calm down rarely works."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "I had no choice.",
+      "es": "No tenía opción."
+     },
+     {
+      "who": "Mafe",
+      "en": "Both of you have a point. Can we agree on the next steps?",
+      "es": "Ambos tienen razón en algo. ¿Podemos acordar próximos pasos?",
+      "choices": [
+       {
+        "en": "Both of you have a point. Can we agree on the next steps?",
+        "ok": true,
+        "why": "Neutral."
+       },
+       {
+        "en": "Both of you has a point.",
+        "ok": false,
+        "why": "Both of you have."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u31l3"
+  },
+  {
+   "title": "Delegating",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'd like you to take the lead on this.",
+     "es": "Me gustaría que lideraras esto.",
+     "note": "take the lead.",
+     "gap": "lead",
+     "id": "u31-i-d-like-you"
+    },
+    {
+     "en": "You're the best person for this task.",
+     "es": "Eres la mejor persona para esta tarea.",
+     "note": "Confidence.",
+     "gap": "person",
+     "id": "u31-you-re-the-best"
+    },
+    {
+     "en": "Let me know if you need any support.",
+     "es": "Avísame si necesitas apoyo.",
+     "note": "support.",
+     "gap": "support",
+     "id": "u31-let-me-know-if"
+    },
+    {
+     "en": "The deadline is the end of the month.",
+     "es": "La fecha límite es fin de mes.",
+     "note": "Clear.",
+     "gap": "deadline",
+     "id": "u31-the-deadline-is-the"
+    },
+    {
+     "en": "Keep me in the loop.",
+     "es": "Mantenme al tanto.",
+     "note": "in the loop = informada.",
+     "gap": "loop",
+     "id": "u31-keep-me-in-the"
+    },
+    {
+     "en": "I trust your judgment.",
+     "es": "Confío en tu criterio.",
+     "note": "judgment.",
+     "gap": "judgment",
+     "id": "u31-i-trust-your-judgment"
+    }
+   ],
+   "tip": {
+    "title": "Want / would like + someone + to",
+    "body": [
+     "I'd like you to lead. (Me gustaría que lideraras.) Not: I'd like that you lead."
+    ],
+    "examples": [
+     {
+      "en": "I want you to call him.",
+      "es": "Quiero que lo llames."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "New project",
+    "setting": "You give Priya a project.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Priya, I'd like you to take the lead on the training program.",
+      "es": "Priya, me gustaría que lideraras el programa de capacitación.",
+      "choices": [
+       {
+        "en": "Priya, I'd like you to take the lead on the training program.",
+        "ok": true,
+        "why": "want + someone + to."
+       },
+       {
+        "en": "Priya, I'd like that you take the lead.",
+        "ok": false,
+        "why": "I'd like you to."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Really? Thanks!",
+      "es": "¿En serio? ¡Gracias!"
+     },
+     {
+      "who": "Mafe",
+      "en": "I trust your judgment. Just keep me in the loop.",
+      "es": "Confío en tu criterio. Solo mantenme al tanto.",
+      "choices": [
+       {
+        "en": "I trust your judgment. Just keep me in the loop.",
+        "ok": true,
+        "why": "Trust + update."
+       },
+       {
+        "en": "I trust your judgment. Keep me in the look.",
+        "ok": false,
+        "why": "in the loop."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u31l4"
+  }
+ ]
+}

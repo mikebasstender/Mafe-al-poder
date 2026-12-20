@@ -1,0 +1,497 @@
+{
+ "id": "u23",
+ "title": "Telling stories",
+ "chapter": {
+  "kicker": "Season 2, Chapter 3",
+  "title": "South Station",
+  "paragraphs": [
+   {
+    "en": "When Mafe arrived, the wind was blowing and the lights were flickering.",
+    "es": "Cuando Mafe llegó, el viento soplaba y las luces parpadeaban."
+   },
+   {
+    "en": "A man was waiting at the door. He was holding a shovel.",
+    "es": "Un hombre esperaba en la puerta. Sostenía una pala."
+   },
+   {
+    "en": "\"We were cleaning the snow,\" he said. But there was no snow on the shovel.",
+    "es": "\"Estábamos limpiando la nieve\", dijo. Pero no había nieve en la pala."
+   },
+   {
+    "en": "While he was talking, Mafe noticed a red light inside.",
+    "es": "Mientras él hablaba, Mafe notó una luz roja adentro."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What was the weather like?",
+    "options": [
+     "Sunny",
+     "Windy",
+     "Hot"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the man holding?",
+    "options": [
+     "A radio",
+     "A shovel",
+     "A box"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Mafe notice?",
+    "options": [
+     "A red light",
+     "A helicopter",
+     "A dog"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Past continuous",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I was working when the alarm went off.",
+     "es": "Estaba trabajando cuando sonó la alarma.",
+     "note": "was + -ing (long action) + past simple (short action).",
+     "gap": "working",
+     "id": "u23-i-was-working-when"
+    },
+    {
+     "en": "They were having lunch at the time.",
+     "es": "Estaban almorzando en ese momento.",
+     "note": "at the time.",
+     "gap": "having",
+     "id": "u23-they-were-having-lunch"
+    },
+    {
+     "en": "What were you doing at 3 p.m.?",
+     "es": "¿Qué estabas haciendo a las 3 p.m.?",
+     "note": "Question.",
+     "gap": "doing",
+     "id": "u23-what-were-you-doing"
+    },
+    {
+     "en": "While I was driving, it started to snow.",
+     "es": "Mientras manejaba, empezó a nevar.",
+     "note": "While + past continuous.",
+     "gap": "While",
+     "id": "u23-while-i-was-driving"
+    },
+    {
+     "en": "He wasn't wearing his helmet.",
+     "es": "No llevaba puesto el casco.",
+     "note": "Negative.",
+     "gap": "wearing",
+     "id": "u23-he-wasn-t-wearing"
+    },
+    {
+     "en": "The machine was making a strange noise.",
+     "es": "La máquina hacía un ruido extraño.",
+     "note": "Description.",
+     "gap": "strange",
+     "id": "u23-the-machine-was-making"
+    }
+   ],
+   "tip": {
+    "title": "Past continuous",
+    "body": [
+     "was/were + -ing: background action in the past.",
+     "Interrupted by a short action in past simple: I was sleeping when the phone rang."
+    ],
+    "examples": [
+     {
+      "en": "I was reading when he called.",
+      "es": "Estaba leyendo cuando él llamó."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Investigation",
+    "setting": "You interview a worker.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "What were you doing when the accident happened?",
+      "es": "¿Qué estabas haciendo cuando ocurrió el accidente?",
+      "choices": [
+       {
+        "en": "What were you doing when the accident happened?",
+        "ok": true,
+        "why": "Past continuous + past simple."
+       },
+       {
+        "en": "What did you doing when...?",
+        "ok": false,
+        "why": "What were you doing."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "I was checking the pumps.",
+      "es": "Estaba revisando las bombas."
+     },
+     {
+      "who": "Mafe",
+      "en": "Was anyone else working there?",
+      "es": "¿Alguien más estaba trabajando ahí?",
+      "choices": [
+       {
+        "en": "Was anyone else working there?",
+        "ok": true,
+        "why": "Correct question."
+       },
+       {
+        "en": "Were anyone else working?",
+        "ok": false,
+        "why": "anyone → was."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u23l1"
+  },
+  {
+   "title": "Storytelling words",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It all started on a Monday.",
+     "es": "Todo empezó un lunes.",
+     "note": "Story opening.",
+     "gap": "started",
+     "id": "u23-it-all-started-on"
+    },
+    {
+     "en": "Suddenly, the lights went out.",
+     "es": "De repente, se fue la luz.",
+     "note": "suddenly = de repente.",
+     "gap": "Suddenly",
+     "id": "u23-suddenly-the-lights-went"
+    },
+    {
+     "en": "At first, I didn't understand.",
+     "es": "Al principio no entendí.",
+     "note": "At first.",
+     "gap": "first",
+     "id": "u23-at-first-i-didn"
+    },
+    {
+     "en": "Eventually, we found the problem.",
+     "es": "Finalmente encontramos el problema.",
+     "note": "eventually = al final (no eventualmente).",
+     "gap": "Eventually",
+     "id": "u23-eventually-we-found-the"
+    },
+    {
+     "en": "Meanwhile, the team was waiting outside.",
+     "es": "Mientras tanto, el equipo esperaba afuera.",
+     "note": "meanwhile.",
+     "gap": "Meanwhile",
+     "id": "u23-meanwhile-the-team-was"
+    },
+    {
+     "en": "Luckily, nobody was hurt.",
+     "es": "Por suerte, nadie salió herido.",
+     "note": "luckily.",
+     "gap": "Luckily",
+     "id": "u23-luckily-nobody-was-hurt"
+    }
+   ],
+   "tip": {
+    "title": "False friend: eventually",
+    "body": [
+     "eventually = finalmente, al final. Not 'eventualmente'."
+    ],
+    "examples": [
+     {
+      "en": "Eventually it worked.",
+      "es": "Al final funcionó."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Tell the story",
+    "setting": "Your team asks about South Station.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "What happened there?",
+      "es": "¿Qué pasó allá?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It all started at night. Suddenly, the lights went out.",
+      "es": "Todo empezó de noche. De repente se fue la luz.",
+      "choices": [
+       {
+        "en": "It all started at night. Suddenly, the lights went out.",
+        "ok": true,
+        "why": "Story opening."
+       },
+       {
+        "en": "All started in the night. Sudden the lights went out.",
+        "ok": false,
+        "why": "It all started... Suddenly."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "And then?",
+      "es": "¿Y luego?"
+     },
+     {
+      "who": "Mafe",
+      "en": "At first, I didn't understand. Eventually, we found the problem.",
+      "es": "Al principio no entendí. Al final encontramos el problema.",
+      "choices": [
+       {
+        "en": "At first, I didn't understand. Eventually, we found the problem.",
+        "ok": true,
+        "why": "Story connectors."
+       },
+       {
+        "en": "At first, I didn't understood.",
+        "ok": false,
+        "why": "didn't understand."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u23l2"
+  },
+  {
+   "title": "Past perfect",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "When I arrived, they had already left.",
+     "es": "Cuando llegué, ya se habían ido.",
+     "note": "had + participle = earlier past.",
+     "gap": "already",
+     "id": "u23-when-i-arrived-they"
+    },
+    {
+     "en": "I realized I had forgotten my badge.",
+     "es": "Me di cuenta de que había olvidado mi carnet.",
+     "note": "realize = darse cuenta.",
+     "gap": "forgotten",
+     "id": "u23-i-realized-i-had"
+    },
+    {
+     "en": "The fire had started before the alarm rang.",
+     "es": "El fuego había empezado antes de que sonara la alarma.",
+     "note": "Order of events.",
+     "gap": "before",
+     "id": "u23-the-fire-had-started"
+    },
+    {
+     "en": "Nobody had checked the valve.",
+     "es": "Nadie había revisado la válvula.",
+     "note": "Root cause story.",
+     "gap": "checked",
+     "id": "u23-nobody-had-checked-the"
+    },
+    {
+     "en": "Had you seen him before?",
+     "es": "¿Lo habías visto antes?",
+     "note": "Question.",
+     "gap": "seen",
+     "id": "u23-had-you-seen-him"
+    },
+    {
+     "en": "By the time we got there, it was over.",
+     "es": "Para cuando llegamos, había terminado.",
+     "note": "By the time.",
+     "gap": "time",
+     "id": "u23-by-the-time-we"
+    }
+   ],
+   "tip": {
+    "title": "Past perfect",
+    "body": [
+     "had + past participle: an action before another past action."
+    ],
+    "examples": [
+     {
+      "en": "The train had left.",
+      "es": "El tren se había ido."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The root cause",
+    "setting": "The director asks what went wrong.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Why did the pump fail?",
+      "es": "¿Por qué falló la bomba?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Nobody had checked the valve for months.",
+      "es": "Nadie había revisado la válvula en meses.",
+      "choices": [
+       {
+        "en": "Nobody had checked the valve for months.",
+        "ok": true,
+        "why": "Past perfect for earlier cause."
+       },
+       {
+        "en": "Nobody has checked the valve for months.",
+        "ok": false,
+        "why": "Earlier past: had checked."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "When did you notice?",
+      "es": "¿Cuándo lo notaste?"
+     },
+     {
+      "who": "Mafe",
+      "en": "When I arrived, the fire had already started.",
+      "es": "Cuando llegué, el fuego ya había empezado.",
+      "choices": [
+       {
+        "en": "When I arrived, the fire had already started.",
+        "ok": true,
+        "why": "Two past moments."
+       },
+       {
+        "en": "When I arrived, the fire already started.",
+        "ok": false,
+        "why": "had already started."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u23l3"
+  },
+  {
+   "title": "Reacting to stories",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "No way!",
+     "es": "¡No puede ser!",
+     "note": "Surprise.",
+     "gap": "way",
+     "id": "u23-no-way"
+    },
+    {
+     "en": "That must have been scary.",
+     "es": "Eso debió ser aterrador.",
+     "note": "must have been = deduction about past.",
+     "gap": "scary",
+     "id": "u23-that-must-have-been"
+    },
+    {
+     "en": "What happened next?",
+     "es": "¿Qué pasó después?",
+     "note": "Keep the story going.",
+     "gap": "next",
+     "id": "u23-what-happened-next"
+    },
+    {
+     "en": "I can't believe it.",
+     "es": "No lo puedo creer.",
+     "note": "believe.",
+     "gap": "believe",
+     "id": "u23-i-can-t-believe"
+    },
+    {
+     "en": "That sounds terrible.",
+     "es": "Eso suena terrible.",
+     "note": "sounds + adjective.",
+     "gap": "sounds",
+     "id": "u23-that-sounds-terrible"
+    },
+    {
+     "en": "I'm glad you're OK.",
+     "es": "Me alegra que estés bien.",
+     "note": "glad = alegre.",
+     "gap": "glad",
+     "id": "u23-i-m-glad-you"
+    }
+   ],
+   "tip": {
+    "title": "Sounds + adjective",
+    "body": [
+     "That sounds great / terrible / interesting."
+    ],
+    "examples": [
+     {
+      "en": "That sounds fun.",
+      "es": "Suena divertido."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Coffee with Priya",
+    "setting": "Priya listens to your story.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "...and then the lights went out.",
+      "es": "...y entonces se fue la luz."
+     },
+     {
+      "who": "Mafe",
+      "en": "No way! That must have been scary.",
+      "es": "¡No puede ser! Debió ser aterrador.",
+      "choices": [
+       {
+        "en": "No way! That must have been scary.",
+        "ok": true,
+        "why": "Natural reactions."
+       },
+       {
+        "en": "No way! That must be scary yesterday.",
+        "ok": false,
+        "why": "must have been."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "It was!",
+      "es": "¡Lo fue!"
+     },
+     {
+      "who": "Mafe",
+      "en": "What happened next?",
+      "es": "¿Qué pasó después?",
+      "choices": [
+       {
+        "en": "What happened next?",
+        "ok": true,
+        "why": "Keep the story going."
+       },
+       {
+        "en": "What happened after next?",
+        "ok": false,
+        "why": "What happened next?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u23l4"
+  }
+ ]
+}

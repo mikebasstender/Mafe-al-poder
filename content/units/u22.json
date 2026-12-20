@@ -1,0 +1,510 @@
+{
+ "id": "u22",
+ "title": "Phone calls and emails",
+ "chapter": {
+  "kicker": "Season 2, Chapter 2",
+  "title": "The silent station",
+  "paragraphs": [
+   {
+    "en": "Mafe calls South Station. Nobody answers.",
+    "es": "Mafe llama a la Estación Sur. Nadie contesta."
+   },
+   {
+    "en": "She leaves a voicemail and sends an email marked urgent.",
+    "es": "Deja un mensaje de voz y envía un correo marcado como urgente."
+   },
+   {
+    "en": "Two hours later, a reply arrives: \"Everything is fine. Don't come.\"",
+    "es": "Dos horas después llega una respuesta: \"Todo está bien. No vengan.\""
+   },
+   {
+    "en": "Mafe reads it twice. The email has no signature. She books a flight.",
+    "es": "Mafe lo lee dos veces. El correo no tiene firma. Reserva un vuelo."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Does anybody answer the phone?",
+    "options": [
+     "Yes",
+     "No",
+     "Priya does"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the reply say?",
+    "options": [
+     "Help us",
+     "Don't come",
+     "Call later"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Mafe do?",
+    "options": [
+     "Ignores it",
+     "Books a flight",
+     "Calls the police"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Phone calls",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Hello, this is Mafe from the safety department.",
+     "es": "Hola, habla Mafe del departamento de seguridad.",
+     "note": "On the phone: this is, not I am.",
+     "gap": "this",
+     "id": "u22-hello-this-is-mafe"
+    },
+    {
+     "en": "Could I speak to the manager, please?",
+     "es": "¿Podría hablar con el gerente, por favor?",
+     "note": "speak to.",
+     "gap": "speak",
+     "id": "u22-could-i-speak-to"
+    },
+    {
+     "en": "I'm calling about the inspection.",
+     "es": "Llamo por la inspección.",
+     "note": "calling about.",
+     "gap": "calling",
+     "id": "u22-i-m-calling-about"
+    },
+    {
+     "en": "Could you put me through to the lab?",
+     "es": "¿Me podría comunicar con el laboratorio?",
+     "note": "put through = transfer a call.",
+     "gap": "through",
+     "id": "u22-could-you-put-me"
+    },
+    {
+     "en": "Can I leave a message?",
+     "es": "¿Puedo dejar un mensaje?",
+     "note": "leave a message.",
+     "gap": "message",
+     "id": "u22-can-i-leave-a"
+    },
+    {
+     "en": "I'll call back later.",
+     "es": "Llamaré más tarde.",
+     "note": "call back = devolver la llamada.",
+     "gap": "back",
+     "id": "u22-i-ll-call-back"
+    }
+   ],
+   "tip": {
+    "title": "Phone language",
+    "body": [
+     "This is Mafe (not I am Mafe). / Hold on, please (espere). / I'll call back."
+    ],
+    "examples": [
+     {
+      "en": "Hold on, please.",
+      "es": "Espere, por favor."
+     },
+     {
+      "en": "Speaking.",
+      "es": "Con ella habla."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Calling a supplier",
+    "setting": "You call to check an order.",
+    "lines": [
+     {
+      "who": "Receptionist",
+      "en": "Good morning, SafeCo.",
+      "es": "Buenos días, SafeCo."
+     },
+     {
+      "who": "Mafe",
+      "en": "Hello, this is Mafe from North Energy. I'm calling about our order.",
+      "es": "Hola, habla Mafe de North Energy. Llamo por nuestro pedido.",
+      "choices": [
+       {
+        "en": "Hello, this is Mafe from North Energy. I'm calling about our order.",
+        "ok": true,
+        "why": "Phone intro."
+       },
+       {
+        "en": "Hello, I am Mafe. I call for our order.",
+        "ok": false,
+        "why": "this is... I'm calling about."
+       }
+      ]
+     },
+     {
+      "who": "Receptionist",
+      "en": "The manager is not here.",
+      "es": "El gerente no está."
+     },
+     {
+      "who": "Mafe",
+      "en": "Can I leave a message? Or I'll call back later.",
+      "es": "¿Puedo dejar un mensaje? O llamo más tarde.",
+      "choices": [
+       {
+        "en": "Can I leave a message? Or I'll call back later.",
+        "ok": true,
+        "why": "Options."
+       },
+       {
+        "en": "Can I let a message?",
+        "ok": false,
+        "why": "leave a message."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u22l1"
+  },
+  {
+   "title": "Understanding calls",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Sorry, the line is bad.",
+     "es": "Perdón, la línea está mala.",
+     "note": "Common problem.",
+     "gap": "line",
+     "id": "u22-sorry-the-line-is"
+    },
+    {
+     "en": "You're breaking up.",
+     "es": "Se te corta la señal.",
+     "note": "break up = the call cuts.",
+     "gap": "breaking",
+     "id": "u22-you-re-breaking-up"
+    },
+    {
+     "en": "Could you spell that for me?",
+     "es": "¿Me lo podría deletrear?",
+     "note": "spell.",
+     "gap": "spell",
+     "id": "u22-could-you-spell-that"
+    },
+    {
+     "en": "Let me read that back to you.",
+     "es": "Déjeme repetírselo para confirmar.",
+     "note": "read back = repeat to confirm.",
+     "gap": "read",
+     "id": "u22-let-me-read-that"
+    },
+    {
+     "en": "Just to confirm, the meeting is on Tuesday.",
+     "es": "Solo para confirmar, la reunión es el martes.",
+     "note": "Just to confirm.",
+     "gap": "confirm",
+     "id": "u22-just-to-confirm-the"
+    },
+    {
+     "en": "Thanks for calling.",
+     "es": "Gracias por llamar.",
+     "note": "Closing.",
+     "gap": "calling",
+     "id": "u22-thanks-for-calling"
+    }
+   ],
+   "tip": {
+    "title": "Confirming information",
+    "body": [
+     "Just to confirm... / Let me read that back... / So, that's..."
+    ],
+    "examples": [
+     {
+      "en": "So, that's Tuesday at ten?",
+      "es": "¿Entonces es el martes a las diez?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Bad connection",
+    "setting": "A call from the field.",
+    "lines": [
+     {
+      "who": "Engineer",
+      "en": "The... is... broken... at...",
+      "es": "El... está... dañado... en..."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, you're breaking up. Could you repeat that?",
+      "es": "Perdón, se corta la señal. ¿Puede repetir?",
+      "choices": [
+       {
+        "en": "Sorry, you're breaking up. Could you repeat that?",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "Sorry, you're breaking. Repeat.",
+        "ok": false,
+        "why": "breaking up."
+       }
+      ]
+     },
+     {
+      "who": "Engineer",
+      "en": "The valve is broken at Station 3.",
+      "es": "La válvula está dañada en la Estación 3."
+     },
+     {
+      "who": "Mafe",
+      "en": "Just to confirm, the valve at Station 3 is broken?",
+      "es": "Solo para confirmar, ¿la válvula de la Estación 3 está dañada?",
+      "choices": [
+       {
+        "en": "Just to confirm, the valve at Station 3 is broken?",
+        "ok": true,
+        "why": "Confirming."
+       },
+       {
+        "en": "Just for confirm...",
+        "ok": false,
+        "why": "Just to confirm."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u22l2"
+  },
+  {
+   "title": "Professional emails",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm following up on my previous email.",
+     "es": "Hago seguimiento a mi correo anterior.",
+     "note": "follow up.",
+     "gap": "following",
+     "id": "u22-i-m-following-up"
+    },
+    {
+     "en": "Could you send me an update by Friday?",
+     "es": "¿Me podría enviar una actualización antes del viernes?",
+     "note": "by = no later than.",
+     "gap": "update",
+     "id": "u22-could-you-send-me"
+    },
+    {
+     "en": "Please note that the deadline has changed.",
+     "es": "Tenga en cuenta que la fecha límite cambió.",
+     "note": "Please note that.",
+     "gap": "note",
+     "id": "u22-please-note-that-the"
+    },
+    {
+     "en": "I apologize for the delay.",
+     "es": "Me disculpo por la demora.",
+     "note": "apologize for.",
+     "gap": "apologize",
+     "id": "u22-i-apologize-for-the"
+    },
+    {
+     "en": "I've copied Priya on this email.",
+     "es": "Copié a Priya en este correo.",
+     "note": "copy someone (CC).",
+     "gap": "copied",
+     "id": "u22-i-ve-copied-priya"
+    },
+    {
+     "en": "Let me know if anything is unclear.",
+     "es": "Avíseme si algo no está claro.",
+     "note": "unclear.",
+     "gap": "unclear",
+     "id": "u22-let-me-know-if"
+    }
+   ],
+   "tip": {
+    "title": "By vs until",
+    "body": [
+     "by Friday = no más tarde del viernes.",
+     "until Friday = hasta el viernes (continuo)."
+    ],
+    "examples": [
+     {
+      "en": "Send it by Monday.",
+      "es": "Envíalo a más tardar el lunes."
+     },
+     {
+      "en": "I'm here until five.",
+      "es": "Estoy aquí hasta las cinco."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Follow-up email",
+    "setting": "South Station doesn't answer.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "What will you write?",
+      "es": "¿Qué vas a escribir?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm following up on my previous email. Could you send me an update by Friday?",
+      "es": "Hago seguimiento a mi correo anterior. ¿Me podría enviar una actualización antes del viernes?",
+      "choices": [
+       {
+        "en": "I'm following up on my previous email. Could you send me an update by Friday?",
+        "ok": true,
+        "why": "Professional."
+       },
+       {
+        "en": "I'm following my previous email.",
+        "ok": false,
+        "why": "following up on."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Should I be copied?",
+      "es": "¿Me copias?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I've copied you on it.",
+      "es": "Sí, ya te copié.",
+      "choices": [
+       {
+        "en": "Yes, I've copied you on it.",
+        "ok": true,
+        "why": "Present perfect."
+       },
+       {
+        "en": "Yes, I copied you in it.",
+        "ok": false,
+        "why": "copied you on it."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u22l3"
+  },
+  {
+   "title": "Video calls",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Can everyone hear me?",
+     "es": "¿Todos me escuchan?",
+     "note": "Start of a video call.",
+     "gap": "hear",
+     "id": "u22-can-everyone-hear-me"
+    },
+    {
+     "en": "You're on mute.",
+     "es": "Estás en silencio.",
+     "note": "mute = micrófono apagado.",
+     "gap": "mute",
+     "id": "u22-you-re-on-mute"
+    },
+    {
+     "en": "Let me share my screen.",
+     "es": "Déjenme compartir mi pantalla.",
+     "note": "share screen.",
+     "gap": "screen",
+     "id": "u22-let-me-share-my"
+    },
+    {
+     "en": "Can you see my screen?",
+     "es": "¿Pueden ver mi pantalla?",
+     "note": "Check.",
+     "gap": "see",
+     "id": "u22-can-you-see-my"
+    },
+    {
+     "en": "Sorry, I lost you for a second.",
+     "es": "Perdón, te perdí un segundo.",
+     "note": "lose → lost.",
+     "gap": "lost",
+     "id": "u22-sorry-i-lost-you"
+    },
+    {
+     "en": "Let's wrap up.",
+     "es": "Cerremos.",
+     "note": "wrap up = terminar.",
+     "gap": "wrap",
+     "id": "u22-let-s-wrap-up"
+    }
+   ],
+   "tip": {
+    "title": "Video call phrases",
+    "body": [
+     "You're on mute. / Can you see my screen? / Let's wrap up."
+    ],
+    "examples": [
+     {
+      "en": "Let's wrap up.",
+      "es": "Terminemos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Video call with the base",
+    "setting": "You present on a video call.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Hello? Mafe?",
+      "es": "¿Hola? ¿Mafe?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Can everyone hear me? Let me share my screen.",
+      "es": "¿Todos me escuchan? Déjenme compartir mi pantalla.",
+      "choices": [
+       {
+        "en": "Can everyone hear me? Let me share my screen.",
+        "ok": true,
+        "why": "Smooth start."
+       },
+       {
+        "en": "Everyone hear me? I share my screen.",
+        "ok": false,
+        "why": "Can everyone hear me? Let me share..."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Mafe, you're on mute now.",
+      "es": "Mafe, ahora estás en silencio."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry! Can you hear me now?",
+      "es": "¡Perdón! ¿Ahora me escuchan?",
+      "choices": [
+       {
+        "en": "Sorry! Can you hear me now?",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "Sorry! You listen me now?",
+        "ok": false,
+        "why": "Can you hear me now?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u22l4"
+  }
+ ]
+}

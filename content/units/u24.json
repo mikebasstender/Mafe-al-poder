@@ -1,0 +1,507 @@
+{
+ "id": "u24",
+ "title": "Series and movies",
+ "chapter": {
+  "kicker": "Season 2, Chapter 4",
+  "title": "The recording",
+  "paragraphs": [
+   {
+    "en": "Mafe finds a video in the station's computer.",
+    "es": "Mafe encuentra un video en el computador de la estación."
+   },
+   {
+    "en": "In the video, the station manager is speaking quickly and looks nervous.",
+    "es": "En el video, el gerente de la estación habla rápido y se ve nervioso."
+   },
+   {
+    "en": "\"If anyone watches this, we have hidden the samples in the basement.\"",
+    "es": "\"Si alguien ve esto, escondimos las muestras en el sótano.\""
+   },
+   {
+    "en": "Mafe turns on the subtitles and watches it again, slowly.",
+    "es": "Mafe activa los subtítulos y lo vuelve a ver, despacio."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does Mafe find?",
+    "options": [
+     "A letter",
+     "A video",
+     "A map"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the manager look?",
+    "options": [
+     "Happy",
+     "Nervous",
+     "Tired"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where are the samples?",
+    "options": [
+     "In the basement",
+     "In the lab",
+     "In the car"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Talking about series",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm watching a new series.",
+     "es": "Estoy viendo una serie nueva.",
+     "note": "series (singular and plural).",
+     "gap": "series",
+     "id": "u24-i-m-watching-a"
+    },
+    {
+     "en": "It's about a group of survivors.",
+     "es": "Trata de un grupo de sobrevivientes.",
+     "note": "It's about = trata de.",
+     "gap": "about",
+     "id": "u24-it-s-about-a"
+    },
+    {
+     "en": "I've just finished season two.",
+     "es": "Acabo de terminar la segunda temporada.",
+     "note": "season = temporada.",
+     "gap": "season",
+     "id": "u24-i-ve-just-finished"
+    },
+    {
+     "en": "Don't tell me the ending!",
+     "es": "¡No me cuentes el final!",
+     "note": "ending = final.",
+     "gap": "ending",
+     "id": "u24-don-t-tell-me"
+    },
+    {
+     "en": "No spoilers, please.",
+     "es": "Sin spoilers, por favor.",
+     "note": "spoiler.",
+     "gap": "spoilers",
+     "id": "u24-no-spoilers-please"
+    },
+    {
+     "en": "I binge-watched it in a weekend.",
+     "es": "Me la vi toda en un fin de semana.",
+     "note": "binge-watch.",
+     "gap": "weekend",
+     "id": "u24-i-binge-watched-it"
+    }
+   ],
+   "tip": {
+    "title": "It's about",
+    "body": [
+     "What's it about? = ¿De qué trata?",
+     "It's about a doctor who..."
+    ],
+    "examples": [
+     {
+      "en": "What's it about?",
+      "es": "¿De qué trata?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Weekend plans",
+    "setting": "Tom talks about series.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Are you watching anything good?",
+      "es": "¿Estás viendo algo bueno?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, a Korean series. It's about a group of survivors.",
+      "es": "Sí, una serie coreana. Trata de un grupo de sobrevivientes.",
+      "choices": [
+       {
+        "en": "Yes, a Korean series. It's about a group of survivors.",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "Yes, a Korean series. It treats about survivors.",
+        "ok": false,
+        "why": "It's about."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "How does it end?",
+      "es": "¿Cómo termina?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I've just finished season two. No spoilers, please!",
+      "es": "Acabo de terminar la segunda temporada. ¡Sin spoilers!",
+      "choices": [
+       {
+        "en": "I've just finished season two. No spoilers, please!",
+        "ok": true,
+        "why": "Present perfect + just."
+       },
+       {
+        "en": "I just have finished season two.",
+        "ok": false,
+        "why": "I've just finished."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u24l1"
+  },
+  {
+   "title": "Opinions about movies",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The plot was really gripping.",
+     "es": "La trama era muy atrapante.",
+     "note": "plot = trama. gripping = atrapante.",
+     "gap": "plot",
+     "id": "u24-the-plot-was-really"
+    },
+    {
+     "en": "The acting was brilliant.",
+     "es": "La actuación fue brillante.",
+     "note": "acting.",
+     "gap": "acting",
+     "id": "u24-the-acting-was-brilliant"
+    },
+    {
+     "en": "It was a bit slow at the beginning.",
+     "es": "Era un poco lenta al principio.",
+     "note": "a bit = un poco.",
+     "gap": "slow",
+     "id": "u24-it-was-a-bit"
+    },
+    {
+     "en": "I'd recommend it.",
+     "es": "La recomendaría.",
+     "note": "I'd recommend.",
+     "gap": "recommend",
+     "id": "u24-i-d-recommend-it"
+    },
+    {
+     "en": "It's worth watching.",
+     "es": "Vale la pena verla.",
+     "note": "worth + -ing.",
+     "gap": "worth",
+     "id": "u24-it-s-worth-watching"
+    },
+    {
+     "en": "The ending was disappointing.",
+     "es": "El final fue decepcionante.",
+     "note": "disappointing.",
+     "gap": "disappointing",
+     "id": "u24-the-ending-was-disappointing"
+    }
+   ],
+   "tip": {
+    "title": "-ed vs -ing adjectives",
+    "body": [
+     "-ing describes the thing: boring, disappointing.",
+     "-ed describes how you feel: bored, disappointed."
+    ],
+    "examples": [
+     {
+      "en": "The movie was boring.",
+      "es": "La película era aburrida."
+     },
+     {
+      "en": "I was bored.",
+      "es": "Yo estaba aburrida."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Movie review",
+    "setting": "Priya asks about a movie.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Did you like the movie?",
+      "es": "¿Te gustó la película?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, the plot was gripping, but the ending was disappointing.",
+      "es": "Sí, la trama atrapaba, pero el final decepcionó.",
+      "choices": [
+       {
+        "en": "Yes, the plot was gripping, but the ending was disappointing.",
+        "ok": true,
+        "why": "-ing adjectives."
+       },
+       {
+        "en": "Yes, but the ending was disappointed.",
+        "ok": false,
+        "why": "The ending was disappointing."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Would you recommend it?",
+      "es": "¿La recomendarías?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, it's worth watching.",
+      "es": "Sí, vale la pena verla.",
+      "choices": [
+       {
+        "en": "Yes, it's worth watching.",
+        "ok": true,
+        "why": "worth + -ing."
+       },
+       {
+        "en": "Yes, it's worth to watch.",
+        "ok": false,
+        "why": "worth watching."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u24l2"
+  },
+  {
+   "title": "Learning with subtitles",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I watch with English subtitles.",
+     "es": "Veo con subtítulos en inglés.",
+     "note": "subtitles.",
+     "gap": "subtitles",
+     "id": "u24-i-watch-with-english"
+    },
+    {
+     "en": "I pause it when I don't understand.",
+     "es": "Lo pauso cuando no entiendo.",
+     "note": "pause.",
+     "gap": "pause",
+     "id": "u24-i-pause-it-when"
+    },
+    {
+     "en": "I write down new expressions.",
+     "es": "Anoto expresiones nuevas.",
+     "note": "write down = anotar.",
+     "gap": "down",
+     "id": "u24-i-write-down-new"
+    },
+    {
+     "en": "I can understand most of it now.",
+     "es": "Ahora entiendo la mayor parte.",
+     "note": "most of.",
+     "gap": "most",
+     "id": "u24-i-can-understand-most"
+    },
+    {
+     "en": "The accent is hard to follow.",
+     "es": "Es difícil seguir el acento.",
+     "note": "hard to follow.",
+     "gap": "follow",
+     "id": "u24-the-accent-is-hard"
+    },
+    {
+     "en": "Watching series improves my listening.",
+     "es": "Ver series mejora mi escucha.",
+     "note": "-ing subject.",
+     "gap": "improves",
+     "id": "u24-watching-series-improves-my"
+    }
+   ],
+   "tip": {
+    "title": "Your listening plan",
+    "body": [
+     "1. Watch with Spanish subtitles once. 2. Then with English subtitles. 3. Then without subtitles."
+    ],
+    "examples": [
+     {
+      "en": "I watch without subtitles.",
+      "es": "Veo sin subtítulos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Teacher's question",
+    "setting": "Mike asks how you practice.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "How do you practice listening?",
+      "es": "¿Cómo practicas la escucha?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I watch with English subtitles and I write down new expressions.",
+      "es": "Veo con subtítulos en inglés y anoto expresiones nuevas.",
+      "choices": [
+       {
+        "en": "I watch with English subtitles and I write down new expressions.",
+        "ok": true,
+        "why": "Two habits."
+       },
+       {
+        "en": "I watch with English subtitles and I write new expressions down them.",
+        "ok": false,
+        "why": "write down new expressions."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Is it working?",
+      "es": "¿Funciona?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I can understand most of it now.",
+      "es": "Sí, ahora entiendo la mayor parte.",
+      "choices": [
+       {
+        "en": "Yes, I can understand most of it now.",
+        "ok": true,
+        "why": "most of it."
+       },
+       {
+        "en": "Yes, I can understand the most of it.",
+        "ok": false,
+        "why": "most of it."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u24l3"
+  },
+  {
+   "title": "Describing characters",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "She's brave and smart.",
+     "es": "Es valiente e inteligente.",
+     "note": "brave = valiente.",
+     "gap": "brave",
+     "id": "u24-she-s-brave-and"
+    },
+    {
+     "en": "He seems nice, but he's lying.",
+     "es": "Parece amable, pero miente.",
+     "note": "seem = parecer.",
+     "gap": "seems",
+     "id": "u24-he-seems-nice-but"
+    },
+    {
+     "en": "She's the main character.",
+     "es": "Es la protagonista.",
+     "note": "main character.",
+     "gap": "character",
+     "id": "u24-she-s-the-main"
+    },
+    {
+     "en": "He reminds me of my boss.",
+     "es": "Me recuerda a mi jefe.",
+     "note": "remind of.",
+     "gap": "reminds",
+     "id": "u24-he-reminds-me-of"
+    },
+    {
+     "en": "She changes a lot during the series.",
+     "es": "Cambia mucho durante la serie.",
+     "note": "during.",
+     "gap": "during",
+     "id": "u24-she-changes-a-lot"
+    },
+    {
+     "en": "I can relate to her.",
+     "es": "Me identifico con ella.",
+     "note": "relate to = identificarse.",
+     "gap": "relate",
+     "id": "u24-i-can-relate-to"
+    }
+   ],
+   "tip": {
+    "title": "Remind of",
+    "body": [
+     "remind someone of something = recordarle algo a alguien."
+    ],
+    "examples": [
+     {
+      "en": "You remind me of my sister.",
+      "es": "Me recuerdas a mi hermana."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Favorite character",
+    "setting": "Tom asks about a character.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Who's your favorite character?",
+      "es": "¿Cuál es tu personaje favorito?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The main character. She's brave and smart, and I can relate to her.",
+      "es": "La protagonista. Es valiente e inteligente, y me identifico con ella.",
+      "choices": [
+       {
+        "en": "The main character. She's brave and smart, and I can relate to her.",
+        "ok": true,
+        "why": "Description + relate."
+       },
+       {
+        "en": "The main character. She's brave and I can relate with her.",
+        "ok": false,
+        "why": "relate to her."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Who does she remind you of?",
+      "es": "¿A quién te recuerda?"
+     },
+     {
+      "who": "Mafe",
+      "en": "She reminds me of myself!",
+      "es": "¡Me recuerda a mí misma!",
+      "choices": [
+       {
+        "en": "She reminds me of myself!",
+        "ok": true,
+        "why": "remind of."
+       },
+       {
+        "en": "She remembers me myself!",
+        "ok": false,
+        "why": "remind me of."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u24l4"
+  }
+ ]
+}

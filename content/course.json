@@ -55,6 +55,94 @@
     "u19",
     "u20"
    ]
+  },
+  {
+   "id": "s5",
+   "title": "Season 2: Settling in",
+   "weeks": "21-30",
+   "level": "B1-",
+   "goal": "Primeras semanas en un trabajo nuevo: llamadas, correos y videollamadas.",
+   "units": [
+    "u21",
+    "u22"
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Season 2: Storytelling",
+   "weeks": "31-40",
+   "level": "B1",
+   "goal": "Contar historias en pasado y hablar de series y películas.",
+   "units": [
+    "u23",
+    "u24"
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Season 2: Work like a pro",
+   "weeks": "41-50",
+   "level": "B1",
+   "goal": "Presentar, negociar y escribir normas.",
+   "units": [
+    "u25",
+    "u26"
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Season 2: B1 check",
+   "weeks": "51-60",
+   "level": "B1",
+   "goal": "Repaso general y simulacro de examen B1.",
+   "units": [
+    "u27",
+    "u28"
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Season 3: Opinions",
+   "weeks": "61-70",
+   "level": "B1+",
+   "goal": "Opinar, debatir y razonar con condicionales.",
+   "units": [
+    "u29",
+    "u30"
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Season 3: Leadership",
+   "weeks": "71-80",
+   "level": "B2-",
+   "goal": "Liderar, dar retroalimentación y escribir reportes formales.",
+   "units": [
+    "u31",
+    "u32"
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "Season 3: Fluency",
+   "weeks": "81-90",
+   "level": "B2",
+   "goal": "Inglés natural: modismos, phrasal verbs y respuestas largas.",
+   "units": [
+    "u33",
+    "u34"
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "Season 3: B2 exam",
+   "weeks": "91-100",
+   "level": "B2",
+   "goal": "Habilidades de examen B2 y simulacro final.",
+   "units": [
+    "u35",
+    "u36"
+   ]
   }
  ],
  "units": {
@@ -157,6 +245,86 @@
    "week": 20,
    "title": "Mock exam",
    "file": "content/units/u20.json"
+  },
+  "u21": {
+   "week": 21,
+   "file": "content/units/u21.json",
+   "title": "First weeks at a new job"
+  },
+  "u22": {
+   "week": 26,
+   "file": "content/units/u22.json",
+   "title": "Phone calls and emails"
+  },
+  "u23": {
+   "week": 31,
+   "file": "content/units/u23.json",
+   "title": "Telling stories"
+  },
+  "u24": {
+   "week": 36,
+   "file": "content/units/u24.json",
+   "title": "Series and movies"
+  },
+  "u25": {
+   "week": 41,
+   "file": "content/units/u25.json",
+   "title": "Presentations"
+  },
+  "u26": {
+   "week": 46,
+   "file": "content/units/u26.json",
+   "title": "Rules and negotiation"
+  },
+  "u27": {
+   "week": 51,
+   "file": "content/units/u27.json",
+   "title": "B1 review"
+  },
+  "u28": {
+   "week": 56,
+   "file": "content/units/u28.json",
+   "title": "B1 mock exam"
+  },
+  "u29": {
+   "week": 61,
+   "file": "content/units/u29.json",
+   "title": "Opinions and debate"
+  },
+  "u30": {
+   "week": 66,
+   "file": "content/units/u30.json",
+   "title": "Conditionals and hypotheticals"
+  },
+  "u31": {
+   "week": 71,
+   "file": "content/units/u31.json",
+   "title": "Leadership and difficult conversations"
+  },
+  "u32": {
+   "week": 76,
+   "file": "content/units/u32.json",
+   "title": "Reports and formal writing"
+  },
+  "u33": {
+   "week": 81,
+   "file": "content/units/u33.json",
+   "title": "Idioms and natural English"
+  },
+  "u34": {
+   "week": 86,
+   "file": "content/units/u34.json",
+   "title": "Fluency: long answers"
+  },
+  "u35": {
+   "week": 91,
+   "file": "content/units/u35.json",
+   "title": "B2 exam skills"
+  },
+  "u36": {
+   "week": 96,
+   "file": "content/units/u36.json",
+   "title": "B2 mock exam"
   }
  },
  "extras": {

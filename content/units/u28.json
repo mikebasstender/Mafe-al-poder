@@ -1,0 +1,485 @@
+{
+ "id": "u28",
+ "title": "B1 mock exam",
+ "chapter": {
+  "kicker": "Season 2, Chapter 8",
+  "title": "The result",
+  "paragraphs": [
+   {
+    "en": "Three weeks after the exam, an email arrives.",
+    "es": "Tres semanas después del examen llega un correo."
+   },
+   {
+    "en": "Mafe opens it with her eyes half closed. She passed. B1.",
+    "es": "Mafe lo abre con los ojos medio cerrados. Aprobó. B1."
+   },
+   {
+    "en": "Priya and Tom take her out for dinner to celebrate.",
+    "es": "Priya y Tom la invitan a cenar para celebrar."
+   },
+   {
+    "en": "\"What's next?\" asks Tom. Mafe smiles: \"B2.\"",
+    "es": "\"¿Qué sigue?\", pregunta Tom. Mafe sonríe: \"B2\"."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When does the email arrive?",
+    "options": [
+     "The next day",
+     "Three weeks later",
+     "A year later"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What level does she get?",
+    "options": [
+     "A2",
+     "B1",
+     "C1"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What's next for Mafe?",
+    "options": [
+     "B2",
+     "A vacation",
+     "A new job"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Speaking: about you",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've always been interested in safety.",
+     "es": "Siempre me ha interesado la seguridad.",
+     "note": "Present perfect + always.",
+     "gap": "interested",
+     "id": "u28-i-ve-always-been"
+    },
+    {
+     "en": "What I like most about my job is helping people.",
+     "es": "Lo que más me gusta de mi trabajo es ayudar a la gente.",
+     "note": "What I like most is...",
+     "gap": "most",
+     "id": "u28-what-i-like-most"
+    },
+    {
+     "en": "In my free time, I enjoy reading thrillers.",
+     "es": "En mi tiempo libre disfruto leer thrillers.",
+     "note": "enjoy + -ing.",
+     "gap": "enjoy",
+     "id": "u28-in-my-free-time"
+    },
+    {
+     "en": "If I could live anywhere, I'd choose Canada.",
+     "es": "Si pudiera vivir en cualquier lugar, escogería Canadá.",
+     "note": "Second conditional.",
+     "gap": "anywhere",
+     "id": "u28-if-i-could-live"
+    },
+    {
+     "en": "I'm planning to travel next year.",
+     "es": "Planeo viajar el próximo año.",
+     "note": "planning to.",
+     "gap": "planning",
+     "id": "u28-i-m-planning-to"
+    },
+    {
+     "en": "The best thing that happened this year was my new job.",
+     "es": "Lo mejor que pasó este año fue mi nuevo trabajo.",
+     "note": "Superlative + past.",
+     "gap": "best",
+     "id": "u28-the-best-thing-that"
+    }
+   ],
+   "tip": {
+    "title": "Extend your answers",
+    "body": [
+     "Don't answer with one word. Give the answer + a reason + an example."
+    ],
+    "examples": [
+     {
+      "en": "Yes, because... For example...",
+      "es": "Sí, porque... Por ejemplo..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "B1 speaking test",
+    "setting": "Part 1 of the exam.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "What do you like most about your job?",
+      "es": "¿Qué es lo que más te gusta de tu trabajo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "What I like most about my job is helping people. For example, I train new workers.",
+      "es": "Lo que más me gusta es ayudar a la gente. Por ejemplo, capacito a trabajadores nuevos.",
+      "choices": [
+       {
+        "en": "What I like most about my job is helping people. For example, I train new workers.",
+        "ok": true,
+        "why": "Answer + example."
+       },
+       {
+        "en": "Help people.",
+        "ok": false,
+        "why": "Too short. Extend it."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "If you could live anywhere, where would you live?",
+      "es": "Si pudieras vivir en cualquier lugar, ¿dónde vivirías?"
+     },
+     {
+      "who": "Mafe",
+      "en": "If I could live anywhere, I'd choose Canada, because I love nature.",
+      "es": "Si pudiera, escogería Canadá, porque amo la naturaleza.",
+      "choices": [
+       {
+        "en": "If I could live anywhere, I'd choose Canada, because I love nature.",
+        "ok": true,
+        "why": "Conditional + reason."
+       },
+       {
+        "en": "If I can live anywhere, I will choose Canada.",
+        "ok": false,
+        "why": "Second conditional: could / would."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u28l1"
+  },
+  {
+   "title": "Speaking: pictures",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "In this picture, I can see two workers.",
+     "es": "En esta imagen veo a dos trabajadores.",
+     "note": "Describe a picture.",
+     "gap": "picture",
+     "id": "u28-in-this-picture-i"
+    },
+    {
+     "en": "They seem to be in a factory.",
+     "es": "Parecen estar en una fábrica.",
+     "note": "seem to be.",
+     "gap": "seem",
+     "id": "u28-they-seem-to-be"
+    },
+    {
+     "en": "The man on the left is wearing a helmet.",
+     "es": "El hombre a la izquierda lleva casco.",
+     "note": "on the left.",
+     "gap": "left",
+     "id": "u28-the-man-on-the"
+    },
+    {
+     "en": "It looks like they're discussing a problem.",
+     "es": "Parece que están discutiendo un problema.",
+     "note": "It looks like.",
+     "gap": "looks",
+     "id": "u28-it-looks-like-they"
+    },
+    {
+     "en": "In the background, there's a big machine.",
+     "es": "Al fondo hay una máquina grande.",
+     "note": "in the background.",
+     "gap": "background",
+     "id": "u28-in-the-background-there"
+    },
+    {
+     "en": "I think the photo was taken at night.",
+     "es": "Creo que la foto fue tomada de noche.",
+     "note": "Passive past.",
+     "gap": "taken",
+     "id": "u28-i-think-the-photo"
+    }
+   ],
+   "tip": {
+    "title": "Describing pictures",
+    "body": [
+     "In the foreground / in the background / on the left / on the right.",
+     "It looks like... / They seem to be..."
+    ],
+    "examples": [
+     {
+      "en": "It looks like a hospital.",
+      "es": "Parece un hospital."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Describe the photo",
+    "setting": "The examiner shows a photo.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "Describe this photo, please.",
+      "es": "Describa esta foto, por favor."
+     },
+     {
+      "who": "Mafe",
+      "en": "In this picture, I can see two workers. They seem to be in a factory.",
+      "es": "En esta imagen veo dos trabajadores. Parecen estar en una fábrica.",
+      "choices": [
+       {
+        "en": "In this picture, I can see two workers. They seem to be in a factory.",
+        "ok": true,
+        "why": "Clear description."
+       },
+       {
+        "en": "In this picture I see two worker.",
+        "ok": false,
+        "why": "two workers."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "What are they doing?",
+      "es": "¿Qué hacen?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It looks like they're discussing a problem with the machine.",
+      "es": "Parece que discuten un problema con la máquina.",
+      "choices": [
+       {
+        "en": "It looks like they're discussing a problem with the machine.",
+        "ok": true,
+        "why": "It looks like + sentence."
+       },
+       {
+        "en": "It looks they discuss.",
+        "ok": false,
+        "why": "It looks like they're discussing."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u28l2"
+  },
+  {
+   "title": "Grammar check",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "She asked me where I lived.",
+     "es": "Me preguntó dónde vivía.",
+     "note": "Reported question: no inversion.",
+     "gap": "asked",
+     "id": "u28-she-asked-me-where"
+    },
+    {
+     "en": "I'm not used to driving on the left.",
+     "es": "No estoy acostumbrada a manejar por la izquierda.",
+     "note": "be used to + -ing.",
+     "gap": "driving",
+     "id": "u28-i-m-not-used"
+    },
+    {
+     "en": "The more you practice, the better you get.",
+     "es": "Entre más practicas, mejor te vuelves.",
+     "note": "The more..., the better...",
+     "gap": "better",
+     "id": "u28-the-more-you-practice"
+    },
+    {
+     "en": "Neither of them was ready.",
+     "es": "Ninguno de los dos estaba listo.",
+     "note": "neither = ninguno de dos.",
+     "gap": "Neither",
+     "id": "u28-neither-of-them-was"
+    },
+    {
+     "en": "I wish I had more time.",
+     "es": "Ojalá tuviera más tiempo.",
+     "note": "wish + past.",
+     "gap": "wish",
+     "id": "u28-i-wish-i-had"
+    },
+    {
+     "en": "It's the first time I've been here.",
+     "es": "Es la primera vez que estoy aquí.",
+     "note": "first time + present perfect.",
+     "gap": "first",
+     "id": "u28-it-s-the-first"
+    }
+   ],
+   "tip": {
+    "title": "Wish",
+    "body": [
+     "wish + past = deseo sobre el presente: I wish I had more time."
+    ],
+    "examples": [
+     {
+      "en": "I wish I spoke better.",
+      "es": "Ojalá hablara mejor."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Quick grammar",
+    "setting": "Mike quizzes you.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Say: Ojalá tuviera más tiempo.",
+      "es": "Di: Ojalá tuviera más tiempo."
+     },
+     {
+      "who": "Mafe",
+      "en": "I wish I had more time.",
+      "es": "Ojalá tuviera más tiempo.",
+      "choices": [
+       {
+        "en": "I wish I had more time.",
+        "ok": true,
+        "why": "wish + past."
+       },
+       {
+        "en": "I wish I have more time.",
+        "ok": false,
+        "why": "wish + had."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And: Entre más practicas, mejor te vuelves.",
+      "es": "Y: Entre más practicas, mejor te vuelves."
+     },
+     {
+      "who": "Mafe",
+      "en": "The more you practice, the better you get.",
+      "es": "Entre más practicas, mejor te vuelves.",
+      "choices": [
+       {
+        "en": "The more you practice, the better you get.",
+        "ok": true,
+        "why": "Perfect."
+       },
+       {
+        "en": "More you practice, more better you get.",
+        "ok": false,
+        "why": "The more..., the better..."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u28l3"
+  },
+  {
+   "title": "Listening practice",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Could you play that part again?",
+     "es": "¿Podría poner esa parte otra vez?",
+     "note": "In class practice.",
+     "gap": "part",
+     "id": "u28-could-you-play-that"
+    },
+    {
+     "en": "I missed the last number.",
+     "es": "Me perdí el último número.",
+     "note": "miss = perder (no escuchar).",
+     "gap": "missed",
+     "id": "u28-i-missed-the-last"
+    },
+    {
+     "en": "The speaker sounds annoyed.",
+     "es": "El hablante suena molesto.",
+     "note": "Attitude.",
+     "gap": "annoyed",
+     "id": "u28-the-speaker-sounds-annoyed"
+    },
+    {
+     "en": "She's talking about her holiday.",
+     "es": "Ella habla de sus vacaciones.",
+     "note": "Topic.",
+     "gap": "holiday",
+     "id": "u28-she-s-talking-about"
+    },
+    {
+     "en": "The key word here is 'cancelled'.",
+     "es": "La palabra clave aquí es 'cancelado'.",
+     "note": "Key words.",
+     "gap": "key",
+     "id": "u28-the-key-word-here"
+    },
+    {
+     "en": "I'll listen for the main idea first.",
+     "es": "Primero escucharé la idea principal.",
+     "note": "Strategy.",
+     "gap": "listen",
+     "id": "u28-i-ll-listen-for"
+    }
+   ],
+   "tip": {
+    "title": "Listening strategy",
+    "body": [
+     "Read the questions before listening. Listen for key words. Don't panic if you miss one."
+    ],
+    "examples": [
+     {
+      "en": "Listen for key words.",
+      "es": "Escucha las palabras clave."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "After the listening test",
+    "setting": "You talk with another student.",
+    "lines": [
+     {
+      "who": "Student",
+      "en": "How was the listening?",
+      "es": "¿Cómo te fue en la escucha?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Not bad. I missed the last number, but I got the main idea.",
+      "es": "Nada mal. Me perdí el último número, pero entendí la idea principal.",
+      "choices": [
+       {
+        "en": "Not bad. I missed the last number, but I got the main idea.",
+        "ok": true,
+        "why": "Natural."
+       },
+       {
+        "en": "Not bad. I lost the last number.",
+        "ok": false,
+        "why": "missed, not lost."
+       }
+      ]
+     },
+     {
+      "who": "Student",
+      "en": "Me too!",
+      "es": "¡Yo también!"
+     }
+    ]
+   },
+   "id": "u28l4"
+  }
+ ]
+}

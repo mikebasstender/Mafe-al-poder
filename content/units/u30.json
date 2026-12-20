@@ -1,0 +1,507 @@
+{
+ "id": "u30",
+ "title": "Conditionals and hypotheticals",
+ "chapter": {
+  "kicker": "Season 3, Chapter 2",
+  "title": "What if",
+  "paragraphs": [
+   {
+    "en": "On the plane back from Madrid, Mafe can't sleep.",
+    "es": "En el avión de regreso de Madrid, Mafe no puede dormir."
+   },
+   {
+    "en": "She thinks about South Station. If she hadn't gone, people would have died.",
+    "es": "Piensa en la Estación Sur. Si no hubiera ido, habría muerto gente."
+   },
+   {
+    "en": "If she had listened to the email, she would never have found the samples.",
+    "es": "Si le hubiera hecho caso al correo, nunca habría encontrado las muestras."
+   },
+   {
+    "en": "She opens her notebook and writes: Trust your instinct.",
+    "es": "Abre su cuaderno y escribe: Confía en tu instinto."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where is Mafe?",
+    "options": [
+     "On a plane",
+     "At home",
+     "In a meeting"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What would have happened if she hadn't gone?",
+    "options": [
+     "Nothing",
+     "People would have died",
+     "She'd be promoted"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does she write?",
+    "options": [
+     "Trust your instinct",
+     "Never travel",
+     "Call the police"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Second conditional",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "If I had more time, I'd study every day.",
+     "es": "Si tuviera más tiempo, estudiaría todos los días.",
+     "note": "If + past, would + verb (imaginary present).",
+     "gap": "time",
+     "id": "u30-if-i-had-more"
+    },
+    {
+     "en": "What would you do if you lost your job?",
+     "es": "¿Qué harías si perdieras tu trabajo?",
+     "note": "Hypothetical question.",
+     "gap": "lost",
+     "id": "u30-what-would-you-do"
+    },
+    {
+     "en": "If I were you, I'd accept the offer.",
+     "es": "Yo que tú, aceptaría la oferta.",
+     "note": "If I were you = advice.",
+     "gap": "were",
+     "id": "u30-if-i-were-you"
+    },
+    {
+     "en": "I wouldn't do that if I were in your position.",
+     "es": "No haría eso si estuviera en tu posición.",
+     "note": "Negative.",
+     "gap": "position",
+     "id": "u30-i-wouldn-t-do"
+    },
+    {
+     "en": "If we hired more staff, we'd reduce overtime.",
+     "es": "Si contratáramos más personal, reduciríamos horas extra.",
+     "note": "Business hypothesis.",
+     "gap": "hired",
+     "id": "u30-if-we-hired-more"
+    },
+    {
+     "en": "Would you mind if I opened the window?",
+     "es": "¿Te molesta si abro la ventana?",
+     "note": "Polite + past.",
+     "gap": "opened",
+     "id": "u30-would-you-mind-if"
+    }
+   ],
+   "tip": {
+    "title": "Second conditional",
+    "body": [
+     "Imaginary or unlikely present/future: If + past simple, would + verb.",
+     "Use 'were' for all persons: If I were, if she were."
+    ],
+    "examples": [
+     {
+      "en": "If I won the lottery, I'd travel.",
+      "es": "Si me ganara la lotería, viajaría."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Advice to a colleague",
+    "setting": "Tom is thinking of quitting.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "I'm thinking of quitting. What would you do?",
+      "es": "Estoy pensando en renunciar. ¿Qué harías tú?"
+     },
+     {
+      "who": "Mafe",
+      "en": "If I were you, I'd talk to the manager first.",
+      "es": "Yo que tú, hablaría primero con el gerente.",
+      "choices": [
+       {
+        "en": "If I were you, I'd talk to the manager first.",
+        "ok": true,
+        "why": "Advice."
+       },
+       {
+        "en": "If I was you, I will talk to the manager.",
+        "ok": false,
+        "why": "If I were you, I'd."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "And if they said no?",
+      "es": "¿Y si dijeran que no?"
+     },
+     {
+      "who": "Mafe",
+      "en": "If they said no, I'd look for other options.",
+      "es": "Si dijeran que no, buscaría otras opciones.",
+      "choices": [
+       {
+        "en": "If they said no, I'd look for other options.",
+        "ok": true,
+        "why": "Second conditional."
+       },
+       {
+        "en": "If they say no, I would looked.",
+        "ok": false,
+        "why": "I'd look."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u30l1"
+  },
+  {
+   "title": "Third conditional",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "If I had known, I would have called you.",
+     "es": "Si hubiera sabido, te habría llamado.",
+     "note": "If + had + participle, would have + participle.",
+     "gap": "known",
+     "id": "u30-if-i-had-known"
+    },
+    {
+     "en": "We wouldn't have had the accident if we'd followed the procedure.",
+     "es": "No habríamos tenido el accidente si hubiéramos seguido el procedimiento.",
+     "note": "Past regret.",
+     "gap": "followed",
+     "id": "u30-we-wouldn-t-have"
+    },
+    {
+     "en": "If she hadn't helped me, I would have failed.",
+     "es": "Si ella no me hubiera ayudado, habría fallado.",
+     "note": "Negative.",
+     "gap": "helped",
+     "id": "u30-if-she-hadn-t"
+    },
+    {
+     "en": "What would you have done?",
+     "es": "¿Qué habrías hecho tú?",
+     "note": "Question.",
+     "gap": "done",
+     "id": "u30-what-would-you-have"
+    },
+    {
+     "en": "I should have checked the report.",
+     "es": "Debí haber revisado el reporte.",
+     "note": "should have = regret.",
+     "gap": "checked",
+     "id": "u30-i-should-have-checked"
+    },
+    {
+     "en": "It could have been much worse.",
+     "es": "Pudo haber sido mucho peor.",
+     "note": "could have.",
+     "gap": "worse",
+     "id": "u30-it-could-have-been"
+    }
+   ],
+   "tip": {
+    "title": "Third conditional",
+    "body": [
+     "Imaginary past (it didn't happen): If I had known, I would have come."
+    ],
+    "examples": [
+     {
+      "en": "If I'd left earlier, I'd have arrived on time.",
+      "es": "Si hubiera salido antes, habría llegado a tiempo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Incident review",
+    "setting": "You analyze a past accident.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Could we have avoided it?",
+      "es": "¿Pudimos haberlo evitado?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. If we'd followed the procedure, we wouldn't have had the accident.",
+      "es": "Sí. Si hubiéramos seguido el procedimiento, no habríamos tenido el accidente.",
+      "choices": [
+       {
+        "en": "Yes. If we'd followed the procedure, we wouldn't have had the accident.",
+        "ok": true,
+        "why": "Third conditional."
+       },
+       {
+        "en": "If we followed the procedure, we didn't have the accident.",
+        "ok": false,
+        "why": "had followed / wouldn't have had."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Who's responsible?",
+      "es": "¿Quién es responsable?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We all are. I should have checked the report too. But it could have been much worse.",
+      "es": "Todos. Yo también debí revisar el reporte. Pero pudo ser mucho peor.",
+      "choices": [
+       {
+        "en": "We all are. I should have checked the report too. But it could have been much worse.",
+        "ok": true,
+        "why": "Responsibility."
+       },
+       {
+        "en": "I should checked the report.",
+        "ok": false,
+        "why": "should have checked."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u30l2"
+  },
+  {
+   "title": "Wishes and regrets",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I wish I had started earlier.",
+     "es": "Ojalá hubiera empezado antes.",
+     "note": "wish + past perfect = past regret.",
+     "gap": "started",
+     "id": "u30-i-wish-i-had"
+    },
+    {
+     "en": "I wish I could speak more fluently.",
+     "es": "Ojalá pudiera hablar con más fluidez.",
+     "note": "wish + could.",
+     "gap": "fluently",
+     "id": "u30-i-wish-i-could"
+    },
+    {
+     "en": "If only I had listened to her!",
+     "es": "¡Si tan solo la hubiera escuchado!",
+     "note": "If only = strong wish.",
+     "gap": "only",
+     "id": "u30-if-only-i-had"
+    },
+    {
+     "en": "I regret not taking that job.",
+     "es": "Me arrepiento de no haber tomado ese trabajo.",
+     "note": "regret + -ing.",
+     "gap": "regret",
+     "id": "u30-i-regret-not-taking"
+    },
+    {
+     "en": "I'd rather you didn't smoke here.",
+     "es": "Preferiría que no fumaras aquí.",
+     "note": "I'd rather + past.",
+     "gap": "rather",
+     "id": "u30-i-d-rather-you"
+    },
+    {
+     "en": "It's time we made a decision.",
+     "es": "Ya es hora de que tomemos una decisión.",
+     "note": "It's time + past.",
+     "gap": "time",
+     "id": "u30-it-s-time-we"
+    }
+   ],
+   "tip": {
+    "title": "Wish",
+    "body": [
+     "Present: I wish I had... (now). Past: I wish I had had... (before).",
+     "Ability: I wish I could..."
+    ],
+    "examples": [
+     {
+      "en": "I wish I knew.",
+      "es": "Ojalá supiera."
+     },
+     {
+      "en": "I wish I'd known.",
+      "es": "Ojalá hubiera sabido."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Late night talk",
+    "setting": "You talk with Priya.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Any regrets?",
+      "es": "¿Algún arrepentimiento?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I wish I had started learning English earlier.",
+      "es": "Ojalá hubiera empezado a aprender inglés antes.",
+      "choices": [
+       {
+        "en": "I wish I had started learning English earlier.",
+        "ok": true,
+        "why": "Past regret."
+       },
+       {
+        "en": "I wish I started learning English before.",
+        "ok": false,
+        "why": "I wish I had started."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "But you're doing great now.",
+      "es": "Pero ahora vas genial."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks. I just wish I could speak more fluently.",
+      "es": "Gracias. Solo quisiera hablar con más fluidez.",
+      "choices": [
+       {
+        "en": "Thanks. I just wish I could speak more fluently.",
+        "ok": true,
+        "why": "Present wish."
+       },
+       {
+        "en": "I just wish I can speak more fluent.",
+        "ok": false,
+        "why": "could speak more fluently."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u30l3"
+  },
+  {
+   "title": "Mixed and alternatives",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Unless we act now, it will get worse.",
+     "es": "A menos que actuemos ahora, empeorará.",
+     "note": "unless = if not.",
+     "gap": "Unless",
+     "id": "u30-unless-we-act-now"
+    },
+    {
+     "en": "As long as you wear a helmet, you can enter.",
+     "es": "Siempre y cuando uses casco, puedes entrar.",
+     "note": "as long as.",
+     "gap": "long",
+     "id": "u30-as-long-as-you"
+    },
+    {
+     "en": "In case of fire, use the stairs.",
+     "es": "En caso de incendio, usa las escaleras.",
+     "note": "in case of.",
+     "gap": "case",
+     "id": "u30-in-case-of-fire"
+    },
+    {
+     "en": "Provided that the budget is approved, we'll start in June.",
+     "es": "Siempre que se apruebe el presupuesto, empezamos en junio.",
+     "note": "provided that.",
+     "gap": "Provided",
+     "id": "u30-provided-that-the-budget"
+    },
+    {
+     "en": "Suppose the system failed, what would we do?",
+     "es": "Supongamos que el sistema fallara, ¿qué haríamos?",
+     "note": "Suppose.",
+     "gap": "Suppose",
+     "id": "u30-suppose-the-system-failed"
+    },
+    {
+     "en": "Otherwise, we'll miss the deadline.",
+     "es": "De lo contrario, no cumpliremos el plazo.",
+     "note": "otherwise.",
+     "gap": "Otherwise",
+     "id": "u30-otherwise-we-ll-miss"
+    }
+   ],
+   "tip": {
+    "title": "Beyond 'if'",
+    "body": [
+     "unless, as long as, provided that, in case, otherwise: more precise conditions."
+    ],
+    "examples": [
+     {
+      "en": "Unless it rains, we'll go.",
+      "es": "A menos que llueva, iremos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Emergency plan",
+    "setting": "You explain the new plan.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "Can visitors enter the plant?",
+      "es": "¿Los visitantes pueden entrar a la planta?"
+     },
+     {
+      "who": "Mafe",
+      "en": "As long as they wear a helmet and a vest, yes.",
+      "es": "Siempre y cuando usen casco y chaleco, sí.",
+      "choices": [
+       {
+        "en": "As long as they wear a helmet and a vest, yes.",
+        "ok": true,
+        "why": "as long as."
+       },
+       {
+        "en": "As long they wear a helmet, yes.",
+        "ok": false,
+        "why": "as long as."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "And the drill?",
+      "es": "¿Y el simulacro?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Unless the weather is bad, we'll do it Friday. Otherwise, Monday.",
+      "es": "A menos que haga mal tiempo, lo hacemos el viernes. De lo contrario, el lunes.",
+      "choices": [
+       {
+        "en": "Unless the weather is bad, we'll do it Friday. Otherwise, Monday.",
+        "ok": true,
+        "why": "unless + otherwise."
+       },
+       {
+        "en": "Unless the weather isn't bad...",
+        "ok": false,
+        "why": "unless already means if not."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u30l4"
+  }
+ ]
+}

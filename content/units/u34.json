@@ -1,0 +1,501 @@
+{
+ "id": "u34",
+ "title": "Fluency: long answers",
+ "chapter": {
+  "kicker": "Season 3, Chapter 6",
+  "title": "The podcast",
+  "paragraphs": [
+   {
+    "en": "A popular safety podcast invites Mafe for a one-hour interview.",
+    "es": "Un podcast popular de seguridad invita a Mafe a una entrevista de una hora."
+   },
+   {
+    "en": "There's no script. Just questions and her answers.",
+    "es": "No hay guion. Solo preguntas y sus respuestas."
+   },
+   {
+    "en": "She tells her story: from beginner to Head of Safety, in English.",
+    "es": "Cuenta su historia: de principiante a jefa de seguridad, en inglés."
+   },
+   {
+    "en": "At the end, the host says: \"Your English is amazing.\" She laughs: \"Two years ago, I couldn't say hello.\"",
+    "es": "Al final, el presentador dice: \"Tu inglés es increíble\". Ella ríe: \"Hace dos años no sabía decir hola\"."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How long is the interview?",
+    "options": [
+     "10 minutes",
+     "One hour",
+     "All day"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Is there a script?",
+    "options": [
+     "Yes",
+     "No",
+     "Half"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Mafe say at the end?",
+    "options": [
+     "Two years ago, I couldn't say hello",
+     "I'm tired",
+     "Thank you, goodbye"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Structuring long answers",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "There are two main reasons.",
+     "es": "Hay dos razones principales.",
+     "note": "Announce structure.",
+     "gap": "reasons",
+     "id": "u34-there-are-two-main"
+    },
+    {
+     "en": "Let me give you an example.",
+     "es": "Déjame darte un ejemplo.",
+     "note": "Example.",
+     "gap": "example",
+     "id": "u34-let-me-give-you"
+    },
+    {
+     "en": "What I mean is that culture matters.",
+     "es": "Lo que quiero decir es que la cultura importa.",
+     "note": "Clarify.",
+     "gap": "mean",
+     "id": "u34-what-i-mean-is"
+    },
+    {
+     "en": "Not only is it cheaper, but it's also safer.",
+     "es": "No solo es más barato, sino también más seguro.",
+     "note": "Inversion for emphasis.",
+     "gap": "only",
+     "id": "u34-not-only-is-it"
+    },
+    {
+     "en": "Going back to your question,...",
+     "es": "Volviendo a tu pregunta,...",
+     "note": "Return.",
+     "gap": "Going",
+     "id": "u34-going-back-to-your"
+    },
+    {
+     "en": "So, to answer your question, yes.",
+     "es": "Entonces, respondiendo tu pregunta, sí.",
+     "note": "Close.",
+     "gap": "answer",
+     "id": "u34-so-to-answer-your"
+    }
+   ],
+   "tip": {
+    "title": "PREP",
+    "body": [
+     "Point → Reason → Example → Point again. Works for interviews and exams."
+    ],
+    "examples": [
+     {
+      "en": "My point is... because... for example... so...",
+      "es": "Mi punto es... porque... por ejemplo... así que..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Podcast question",
+    "setting": "The host asks a big question.",
+    "lines": [
+     {
+      "who": "Host",
+      "en": "Why is safety culture so important?",
+      "es": "¿Por qué es tan importante la cultura de seguridad?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There are two main reasons. First, rules alone don't change behavior. Let me give you an example.",
+      "es": "Hay dos razones. Primero, las reglas solas no cambian el comportamiento. Te doy un ejemplo.",
+      "choices": [
+       {
+        "en": "There are two main reasons. First, rules alone don't change behavior. Let me give you an example.",
+        "ok": true,
+        "why": "Structured."
+       },
+       {
+        "en": "Because is important, you know.",
+        "ok": false,
+        "why": "Give structure and reasons."
+       }
+      ]
+     },
+     {
+      "who": "Host",
+      "en": "Please.",
+      "es": "Por favor."
+     },
+     {
+      "who": "Mafe",
+      "en": "Not only is it cheaper, but it's also safer when people report problems early.",
+      "es": "No solo es más barato, sino más seguro cuando la gente reporta temprano.",
+      "choices": [
+       {
+        "en": "Not only is it cheaper, but it's also safer when people report problems early.",
+        "ok": true,
+        "why": "Emphasis."
+       },
+       {
+        "en": "Not only it is cheaper, but also safer.",
+        "ok": false,
+        "why": "Not only is it..."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u34l1"
+  },
+  {
+   "title": "Buying time",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "That's an interesting question.",
+     "es": "Esa es una pregunta interesante.",
+     "note": "Buy time.",
+     "gap": "interesting",
+     "id": "u34-that-s-an-interesting"
+    },
+    {
+     "en": "Let me think about that for a second.",
+     "es": "Déjame pensarlo un segundo.",
+     "note": "Honest pause.",
+     "gap": "second",
+     "id": "u34-let-me-think-about"
+    },
+    {
+     "en": "I've never really thought about it.",
+     "es": "Nunca lo había pensado.",
+     "note": "Present perfect.",
+     "gap": "thought",
+     "id": "u34-i-ve-never-really"
+    },
+    {
+     "en": "How can I put this?",
+     "es": "¿Cómo lo digo?",
+     "note": "Searching words.",
+     "gap": "put",
+     "id": "u34-how-can-i-put"
+    },
+    {
+     "en": "What's the word I'm looking for?",
+     "es": "¿Cuál es la palabra que busco?",
+     "note": "Searching.",
+     "gap": "looking",
+     "id": "u34-what-s-the-word"
+    },
+    {
+     "en": "It's on the tip of my tongue.",
+     "es": "Lo tengo en la punta de la lengua.",
+     "note": "Idiom.",
+     "gap": "tongue",
+     "id": "u34-it-s-on-the"
+    }
+   ],
+   "tip": {
+    "title": "Never freeze",
+    "body": [
+     "Silence feels long. Use a phrase while you think: Let me think... How can I put this?"
+    ],
+    "examples": [
+     {
+      "en": "Let me think.",
+      "es": "Déjame pensar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Unexpected question",
+    "setting": "The host surprises you.",
+    "lines": [
+     {
+      "who": "Host",
+      "en": "What would you tell your younger self?",
+      "es": "¿Qué le dirías a tu yo más joven?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Wow, that's an interesting question. Let me think about that for a second.",
+      "es": "Uf, interesante pregunta. Déjame pensarlo un segundo.",
+      "choices": [
+       {
+        "en": "Wow, that's an interesting question. Let me think about that for a second.",
+        "ok": true,
+        "why": "Buys time."
+       },
+       {
+        "en": "...",
+        "ok": false,
+        "why": "Don't stay silent."
+       }
+      ]
+     },
+     {
+      "who": "Host",
+      "en": "Take your time.",
+      "es": "Tómate tu tiempo."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'd tell her: don't be afraid of making mistakes.",
+      "es": "Le diría: no tengas miedo de equivocarte.",
+      "choices": [
+       {
+        "en": "I'd tell her: don't be afraid of making mistakes.",
+        "ok": true,
+        "why": "Clear answer."
+       },
+       {
+        "en": "I'd tell her: don't be afraid to make mistakes of.",
+        "ok": false,
+        "why": "afraid of making mistakes."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u34l2"
+  },
+  {
+   "title": "Paraphrasing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "In other words,...",
+     "es": "En otras palabras,...",
+     "note": "Rephrase.",
+     "gap": "words",
+     "id": "u34-in-other-words"
+    },
+    {
+     "en": "What I'm trying to say is...",
+     "es": "Lo que intento decir es...",
+     "note": "Rephrase.",
+     "gap": "trying",
+     "id": "u34-what-i-m-trying"
+    },
+    {
+     "en": "It's a kind of tool for measuring noise.",
+     "es": "Es un tipo de herramienta para medir el ruido.",
+     "note": "Describe unknown words.",
+     "gap": "measuring",
+     "id": "u34-it-s-a-kind"
+    },
+    {
+     "en": "It's the opposite of careful.",
+     "es": "Es lo contrario de cuidadoso.",
+     "note": "Opposite.",
+     "gap": "opposite",
+     "id": "u34-it-s-the-opposite"
+    },
+    {
+     "en": "It's similar to a helmet, but softer.",
+     "es": "Es parecido a un casco, pero más suave.",
+     "note": "Comparison.",
+     "gap": "similar",
+     "id": "u34-it-s-similar-to"
+    },
+    {
+     "en": "Let me rephrase that.",
+     "es": "Déjame reformularlo.",
+     "note": "Self-correct.",
+     "gap": "rephrase",
+     "id": "u34-let-me-rephrase-that"
+    }
+   ],
+   "tip": {
+    "title": "When you don't know the word",
+    "body": [
+     "Describe it: It's a kind of..., It's used for..., It's similar to..., It's the opposite of..."
+    ],
+    "examples": [
+     {
+      "en": "It's used for cutting metal.",
+      "es": "Se usa para cortar metal."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Missing word",
+    "setting": "You forget a word.",
+    "lines": [
+     {
+      "who": "Host",
+      "en": "What equipment do you use?",
+      "es": "¿Qué equipo usan?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We use a... it's a kind of tool for measuring noise.",
+      "es": "Usamos un... es un tipo de herramienta para medir ruido.",
+      "choices": [
+       {
+        "en": "We use a... it's a kind of tool for measuring noise.",
+        "ok": true,
+        "why": "Describes it."
+       },
+       {
+        "en": "We use a... a... how do you say sonómetro?",
+        "ok": false,
+        "why": "Describe it in English first."
+       }
+      ]
+     },
+     {
+      "who": "Host",
+      "en": "Oh, a sound level meter!",
+      "es": "¡Ah, un sonómetro!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Exactly. In other words, we measure everything.",
+      "es": "Exacto. En otras palabras, medimos todo.",
+      "choices": [
+       {
+        "en": "Exactly. In other words, we measure everything.",
+        "ok": true,
+        "why": "Rephrase."
+       },
+       {
+        "en": "Exactly. In other word.",
+        "ok": false,
+        "why": "In other words."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u34l3"
+  },
+  {
+   "title": "Telling your story",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Looking back, it was the best decision I've ever made.",
+     "es": "Mirando atrás, fue la mejor decisión que he tomado.",
+     "note": "Reflection.",
+     "gap": "decision",
+     "id": "u34-looking-back-it-was"
+    },
+    {
+     "en": "It wasn't easy, but it was worth it.",
+     "es": "No fue fácil, pero valió la pena.",
+     "note": "worth it.",
+     "gap": "worth",
+     "id": "u34-it-wasn-t-easy"
+    },
+    {
+     "en": "I've come a long way.",
+     "es": "He avanzado mucho.",
+     "note": "come a long way.",
+     "gap": "long",
+     "id": "u34-i-ve-come-a"
+    },
+    {
+     "en": "I couldn't have done it without my teacher.",
+     "es": "No lo habría logrado sin mi profesor.",
+     "note": "could have.",
+     "gap": "without",
+     "id": "u34-i-couldn-t-have"
+    },
+    {
+     "en": "The turning point was my first presentation.",
+     "es": "El punto de quiebre fue mi primera presentación.",
+     "note": "turning point.",
+     "gap": "turning",
+     "id": "u34-the-turning-point-was"
+    },
+    {
+     "en": "I'm proud of how far I've come.",
+     "es": "Estoy orgullosa de lo lejos que he llegado.",
+     "note": "proud of.",
+     "gap": "proud",
+     "id": "u34-i-m-proud-of"
+    }
+   ],
+   "tip": {
+    "title": "Looking back",
+    "body": [
+     "Mix tenses to tell a life story: past simple (events), present perfect (result), would (dreams)."
+    ],
+    "examples": [
+     {
+      "en": "I've come a long way.",
+      "es": "He avanzado mucho."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Last question",
+    "setting": "The podcast ends.",
+    "lines": [
+     {
+      "who": "Host",
+      "en": "How do you feel about your journey?",
+      "es": "¿Cómo te sientes con tu camino?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Looking back, it wasn't easy, but it was worth it. I've come a long way.",
+      "es": "Mirando atrás, no fue fácil, pero valió la pena. He avanzado mucho.",
+      "choices": [
+       {
+        "en": "Looking back, it wasn't easy, but it was worth it. I've come a long way.",
+        "ok": true,
+        "why": "Reflection."
+       },
+       {
+        "en": "Looking back, it wasn't easy but it was worthy.",
+        "ok": false,
+        "why": "worth it."
+       }
+      ]
+     },
+     {
+      "who": "Host",
+      "en": "Anyone to thank?",
+      "es": "¿A quién agradeces?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I couldn't have done it without my teacher.",
+      "es": "No lo habría logrado sin mi profesor.",
+      "choices": [
+       {
+        "en": "I couldn't have done it without my teacher.",
+        "ok": true,
+        "why": "could have done."
+       },
+       {
+        "en": "I couldn't do it without my teacher.",
+        "ok": false,
+        "why": "couldn't have done."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u34l4"
+  }
+ ]
+}

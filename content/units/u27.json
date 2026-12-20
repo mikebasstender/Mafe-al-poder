@@ -1,0 +1,498 @@
+{
+ "id": "u27",
+ "title": "B1 review",
+ "chapter": {
+  "kicker": "Season 2, Chapter 7",
+  "title": "Exam day",
+  "paragraphs": [
+   {
+    "en": "Mafe has decided to take the B1 exam to get a certificate.",
+    "es": "Mafe decidió presentar el examen B1 para obtener un certificado."
+   },
+   {
+    "en": "The night before, she reviews her notes and goes to bed early.",
+    "es": "La noche anterior repasa sus notas y se acuesta temprano."
+   },
+   {
+    "en": "In the speaking test, the examiner asks about her job. She smiles. She's ready.",
+    "es": "En la prueba oral, el examinador pregunta por su trabajo. Ella sonríe. Está lista."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Why does Mafe take the exam?",
+    "options": [
+     "To get a certificate",
+     "To travel",
+     "For fun"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does she do the night before?",
+    "options": [
+     "Goes out",
+     "Reviews and sleeps early",
+     "Watches a series"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the examiner ask about?",
+    "options": [
+     "Her family",
+     "Her job",
+     "Her city"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Tenses review",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've been working here for two years.",
+     "es": "Llevo dos años trabajando aquí.",
+     "note": "Present perfect continuous: have been + -ing.",
+     "gap": "been",
+     "id": "u27-i-ve-been-working"
+    },
+    {
+     "en": "I was writing an email when you called.",
+     "es": "Estaba escribiendo un correo cuando llamaste.",
+     "note": "Past continuous + past simple.",
+     "gap": "writing",
+     "id": "u27-i-was-writing-an"
+    },
+    {
+     "en": "By next year, I will have finished my degree.",
+     "es": "Para el próximo año habré terminado mi carrera.",
+     "note": "Future perfect.",
+     "gap": "finished",
+     "id": "u27-by-next-year-i"
+    },
+    {
+     "en": "I used to work in sales.",
+     "es": "Antes trabajaba en ventas.",
+     "note": "used to = habit in the past.",
+     "gap": "used",
+     "id": "u27-i-used-to-work"
+    },
+    {
+     "en": "She had never flown before.",
+     "es": "Ella nunca había volado antes.",
+     "note": "Past perfect.",
+     "gap": "flown",
+     "id": "u27-she-had-never-flown"
+    },
+    {
+     "en": "We're meeting the client at ten.",
+     "es": "Nos reunimos con el cliente a las diez.",
+     "note": "Present continuous for future.",
+     "gap": "client",
+     "id": "u27-we-re-meeting-the"
+    }
+   ],
+   "tip": {
+    "title": "Used to",
+    "body": [
+     "used to + verb = something you did regularly in the past but not now.",
+     "I used to smoke. (Ya no fumo.)"
+    ],
+    "examples": [
+     {
+      "en": "I used to live in Cali.",
+      "es": "Antes vivía en Cali."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam: past and present",
+    "setting": "The examiner asks about changes.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "How has your life changed in the last five years?",
+      "es": "¿Cómo ha cambiado tu vida en los últimos cinco años?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I used to work in sales, but now I work in safety.",
+      "es": "Antes trabajaba en ventas, pero ahora trabajo en seguridad.",
+      "choices": [
+       {
+        "en": "I used to work in sales, but now I work in safety.",
+        "ok": true,
+        "why": "used to + contrast."
+       },
+       {
+        "en": "I use to work in sales.",
+        "ok": false,
+        "why": "used to."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "How long have you been learning English?",
+      "es": "¿Cuánto llevas aprendiendo inglés?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I've been learning English for about a year.",
+      "es": "Llevo como un año aprendiendo inglés.",
+      "choices": [
+       {
+        "en": "I've been learning English for about a year.",
+        "ok": true,
+        "why": "Present perfect continuous."
+       },
+       {
+        "en": "I'm learning English since one year.",
+        "ok": false,
+        "why": "I've been learning... for."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u27l1"
+  },
+  {
+   "title": "Modals review",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "You should take a break.",
+     "es": "Deberías tomar un descanso.",
+     "note": "should = advice.",
+     "gap": "break",
+     "id": "u27-you-should-take-a"
+    },
+    {
+     "en": "You must not enter without permission.",
+     "es": "No debes entrar sin permiso.",
+     "note": "must not = prohibition.",
+     "gap": "permission",
+     "id": "u27-you-must-not-enter"
+    },
+    {
+     "en": "It might rain later.",
+     "es": "Puede que llueva más tarde.",
+     "note": "might = possibility.",
+     "gap": "might",
+     "id": "u27-it-might-rain-later"
+    },
+    {
+     "en": "He can't be at home; his car is here.",
+     "es": "No puede estar en casa; su carro está aquí.",
+     "note": "can't = logical impossibility.",
+     "gap": "home",
+     "id": "u27-he-can-t-be"
+    },
+    {
+     "en": "You don't have to come if you're busy.",
+     "es": "No tienes que venir si estás ocupada.",
+     "note": "don't have to = not necessary.",
+     "gap": "have",
+     "id": "u27-you-don-t-have"
+    },
+    {
+     "en": "Could you help me with this?",
+     "es": "¿Me podrías ayudar con esto?",
+     "note": "could = polite request.",
+     "gap": "Could",
+     "id": "u27-could-you-help-me"
+    }
+   ],
+   "tip": {
+    "title": "Might, may, could",
+    "body": [
+     "Possibility: It might / may / could rain. (Puede que llueva.)"
+    ],
+    "examples": [
+     {
+      "en": "I might be late.",
+      "es": "Puede que llegue tarde."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam: advice",
+    "setting": "Give advice to a new worker.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "A new worker feels stressed. What advice would you give?",
+      "es": "Un trabajador nuevo está estresado. ¿Qué consejo darías?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He should take short breaks and he might talk to his supervisor.",
+      "es": "Debería tomar descansos cortos y podría hablar con su supervisor.",
+      "choices": [
+       {
+        "en": "He should take short breaks and he might talk to his supervisor.",
+        "ok": true,
+        "why": "should + might."
+       },
+       {
+        "en": "He should to take short breaks.",
+        "ok": false,
+        "why": "should take."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "Does he have to work overtime?",
+      "es": "¿Tiene que trabajar horas extra?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No, he doesn't have to.",
+      "es": "No, no tiene que hacerlo.",
+      "choices": [
+       {
+        "en": "No, he doesn't have to.",
+        "ok": true,
+        "why": "Not necessary."
+       },
+       {
+        "en": "No, he mustn't.",
+        "ok": false,
+        "why": "mustn't = prohibido."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u27l2"
+  },
+  {
+   "title": "Reading skills",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The main idea of the text is...",
+     "es": "La idea principal del texto es...",
+     "note": "main idea.",
+     "gap": "main",
+     "id": "u27-the-main-idea-of"
+    },
+    {
+     "en": "According to the article,...",
+     "es": "Según el artículo,...",
+     "note": "according to.",
+     "gap": "According",
+     "id": "u27-according-to-the-article"
+    },
+    {
+     "en": "The writer suggests that...",
+     "es": "El autor sugiere que...",
+     "note": "suggest.",
+     "gap": "suggests",
+     "id": "u27-the-writer-suggests-that"
+    },
+    {
+     "en": "This word probably means...",
+     "es": "Esta palabra probablemente significa...",
+     "note": "Guess from context.",
+     "gap": "probably",
+     "id": "u27-this-word-probably-means"
+    },
+    {
+     "en": "I skim the text first.",
+     "es": "Primero leo el texto por encima.",
+     "note": "skim = leer rápido.",
+     "gap": "skim",
+     "id": "u27-i-skim-the-text"
+    },
+    {
+     "en": "Then I scan for specific information.",
+     "es": "Luego busco información específica.",
+     "note": "scan = buscar datos.",
+     "gap": "scan",
+     "id": "u27-then-i-scan-for"
+    }
+   ],
+   "tip": {
+    "title": "Skim and scan",
+    "body": [
+     "Skim: read fast for the general idea.",
+     "Scan: look for a specific word, number or name."
+    ],
+    "examples": [
+     {
+      "en": "Skim first, then scan.",
+      "es": "Primero lee rápido, luego busca."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam strategy",
+    "setting": "Mike prepares you for reading.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "How do you read in the exam?",
+      "es": "¿Cómo lees en el examen?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I skim the text first. Then I scan for specific information.",
+      "es": "Primero leo por encima. Luego busco información específica.",
+      "choices": [
+       {
+        "en": "I skim the text first. Then I scan for specific information.",
+        "ok": true,
+        "why": "Good strategy."
+       },
+       {
+        "en": "I read every word slowly.",
+        "ok": false,
+        "why": "No time for that in the exam."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And unknown words?",
+      "es": "¿Y las palabras desconocidas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I guess what the word probably means from the context.",
+      "es": "Adivino qué significa probablemente por el contexto.",
+      "choices": [
+       {
+        "en": "I guess what the word probably means from the context.",
+        "ok": true,
+        "why": "Context strategy."
+       },
+       {
+        "en": "I stop and cry.",
+        "ok": false,
+        "why": "Use context!"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u27l3"
+  },
+  {
+   "title": "Writing skills",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Firstly,... Secondly,... Finally,...",
+     "es": "En primer lugar... En segundo lugar... Por último...",
+     "note": "Formal sequence.",
+     "id": "u27-firstly-secondly-finally"
+    },
+    {
+     "en": "In addition, the program is cheap.",
+     "es": "Además, el programa es barato.",
+     "note": "In addition = además.",
+     "gap": "addition",
+     "id": "u27-in-addition-the-program"
+    },
+    {
+     "en": "However, there are some risks.",
+     "es": "Sin embargo, hay algunos riesgos.",
+     "note": "However.",
+     "gap": "However",
+     "id": "u27-however-there-are-some"
+    },
+    {
+     "en": "As a result, accidents decreased.",
+     "es": "Como resultado, los accidentes bajaron.",
+     "note": "As a result.",
+     "gap": "result",
+     "id": "u27-as-a-result-accidents"
+    },
+    {
+     "en": "In conclusion, I recommend option A.",
+     "es": "En conclusión, recomiendo la opción A.",
+     "note": "In conclusion.",
+     "gap": "conclusion",
+     "id": "u27-in-conclusion-i-recommend"
+    },
+    {
+     "en": "I am writing to complain about the service.",
+     "es": "Escribo para quejarme del servicio.",
+     "note": "Formal complaint.",
+     "gap": "complain",
+     "id": "u27-i-am-writing-to"
+    }
+   ],
+   "tip": {
+    "title": "Linking words",
+    "body": [
+     "Add: in addition, moreover. Contrast: however, although. Result: as a result, therefore."
+    ],
+    "examples": [
+     {
+      "en": "Therefore, we must act.",
+      "es": "Por lo tanto, debemos actuar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Write an opinion",
+    "setting": "The exam asks for a short essay.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "Is working from home a good idea?",
+      "es": "¿Es buena idea trabajar desde casa?"
+     },
+     {
+      "who": "Mafe",
+      "en": "In my opinion, it is. Firstly, people save time. In addition, they are happier.",
+      "es": "En mi opinión, sí. En primer lugar, se ahorra tiempo. Además, la gente es más feliz.",
+      "choices": [
+       {
+        "en": "In my opinion, it is. Firstly, people save time. In addition, they are happier.",
+        "ok": true,
+        "why": "Structured."
+       },
+       {
+        "en": "In my opinion yes. First people save time. Also too they are happier.",
+        "ok": false,
+        "why": "Use In addition."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "Any disadvantages?",
+      "es": "¿Alguna desventaja?"
+     },
+     {
+      "who": "Mafe",
+      "en": "However, communication can be harder. In conclusion, a mix is best.",
+      "es": "Sin embargo, la comunicación puede ser más difícil. En conclusión, una mezcla es lo mejor.",
+      "choices": [
+       {
+        "en": "However, communication can be harder. In conclusion, a mix is best.",
+        "ok": true,
+        "why": "Contrast + conclusion."
+       },
+       {
+        "en": "But however communication is harder.",
+        "ok": false,
+        "why": "Use only However."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u27l4"
+  }
+ ]
+}
