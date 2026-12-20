@@ -1,0 +1,513 @@
+{
+ "id": "u12",
+ "title": "Meetings",
+ "chapter": {
+  "kicker": "Chapter 12, Committee",
+  "title": "El comité",
+  "paragraphs": [
+   {
+    "en": "Every morning the team has a meeting in the kitchen.",
+    "es": "Cada mañana el equipo tiene una reunión en la cocina."
+   },
+   {
+    "en": "Mafe opens: \"Let's start. First item: food.\"",
+    "es": "Mafe abre: \"Empecemos. Primer punto: comida.\""
+   },
+   {
+    "en": "Laura says: \"In my opinion, we have food for ten days.\"",
+    "es": "Laura dice: \"En mi opinión, tenemos comida para diez días.\""
+   },
+   {
+    "en": "Dr. Kim interrupts: \"Sorry to interrupt, but I need more time in the lab.\"",
+    "es": "El Dr. Kim interrumpe: \"Perdón por interrumpir, pero necesito más tiempo en el laboratorio.\""
+   },
+   {
+    "en": "They agree on a plan. Mafe writes the action items.",
+    "es": "Acuerdan un plan. Mafe escribe las tareas."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Where is the meeting?",
+    "options": [
+     "In the lab",
+     "In the kitchen",
+     "In the garage"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many days of food do they have?",
+    "options": [
+     "Five",
+     "Ten",
+     "Twenty"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Dr. Kim need?",
+    "options": [
+     "More food",
+     "More time in the lab",
+     "A radio"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Opening a meeting",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let's get started.",
+     "es": "Empecemos.",
+     "note": "Common way to open.",
+     "gap": "started",
+     "id": "u12-let-s-get-started"
+    },
+    {
+     "en": "Thank you all for coming.",
+     "es": "Gracias a todos por venir.",
+     "note": "Polite opening.",
+     "gap": "coming",
+     "id": "u12-thank-you-all-for"
+    },
+    {
+     "en": "The purpose of this meeting is to review the incidents.",
+     "es": "El propósito de esta reunión es revisar los incidentes.",
+     "note": "purpose = propósito.",
+     "gap": "purpose",
+     "id": "u12-the-purpose-of-this"
+    },
+    {
+     "en": "We have three items on the agenda.",
+     "es": "Tenemos tres puntos en la agenda.",
+     "note": "item = punto.",
+     "gap": "agenda",
+     "id": "u12-we-have-three-items"
+    },
+    {
+     "en": "Let's move on to the next item.",
+     "es": "Pasemos al siguiente punto.",
+     "note": "move on = pasar a.",
+     "gap": "move",
+     "id": "u12-let-s-move-on"
+    },
+    {
+     "en": "Does anyone have any questions?",
+     "es": "¿Alguien tiene preguntas?",
+     "note": "anyone + any.",
+     "gap": "anyone",
+     "id": "u12-does-anyone-have-any"
+    }
+   ],
+   "tip": {
+    "title": "Let's",
+    "body": [
+     "Let's + verb = invitation to do something together: Let's start, Let's move on."
+    ],
+    "examples": [
+     {
+      "en": "Let's begin.",
+      "es": "Comencemos."
+     },
+     {
+      "en": "Let's take a break.",
+      "es": "Tomemos un descanso."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "You lead the meeting",
+    "setting": "You open the safety committee.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Thank you all for coming. Let's get started.",
+      "es": "Gracias a todos por venir. Empecemos.",
+      "choices": [
+       {
+        "en": "Thank you all for coming. Let's get started.",
+        "ok": true,
+        "why": "Polite and clear."
+       },
+       {
+        "en": "Thank you all for come. Let's start it.",
+        "ok": false,
+        "why": "for coming."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "What's the agenda?",
+      "es": "¿Cuál es la agenda?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We have three items on the agenda. First, the incidents.",
+      "es": "Tenemos tres puntos. Primero, los incidentes.",
+      "choices": [
+       {
+        "en": "We have three items on the agenda. First, the incidents.",
+        "ok": true,
+        "why": "Clear structure."
+       },
+       {
+        "en": "We have three points in the agenda.",
+        "ok": false,
+        "why": "items on the agenda."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u12l1"
+  },
+  {
+   "title": "Giving opinions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "In my opinion, we need more training.",
+     "es": "En mi opinión, necesitamos más capacitación.",
+     "note": "In my opinion = en mi opinión.",
+     "gap": "opinion",
+     "id": "u12-in-my-opinion-we"
+    },
+    {
+     "en": "I think it's a good idea.",
+     "es": "Creo que es una buena idea.",
+     "note": "I think = creo que.",
+     "gap": "think",
+     "id": "u12-i-think-it-s"
+    },
+    {
+     "en": "I'm not sure about that.",
+     "es": "No estoy segura de eso.",
+     "note": "Polite disagreement.",
+     "gap": "sure",
+     "id": "u12-i-m-not-sure"
+    },
+    {
+     "en": "I agree with you.",
+     "es": "Estoy de acuerdo contigo.",
+     "note": "agree with. Not: I am agree.",
+     "gap": "agree",
+     "id": "u12-i-agree-with-you"
+    },
+    {
+     "en": "I don't agree, because it's expensive.",
+     "es": "No estoy de acuerdo, porque es caro.",
+     "note": "Always give a reason with because.",
+     "gap": "because",
+     "id": "u12-i-don-t-agree"
+    },
+    {
+     "en": "That's a good point.",
+     "es": "Ese es un buen punto.",
+     "note": "Recognize other ideas.",
+     "gap": "point",
+     "id": "u12-that-s-a-good"
+    }
+   ],
+   "tip": {
+    "title": "I agree, not I am agree",
+    "body": [
+     "agree is a verb: I agree, I don't agree.",
+     "Never say I am agree."
+    ],
+    "examples": [
+     {
+      "en": "I agree.",
+      "es": "Estoy de acuerdo."
+     },
+     {
+      "en": "I don't agree.",
+      "es": "No estoy de acuerdo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Discussion",
+    "setting": "The team discusses a new rule.",
+    "lines": [
+     {
+      "who": "Laura",
+      "en": "I think we need a new rule for the kitchen.",
+      "es": "Creo que necesitamos una regla nueva para la cocina."
+     },
+     {
+      "who": "Mafe",
+      "en": "I agree with you. That's a good point.",
+      "es": "Estoy de acuerdo contigo. Es un buen punto.",
+      "choices": [
+       {
+        "en": "I agree with you. That's a good point.",
+        "ok": true,
+        "why": "Correct form."
+       },
+       {
+        "en": "I am agree with you.",
+        "ok": false,
+        "why": "agree is a verb: I agree."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "But it's expensive.",
+      "es": "Pero es caro."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm not sure about that. In my opinion, safety is more important.",
+      "es": "No estoy segura. En mi opinión, la seguridad es más importante.",
+      "choices": [
+       {
+        "en": "I'm not sure about that. In my opinion, safety is more important.",
+        "ok": true,
+        "why": "Polite disagreement + opinion."
+       },
+       {
+        "en": "I'm not sure of that. In my opinion safety is more importanter.",
+        "ok": false,
+        "why": "more important."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u12l2"
+  },
+  {
+   "title": "Interrupting politely",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Sorry to interrupt, but...",
+     "es": "Perdón por interrumpir, pero...",
+     "note": "Polite interruption.",
+     "gap": "interrupt",
+     "id": "u12-sorry-to-interrupt-but"
+    },
+    {
+     "en": "Can I add something?",
+     "es": "¿Puedo agregar algo?",
+     "note": "add = agregar.",
+     "gap": "add",
+     "id": "u12-can-i-add-something"
+    },
+    {
+     "en": "Could you clarify that?",
+     "es": "¿Podrías aclarar eso?",
+     "note": "clarify = aclarar.",
+     "gap": "clarify",
+     "id": "u12-could-you-clarify-that"
+    },
+    {
+     "en": "Let me finish, please.",
+     "es": "Déjame terminar, por favor.",
+     "note": "Keep your turn.",
+     "gap": "finish",
+     "id": "u12-let-me-finish-please"
+    },
+    {
+     "en": "Going back to the first point...",
+     "es": "Volviendo al primer punto...",
+     "note": "Return to a topic.",
+     "gap": "Going",
+     "id": "u12-going-back-to-the"
+    },
+    {
+     "en": "Are we on the same page?",
+     "es": "¿Estamos de acuerdo / en la misma página?",
+     "note": "Idiom: do we understand the same?",
+     "gap": "page",
+     "id": "u12-are-we-on-the"
+    }
+   ],
+   "tip": {
+    "title": "Polite language in meetings",
+    "body": [
+     "Could you...? is more polite than Can you...?",
+     "Sorry to interrupt is better than just talking."
+    ],
+    "examples": [
+     {
+      "en": "Could you repeat that?",
+      "es": "¿Podrías repetir eso?"
+     },
+     {
+      "en": "Can I add something?",
+      "es": "¿Puedo agregar algo?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A busy meeting",
+    "setting": "Dr. Kim talks too much.",
+    "lines": [
+     {
+      "who": "Dr. Kim",
+      "en": "...and the samples, and the virus, and...",
+      "es": "...y las muestras, y el virus, y..."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry to interrupt, but can I add something?",
+      "es": "Perdón por interrumpir, pero ¿puedo agregar algo?",
+      "choices": [
+       {
+        "en": "Sorry to interrupt, but can I add something?",
+        "ok": true,
+        "why": "Polite interruption."
+       },
+       {
+        "en": "Stop. I talk now.",
+        "ok": false,
+        "why": "Too direct for a meeting."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "Sure.",
+      "es": "Claro."
+     },
+     {
+      "who": "Mafe",
+      "en": "Going back to the first point, we need a time limit.",
+      "es": "Volviendo al primer punto, necesitamos un límite de tiempo.",
+      "choices": [
+       {
+        "en": "Going back to the first point, we need a time limit.",
+        "ok": true,
+        "why": "Returns to the topic."
+       },
+       {
+        "en": "Going back the first point...",
+        "ok": false,
+        "why": "Going back to."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u12l3"
+  },
+  {
+   "title": "Closing a meeting",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let's summarize.",
+     "es": "Resumamos.",
+     "note": "summarize = resumir.",
+     "gap": "summarize",
+     "id": "u12-let-s-summarize"
+    },
+    {
+     "en": "We agreed to buy new equipment.",
+     "es": "Acordamos comprar equipo nuevo.",
+     "note": "agree to + verb.",
+     "gap": "agreed",
+     "id": "u12-we-agreed-to-buy"
+    },
+    {
+     "en": "Laura will send the report.",
+     "es": "Laura enviará el reporte.",
+     "note": "will = future decision.",
+     "gap": "send",
+     "id": "u12-laura-will-send-the"
+    },
+    {
+     "en": "The deadline is Friday.",
+     "es": "La fecha límite es el viernes.",
+     "note": "deadline = fecha límite.",
+     "gap": "deadline",
+     "id": "u12-the-deadline-is-friday"
+    },
+    {
+     "en": "These are the action items.",
+     "es": "Estas son las tareas acordadas.",
+     "note": "action items = tareas.",
+     "gap": "action",
+     "id": "u12-these-are-the-action"
+    },
+    {
+     "en": "Thanks, everyone. Meeting adjourned.",
+     "es": "Gracias a todos. Se levanta la sesión.",
+     "note": "Formal closing.",
+     "gap": "adjourned",
+     "id": "u12-thanks-everyone-meeting-adjourned"
+    }
+   ],
+   "tip": {
+    "title": "Will for tasks",
+    "body": [
+     "will + verb for decisions and promises: I will send it. She will call."
+    ],
+    "examples": [
+     {
+      "en": "I will check it.",
+      "es": "Lo revisaré."
+     },
+     {
+      "en": "We will meet on Monday.",
+      "es": "Nos reuniremos el lunes."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "End of the meeting",
+    "setting": "You close the committee.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Let's summarize. We agreed to buy new equipment.",
+      "es": "Resumamos. Acordamos comprar equipo nuevo.",
+      "choices": [
+       {
+        "en": "Let's summarize. We agreed to buy new equipment.",
+        "ok": true,
+        "why": "agreed to + verb."
+       },
+       {
+        "en": "Let's summarize. We agreed buy new equipment.",
+        "ok": false,
+        "why": "agreed to buy."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "Who will send the report?",
+      "es": "¿Quién enviará el reporte?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Laura will send it. The deadline is Friday.",
+      "es": "Laura lo enviará. La fecha límite es el viernes.",
+      "choices": [
+       {
+        "en": "Laura will send it. The deadline is Friday.",
+        "ok": true,
+        "why": "will + verb."
+       },
+       {
+        "en": "Laura will sends it.",
+        "ok": false,
+        "why": "After will: base verb."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u12l4"
+  }
+ ]
+}

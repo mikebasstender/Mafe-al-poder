@@ -1,0 +1,523 @@
+{
+ "id": "u11",
+ "title": "My experience",
+ "chapter": {
+  "kicker": "Chapter 11, Lockdown",
+  "title": "Lockdown",
+  "paragraphs": [
+   {
+    "en": "The base says: \"The station is in lockdown. Nobody can leave.\"",
+    "es": "La base dice: \"La estación está en cuarentena. Nadie puede salir.\""
+   },
+   {
+    "en": "Mafe has worked in safety for years, but she has never seen this.",
+    "es": "Mafe ha trabajado en seguridad por años, pero nunca ha visto esto."
+   },
+   {
+    "en": "Dr. Kim has studied the virus for three weeks.",
+    "es": "El Dr. Kim ha estudiado el virus por tres semanas."
+   },
+   {
+    "en": "\"Have you found a cure?\" Mafe asks. \"Not yet,\" he says.",
+    "es": "\"¿Has encontrado una cura?\", pregunta Mafe. \"Todavía no\", dice él."
+   },
+   {
+    "en": "Mafe makes a list of everything they have done. It's a long list.",
+    "es": "Mafe hace una lista de todo lo que han hecho. Es una lista larga."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does the base say?",
+    "options": [
+     "Nobody can leave",
+     "Everyone must leave",
+     "Help is coming"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long has Dr. Kim studied the virus?",
+    "options": [
+     "Three days",
+     "Three weeks",
+     "Three months"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Has Dr. Kim found a cure?",
+    "options": [
+     "Yes",
+     "Not yet",
+     "He doesn't want to"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "I have worked",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I have worked in safety for five years.",
+     "es": "He trabajado en seguridad por cinco años.",
+     "note": "have + past participle = experience until now. Cambia el número por el real.",
+     "gap": "worked",
+     "id": "u11-i-have-worked-in"
+    },
+    {
+     "en": "I have led a team of ten people.",
+     "es": "He liderado un equipo de diez personas.",
+     "note": "lead → led.",
+     "gap": "led",
+     "id": "u11-i-have-led-a"
+    },
+    {
+     "en": "I have never had a serious accident at work.",
+     "es": "Nunca he tenido un accidente grave en el trabajo.",
+     "note": "never + present perfect.",
+     "gap": "never",
+     "id": "u11-i-have-never-had"
+    },
+    {
+     "en": "Have you ever worked abroad?",
+     "es": "¿Alguna vez has trabajado en el exterior?",
+     "note": "ever = alguna vez. abroad = en el exterior.",
+     "gap": "abroad",
+     "id": "u11-have-you-ever-worked"
+    },
+    {
+     "en": "I have been to the United States.",
+     "es": "He estado en Estados Unidos.",
+     "note": "have been to = haber estado en un lugar.",
+     "gap": "been",
+     "id": "u11-i-have-been-to"
+    },
+    {
+     "en": "I have just finished my report.",
+     "es": "Acabo de terminar mi reporte.",
+     "note": "just = acabar de.",
+     "gap": "just",
+     "id": "u11-i-have-just-finished"
+    }
+   ],
+   "tip": {
+    "title": "Present perfect",
+    "body": [
+     "have/has + past participle: I have worked, she has finished.",
+     "Use it for experience in your life, without a specific date (he trabajado, he estado)."
+    ],
+    "examples": [
+     {
+      "en": "I have worked here for two years.",
+      "es": "He trabajado aquí por dos años."
+     },
+     {
+      "en": "She has never been to London.",
+      "es": "Ella nunca ha estado en Londres."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Interview: experience",
+    "setting": "The interviewer asks about your experience.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "How long have you worked in safety?",
+      "es": "¿Cuánto tiempo has trabajado en seguridad?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I have worked in safety for five years.",
+      "es": "He trabajado en seguridad por cinco años.",
+      "choices": [
+       {
+        "en": "I have worked in safety for five years.",
+        "ok": true,
+        "why": "Present perfect + for."
+       },
+       {
+        "en": "I work in safety since five years.",
+        "ok": false,
+        "why": "Use have worked + for."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Have you ever led a team?",
+      "es": "¿Alguna vez has liderado un equipo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes, I have led a team of ten people.",
+      "es": "Sí, he liderado un equipo de diez personas.",
+      "choices": [
+       {
+        "en": "Yes, I have led a team of ten people.",
+        "ok": true,
+        "why": "have led."
+       },
+       {
+        "en": "Yes, I have leaded a team.",
+        "ok": false,
+        "why": "lead → led."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u11l1"
+  },
+  {
+   "title": "My career",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I started my career in 2015.",
+     "es": "Empecé mi carrera en 2015.",
+     "note": "Specific date → past simple. Cambia el año por el real.",
+     "gap": "career",
+     "id": "u11-i-started-my-career"
+    },
+    {
+     "en": "Before that, I worked in sales.",
+     "es": "Antes de eso, trabajé en ventas.",
+     "note": "Before that = antes de eso.",
+     "gap": "Before",
+     "id": "u11-before-that-i-worked"
+    },
+    {
+     "en": "In 2020 I got a promotion.",
+     "es": "En 2020 me ascendieron.",
+     "note": "get a promotion = ser ascendido. get → got.",
+     "gap": "promotion",
+     "id": "u11-in-2020-i-got"
+    },
+    {
+     "en": "I'm currently responsible for safety.",
+     "es": "Actualmente soy responsable de la seguridad.",
+     "note": "currently = actualmente.",
+     "gap": "currently",
+     "id": "u11-i-m-currently-responsible"
+    },
+    {
+     "en": "I have learned a lot.",
+     "es": "He aprendido mucho.",
+     "note": "learn → learned.",
+     "gap": "learned",
+     "id": "u11-i-have-learned-a"
+    },
+    {
+     "en": "My biggest achievement was reducing accidents.",
+     "es": "Mi mayor logro fue reducir los accidentes.",
+     "note": "achievement = logro.",
+     "gap": "achievement",
+     "id": "u11-my-biggest-achievement-was"
+    }
+   ],
+   "tip": {
+    "title": "Past simple or present perfect?",
+    "body": [
+     "Specific time (in 2015, last year) → past simple: I started in 2015.",
+     "No time, or until now → present perfect: I have learned a lot."
+    ],
+    "examples": [
+     {
+      "en": "I joined the company in 2019.",
+      "es": "Entré a la empresa en 2019."
+     },
+     {
+      "en": "I have worked there since 2019.",
+      "es": "Trabajo ahí desde 2019."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Your career",
+    "setting": "The interviewer wants to know your story.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Tell me about your career.",
+      "es": "Cuénteme de su carrera."
+     },
+     {
+      "who": "Mafe",
+      "en": "I started my career in 2015. Before that, I worked in sales.",
+      "es": "Empecé mi carrera en 2015. Antes trabajé en ventas.",
+      "choices": [
+       {
+        "en": "I started my career in 2015. Before that, I worked in sales.",
+        "ok": true,
+        "why": "Past simple with dates."
+       },
+       {
+        "en": "I have started my career in 2015.",
+        "ok": false,
+        "why": "With a date: I started."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "What is your biggest achievement?",
+      "es": "¿Cuál es su mayor logro?"
+     },
+     {
+      "who": "Mafe",
+      "en": "My biggest achievement was reducing accidents by thirty percent.",
+      "es": "Mi mayor logro fue reducir los accidentes un treinta por ciento.",
+      "choices": [
+       {
+        "en": "My biggest achievement was reducing accidents by thirty percent.",
+        "ok": true,
+        "why": "Concrete result with a number."
+       },
+       {
+        "en": "My bigger achievement was reduce accidents.",
+        "ok": false,
+        "why": "biggest + reducing."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u11l2"
+  },
+  {
+   "title": "Skills",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm good at solving problems.",
+     "es": "Soy buena resolviendo problemas.",
+     "note": "good at + -ing.",
+     "gap": "solving",
+     "id": "u11-i-m-good-at"
+    },
+    {
+     "en": "I'm organized and responsible.",
+     "es": "Soy organizada y responsable.",
+     "note": "Adjectives for interviews.",
+     "gap": "organized",
+     "id": "u11-i-m-organized-and"
+    },
+    {
+     "en": "I work well under pressure.",
+     "es": "Trabajo bien bajo presión.",
+     "note": "under pressure = bajo presión.",
+     "gap": "pressure",
+     "id": "u11-i-work-well-under"
+    },
+    {
+     "en": "I'm a fast learner.",
+     "es": "Aprendo rápido.",
+     "note": "fast learner = alguien que aprende rápido.",
+     "gap": "learner",
+     "id": "u11-i-m-a-fast"
+    },
+    {
+     "en": "I have strong communication skills.",
+     "es": "Tengo buenas habilidades de comunicación.",
+     "note": "skills = habilidades.",
+     "gap": "skills",
+     "id": "u11-i-have-strong-communication"
+    },
+    {
+     "en": "I'm certified in occupational safety.",
+     "es": "Estoy certificada en seguridad ocupacional.",
+     "note": "certified in.",
+     "gap": "certified",
+     "id": "u11-i-m-certified-in"
+    }
+   ],
+   "tip": {
+    "title": "Good at + -ing",
+    "body": [
+     "Use good at + noun or -ing: good at math, good at solving problems."
+    ],
+    "examples": [
+     {
+      "en": "I'm good at planning.",
+      "es": "Soy buena planeando."
+     },
+     {
+      "en": "She's good at people.",
+      "es": "Ella es buena con la gente."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Your strengths",
+    "setting": "The interviewer asks what you are good at.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "What are you good at?",
+      "es": "¿En qué es buena?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm good at solving problems and I work well under pressure.",
+      "es": "Soy buena resolviendo problemas y trabajo bien bajo presión.",
+      "choices": [
+       {
+        "en": "I'm good at solving problems and I work well under pressure.",
+        "ok": true,
+        "why": "good at + -ing."
+       },
+       {
+        "en": "I'm good in solve problems.",
+        "ok": false,
+        "why": "good at solving."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Can you give an example?",
+      "es": "¿Puede dar un ejemplo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. Last year I managed an emergency at the plant.",
+      "es": "Sí. El año pasado manejé una emergencia en la planta.",
+      "choices": [
+       {
+        "en": "Yes. Last year I managed an emergency at the plant.",
+        "ok": true,
+        "why": "Example in past simple."
+       },
+       {
+        "en": "Yes. Last year I have managed an emergency.",
+        "ok": false,
+        "why": "With last year: managed."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u11l3"
+  },
+  {
+   "title": "Studies and training",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I graduated from university in 2014.",
+     "es": "Me gradué de la universidad en 2014.",
+     "note": "graduate from. Cambia el año.",
+     "gap": "graduated",
+     "id": "u11-i-graduated-from-university"
+    },
+    {
+     "en": "I'm studying for an engineering degree.",
+     "es": "Estoy estudiando una ingeniería.",
+     "note": "degree = título.",
+     "gap": "degree",
+     "id": "u11-i-m-studying-for"
+    },
+    {
+     "en": "I have taken many safety courses.",
+     "es": "He tomado muchos cursos de seguridad.",
+     "note": "take → taken.",
+     "gap": "courses",
+     "id": "u11-i-have-taken-many"
+    },
+    {
+     "en": "I'm learning English for my career.",
+     "es": "Estoy aprendiendo inglés para mi carrera.",
+     "note": "for my career.",
+     "gap": "career",
+     "id": "u11-i-m-learning-english"
+    },
+    {
+     "en": "I want to get a certification.",
+     "es": "Quiero obtener una certificación.",
+     "note": "get a certification.",
+     "gap": "certification",
+     "id": "u11-i-want-to-get"
+    },
+    {
+     "en": "Learning never stops.",
+     "es": "El aprendizaje nunca se detiene.",
+     "note": "Nice closing sentence.",
+     "gap": "stops",
+     "id": "u11-learning-never-stops"
+    }
+   ],
+   "tip": {
+    "title": "-ing as a subject",
+    "body": [
+     "An -ing verb can be the subject: Learning is important. Reading helps me."
+    ],
+    "examples": [
+     {
+      "en": "Training saves lives.",
+      "es": "Capacitar salva vidas."
+     },
+     {
+      "en": "Speaking English is my goal.",
+      "es": "Hablar inglés es mi meta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Education",
+    "setting": "The interviewer asks about your studies.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "What are you studying now?",
+      "es": "¿Qué está estudiando ahora?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm studying for an engineering degree in occupational safety.",
+      "es": "Estoy estudiando una ingeniería en seguridad ocupacional.",
+      "choices": [
+       {
+        "en": "I'm studying for an engineering degree in occupational safety.",
+        "ok": true,
+        "why": "Present continuous for now."
+       },
+       {
+        "en": "I study for an engineering degree now.",
+        "ok": false,
+        "why": "For now: I'm studying."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Why English?",
+      "es": "¿Por qué inglés?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm learning English for my career. Learning never stops.",
+      "es": "Aprendo inglés por mi carrera. El aprendizaje nunca se detiene.",
+      "choices": [
+       {
+        "en": "I'm learning English for my career. Learning never stops.",
+        "ok": true,
+        "why": "Good answer."
+       },
+       {
+        "en": "I'm learning English for my career. Learn never stops.",
+        "ok": false,
+        "why": "Subject: Learning."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u11l4"
+  }
+ ]
+}

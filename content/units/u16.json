@@ -1,0 +1,485 @@
+{
+ "id": "u16",
+ "title": "Reports",
+ "chapter": {
+  "kicker": "Chapter 16, The Final Report",
+  "title": "El reporte final",
+  "paragraphs": [
+   {
+    "en": "The helicopter arrives tomorrow. The base wants a report.",
+    "es": "El helicóptero llega mañana. La base quiere un reporte."
+   },
+   {
+    "en": "Mafe writes: \"Dear Director, I am writing to report the events at North Station.\"",
+    "es": "Mafe escribe: \"Estimado Director, le escribo para reportar los eventos de la Estación Norte.\""
+   },
+   {
+    "en": "She describes the incident, the actions and the results.",
+    "es": "Describe el incidente, las acciones y los resultados."
+   },
+   {
+    "en": "\"Please find attached the full report. Best regards, Mafe.\"",
+    "es": "\"Adjunto encontrará el reporte completo. Saludos cordiales, Mafe.\""
+   },
+   {
+    "en": "She clicks send. Then she sleeps for twelve hours.",
+    "es": "Hace clic en enviar. Luego duerme doce horas."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Who wants a report?",
+    "options": [
+     "The base",
+     "Sam",
+     "Laura"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the email start?",
+    "options": [
+     "Hi Director",
+     "Dear Director",
+     "Hello friend"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Mafe do after sending it?",
+    "options": [
+     "She eats",
+     "She sleeps",
+     "She calls Mike"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Emails: opening",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Dear Mr. Smith,",
+     "es": "Estimado señor Smith:",
+     "note": "Formal opening. Mr. (man), Ms. (woman).",
+     "gap": "Dear",
+     "id": "u16-dear-mr-smith"
+    },
+    {
+     "en": "I hope this email finds you well.",
+     "es": "Espero que se encuentre bien.",
+     "note": "Polite first line.",
+     "gap": "hope",
+     "id": "u16-i-hope-this-email"
+    },
+    {
+     "en": "I am writing to request information.",
+     "es": "Le escribo para solicitar información.",
+     "note": "I am writing to + verb.",
+     "gap": "request",
+     "id": "u16-i-am-writing-to"
+    },
+    {
+     "en": "Thank you for your email.",
+     "es": "Gracias por su correo.",
+     "note": "Reply opening.",
+     "gap": "email",
+     "id": "u16-thank-you-for-your"
+    },
+    {
+     "en": "Following our meeting,...",
+     "es": "En seguimiento a nuestra reunión,...",
+     "note": "Reference to a meeting.",
+     "gap": "Following",
+     "id": "u16-following-our-meeting"
+    },
+    {
+     "en": "Hi team,",
+     "es": "Hola equipo:",
+     "note": "Informal opening.",
+     "gap": "team",
+     "id": "u16-hi-team"
+    }
+   ],
+   "tip": {
+    "title": "Formal vs informal",
+    "body": [
+     "Formal: Dear Ms. Lopez, ... Best regards.",
+     "Informal: Hi Laura, ... Thanks / Cheers."
+    ],
+    "examples": [
+     {
+      "en": "Dear Sir or Madam,",
+      "es": "Estimado señor o señora:"
+     },
+     {
+      "en": "Hi Sam,",
+      "es": "Hola Sam:"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Write to the base",
+    "setting": "Choose the best opening.",
+    "lines": [
+     {
+      "who": "Base",
+      "en": "Please send us your report by email.",
+      "es": "Por favor envíenos su reporte por correo."
+     },
+     {
+      "who": "Mafe",
+      "en": "Dear Director, I am writing to report the events at North Station.",
+      "es": "Estimado Director, le escribo para reportar los eventos de la Estación Norte.",
+      "choices": [
+       {
+        "en": "Dear Director, I am writing to report the events at North Station.",
+        "ok": true,
+        "why": "Formal and clear."
+       },
+       {
+        "en": "Hello Director, I write you for report the events.",
+        "ok": false,
+        "why": "I am writing to report."
+       }
+      ]
+     },
+     {
+      "who": "Base",
+      "en": "Received. Thank you.",
+      "es": "Recibido. Gracias."
+     }
+    ]
+   },
+   "id": "u16l1"
+  },
+  {
+   "title": "Emails: body",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Please find attached the report.",
+     "es": "Adjunto encontrará el reporte.",
+     "note": "Classic formal phrase.",
+     "gap": "attached",
+     "id": "u16-please-find-attached-the"
+    },
+    {
+     "en": "Could you please confirm?",
+     "es": "¿Podría confirmar, por favor?",
+     "note": "Polite request.",
+     "gap": "confirm",
+     "id": "u16-could-you-please-confirm"
+    },
+    {
+     "en": "I would like to inform you that...",
+     "es": "Quisiera informarle que...",
+     "note": "Formal way to give news.",
+     "gap": "inform",
+     "id": "u16-i-would-like-to"
+    },
+    {
+     "en": "As you know,...",
+     "es": "Como usted sabe,...",
+     "note": "Reference to shared info.",
+     "gap": "know",
+     "id": "u16-as-you-know"
+    },
+    {
+     "en": "Unfortunately, the inspection was cancelled.",
+     "es": "Desafortunadamente, la inspección fue cancelada.",
+     "note": "Unfortunately for bad news.",
+     "gap": "Unfortunately",
+     "id": "u16-unfortunately-the-inspection-was"
+    },
+    {
+     "en": "I would appreciate your help.",
+     "es": "Agradecería su ayuda.",
+     "note": "Polite request.",
+     "gap": "appreciate",
+     "id": "u16-i-would-appreciate-your"
+    }
+   ],
+   "tip": {
+    "title": "Would like",
+    "body": [
+     "I would like = quisiera (more polite than I want).",
+     "Could you please...? is a polite request."
+    ],
+    "examples": [
+     {
+      "en": "I would like a meeting.",
+      "es": "Quisiera una reunión."
+     },
+     {
+      "en": "Could you please send it?",
+      "es": "¿Podría enviarlo, por favor?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Request equipment",
+    "setting": "You write to a supplier.",
+    "lines": [
+     {
+      "who": "Supplier",
+      "en": "How can we help you?",
+      "es": "¿Cómo podemos ayudarle?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I would like to order twenty helmets. Could you please confirm the price?",
+      "es": "Quisiera pedir veinte cascos. ¿Podría confirmar el precio?",
+      "choices": [
+       {
+        "en": "I would like to order twenty helmets. Could you please confirm the price?",
+        "ok": true,
+        "why": "Polite request."
+       },
+       {
+        "en": "I want twenty helmets. Confirm the price.",
+        "ok": false,
+        "why": "Too direct for a formal email."
+       }
+      ]
+     },
+     {
+      "who": "Supplier",
+      "en": "Of course. Please find attached the quote.",
+      "es": "Claro. Adjunto encontrará la cotización."
+     }
+    ]
+   },
+   "id": "u16l2"
+  },
+  {
+   "title": "Emails: closing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Please let me know if you have any questions.",
+     "es": "Por favor avíseme si tiene preguntas.",
+     "note": "let me know = avíseme.",
+     "gap": "know",
+     "id": "u16-please-let-me-know"
+    },
+    {
+     "en": "I look forward to hearing from you.",
+     "es": "Quedo atenta a su respuesta.",
+     "note": "look forward to + -ing.",
+     "gap": "forward",
+     "id": "u16-i-look-forward-to"
+    },
+    {
+     "en": "Thank you in advance.",
+     "es": "Gracias de antemano.",
+     "note": "in advance.",
+     "gap": "advance",
+     "id": "u16-thank-you-in-advance"
+    },
+    {
+     "en": "Best regards,",
+     "es": "Saludos cordiales,",
+     "note": "Standard formal closing.",
+     "gap": "regards",
+     "id": "u16-best-regards"
+    },
+    {
+     "en": "Kind regards,",
+     "es": "Cordialmente,",
+     "note": "Also formal.",
+     "gap": "Kind",
+     "id": "u16-kind-regards"
+    },
+    {
+     "en": "Have a great day!",
+     "es": "¡Que tenga un excelente día!",
+     "note": "Friendly closing.",
+     "gap": "great",
+     "id": "u16-have-a-great-day"
+    }
+   ],
+   "tip": {
+    "title": "Look forward to + -ing",
+    "body": [
+     "I look forward to hearing from you. (not to hear)"
+    ],
+    "examples": [
+     {
+      "en": "I look forward to meeting you.",
+      "es": "Espero conocerlo."
+     },
+     {
+      "en": "I look forward to working with you.",
+      "es": "Espero trabajar con usted."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Close the email",
+    "setting": "Finish your email to the base.",
+    "lines": [
+     {
+      "who": "Base",
+      "en": "Anything else?",
+      "es": "¿Algo más?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Please let me know if you have any questions. I look forward to hearing from you.",
+      "es": "Avíseme si tiene preguntas. Quedo atenta a su respuesta.",
+      "choices": [
+       {
+        "en": "Please let me know if you have any questions. I look forward to hearing from you.",
+        "ok": true,
+        "why": "Perfect closing."
+       },
+       {
+        "en": "I look forward to hear from you.",
+        "ok": false,
+        "why": "look forward to hearing."
+       }
+      ]
+     },
+     {
+      "who": "Mafe",
+      "en": "Best regards, Mafe.",
+      "es": "Saludos cordiales, Mafe.",
+      "choices": [
+       {
+        "en": "Best regards, Mafe.",
+        "ok": true,
+        "why": "Formal signature."
+       },
+       {
+        "en": "Kisses, Mafe.",
+        "ok": false,
+        "why": "Not for work emails."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u16l3"
+  },
+  {
+   "title": "Oral summary",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let me give you a quick summary.",
+     "es": "Déjeme darle un resumen rápido.",
+     "note": "summary = resumen.",
+     "gap": "summary",
+     "id": "u16-let-me-give-you"
+    },
+    {
+     "en": "In short, the project was a success.",
+     "es": "En resumen, el proyecto fue un éxito.",
+     "note": "In short = en resumen.",
+     "gap": "short",
+     "id": "u16-in-short-the-project"
+    },
+    {
+     "en": "The key results are...",
+     "es": "Los resultados clave son...",
+     "note": "key = clave.",
+     "gap": "key",
+     "id": "u16-the-key-results-are"
+    },
+    {
+     "en": "Accidents decreased by forty percent.",
+     "es": "Los accidentes disminuyeron un cuarenta por ciento.",
+     "note": "decrease by = disminuir en.",
+     "gap": "decreased",
+     "id": "u16-accidents-decreased-by-forty"
+    },
+    {
+     "en": "The next steps are...",
+     "es": "Los próximos pasos son...",
+     "note": "next steps.",
+     "gap": "steps",
+     "id": "u16-the-next-steps-are"
+    },
+    {
+     "en": "To sum up, safety improved.",
+     "es": "Para concluir, la seguridad mejoró.",
+     "note": "To sum up = para concluir.",
+     "gap": "sum",
+     "id": "u16-to-sum-up-safety"
+    }
+   ],
+   "tip": {
+    "title": "Talking about results",
+    "body": [
+     "increase / decrease by + number: Sales increased by 10%.",
+     "improve = mejorar, reduce = reducir."
+    ],
+    "examples": [
+     {
+      "en": "Costs decreased by 5%.",
+      "es": "Los costos bajaron un 5%."
+     },
+     {
+      "en": "Safety improved.",
+      "es": "La seguridad mejoró."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Report to the director",
+    "setting": "The director calls for a summary.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Can you summarize the situation?",
+      "es": "¿Puede resumir la situación?"
+     },
+     {
+      "who": "Mafe",
+      "en": "In short, the station is safe. Nobody was seriously hurt.",
+      "es": "En resumen, la estación está segura. Nadie salió gravemente herido.",
+      "choices": [
+       {
+        "en": "In short, the station is safe. Nobody was seriously hurt.",
+        "ok": true,
+        "why": "Clear summary."
+       },
+       {
+        "en": "In short, the station are safe.",
+        "ok": false,
+        "why": "station is."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "What are the next steps?",
+      "es": "¿Cuáles son los próximos pasos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The next steps are to evacuate the team and send the cure to the base.",
+      "es": "Los próximos pasos son evacuar al equipo y enviar la cura a la base.",
+      "choices": [
+       {
+        "en": "The next steps are to evacuate the team and send the cure to the base.",
+        "ok": true,
+        "why": "Next steps + to."
+       },
+       {
+        "en": "The next steps is evacuate the team.",
+        "ok": false,
+        "why": "steps are to evacuate."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u16l4"
+  }
+ ]
+}

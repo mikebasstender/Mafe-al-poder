@@ -1,0 +1,506 @@
+{
+ "id": "u14",
+ "title": "Opinions",
+ "chapter": {
+  "kicker": "Chapter 14, The Vote",
+  "title": "La votación",
+  "paragraphs": [
+   {
+    "en": "Dr. Kim wants to test the cure on Sam.",
+    "es": "El Dr. Kim quiere probar la cura en Sam."
+   },
+   {
+    "en": "Laura disagrees: \"I think it's too dangerous.\"",
+    "es": "Laura no está de acuerdo: \"Creo que es demasiado peligroso.\""
+   },
+   {
+    "en": "Chief Ortiz says: \"On the other hand, Sam needs help.\"",
+    "es": "El jefe Ortiz dice: \"Por otro lado, Sam necesita ayuda.\""
+   },
+   {
+    "en": "Mafe listens to everyone. \"Let's vote,\" she says.",
+    "es": "Mafe escucha a todos. \"Votemos\", dice."
+   },
+   {
+    "en": "Three votes for yes, one for no. Tomorrow they will try.",
+    "es": "Tres votos por el sí, uno por el no. Mañana lo intentarán."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does Dr. Kim want?",
+    "options": [
+     "To leave",
+     "To test the cure on Sam",
+     "To call the base"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who disagrees?",
+    "options": [
+     "Laura",
+     "Chief Ortiz",
+     "Mafe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the result of the vote?",
+    "options": [
+     "Three yes, one no",
+     "Two yes, two no",
+     "All no"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Agreeing and disagreeing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I totally agree.",
+     "es": "Estoy totalmente de acuerdo.",
+     "note": "totally = totalmente.",
+     "gap": "totally",
+     "id": "u14-i-totally-agree"
+    },
+    {
+     "en": "I see your point, but...",
+     "es": "Entiendo tu punto, pero...",
+     "note": "Polite disagreement.",
+     "gap": "point",
+     "id": "u14-i-see-your-point"
+    },
+    {
+     "en": "I'm afraid I disagree.",
+     "es": "Me temo que no estoy de acuerdo.",
+     "note": "Very polite.",
+     "gap": "afraid",
+     "id": "u14-i-m-afraid-i"
+    },
+    {
+     "en": "You're absolutely right.",
+     "es": "Tienes toda la razón.",
+     "note": "absolutely = absolutamente.",
+     "gap": "absolutely",
+     "id": "u14-you-re-absolutely-right"
+    },
+    {
+     "en": "That's not exactly true.",
+     "es": "Eso no es exactamente cierto.",
+     "note": "Soft correction.",
+     "gap": "exactly",
+     "id": "u14-that-s-not-exactly"
+    },
+    {
+     "en": "Let's agree to disagree.",
+     "es": "Aceptemos que no estamos de acuerdo.",
+     "note": "Idiom to end a discussion.",
+     "gap": "disagree",
+     "id": "u14-let-s-agree-to"
+    }
+   ],
+   "tip": {
+    "title": "Soft language",
+    "body": [
+     "In professional English, disagree softly: I see your point, but... / I'm afraid I disagree."
+    ],
+    "examples": [
+     {
+      "en": "I see your point.",
+      "es": "Entiendo tu punto."
+     },
+     {
+      "en": "I'm afraid that's not possible.",
+      "es": "Me temo que no es posible."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The debate",
+    "setting": "Laura and Dr. Kim discuss the cure.",
+    "lines": [
+     {
+      "who": "Dr. Kim",
+      "en": "The cure is ready. We should test it.",
+      "es": "La cura está lista. Deberíamos probarla."
+     },
+     {
+      "who": "Mafe",
+      "en": "I see your point, but is it safe?",
+      "es": "Entiendo tu punto, pero ¿es seguro?",
+      "choices": [
+       {
+        "en": "I see your point, but is it safe?",
+        "ok": true,
+        "why": "Polite and direct."
+       },
+       {
+        "en": "You are wrong.",
+        "ok": false,
+        "why": "Too strong for a team debate."
+       }
+      ]
+     },
+     {
+      "who": "Laura",
+      "en": "I think it's too dangerous.",
+      "es": "Creo que es demasiado peligroso."
+     },
+     {
+      "who": "Mafe",
+      "en": "You're absolutely right. We need more data.",
+      "es": "Tienes toda la razón. Necesitamos más datos.",
+      "choices": [
+       {
+        "en": "You're absolutely right. We need more data.",
+        "ok": true,
+        "why": "Agreement + reason."
+       },
+       {
+        "en": "You have all the reason.",
+        "ok": false,
+        "why": "Say: You're absolutely right."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u14l1"
+  },
+  {
+   "title": "Giving reasons",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I think so because...",
+     "es": "Lo creo porque...",
+     "note": "because + reason.",
+     "gap": "because",
+     "id": "u14-i-think-so-because"
+    },
+    {
+     "en": "The main reason is cost.",
+     "es": "La razón principal es el costo.",
+     "note": "main reason.",
+     "gap": "reason",
+     "id": "u14-the-main-reason-is"
+    },
+    {
+     "en": "For example, last year we had five accidents.",
+     "es": "Por ejemplo, el año pasado tuvimos cinco accidentes.",
+     "note": "for example.",
+     "gap": "example",
+     "id": "u14-for-example-last-year"
+    },
+    {
+     "en": "That's why I recommend it.",
+     "es": "Por eso lo recomiendo.",
+     "note": "That's why = por eso.",
+     "gap": "why",
+     "id": "u14-that-s-why-i"
+    },
+    {
+     "en": "On the one hand, it's cheap.",
+     "es": "Por un lado, es barato.",
+     "note": "on the one hand.",
+     "gap": "hand",
+     "id": "u14-on-the-one-hand"
+    },
+    {
+     "en": "On the other hand, it's not safe.",
+     "es": "Por otro lado, no es seguro.",
+     "note": "on the other hand.",
+     "gap": "other",
+     "id": "u14-on-the-other-hand"
+    }
+   ],
+   "tip": {
+    "title": "Connectors for opinions",
+    "body": [
+     "because, for example, that's why, on the one hand, on the other hand, however."
+    ],
+    "examples": [
+     {
+      "en": "However, it's expensive.",
+      "es": "Sin embargo, es caro."
+     },
+     {
+      "en": "For example, gloves.",
+      "es": "Por ejemplo, guantes."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Choose a supplier",
+    "setting": "The base asks your opinion.",
+    "lines": [
+     {
+      "who": "Base",
+      "en": "Which supplier do you prefer?",
+      "es": "¿Qué proveedor prefiere?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The second one. The main reason is quality.",
+      "es": "El segundo. La razón principal es la calidad.",
+      "choices": [
+       {
+        "en": "The second one. The main reason is quality.",
+        "ok": true,
+        "why": "Opinion + reason."
+       },
+       {
+        "en": "The second one. The main reason is quality because.",
+        "ok": false,
+        "why": "Don't end with because."
+       }
+      ]
+     },
+     {
+      "who": "Base",
+      "en": "But it's more expensive.",
+      "es": "Pero es más caro."
+     },
+     {
+      "who": "Mafe",
+      "en": "On the one hand, it's expensive. On the other hand, it's safer.",
+      "es": "Por un lado es caro. Por otro, es más seguro.",
+      "choices": [
+       {
+        "en": "On the one hand, it's expensive. On the other hand, it's safer.",
+        "ok": true,
+        "why": "Balanced answer."
+       },
+       {
+        "en": "In one hand it's expensive.",
+        "ok": false,
+        "why": "On the one hand."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u14l2"
+  },
+  {
+   "title": "Comparing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "This helmet is lighter than that one.",
+     "es": "Este casco es más liviano que ese.",
+     "note": "short adjective + er + than.",
+     "gap": "lighter",
+     "id": "u14-this-helmet-is-lighter"
+    },
+    {
+     "en": "Safety is more important than speed.",
+     "es": "La seguridad es más importante que la velocidad.",
+     "note": "long adjective: more ... than.",
+     "gap": "important",
+     "id": "u14-safety-is-more-important"
+    },
+    {
+     "en": "This is the best option.",
+     "es": "Esta es la mejor opción.",
+     "note": "good → better → the best.",
+     "gap": "best",
+     "id": "u14-this-is-the-best"
+    },
+    {
+     "en": "The old system was worse.",
+     "es": "El sistema antiguo era peor.",
+     "note": "bad → worse → the worst.",
+     "gap": "worse",
+     "id": "u14-the-old-system-was"
+    },
+    {
+     "en": "It's not as expensive as I thought.",
+     "es": "No es tan caro como pensé.",
+     "note": "as ... as = tan ... como.",
+     "gap": "expensive",
+     "id": "u14-it-s-not-as"
+    },
+    {
+     "en": "This is the most dangerous area.",
+     "es": "Esta es el área más peligrosa.",
+     "note": "the most + long adjective.",
+     "gap": "dangerous",
+     "id": "u14-this-is-the-most"
+    }
+   ],
+   "tip": {
+    "title": "Comparatives",
+    "body": [
+     "Short: cheap → cheaper → the cheapest.",
+     "Long: important → more important → the most important.",
+     "Irregular: good → better → best; bad → worse → worst."
+    ],
+    "examples": [
+     {
+      "en": "faster than",
+      "es": "más rápido que"
+     },
+     {
+      "en": "more expensive than",
+      "es": "más caro que"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Choosing equipment",
+    "setting": "You compare two helmets.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "Which helmet is better?",
+      "es": "¿Qué casco es mejor?"
+     },
+     {
+      "who": "Mafe",
+      "en": "This one is lighter and safer than the other one.",
+      "es": "Este es más liviano y seguro que el otro.",
+      "choices": [
+       {
+        "en": "This one is lighter and safer than the other one.",
+        "ok": true,
+        "why": "Two comparatives."
+       },
+       {
+        "en": "This one is more light and more safe.",
+        "ok": false,
+        "why": "lighter, safer."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "And the price?",
+      "es": "¿Y el precio?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's not as expensive as I thought. It's the best option.",
+      "es": "No es tan caro como pensé. Es la mejor opción.",
+      "choices": [
+       {
+        "en": "It's not as expensive as I thought. It's the best option.",
+        "ok": true,
+        "why": "as...as + the best."
+       },
+       {
+        "en": "It's the more good option.",
+        "ok": false,
+        "why": "the best."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u14l3"
+  },
+  {
+   "title": "Expressing feelings",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm worried about the deadline.",
+     "es": "Me preocupa la fecha límite.",
+     "note": "worried about.",
+     "gap": "worried",
+     "id": "u14-i-m-worried-about"
+    },
+    {
+     "en": "I'm excited about the project.",
+     "es": "Estoy emocionada con el proyecto.",
+     "note": "excited about.",
+     "gap": "excited",
+     "id": "u14-i-m-excited-about"
+    },
+    {
+     "en": "I'm proud of my team.",
+     "es": "Estoy orgullosa de mi equipo.",
+     "note": "proud of.",
+     "gap": "proud",
+     "id": "u14-i-m-proud-of"
+    },
+    {
+     "en": "I'm tired of waiting.",
+     "es": "Estoy cansada de esperar.",
+     "note": "tired of + -ing.",
+     "gap": "tired",
+     "id": "u14-i-m-tired-of"
+    },
+    {
+     "en": "I feel confident.",
+     "es": "Me siento segura.",
+     "note": "confident = segura de sí misma.",
+     "gap": "confident",
+     "id": "u14-i-feel-confident"
+    },
+    {
+     "en": "It makes me nervous.",
+     "es": "Me pone nerviosa.",
+     "note": "make + person + adjective.",
+     "gap": "nervous",
+     "id": "u14-it-makes-me-nervous"
+    }
+   ],
+   "tip": {
+    "title": "Adjective + preposition",
+    "body": [
+     "worried about, excited about, proud of, tired of, interested in, good at."
+    ],
+    "examples": [
+     {
+      "en": "I'm interested in safety.",
+      "es": "Me interesa la seguridad."
+     },
+     {
+      "en": "She's afraid of dogs.",
+      "es": "Le tiene miedo a los perros."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "How do you feel?",
+    "setting": "Before the cure test.",
+    "lines": [
+     {
+      "who": "Laura",
+      "en": "How do you feel about tomorrow?",
+      "es": "¿Cómo te sientes sobre mañana?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm worried about Sam, but I feel confident.",
+      "es": "Me preocupa Sam, pero me siento segura.",
+      "choices": [
+       {
+        "en": "I'm worried about Sam, but I feel confident.",
+        "ok": true,
+        "why": "Two feelings."
+       },
+       {
+        "en": "I'm worried of Sam.",
+        "ok": false,
+        "why": "worried about."
+       }
+      ]
+     },
+     {
+      "who": "Laura",
+      "en": "Me too. I'm proud of this team.",
+      "es": "Yo también. Estoy orgullosa de este equipo."
+     }
+    ]
+   },
+   "id": "u14l4"
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "id": "u13",
+ "title": "Plans and goals",
+ "chapter": {
+  "kicker": "Chapter 13, The Rescue Plan",
+  "title": "El plan de rescate",
+  "paragraphs": [
+   {
+    "en": "The base calls: \"A helicopter is going to arrive in ten days.\"",
+    "es": "La base llama: \"Un helicóptero va a llegar en diez días.\""
+   },
+   {
+    "en": "Mafe makes a plan. \"We are going to clear the landing zone.\"",
+    "es": "Mafe hace un plan. \"Vamos a despejar la zona de aterrizaje.\""
+   },
+   {
+    "en": "\"I will help,\" says Laura. \"I'll bring the tools.\"",
+    "es": "\"Yo ayudaré\", dice Laura. \"Traeré las herramientas.\""
+   },
+   {
+    "en": "Dr. Kim is going to finish the cure before the helicopter comes.",
+    "es": "El Dr. Kim va a terminar la cura antes de que llegue el helicóptero."
+   },
+   {
+    "en": "For the first time in weeks, they smile.",
+    "es": "Por primera vez en semanas, sonríen."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When is the helicopter going to arrive?",
+    "options": [
+     "In two days",
+     "In ten days",
+     "Tomorrow"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What will Laura bring?",
+    "options": [
+     "Food",
+     "The tools",
+     "The radio"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is Dr. Kim going to finish?",
+    "options": [
+     "The report",
+     "The cure",
+     "The map"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Going to",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm going to apply for a new job.",
+     "es": "Voy a aplicar a un trabajo nuevo.",
+     "note": "going to = plan you already decided.",
+     "gap": "apply",
+     "id": "u13-i-m-going-to"
+    },
+    {
+     "en": "We are going to have an audit next month.",
+     "es": "Vamos a tener una auditoría el próximo mes.",
+     "note": "audit = auditoría.",
+     "gap": "audit",
+     "id": "u13-we-are-going-to"
+    },
+    {
+     "en": "She's going to start a new course.",
+     "es": "Ella va a empezar un curso nuevo.",
+     "note": "she's going to.",
+     "gap": "start",
+     "id": "u13-she-s-going-to"
+    },
+    {
+     "en": "Are you going to take the exam?",
+     "es": "¿Vas a presentar el examen?",
+     "note": "take an exam = presentar un examen.",
+     "gap": "exam",
+     "id": "u13-are-you-going-to"
+    },
+    {
+     "en": "I'm not going to give up.",
+     "es": "No me voy a rendir.",
+     "note": "give up = rendirse.",
+     "gap": "give",
+     "id": "u13-i-m-not-going"
+    },
+    {
+     "en": "It's going to rain.",
+     "es": "Va a llover.",
+     "note": "going to = prediction with evidence.",
+     "gap": "rain",
+     "id": "u13-it-s-going-to"
+    }
+   ],
+   "tip": {
+    "title": "Going to",
+    "body": [
+     "am/is/are + going to + verb = plans: I'm going to study.",
+     "Also for predictions you can see: Look at the clouds. It's going to rain."
+    ],
+    "examples": [
+     {
+      "en": "I'm going to travel.",
+      "es": "Voy a viajar."
+     },
+     {
+      "en": "They're going to win.",
+      "es": "Van a ganar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Plans for May",
+    "setting": "Your teacher asks about your plans.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "What are you going to do in May?",
+      "es": "¿Qué vas a hacer en mayo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm going to take the exam and apply for a new job.",
+      "es": "Voy a presentar el examen y aplicar a un trabajo nuevo.",
+      "choices": [
+       {
+        "en": "I'm going to take the exam and apply for a new job.",
+        "ok": true,
+        "why": "going to for plans."
+       },
+       {
+        "en": "I going to take the exam.",
+        "ok": false,
+        "why": "Missing am: I'm going to."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Are you nervous?",
+      "es": "¿Estás nerviosa?"
+     },
+     {
+      "who": "Mafe",
+      "en": "A little, but I'm not going to give up.",
+      "es": "Un poco, pero no me voy a rendir.",
+      "choices": [
+       {
+        "en": "A little, but I'm not going to give up.",
+        "ok": true,
+        "why": "Strong answer."
+       },
+       {
+        "en": "A little, but I'm not going to give.",
+        "ok": false,
+        "why": "give up = rendirse."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u13l1"
+  },
+  {
+   "title": "Will",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'll call you later.",
+     "es": "Te llamo más tarde.",
+     "note": "I'll = I will. Quick decision now.",
+     "gap": "later",
+     "id": "u13-i-ll-call-you"
+    },
+    {
+     "en": "I think it will be difficult.",
+     "es": "Creo que será difícil.",
+     "note": "will for opinions about the future.",
+     "gap": "difficult",
+     "id": "u13-i-think-it-will"
+    },
+    {
+     "en": "Don't worry, I'll help you.",
+     "es": "No te preocupes, te ayudo.",
+     "note": "will for offers.",
+     "gap": "help",
+     "id": "u13-don-t-worry-i"
+    },
+    {
+     "en": "I won't be late.",
+     "es": "No llegaré tarde.",
+     "note": "won't = will not.",
+     "gap": "late",
+     "id": "u13-i-won-t-be"
+    },
+    {
+     "en": "Will you be there?",
+     "es": "¿Estarás ahí?",
+     "note": "Question: Will you...?",
+     "gap": "there",
+     "id": "u13-will-you-be-there"
+    },
+    {
+     "en": "The new rules will start next week.",
+     "es": "Las nuevas reglas empezarán la próxima semana.",
+     "note": "Future facts.",
+     "gap": "rules",
+     "id": "u13-the-new-rules-will"
+    }
+   ],
+   "tip": {
+    "title": "Will or going to?",
+    "body": [
+     "going to = a plan decided before.",
+     "will = a decision now, an offer or a promise: I'll help you."
+    ],
+    "examples": [
+     {
+      "en": "I'm going to buy a car. (plan)",
+      "es": "Voy a comprar un carro. (plan)"
+     },
+     {
+      "en": "The phone is ringing. I'll answer it. (now)",
+      "es": "Suena el teléfono. Yo contesto. (ahora)"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A problem in the lab",
+    "setting": "The power goes off.",
+    "lines": [
+     {
+      "who": "Dr. Kim",
+      "en": "The power is off!",
+      "es": "¡Se fue la luz!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Don't worry, I'll check the generator.",
+      "es": "No te preocupes, revisaré el generador.",
+      "choices": [
+       {
+        "en": "Don't worry, I'll check the generator.",
+        "ok": true,
+        "why": "Quick decision: will."
+       },
+       {
+        "en": "Don't worry, I'm going to check the generator yesterday.",
+        "ok": false,
+        "why": "Decision now: I'll check."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "Will it take long?",
+      "es": "¿Tomará mucho tiempo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I won't be long.",
+      "es": "No me demoraré.",
+      "choices": [
+       {
+        "en": "I won't be long.",
+        "ok": true,
+        "why": "won't = will not."
+       },
+       {
+        "en": "I willn't be long.",
+        "ok": false,
+        "why": "Negative: won't."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u13l2"
+  },
+  {
+   "title": "Goals",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "My goal is to become a safety manager.",
+     "es": "Mi meta es llegar a ser gerente de seguridad.",
+     "note": "become = llegar a ser.",
+     "gap": "become",
+     "id": "u13-my-goal-is-to"
+    },
+    {
+     "en": "In five years, I see myself leading a team.",
+     "es": "En cinco años me veo liderando un equipo.",
+     "note": "Classic interview answer.",
+     "gap": "leading",
+     "id": "u13-in-five-years-i"
+    },
+    {
+     "en": "I want to improve my English.",
+     "es": "Quiero mejorar mi inglés.",
+     "note": "improve = mejorar.",
+     "gap": "improve",
+     "id": "u13-i-want-to-improve"
+    },
+    {
+     "en": "I hope to work for an international company.",
+     "es": "Espero trabajar en una empresa internacional.",
+     "note": "hope to + verb.",
+     "gap": "hope",
+     "id": "u13-i-hope-to-work"
+    },
+    {
+     "en": "I plan to finish my degree next year.",
+     "es": "Planeo terminar mi carrera el próximo año.",
+     "note": "plan to + verb.",
+     "gap": "plan",
+     "id": "u13-i-plan-to-finish"
+    },
+    {
+     "en": "I'm working hard to achieve it.",
+     "es": "Estoy trabajando duro para lograrlo.",
+     "note": "achieve = lograr.",
+     "gap": "achieve",
+     "id": "u13-i-m-working-hard"
+    }
+   ],
+   "tip": {
+    "title": "Verbs + to",
+    "body": [
+     "want to, hope to, plan to, need to + verb.",
+     "My goal is to + verb."
+    ],
+    "examples": [
+     {
+      "en": "I want to grow.",
+      "es": "Quiero crecer."
+     },
+     {
+      "en": "I plan to travel.",
+      "es": "Planeo viajar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Where do you see yourself?",
+    "setting": "Classic interview question.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Where do you see yourself in five years?",
+      "es": "¿Dónde se ve en cinco años?"
+     },
+     {
+      "who": "Mafe",
+      "en": "In five years, I see myself leading a safety team.",
+      "es": "En cinco años me veo liderando un equipo de seguridad.",
+      "choices": [
+       {
+        "en": "In five years, I see myself leading a safety team.",
+        "ok": true,
+        "why": "Perfect structure."
+       },
+       {
+        "en": "In five years, I see me lead a safety team.",
+        "ok": false,
+        "why": "see myself leading."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "How will you get there?",
+      "es": "¿Cómo llegará ahí?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I plan to finish my degree and improve my English.",
+      "es": "Planeo terminar mi carrera y mejorar mi inglés.",
+      "choices": [
+       {
+        "en": "I plan to finish my degree and improve my English.",
+        "ok": true,
+        "why": "plan to + verbs."
+       },
+       {
+        "en": "I plan finish my degree.",
+        "ok": false,
+        "why": "plan to finish."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u13l3"
+  },
+  {
+   "title": "Arrangements",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm meeting the manager tomorrow.",
+     "es": "Me voy a reunir con el gerente mañana.",
+     "note": "Present continuous for fixed arrangements.",
+     "gap": "meeting",
+     "id": "u13-i-m-meeting-the"
+    },
+    {
+     "en": "We're having an inspection on Tuesday.",
+     "es": "Tenemos una inspección el martes.",
+     "note": "Fixed date = present continuous.",
+     "gap": "inspection",
+     "id": "u13-we-re-having-an"
+    },
+    {
+     "en": "Are you free on Thursday?",
+     "es": "¿Estás libre el jueves?",
+     "note": "free = disponible.",
+     "gap": "free",
+     "id": "u13-are-you-free-on"
+    },
+    {
+     "en": "Let's schedule a call.",
+     "es": "Agendemos una llamada.",
+     "note": "schedule = agendar.",
+     "gap": "schedule",
+     "id": "u13-let-s-schedule-a"
+    },
+    {
+     "en": "How about Friday at ten?",
+     "es": "¿Qué tal el viernes a las diez?",
+     "note": "How about...? = suggestion.",
+     "gap": "about",
+     "id": "u13-how-about-friday-at"
+    },
+    {
+     "en": "That works for me.",
+     "es": "Me funciona.",
+     "note": "Natural confirmation.",
+     "gap": "works",
+     "id": "u13-that-works-for-me"
+    }
+   ],
+   "tip": {
+    "title": "Present continuous for the future",
+    "body": [
+     "For arrangements with a date: I'm meeting him on Monday."
+    ],
+    "examples": [
+     {
+      "en": "I'm flying to Miami next week.",
+      "es": "Vuelo a Miami la próxima semana."
+     },
+     {
+      "en": "We're meeting at five.",
+      "es": "Nos reunimos a las cinco."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Schedule a call",
+    "setting": "The base wants to talk.",
+    "lines": [
+     {
+      "who": "Base",
+      "en": "Are you free on Thursday?",
+      "es": "¿Están libres el jueves?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, we're having an inspection on Thursday. How about Friday at ten?",
+      "es": "Lo siento, tenemos una inspección el jueves. ¿Qué tal el viernes a las diez?",
+      "choices": [
+       {
+        "en": "Sorry, we're having an inspection on Thursday. How about Friday at ten?",
+        "ok": true,
+        "why": "Arrangement + suggestion."
+       },
+       {
+        "en": "Sorry, we have having an inspection.",
+        "ok": false,
+        "why": "We're having."
+       }
+      ]
+     },
+     {
+      "who": "Base",
+      "en": "That works for me.",
+      "es": "Me funciona."
+     }
+    ]
+   },
+   "id": "u13l4"
+  }
+ ]
+}

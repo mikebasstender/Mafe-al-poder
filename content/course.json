@@ -110,27 +110,33 @@
   },
   "u11": {
    "week": 11,
-   "title": "My experience"
+   "title": "My experience",
+   "file": "content/units/u11.json"
   },
   "u12": {
    "week": 12,
-   "title": "Meetings"
+   "title": "Meetings",
+   "file": "content/units/u12.json"
   },
   "u13": {
    "week": 13,
-   "title": "Plans and goals"
+   "title": "Plans and goals",
+   "file": "content/units/u13.json"
   },
   "u14": {
    "week": 14,
-   "title": "Opinions"
+   "title": "Opinions",
+   "file": "content/units/u14.json"
   },
   "u15": {
    "week": 15,
-   "title": "Problems and solutions"
+   "title": "Problems and solutions",
+   "file": "content/units/u15.json"
   },
   "u16": {
    "week": 16,
-   "title": "Reports"
+   "title": "Reports",
+   "file": "content/units/u16.json"
   },
   "u17": {
    "week": 17,

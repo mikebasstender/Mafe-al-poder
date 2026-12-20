@@ -1,0 +1,522 @@
+{
+ "id": "u15",
+ "title": "Problems and solutions",
+ "chapter": {
+  "kicker": "Chapter 15, The Test",
+  "title": "La prueba",
+  "paragraphs": [
+   {
+    "en": "Dr. Kim gives Sam the cure. Everyone waits.",
+    "es": "El Dr. Kim le da la cura a Sam. Todos esperan."
+   },
+   {
+    "en": "One hour later, Sam opens his eyes. \"Is there coffee?\" he asks.",
+    "es": "Una hora después, Sam abre los ojos. \"¿Hay café?\", pregunta."
+   },
+   {
+    "en": "But there is a new problem: the generator is failing.",
+    "es": "Pero hay un problema nuevo: el generador está fallando."
+   },
+   {
+    "en": "\"We should turn off the lab,\" Mafe suggests. \"It uses too much power.\"",
+    "es": "\"Deberíamos apagar el laboratorio\", sugiere Mafe. \"Usa demasiada energía.\""
+   },
+   {
+    "en": "The solution works. The lights stay on.",
+    "es": "La solución funciona. Las luces siguen encendidas."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does Sam ask for?",
+    "options": [
+     "Water",
+     "Coffee",
+     "Food"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the new problem?",
+    "options": [
+     "The radio",
+     "The generator",
+     "The door"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Mafe suggest?",
+    "options": [
+     "Turn off the lab",
+     "Call the base",
+     "Leave the station"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Describing problems",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The problem is that the machine keeps stopping.",
+     "es": "El problema es que la máquina sigue deteniéndose.",
+     "note": "keep + -ing = seguir haciendo.",
+     "gap": "keeps",
+     "id": "u15-the-problem-is-that"
+    },
+    {
+     "en": "It doesn't work properly.",
+     "es": "No funciona bien.",
+     "note": "properly = correctamente.",
+     "gap": "properly",
+     "id": "u15-it-doesn-t-work"
+    },
+    {
+     "en": "There's something wrong with the alarm.",
+     "es": "Algo anda mal con la alarma.",
+     "note": "something wrong with.",
+     "gap": "wrong",
+     "id": "u15-there-s-something-wrong"
+    },
+    {
+     "en": "We're running out of time.",
+     "es": "Se nos acaba el tiempo.",
+     "note": "run out of = quedarse sin.",
+     "gap": "running",
+     "id": "u15-we-re-running-out"
+    },
+    {
+     "en": "It's broken.",
+     "es": "Está dañado.",
+     "note": "broken = roto, dañado.",
+     "gap": "broken",
+     "id": "u15-it-s-broken"
+    },
+    {
+     "en": "This happens all the time.",
+     "es": "Esto pasa todo el tiempo.",
+     "note": "all the time.",
+     "gap": "happens",
+     "id": "u15-this-happens-all-the"
+    }
+   ],
+   "tip": {
+    "title": "Run out of",
+    "body": [
+     "run out of + noun = quedarse sin: We ran out of gloves."
+    ],
+    "examples": [
+     {
+      "en": "We're running out of water.",
+      "es": "Se nos acaba el agua."
+     },
+     {
+      "en": "I ran out of time.",
+      "es": "Se me acabó el tiempo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Generator failure",
+    "setting": "Laura reports a problem.",
+    "lines": [
+     {
+      "who": "Laura",
+      "en": "What's wrong?",
+      "es": "¿Qué pasa?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There's something wrong with the generator. It keeps stopping.",
+      "es": "Algo anda mal con el generador. Sigue deteniéndose.",
+      "choices": [
+       {
+        "en": "There's something wrong with the generator. It keeps stopping.",
+        "ok": true,
+        "why": "Clear description."
+       },
+       {
+        "en": "There's something wrong of the generator.",
+        "ok": false,
+        "why": "wrong with."
+       }
+      ]
+     },
+     {
+      "who": "Laura",
+      "en": "How much fuel do we have?",
+      "es": "¿Cuánto combustible tenemos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Not much. We're running out of fuel.",
+      "es": "No mucho. Nos estamos quedando sin combustible.",
+      "choices": [
+       {
+        "en": "Not much. We're running out of fuel.",
+        "ok": true,
+        "why": "run out of."
+       },
+       {
+        "en": "We're running out fuel.",
+        "ok": false,
+        "why": "out of fuel."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u15l1"
+  },
+  {
+   "title": "Suggesting solutions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We should replace it.",
+     "es": "Deberíamos reemplazarlo.",
+     "note": "should = advice.",
+     "gap": "replace",
+     "id": "u15-we-should-replace-it"
+    },
+    {
+     "en": "Why don't we call a technician?",
+     "es": "¿Por qué no llamamos a un técnico?",
+     "note": "Why don't we...? = suggestion.",
+     "gap": "technician",
+     "id": "u15-why-don-t-we"
+    },
+    {
+     "en": "I suggest checking the cables.",
+     "es": "Sugiero revisar los cables.",
+     "note": "suggest + -ing.",
+     "gap": "suggest",
+     "id": "u15-i-suggest-checking-the"
+    },
+    {
+     "en": "What if we change the schedule?",
+     "es": "¿Y si cambiamos el horario?",
+     "note": "What if...? = idea.",
+     "gap": "schedule",
+     "id": "u15-what-if-we-change"
+    },
+    {
+     "en": "The best solution is to train everyone.",
+     "es": "La mejor solución es capacitar a todos.",
+     "note": "the best solution is to...",
+     "gap": "solution",
+     "id": "u15-the-best-solution-is"
+    },
+    {
+     "en": "That could work.",
+     "es": "Eso podría funcionar.",
+     "note": "could = possibility.",
+     "gap": "could",
+     "id": "u15-that-could-work"
+    }
+   ],
+   "tip": {
+    "title": "Ways to suggest",
+    "body": [
+     "We should + verb. / Why don't we + verb? / I suggest + -ing. / What if we + verb?"
+    ],
+    "examples": [
+     {
+      "en": "We should rest.",
+      "es": "Deberíamos descansar."
+     },
+     {
+      "en": "I suggest waiting.",
+      "es": "Sugiero esperar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Find a solution",
+    "setting": "The team looks for an idea.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "What should we do?",
+      "es": "¿Qué deberíamos hacer?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I suggest turning off the lab. It uses too much power.",
+      "es": "Sugiero apagar el laboratorio. Usa demasiada energía.",
+      "choices": [
+       {
+        "en": "I suggest turning off the lab. It uses too much power.",
+        "ok": true,
+        "why": "suggest + -ing."
+       },
+       {
+        "en": "I suggest to turn off the lab.",
+        "ok": false,
+        "why": "suggest turning."
+       }
+      ]
+     },
+     {
+      "who": "Dr. Kim",
+      "en": "But my samples...",
+      "es": "Pero mis muestras..."
+     },
+     {
+      "who": "Mafe",
+      "en": "Why don't we move them to the kitchen fridge?",
+      "es": "¿Por qué no las pasamos a la nevera de la cocina?",
+      "choices": [
+       {
+        "en": "Why don't we move them to the kitchen fridge?",
+        "ok": true,
+        "why": "Why don't we...?"
+       },
+       {
+        "en": "Why we don't move them?",
+        "ok": false,
+        "why": "Why don't we move..."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u15l2"
+  },
+  {
+   "title": "If...",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "If it rains, we will cancel the drill.",
+     "es": "Si llueve, cancelaremos el simulacro.",
+     "note": "If + present, will + verb.",
+     "gap": "cancel",
+     "id": "u15-if-it-rains-we"
+    },
+    {
+     "en": "If you see a fire, sound the alarm.",
+     "es": "Si ves un incendio, activa la alarma.",
+     "note": "If + present, imperative.",
+     "gap": "sound",
+     "id": "u15-if-you-see-a"
+    },
+    {
+     "en": "If we don't act now, it will get worse.",
+     "es": "Si no actuamos ya, empeorará.",
+     "note": "get worse = empeorar.",
+     "gap": "worse",
+     "id": "u15-if-we-don-t"
+    },
+    {
+     "en": "What will you do if it fails?",
+     "es": "¿Qué harás si falla?",
+     "note": "Question with if.",
+     "gap": "fails",
+     "id": "u15-what-will-you-do"
+    },
+    {
+     "en": "If I have time, I'll help you.",
+     "es": "Si tengo tiempo, te ayudo.",
+     "note": "First conditional.",
+     "gap": "time",
+     "id": "u15-if-i-have-time"
+    },
+    {
+     "en": "Unless we stop, someone will get hurt.",
+     "es": "A menos que paremos, alguien saldrá herido.",
+     "note": "unless = a menos que.",
+     "gap": "Unless",
+     "id": "u15-unless-we-stop-someone"
+    }
+   ],
+   "tip": {
+    "title": "First conditional",
+    "body": [
+     "If + present, will + verb: If it fails, we will call.",
+     "Real possibilities in the future."
+    ],
+    "examples": [
+     {
+      "en": "If you need help, call me.",
+      "es": "Si necesitas ayuda, llámame."
+     },
+     {
+      "en": "If it's late, I'll take a taxi.",
+      "es": "Si es tarde, tomo un taxi."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Emergency plan",
+    "setting": "The chief tests your plan.",
+    "lines": [
+     {
+      "who": "Chief Ortiz",
+      "en": "What will you do if the generator fails?",
+      "es": "¿Qué harás si falla el generador?"
+     },
+     {
+      "who": "Mafe",
+      "en": "If it fails, we will use the batteries.",
+      "es": "Si falla, usaremos las baterías.",
+      "choices": [
+       {
+        "en": "If it fails, we will use the batteries.",
+        "ok": true,
+        "why": "If + present, will."
+       },
+       {
+        "en": "If it will fail, we use the batteries.",
+        "ok": false,
+        "why": "If it fails, we will use."
+       }
+      ]
+     },
+     {
+      "who": "Chief Ortiz",
+      "en": "And if the batteries die?",
+      "es": "¿Y si mueren las baterías?"
+     },
+     {
+      "who": "Mafe",
+      "en": "If we don't have power, we will move to the north room.",
+      "es": "Si no tenemos energía, nos moveremos al cuarto norte.",
+      "choices": [
+       {
+        "en": "If we don't have power, we will move to the north room.",
+        "ok": true,
+        "why": "Correct conditional."
+       },
+       {
+        "en": "If we won't have power...",
+        "ok": false,
+        "why": "If we don't have."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u15l3"
+  },
+  {
+   "title": "Case analysis",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let's analyze the case.",
+     "es": "Analicemos el caso.",
+     "note": "analyze.",
+     "gap": "analyze",
+     "id": "u15-let-s-analyze-the"
+    },
+    {
+     "en": "What went wrong?",
+     "es": "¿Qué salió mal?",
+     "note": "go wrong = salir mal.",
+     "gap": "wrong",
+     "id": "u15-what-went-wrong"
+    },
+    {
+     "en": "The worker didn't follow the procedure.",
+     "es": "El trabajador no siguió el procedimiento.",
+     "note": "follow a procedure.",
+     "gap": "procedure",
+     "id": "u15-the-worker-didn-t"
+    },
+    {
+     "en": "It could have been prevented.",
+     "es": "Se pudo haber prevenido.",
+     "note": "could have been + participle.",
+     "gap": "prevented",
+     "id": "u15-it-could-have-been"
+    },
+    {
+     "en": "We learned an important lesson.",
+     "es": "Aprendimos una lección importante.",
+     "note": "lesson learned.",
+     "gap": "lesson",
+     "id": "u15-we-learned-an-important"
+    },
+    {
+     "en": "This won't happen again.",
+     "es": "Esto no volverá a pasar.",
+     "note": "Commitment.",
+     "gap": "again",
+     "id": "u15-this-won-t-happen"
+    }
+   ],
+   "tip": {
+    "title": "Talking about cases",
+    "body": [
+     "What went wrong? → cause → It could have been prevented → lesson → action."
+    ],
+    "examples": [
+     {
+      "en": "What went wrong?",
+      "es": "¿Qué salió mal?"
+     },
+     {
+      "en": "We learned a lot.",
+      "es": "Aprendimos mucho."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Lessons learned",
+    "setting": "You present a case to the team.",
+    "lines": [
+     {
+      "who": "Sam",
+      "en": "What went wrong with me?",
+      "es": "¿Qué salió mal conmigo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "You didn't follow the procedure in the lab.",
+      "es": "No seguiste el procedimiento en el laboratorio.",
+      "choices": [
+       {
+        "en": "You didn't follow the procedure in the lab.",
+        "ok": true,
+        "why": "Clear cause."
+       },
+       {
+        "en": "You didn't followed the procedure.",
+        "ok": false,
+        "why": "didn't + base verb."
+       }
+      ]
+     },
+     {
+      "who": "Sam",
+      "en": "Sorry. It could have been prevented.",
+      "es": "Lo siento. Se pudo haber prevenido."
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. We learned an important lesson. This won't happen again.",
+      "es": "Sí. Aprendimos una lección importante. No volverá a pasar.",
+      "choices": [
+       {
+        "en": "Yes. We learned an important lesson. This won't happen again.",
+        "ok": true,
+        "why": "Good closing."
+       },
+       {
+        "en": "We learned an important lesson. This doesn't will happen again.",
+        "ok": false,
+        "why": "won't happen."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u15l4"
+  }
+ ]
+}
