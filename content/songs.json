@@ -1,36 +1,655 @@
 [
  {
-  "id": "hello", "week": 1, "artist": "Adele", "title": "Hello",
+  "id": "hello",
+  "week": 1,
+  "artist": "Adele",
+  "title": "Hello",
   "why": "Pronunciación muy clara y lenta, y empieza con lo que estás aprendiendo esta semana: saludar.",
   "query": "Adele Hello",
   "vocab": [
-   {"en": "hello", "es": "hola"}, {"en": "years", "es": "años"}, {"en": "to meet", "es": "encontrarse, reunirse"},
-   {"en": "everything", "es": "todo"}, {"en": "younger", "es": "más joven"}, {"en": "free", "es": "libre"},
-   {"en": "sorry", "es": "perdón, lo siento"}, {"en": "heart", "es": "corazón"}, {"en": "a thousand", "es": "mil"}, {"en": "outside", "es": "afuera"}
+   {
+    "en": "hello",
+    "es": "hola"
+   },
+   {
+    "en": "years",
+    "es": "años"
+   },
+   {
+    "en": "to meet",
+    "es": "encontrarse, reunirse"
+   },
+   {
+    "en": "everything",
+    "es": "todo"
+   },
+   {
+    "en": "younger",
+    "es": "más joven"
+   },
+   {
+    "en": "free",
+    "es": "libre"
+   },
+   {
+    "en": "sorry",
+    "es": "perdón, lo siento"
+   },
+   {
+    "en": "heart",
+    "es": "corazón"
+   },
+   {
+    "en": "a thousand",
+    "es": "mil"
+   },
+   {
+    "en": "outside",
+    "es": "afuera"
+   }
   ],
   "expressions": [
-   {"en": "It's me", "es": "Soy yo", "note": "Al teléfono o al llegar se dice It's me, no I am."},
-   {"en": "After all these years", "es": "Después de todos estos años", "note": "Muy común para hablar de alguien que no ves hace tiempo."},
-   {"en": "The other side", "es": "El otro lado", "note": "Adele lo usa como el otro lado de la distancia entre dos personas."},
-   {"en": "I'm sorry for...", "es": "Perdón por...", "note": "Después de for, el verbo va con -ing: I'm sorry for being late."}
+   {
+    "en": "It's me",
+    "es": "Soy yo",
+    "note": "Al teléfono o al llegar se dice It's me, no I am."
+   },
+   {
+    "en": "After all these years",
+    "es": "Después de todos estos años",
+    "note": "Muy común para hablar de alguien que no ves hace tiempo."
+   },
+   {
+    "en": "The other side",
+    "es": "El otro lado",
+    "note": "Adele lo usa como el otro lado de la distancia entre dos personas."
+   },
+   {
+    "en": "I'm sorry for...",
+    "es": "Perdón por...",
+    "note": "Después de for, el verbo va con -ing: I'm sorry for being late."
+   }
   ],
-  "hunt": ["hello", "me", "years", "meet", "everything", "younger", "free", "sorry", "heart", "thousand", "outside"]
+  "hunt": [
+   "hello",
+   "me",
+   "years",
+   "meet",
+   "everything",
+   "younger",
+   "free",
+   "sorry",
+   "heart",
+   "thousand",
+   "outside"
+  ]
  },
  {
-  "id": "beautiful-crazy", "week": 2, "artist": "Luke Combs", "title": "Beautiful Crazy",
+  "id": "beautiful-crazy",
+  "week": 2,
+  "artist": "Luke Combs",
+  "title": "Beautiful Crazy",
   "why": "Country con dicción clara y ritmo pausado. Habla de la rutina de una mujer: vocabulario de tu día a día.",
   "query": "Luke Combs Beautiful Crazy",
   "vocab": [
-   {"en": "day", "es": "día"}, {"en": "coffee", "es": "café"}, {"en": "wine", "es": "vino"}, {"en": "forever", "es": "para siempre, una eternidad"},
-   {"en": "ready", "es": "lista"}, {"en": "on time", "es": "a tiempo, puntual"}, {"en": "eyes", "es": "ojos"}, {"en": "beautiful", "es": "hermosa"},
-   {"en": "crazy", "es": "loca"}, {"en": "to amaze", "es": "asombrar"}
+   {
+    "en": "day",
+    "es": "día"
+   },
+   {
+    "en": "coffee",
+    "es": "café"
+   },
+   {
+    "en": "wine",
+    "es": "vino"
+   },
+   {
+    "en": "forever",
+    "es": "para siempre, una eternidad"
+   },
+   {
+    "en": "ready",
+    "es": "lista"
+   },
+   {
+    "en": "on time",
+    "es": "a tiempo, puntual"
+   },
+   {
+    "en": "eyes",
+    "es": "ojos"
+   },
+   {
+    "en": "beautiful",
+    "es": "hermosa"
+   },
+   {
+    "en": "crazy",
+    "es": "loca"
+   },
+   {
+    "en": "to amaze",
+    "es": "asombrar"
+   }
   ],
   "expressions": [
-   {"en": "Her day starts with...", "es": "Su día empieza con...", "note": "Úsalo para tu rutina: My day starts with a coffee."},
-   {"en": "It takes forever", "es": "Se demora una eternidad", "note": "Exageración muy común en conversación."},
-   {"en": "Never on time", "es": "Nunca a tiempo", "note": "on time = puntual. En el trabajo: The meeting starts on time."},
-   {"en": "Can't help but...", "es": "No puede evitar...", "note": "Expresión avanzada; por ahora solo reconócela al escucharla."}
+   {
+    "en": "Her day starts with...",
+    "es": "Su día empieza con...",
+    "note": "Úsalo para tu rutina: My day starts with a coffee."
+   },
+   {
+    "en": "It takes forever",
+    "es": "Se demora una eternidad",
+    "note": "Exageración muy común en conversación."
+   },
+   {
+    "en": "Never on time",
+    "es": "Nunca a tiempo",
+    "note": "on time = puntual. En el trabajo: The meeting starts on time."
+   },
+   {
+    "en": "Can't help but...",
+    "es": "No puede evitar...",
+    "note": "Expresión avanzada; por ahora solo reconócela al escucharla."
+   }
   ],
-  "hunt": ["day", "coffee", "wine", "forever", "ready", "time", "eyes", "beautiful", "crazy", "amaze"]
+  "hunt": [
+   "day",
+   "coffee",
+   "wine",
+   "forever",
+   "ready",
+   "time",
+   "eyes",
+   "beautiful",
+   "crazy",
+   "amaze"
+  ]
+ },
+ {
+  "id": "sweet-child",
+  "week": 6,
+  "artist": "Guns N' Roses",
+  "title": "Sweet Child O' Mine",
+  "why": "Rock clásico. Axl describe a alguien con adjetivos y colores: perfecto para practicar descripciones.",
+  "query": "Guns N' Roses Sweet Child O' Mine",
+  "vocab": [
+   {
+    "en": "smile",
+    "es": "sonrisa"
+   },
+   {
+    "en": "eyes",
+    "es": "ojos"
+   },
+   {
+    "en": "hair",
+    "es": "cabello"
+   },
+   {
+    "en": "sky",
+    "es": "cielo"
+   },
+   {
+    "en": "blue",
+    "es": "azul"
+   },
+   {
+    "en": "rain",
+    "es": "lluvia"
+   },
+   {
+    "en": "childhood",
+    "es": "infancia"
+   },
+   {
+    "en": "memories",
+    "es": "recuerdos"
+   }
+  ],
+  "expressions": [
+   {
+    "en": "She's got a smile",
+    "es": "Ella tiene una sonrisa",
+    "note": "have got = have. Muy común en inglés británico y en canciones."
+   },
+   {
+    "en": "Where do we go now?",
+    "es": "¿Y ahora a dónde vamos?",
+    "note": "Pregunta útil también en el trabajo cuando hay que decidir el siguiente paso."
+   }
+  ],
+  "hunt": [
+   "smile",
+   "eyes",
+   "hair",
+   "sky",
+   "rain",
+   "childhood",
+   "memories",
+   "now"
+  ]
+ },
+ {
+  "id": "patience",
+  "week": 9,
+  "artist": "Guns N' Roses",
+  "title": "Patience",
+  "why": "Balada acústica, lenta y clara. Ideal para escuchar con atención las palabras.",
+  "query": "Guns N' Roses Patience",
+  "vocab": [
+   {
+    "en": "patience",
+    "es": "paciencia"
+   },
+   {
+    "en": "time",
+    "es": "tiempo"
+   },
+   {
+    "en": "slow",
+    "es": "despacio"
+   },
+   {
+    "en": "little",
+    "es": "poco"
+   },
+   {
+    "en": "need",
+    "es": "necesitar"
+   },
+   {
+    "en": "woman",
+    "es": "mujer"
+   }
+  ],
+  "expressions": [
+   {
+    "en": "Take it slow",
+    "es": "Tómalo con calma",
+    "note": "Consejo útil: Take it slow, we have time."
+   },
+   {
+    "en": "All we need is...",
+    "es": "Todo lo que necesitamos es...",
+    "note": "Estructura para enfatizar: All we need is a plan."
+   }
+  ],
+  "hunt": [
+   "patience",
+   "time",
+   "slow",
+   "little",
+   "need",
+   "woman"
+  ]
+ },
+ {
+  "id": "someone-like-you",
+  "week": 12,
+  "artist": "Adele",
+  "title": "Someone Like You",
+  "why": "Muy lenta y emotiva. Repasa pasado y present perfect en contexto real.",
+  "query": "Adele Someone Like You",
+  "vocab": [
+   {
+    "en": "married",
+    "es": "casado"
+   },
+   {
+    "en": "settled down",
+    "es": "se estabilizó, sentó cabeza"
+   },
+   {
+    "en": "dreams",
+    "es": "sueños"
+   },
+   {
+    "en": "regrets",
+    "es": "arrepentimientos"
+   },
+   {
+    "en": "mistakes",
+    "es": "errores"
+   },
+   {
+    "en": "memories",
+    "es": "recuerdos"
+   }
+  ],
+  "expressions": [
+   {
+    "en": "Never mind",
+    "es": "No importa",
+    "note": "Expresión muy natural para quitarle peso a algo."
+   },
+   {
+    "en": "Someone like you",
+    "es": "Alguien como tú",
+    "note": "like = como, para comparar: someone like you, a job like this."
+   }
+  ],
+  "hunt": [
+   "married",
+   "dreams",
+   "regrets",
+   "mistakes",
+   "memories",
+   "never mind"
+  ]
+ },
+ {
+  "id": "knockin-heavens-door",
+  "week": 15,
+  "artist": "Guns N' Roses",
+  "title": "Knockin' on Heaven's Door",
+  "why": "Versión de una canción de Bob Dylan. Pocas palabras, muy repetidas: fácil de seguir.",
+  "query": "Guns N' Roses Knockin' on Heaven's Door",
+  "vocab": [
+   {
+    "en": "badge",
+    "es": "placa, insignia"
+   },
+   {
+    "en": "gun",
+    "es": "arma"
+   },
+   {
+    "en": "door",
+    "es": "puerta"
+   },
+   {
+    "en": "heaven",
+    "es": "cielo (religioso)"
+   },
+   {
+    "en": "anymore",
+    "es": "ya no"
+   },
+   {
+    "en": "dark",
+    "es": "oscuro"
+   }
+  ],
+  "expressions": [
+   {
+    "en": "Take this badge off of me",
+    "es": "Quítame esta placa",
+    "note": "take off = quitar(se). Úsalo con el EPP: Take off your gloves."
+   },
+   {
+    "en": "I can't use it anymore",
+    "es": "Ya no lo puedo usar",
+    "note": "not... anymore = ya no."
+   }
+  ],
+  "hunt": [
+   "badge",
+   "gun",
+   "door",
+   "heaven",
+   "anymore",
+   "dark"
+  ]
+ },
+ {
+  "id": "rolling-deep",
+  "week": 22,
+  "artist": "Adele",
+  "title": "Rolling in the Deep",
+  "why": "Rápida y potente. Practica 'could have' (lo que pudo pasar) y vocabulario de emociones.",
+  "query": "Adele Rolling in the Deep",
+  "vocab": [
+   {
+    "en": "fire",
+    "es": "fuego"
+   },
+   {
+    "en": "heart",
+    "es": "corazón"
+   },
+   {
+    "en": "scars",
+    "es": "cicatrices"
+   },
+   {
+    "en": "deep",
+    "es": "profundo"
+   },
+   {
+    "en": "tears",
+    "es": "lágrimas"
+   },
+   {
+    "en": "to have it all",
+    "es": "tenerlo todo"
+   }
+  ],
+  "expressions": [
+   {
+    "en": "We could have had it all",
+    "es": "Pudimos tenerlo todo",
+    "note": "could have + participio = posibilidad perdida en el pasado (unidad de condicionales)."
+   },
+   {
+    "en": "There's a fire starting in my heart",
+    "es": "Hay un fuego encendiéndose en mi corazón",
+    "note": "There's + algo + -ing: describe algo que está pasando."
+   }
+  ],
+  "hunt": [
+   "fire",
+   "heart",
+   "scars",
+   "deep",
+   "tears",
+   "all"
+  ]
+ },
+ {
+  "id": "fast-car",
+  "week": 26,
+  "artist": "Luke Combs",
+  "title": "Fast Car",
+  "why": "Versión country de una canción de Tracy Chapman. Cuenta una historia completa en pasado: ideal para storytelling.",
+  "query": "Luke Combs Fast Car",
+  "vocab": [
+   {
+    "en": "fast car",
+    "es": "carro rápido"
+   },
+   {
+    "en": "ticket",
+    "es": "boleto, tiquete"
+   },
+   {
+    "en": "plan",
+    "es": "plan"
+   },
+   {
+    "en": "job",
+    "es": "trabajo"
+   },
+   {
+    "en": "city",
+    "es": "ciudad"
+   },
+   {
+    "en": "feeling",
+    "es": "sensación"
+   }
+  ],
+  "expressions": [
+   {
+    "en": "A ticket to anywhere",
+    "es": "Un boleto a cualquier parte",
+    "note": "anywhere = cualquier lugar."
+   },
+   {
+    "en": "Maybe we make a deal",
+    "es": "Quizás hacemos un trato",
+    "note": "make a deal = hacer un trato (unidad de negociación)."
+   },
+   {
+    "en": "I had a feeling I could be someone",
+    "es": "Tenía la sensación de que podía ser alguien",
+    "note": "had a feeling = presentimiento."
+   }
+  ],
+  "hunt": [
+   "car",
+   "ticket",
+   "plan",
+   "job",
+   "city",
+   "feeling"
+  ]
+ },
+ {
+  "id": "november-rain",
+  "week": 36,
+  "artist": "Guns N' Roses",
+  "title": "November Rain",
+  "why": "Larga y épica. Escucha frases completas y sentimientos complejos.",
+  "query": "Guns N' Roses November Rain",
+  "vocab": [
+   {
+    "en": "forever",
+    "es": "para siempre"
+   },
+   {
+    "en": "candle",
+    "es": "vela"
+   },
+   {
+    "en": "cold",
+    "es": "frío"
+   },
+   {
+    "en": "hearts",
+    "es": "corazones"
+   },
+   {
+    "en": "to change",
+    "es": "cambiar"
+   },
+   {
+    "en": "rain",
+    "es": "lluvia"
+   }
+  ],
+  "expressions": [
+   {
+    "en": "Nothing lasts forever",
+    "es": "Nada dura para siempre",
+    "note": "last = durar. The meeting lasted two hours."
+   },
+   {
+    "en": "Hearts can change",
+    "es": "Los corazones pueden cambiar",
+    "note": "can + verbo para posibilidad."
+   }
+  ],
+  "hunt": [
+   "forever",
+   "candle",
+   "cold",
+   "hearts",
+   "change",
+   "rain"
+  ]
+ },
+ {
+  "id": "when-it-rains",
+  "week": 81,
+  "artist": "Luke Combs",
+  "title": "When It Rains It Pours",
+  "why": "Country con humor. El título es un modismo real del inglés: unidad de idioms.",
+  "query": "Luke Combs When It Rains It Pours",
+  "vocab": [
+   {
+    "en": "to rain",
+    "es": "llover"
+   },
+   {
+    "en": "to pour",
+    "es": "llover a cántaros, verter"
+   },
+   {
+    "en": "luck",
+    "es": "suerte"
+   },
+   {
+    "en": "to leave",
+    "es": "irse, dejar"
+   }
+  ],
+  "expressions": [
+   {
+    "en": "When it rains, it pours",
+    "es": "Las desgracias (o las cosas) nunca vienen solas",
+    "note": "Modismo: cuando pasa algo, pasan muchas cosas juntas. Aquí, con humor, cosas buenas."
+   }
+  ],
+  "hunt": [
+   "rains",
+   "pours"
+  ]
+ },
+ {
+  "id": "easy-on-me",
+  "week": 86,
+  "artist": "Adele",
+  "title": "Easy on Me",
+  "why": "Lenta y clara, con vocabulario de reflexión: para hablar de tu historia y tus decisiones.",
+  "query": "Adele Easy on Me",
+  "vocab": [
+   {
+    "en": "easy",
+    "es": "suave, fácil"
+   },
+   {
+    "en": "river",
+    "es": "río"
+   },
+   {
+    "en": "gold",
+    "es": "oro"
+   },
+   {
+    "en": "child",
+    "es": "niño, niña"
+   },
+   {
+    "en": "to choose",
+    "es": "escoger"
+   },
+   {
+    "en": "to try",
+    "es": "intentar"
+   }
+  ],
+  "expressions": [
+   {
+    "en": "Go easy on me",
+    "es": "Ten compasión de mí, no seas tan duro conmigo",
+    "note": "go easy on someone = no ser duro con alguien."
+   },
+   {
+    "en": "There ain't no gold in this river",
+    "es": "No hay oro en este río",
+    "note": "ain't = informal de isn't/aren't. Entiéndelo, pero no lo uses en un examen."
+   }
+  ],
+  "hunt": [
+   "easy",
+   "river",
+   "gold",
+   "child",
+   "choose",
+   "try"
+  ]
  }
 ]

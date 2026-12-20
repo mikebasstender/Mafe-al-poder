@@ -60,7 +60,7 @@ const views = {
     const wk = currentWeek();
     return `<div class="pad"><h1>Canciones</h1><p class="mute">Una por semana: vocabulario antes, cacería de palabras mientras escuchas, y prueba después.</p></div>
       <main><section class="pad" style="padding-top:0"><div class="list">${songs.map(g => `<a class="item" href="#cancion-${esc(g.id)}">${NOTE_ICON}
-        <div><h3>${esc(g.title)}</h3><p>${esc(g.artist)}</p></div><span class="tag">${g.week <= wk ? 'Semana ' + esc(g.week) : 'Pronto'}</span></a>`).join('')}</div></section></main>`;
+        <div><h3>${esc(g.title)}</h3><p>${esc(g.artist)}</p></div><span class="tag">${(wk > 1 ? 'Week ' : 'Semana ') + esc(g.week)}</span></a>`).join('')}</div></section></main>`;
   },
 
   progreso() {
