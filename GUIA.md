@@ -90,3 +90,7 @@ El progreso de Mafe vive en su iPhone. En **Progreso > Copia de seguridad** pued
 1. Revisa que el último archivo que editaste sea JSON válido (jsonlint.com).
 2. En GitHub, en la pestaña **Commits**, puedes ver el cambio anterior y deshacerlo copiando el contenido viejo.
 3. Si la app no muestra un cambio, en el iPhone cierra la app del todo y ábrela otra vez.
+
+## 8. Voces de la app
+
+Las frases, diálogos, capítulos y canciones suenan con audios grabados por una voz neural abierta (Kokoro, licencia Apache 2.0), guardados en `audio/`. Si agregas frases nuevas (por ejemplo en una tarea), esas usan la voz del iPhone hasta que se regeneren los audios con `tools/tts_gen.py` (necesita Python, `pip install kokoro-onnx soundfile` y los archivos del modelo de https://github.com/thewh1teagle/kokoro-onnx/releases).

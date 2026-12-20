@@ -220,14 +220,21 @@ const EX = {
     cb.onclick = async () => { await voice.speak(p.en); await voice.playBlob(mine); };
     const sr = el.querySelector('#sr');
     if (sr) sr.onclick = async () => {
-      const h = el.querySelector('#heard'); h.textContent = 'Escuchando… di la frase.';
+      const h = el.querySelector('#heard');
+      if (rb.dataset.on) { mine = await voice.stopRecording(); delete rb.dataset.on; rb.textContent = 'Grabar de nuevo'; cb.disabled = !mine; }
+      voice.speak(''); h.textContent = 'Escuchando… di la frase.';
       try {
         const alts = await voice.recognize(store.get().settings.accent);
         if (!alts.length) { h.textContent = 'No te escuché. Intenta de nuevo, más cerca del micrófono.'; return; }
         const best = alts.map(a => ({ a, ...voice.similarity(p.en, a) })).sort((x, y) => y.score - x.score)[0];
         const pct = Math.round(best.score * 100);
         h.innerHTML = `Entendí: <b>${esc(best.a)}</b> (${pct}%)` + (best.missing.length ? `<br>Practica: ${best.missing.map(esc).join(', ')}` : '');
-      } catch { h.textContent = 'El reconocimiento no está disponible aquí. Compara tu grabación con el modelo.'; }
+      } catch (e) {
+        h.innerHTML = /not-allowed|service-not-allowed/.test(e) ? 'El iPhone bloqueó el reconocimiento. Activa <b>Ajustes > General > Teclado > Activar dictado</b> y, si Safari lo pide, permite el reconocimiento de voz. Luego vuelve a intentarlo.'
+          : e === 'audio-capture' ? 'El micrófono está ocupado. Cierra otras apps que lo usen e intenta de nuevo.'
+          : e === 'network' ? 'El reconocimiento necesita internet. Revisa la conexión.'
+          : `No se pudo revisar (${esc(e)}). Compara tu grabación con el modelo.`;
+      }
     };
     const f = document.createElement('div'); f.className = 'foot';
     f.innerHTML = `<button class="sec" id="again">${t('Me costó','It was hard')}</button><button class="pri" id="good">${t('Me salió bien','I got it')}</button>`;

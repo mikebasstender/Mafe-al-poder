@@ -21,15 +21,48 @@ const pickVoice = lang => {
   if (chosen && (!lang || lang === get().settings.accent)) { const v = voices.find(x => x.name === chosen); if (v) return v; }
   return englishVoices().filter(v => v.lang.replace('_', '-') === lang)[0];
 };
-export function setVoice(name) { const s = get().settings; s.voice = name; const v = voices.find(x => x.name === name); if (v) s.accent = v.lang.replace('_', '-'); save(); }
+export function setVoice(name) { const s = get().settings; s.voice = name || null; if (!name) { s.accent = 'en-US'; save(); return; } const v = voices.find(x => x.name === name); if (v) s.accent = v.lang.replace('_', '-'); save(); }
+
+// Voces naturales pregeneradas (Kokoro, modelo abierto) en audio/: la app las prefiere; si falta un audio, usa la voz del iPhone.
+const HUMAN = { 'en-US': 'af_heart', 'en-GB': 'bf_emma' };
+let audioIdx = null;
+fetch('audio/index.json').then(r => r.json()).then(j => { audioIdx = Object.fromEntries(Object.entries(j).map(([k, v]) => [k, new Set(v)])); }).catch(() => {});
+const player = new Audio(); player.preload = 'auto';
+const enc = new TextEncoder();
+export function audioKey(s) {
+  const b = enc.encode(s); let out = '';
+  for (const seed of [0x811c9dc5, (0x01000193 ^ 0x5bd1e995) >>> 0]) { let x = seed; for (const c of b) x = Math.imul(x ^ c, 0x01000193) >>> 0; out += x.toString(16).padStart(8, '0'); }
+  return out;
+}
+export const usesHuman = () => !get().settings.voice;
+let ending = null;
+const done = () => { document.body.classList.remove('speaking'); const f = ending; ending = null; f?.(); };
 
 export function speak(text, { lang, rate } = {}) {
-  if (!('speechSynthesis' in window)) return Promise.resolve();
   const s = get().settings;
+  try { speechSynthesis?.cancel(); } catch {}
+  player.pause(); done();
+  text = String(text || '').trim().replace(/\s+/g, ' ');
+  if (!text) return Promise.resolve();
+  const L = lang || s.accent, v = HUMAN[L];
+  if (v && (usesHuman() || lang) && audioIdx?.[v]) {
+    const key = audioKey(v + '|' + text);
+    if (audioIdx[v].has(key)) return new Promise(res => {
+      ending = res; player.src = `audio/${v}/${key}.mp3`; player.playbackRate = rate ? Math.max(.5, rate / .9) : 1;
+      document.body.classList.add('speaking');
+      const fallback = () => { if (ending !== res) return; ending = null; document.body.classList.remove('speaking'); deviceSpeak(text, L, rate || s.rate).then(res); };
+      player.onended = done; player.onerror = fallback;
+      player.play().catch(fallback);
+    });
+  }
+  return deviceSpeak(text, L, rate || s.rate);
+}
+
+function deviceSpeak(text, lang, rate) {
+  if (!('speechSynthesis' in window)) return Promise.resolve();
   return new Promise(res => {
-    speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || s.accent; u.rate = rate || s.rate;
+    u.lang = lang; u.rate = rate;
     const v = pickVoice(u.lang); if (v) u.voice = v;
     document.body.classList.add('speaking');
     u.onend = u.onerror = () => { document.body.classList.remove('speaking'); res(); };

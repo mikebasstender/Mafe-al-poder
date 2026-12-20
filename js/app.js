@@ -1,6 +1,6 @@
 import * as store from './store.js';
 import { runSession, esc } from './engine.js';
-import { speak, canRecord, startRecording, stopRecording, playBlob, englishVoices, setVoice } from './speech.js';
+import { speak, canRecord, startRecording, stopRecording, playBlob, englishVoices, setVoice, usesHuman } from './speech.js';
 import { heroStation } from './art.js';
 
 const $ = s => document.querySelector(s);
@@ -73,7 +73,7 @@ const views = {
       <h3 style="margin-top:28px">Frases que te cuestan</h3>
       ${hard.length ? `<div class="word-list" style="margin-top:10px">${hard.map(id => `<span>${esc(bank[id]?.en || id)}</span>`).join('')}</div>` : '<p class="mute" style="margin-top:6px">Aún nada. Aparecerán aquí las que falles.</p>'}
       <h3 style="margin-top:28px">Voz</h3>
-      <p class="mute small" style="margin:6px 0 12px">Elige la voz que suene más natural. Para voces más humanas, descárgalas en el iPhone: Ajustes > Accesibilidad > Contenido leído > Voces > Inglés, y elige una que diga Mejorada o Premium (por ejemplo Ava o Zoe). Luego cierra y abre la app.</p>
+      <p class="mute small" style="margin:6px 0 12px">La voz natural de la app está grabada con inteligencia artificial y suena humana. Las otras son las voces del teléfono.</p>
       <div id="voices" class="opts" style="padding:0"></div>
       <h3 style="margin-top:28px">Copia de seguridad</h3>
       <p class="mute small" style="margin:6px 0 12px">Guarda tu progreso si vas a cambiar de celular.</p>
@@ -222,8 +222,9 @@ function grades() {
 function wireVoices() {
   const box = view.querySelector('#voices'); if (!box) return;
   const draw = () => {
-    const list = englishVoices().slice(0, 8), cur = store.get().settings.voice || list[0]?.name;
-    box.innerHTML = list.length ? list.map(v => `<button class="sec${v.name === cur ? ' ok' : ''}" data-v="${esc(v.name)}">${esc(v.name)} <span class="mute small">&nbsp;${esc(v.lang)}</span></button>`).join('') : '<p class="mute small">Este navegador no muestra voces todavía.</p>';
+    const list = englishVoices().slice(0, 6), cur = store.get().settings.voice;
+    const human = usesHuman();
+    box.innerHTML = `<button class="sec${human ? ' ok' : ''}" data-v="">Voz natural de la app <span class="mute small">&nbsp;recomendada</span></button>` + list.map(v => `<button class="sec${!human && v.name === cur ? ' ok' : ''}" data-v="${esc(v.name)}">${esc(v.name)} <span class="mute small">&nbsp;${esc(v.lang)}</span></button>`).join('');
     box.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { setVoice(b.dataset.v); speak('Hi Mafe, this is how I sound.'); draw(); });
   };
   draw(); setTimeout(draw, 600);
