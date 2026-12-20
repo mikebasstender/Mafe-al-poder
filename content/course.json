@@ -102,7 +102,15 @@
    "goal": "Presentar, negociar y escribir normas.",
    "units": [
     "u25",
-    "u26"
+    "w42",
+    "w43",
+    "w44",
+    "w45",
+    "u26",
+    "w47",
+    "w48",
+    "w49",
+    "w50"
    ]
   },
   {
@@ -421,6 +429,46 @@
    "week": 40,
    "title": "Review: storytelling",
    "file": "content/units/w40.json"
+  },
+  "w42": {
+   "week": 42,
+   "title": "Meetings",
+   "file": "content/units/w42.json"
+  },
+  "w43": {
+   "week": 43,
+   "title": "Projects and deadlines",
+   "file": "content/units/w43.json"
+  },
+  "w44": {
+   "week": 44,
+   "title": "Training a team",
+   "file": "content/units/w44.json"
+  },
+  "w45": {
+   "week": 45,
+   "title": "Safety inspections and audits",
+   "file": "content/units/w45.json"
+  },
+  "w47": {
+   "week": 47,
+   "title": "Customers and suppliers",
+   "file": "content/units/w47.json"
+  },
+  "w48": {
+   "week": 48,
+   "title": "Problem solving and decisions",
+   "file": "content/units/w48.json"
+  },
+  "w49": {
+   "week": 49,
+   "title": "Numbers, budgets and data",
+   "file": "content/units/w49.json"
+  },
+  "w50": {
+   "week": 50,
+   "title": "Review: work like a pro",
+   "file": "content/units/w50.json"
   }
  },
  "extras": {

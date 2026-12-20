@@ -1,0 +1,446 @@
+{
+ "id": "w47",
+ "title": "Customers and suppliers",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Polite requests",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Could you send me a quote?",
+     "es": "¿Me podría enviar una cotización?",
+     "note": "quote = cotización.",
+     "gap": "quote",
+     "id": "w47-could-you-send-me"
+    },
+    {
+     "en": "Would it be possible to deliver on Monday?",
+     "es": "¿Sería posible entregar el lunes?",
+     "note": "Very polite.",
+     "gap": "possible",
+     "id": "w47-would-it-be-possible"
+    },
+    {
+     "en": "I was wondering if you could help me.",
+     "es": "Me preguntaba si podría ayudarme.",
+     "note": "Extra polite.",
+     "gap": "wondering",
+     "id": "w47-i-was-wondering-if"
+    },
+    {
+     "en": "Do you think you could lower the price?",
+     "es": "¿Cree que podría bajar el precio?",
+     "note": "Indirect.",
+     "gap": "lower",
+     "id": "w47-do-you-think-you"
+    },
+    {
+     "en": "We'd appreciate it if you could hurry.",
+     "es": "Le agradeceríamos si pudiera apurarse.",
+     "note": "appreciate it if.",
+     "gap": "appreciate",
+     "id": "w47-we-d-appreciate-it"
+    },
+    {
+     "en": "Would you mind confirming by email?",
+     "es": "¿Le molestaría confirmar por correo?",
+     "note": "mind + -ing.",
+     "gap": "confirming",
+     "id": "w47-would-you-mind-confirming"
+    }
+   ],
+   "tip": {
+    "title": "Levels of politeness",
+    "body": [
+     "Can you...? < Could you...? < Would it be possible to...? < I was wondering if you could..."
+    ],
+    "examples": [
+     {
+      "en": "I was wondering if we could meet.",
+      "es": "Me preguntaba si podríamos reunirnos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Calling a supplier",
+    "setting": "You need gloves urgently.",
+    "lines": [
+     {
+      "who": "Supplier",
+      "en": "How can I help?",
+      "es": "¿En qué le ayudo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I was wondering if you could send me a quote for 500 gloves.",
+      "es": "Me preguntaba si me podría enviar una cotización de 500 guantes.",
+      "choices": [
+       {
+        "en": "I was wondering if you could send me a quote for 500 gloves.",
+        "ok": true,
+        "why": "Extra polite."
+       },
+       {
+        "en": "I was wondering if you can send me a quote.",
+        "ok": false,
+        "why": "if you could."
+       }
+      ]
+     },
+     {
+      "who": "Supplier",
+      "en": "Of course.",
+      "es": "Claro."
+     },
+     {
+      "who": "Mafe",
+      "en": "Would it be possible to deliver on Monday?",
+      "es": "¿Sería posible entregar el lunes?",
+      "choices": [
+       {
+        "en": "Would it be possible to deliver on Monday?",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "Is it possible deliver Monday?",
+        "ok": false,
+        "why": "Would it be possible to deliver on Monday?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w47l1"
+  },
+  {
+   "title": "Customer service",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "How can I help you today?",
+     "es": "¿En qué le puedo ayudar hoy?",
+     "note": "Opening.",
+     "gap": "help",
+     "id": "w47-how-can-i-help"
+    },
+    {
+     "en": "I completely understand.",
+     "es": "Lo entiendo completamente.",
+     "note": "Empathy.",
+     "gap": "understand",
+     "id": "w47-i-completely-understand"
+    },
+    {
+     "en": "Let me see what I can do.",
+     "es": "Déjeme ver qué puedo hacer.",
+     "note": "Action.",
+     "gap": "see",
+     "id": "w47-let-me-see-what"
+    },
+    {
+     "en": "I'll get back to you by the end of the day.",
+     "es": "Le respondo antes de que termine el día.",
+     "note": "Promise.",
+     "gap": "end",
+     "id": "w47-i-ll-get-back"
+    },
+    {
+     "en": "Is there anything else I can help you with?",
+     "es": "¿Hay algo más en lo que le pueda ayudar?",
+     "note": "Close.",
+     "gap": "else",
+     "id": "w47-is-there-anything-else"
+    },
+    {
+     "en": "Thank you for your business.",
+     "es": "Gracias por su preferencia.",
+     "note": "Formal thanks.",
+     "gap": "business",
+     "id": "w47-thank-you-for-your"
+    }
+   ],
+   "tip": {
+    "title": "Prepositions at the end",
+    "body": [
+     "In English questions often end with a preposition: What can I help you with? Who did you talk to?"
+    ],
+    "examples": [
+     {
+      "en": "Who are you waiting for?",
+      "es": "¿A quién esperas?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A client calls",
+    "setting": "A client has a question about training.",
+    "lines": [
+     {
+      "who": "Client",
+      "en": "We need a training course for fifty people.",
+      "es": "Necesitamos un curso para cincuenta personas."
+     },
+     {
+      "who": "Mafe",
+      "en": "I completely understand. Let me see what I can do.",
+      "es": "Lo entiendo. Déjeme ver qué puedo hacer.",
+      "choices": [
+       {
+        "en": "I completely understand. Let me see what I can do.",
+        "ok": true,
+        "why": "Service."
+       },
+       {
+        "en": "I understand completely you.",
+        "ok": false,
+        "why": "I completely understand."
+       }
+      ]
+     },
+     {
+      "who": "Client",
+      "en": "When can you confirm?",
+      "es": "¿Cuándo confirma?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'll get back to you by the end of the day. Is there anything else I can help you with?",
+      "es": "Le respondo hoy mismo. ¿Algo más en lo que le pueda ayudar?",
+      "choices": [
+       {
+        "en": "I'll get back to you by the end of the day. Is there anything else I can help you with?",
+        "ok": true,
+        "why": "Promise + close."
+       },
+       {
+        "en": "Is there anything else I can help you?",
+        "ok": false,
+        "why": "help you with?"
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w47l2"
+  },
+  {
+   "title": "Orders and deliveries",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'd like to place an order.",
+     "es": "Quisiera hacer un pedido.",
+     "note": "place an order.",
+     "gap": "place",
+     "id": "w47-i-d-like-to"
+    },
+    {
+     "en": "When can we expect the delivery?",
+     "es": "¿Cuándo podemos esperar la entrega?",
+     "note": "expect.",
+     "gap": "delivery",
+     "id": "w47-when-can-we-expect"
+    },
+    {
+     "en": "The goods are out of stock.",
+     "es": "La mercancía está agotada.",
+     "note": "out of stock.",
+     "gap": "stock",
+     "id": "w47-the-goods-are-out"
+    },
+    {
+     "en": "Can you track the shipment?",
+     "es": "¿Puede rastrear el envío?",
+     "note": "track.",
+     "gap": "shipment",
+     "id": "w47-can-you-track-the"
+    },
+    {
+     "en": "Part of the order is missing.",
+     "es": "Falta parte del pedido.",
+     "note": "missing.",
+     "gap": "missing",
+     "id": "w47-part-of-the-order"
+    },
+    {
+     "en": "Please confirm the delivery address.",
+     "es": "Por favor confirme la dirección de entrega.",
+     "note": "confirm.",
+     "gap": "address",
+     "id": "w47-please-confirm-the-delivery"
+    }
+   ],
+   "tip": {
+    "title": "Out of",
+    "body": [
+     "out of stock (agotado), out of order (dañado), out of date (vencido)."
+    ],
+    "examples": [
+     {
+      "en": "The printer is out of order.",
+      "es": "La impresora está dañada."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Late delivery",
+    "setting": "The masks haven't arrived.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Hello, I'm calling about order 245. When can we expect the delivery?",
+      "es": "Hola, llamo por el pedido 245. ¿Cuándo esperamos la entrega?",
+      "choices": [
+       {
+        "en": "Hello, I'm calling about order 245. When can we expect the delivery?",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "Hello, I call for order 245.",
+        "ok": false,
+        "why": "I'm calling about."
+       }
+      ]
+     },
+     {
+      "who": "Supplier",
+      "en": "Sorry, the masks are out of stock.",
+      "es": "Perdón, las mascarillas están agotadas."
+     },
+     {
+      "who": "Mafe",
+      "en": "I see. Can you track the rest of the shipment?",
+      "es": "Entiendo. ¿Puede rastrear el resto del envío?",
+      "choices": [
+       {
+        "en": "I see. Can you track the rest of the shipment?",
+        "ok": true,
+        "why": "Follow-up."
+       },
+       {
+        "en": "Can you track the rest of the shipping?",
+        "ok": false,
+        "why": "shipment."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w47l3"
+  },
+  {
+   "title": "Building relationships",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We really value our partnership.",
+     "es": "Valoramos mucho nuestra alianza.",
+     "note": "value.",
+     "gap": "value",
+     "id": "w47-we-really-value-our"
+    },
+    {
+     "en": "It's always a pleasure working with you.",
+     "es": "Siempre es un gusto trabajar con ustedes.",
+     "note": "pleasure + -ing.",
+     "gap": "pleasure",
+     "id": "w47-it-s-always-a"
+    },
+    {
+     "en": "Let's set up a call to discuss next year.",
+     "es": "Organicemos una llamada para hablar del próximo año.",
+     "note": "set up.",
+     "gap": "set",
+     "id": "w47-let-s-set-up"
+    },
+    {
+     "en": "We'd like to renew the contract.",
+     "es": "Quisiéramos renovar el contrato.",
+     "note": "renew.",
+     "gap": "renew",
+     "id": "w47-we-d-like-to"
+    },
+    {
+     "en": "Your team did an excellent job.",
+     "es": "Su equipo hizo un excelente trabajo.",
+     "note": "Praise.",
+     "gap": "excellent",
+     "id": "w47-your-team-did-an"
+    },
+    {
+     "en": "I look forward to our next meeting.",
+     "es": "Espero con gusto nuestra próxima reunión.",
+     "note": "look forward to.",
+     "gap": "forward",
+     "id": "w47-i-look-forward-to"
+    }
+   ],
+   "tip": {
+    "title": "Look forward to",
+    "body": [
+     "look forward to + noun or -ing: I look forward to meeting you."
+    ],
+    "examples": [
+     {
+      "en": "We look forward to working with you.",
+      "es": "Esperamos trabajar con ustedes."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "End of the year",
+    "setting": "You call your main supplier.",
+    "lines": [
+     {
+      "who": "Supplier",
+      "en": "Thanks for a great year!",
+      "es": "¡Gracias por un gran año!"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's always a pleasure working with you. We'd like to renew the contract.",
+      "es": "Siempre es un gusto trabajar con ustedes. Quisiéramos renovar el contrato.",
+      "choices": [
+       {
+        "en": "It's always a pleasure working with you. We'd like to renew the contract.",
+        "ok": true,
+        "why": "Relationship."
+       },
+       {
+        "en": "It's always a pleasure to working with you.",
+        "ok": false,
+        "why": "a pleasure working."
+       }
+      ]
+     },
+     {
+      "who": "Supplier",
+      "en": "Wonderful!",
+      "es": "¡Maravilloso!"
+     },
+     {
+      "who": "Mafe",
+      "en": "Let's set up a call. I look forward to it.",
+      "es": "Organicemos una llamada. Lo espero con gusto.",
+      "choices": [
+       {
+        "en": "Let's set up a call. I look forward to it.",
+        "ok": true,
+        "why": "Next step."
+       },
+       {
+        "en": "I look forward to it to call.",
+        "ok": false,
+        "why": "I look forward to it."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w47l4"
+  }
+ ]
+}

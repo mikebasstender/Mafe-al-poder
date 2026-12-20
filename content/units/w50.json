@@ -1,0 +1,434 @@
+{
+ "id": "w50",
+ "title": "Review: work like a pro",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Review: meetings and projects",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Let's move on to the next item.",
+     "es": "Pasemos al siguiente punto.",
+     "note": "Meeting.",
+     "gap": "move",
+     "id": "w50-let-s-move-on"
+    },
+    {
+     "en": "We're on track to finish by June.",
+     "es": "Vamos bien para terminar en junio.",
+     "note": "Project.",
+     "gap": "track",
+     "id": "w50-we-re-on-track"
+    },
+    {
+     "en": "Tom will follow up with the supplier.",
+     "es": "Tom hará seguimiento con el proveedor.",
+     "note": "Action point.",
+     "gap": "follow",
+     "id": "w50-tom-will-follow-up"
+    },
+    {
+     "en": "The audit has been postponed.",
+     "es": "La auditoría se aplazó.",
+     "note": "Passive.",
+     "gap": "postponed",
+     "id": "w50-the-audit-has-been"
+    },
+    {
+     "en": "If we don't get the permits, we'll be late.",
+     "es": "Si no tenemos los permisos, nos atrasaremos.",
+     "note": "First conditional.",
+     "gap": "permits",
+     "id": "w50-if-we-don-t"
+    },
+    {
+     "en": "I suggest we meet again on Friday.",
+     "es": "Sugiero que nos reunamos el viernes.",
+     "note": "suggest.",
+     "gap": "suggest",
+     "id": "w50-i-suggest-we-meet"
+    }
+   ],
+   "tip": {
+    "title": "Block review",
+    "body": [
+     "Meetings, future forms, passive, first conditional, suggestions."
+    ],
+    "examples": [
+     {
+      "en": "Let's wrap up.",
+      "es": "Cerremos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Weekly meeting",
+    "setting": "You chair it in English.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "What's next?",
+      "es": "¿Qué sigue?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Let's move on to the next item: the audit has been postponed.",
+      "es": "Pasemos al siguiente punto: la auditoría se aplazó.",
+      "choices": [
+       {
+        "en": "Let's move on to the next item: the audit has been postponed.",
+        "ok": true,
+        "why": "Passive."
+       },
+       {
+        "en": "The audit has postponed.",
+        "ok": false,
+        "why": "has been postponed."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Why?",
+      "es": "¿Por qué?"
+     },
+     {
+      "who": "Mafe",
+      "en": "If we don't get the permits, we'll be late. I suggest we meet again on Friday.",
+      "es": "Si no tenemos los permisos, nos atrasamos. Sugiero reunirnos el viernes.",
+      "choices": [
+       {
+        "en": "If we don't get the permits, we'll be late. I suggest we meet again on Friday.",
+        "ok": true,
+        "why": "Conditional + suggestion."
+       },
+       {
+        "en": "If we won't get the permits...",
+        "ok": false,
+        "why": "If we don't get."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w50l1"
+  },
+  {
+   "title": "Review: training and audits",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Make sure you lock the panel.",
+     "es": "Asegúrate de bloquear el tablero.",
+     "note": "make sure.",
+     "gap": "lock",
+     "id": "w50-make-sure-you-lock"
+    },
+    {
+     "en": "You don't have to wear goggles here.",
+     "es": "Aquí no tienes que usar gafas.",
+     "note": "don't have to.",
+     "gap": "goggles",
+     "id": "w50-you-don-t-have"
+    },
+    {
+     "en": "You mustn't enter without a permit.",
+     "es": "No puedes entrar sin permiso.",
+     "note": "mustn't.",
+     "gap": "permit",
+     "id": "w50-you-mustn-t-enter"
+    },
+    {
+     "en": "The equipment is inspected weekly.",
+     "es": "El equipo se inspecciona semanalmente.",
+     "note": "Passive.",
+     "gap": "weekly",
+     "id": "w50-the-equipment-is-inspected"
+    },
+    {
+     "en": "Two non-conformities were found.",
+     "es": "Se encontraron dos no conformidades.",
+     "note": "Passive past.",
+     "gap": "found",
+     "id": "w50-two-non-conformities-were"
+    },
+    {
+     "en": "You're getting the hang of it.",
+     "es": "Le estás cogiendo el truco.",
+     "note": "Encouragement.",
+     "gap": "hang",
+     "id": "w50-you-re-getting-the"
+    }
+   ],
+   "tip": {
+    "title": "Obligation review",
+    "body": [
+     "must / have to (obligatorio), mustn't (prohibido), don't have to (opcional)."
+    ],
+    "examples": [
+     {
+      "en": "You don't have to come.",
+      "es": "No tienes que venir."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "New worker questions",
+    "setting": "A new worker asks about rules.",
+    "lines": [
+     {
+      "who": "Worker",
+      "en": "Do I have to wear goggles in the office?",
+      "es": "¿Tengo que usar gafas en la oficina?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No, you don't have to. But you mustn't enter the plant without them.",
+      "es": "No. Pero no puedes entrar a la planta sin ellas.",
+      "choices": [
+       {
+        "en": "No, you don't have to. But you mustn't enter the plant without them.",
+        "ok": true,
+        "why": "Obligation."
+       },
+       {
+        "en": "No, you mustn't. But you don't have to enter without them.",
+        "ok": false,
+        "why": "don't have to / mustn't (reversed)."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Got it.",
+      "es": "Entendido."
+     }
+    ]
+   },
+   "id": "w50l2"
+  },
+  {
+   "title": "Review: numbers and clients",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Costs went up by ten percent.",
+     "es": "Los costos subieron un diez por ciento.",
+     "note": "by + percent.",
+     "gap": "percent",
+     "id": "w50-costs-went-up-by"
+    },
+    {
+     "en": "We have fewer accidents than ever.",
+     "es": "Tenemos menos accidentes que nunca.",
+     "note": "fewer.",
+     "gap": "fewer",
+     "id": "w50-we-have-fewer-accidents"
+    },
+    {
+     "en": "Could you send me an updated quote?",
+     "es": "¿Me envía una cotización actualizada?",
+     "note": "Polite request.",
+     "gap": "updated",
+     "id": "w50-could-you-send-me"
+    },
+    {
+     "en": "I was wondering if we could extend the contract.",
+     "es": "Me preguntaba si podríamos extender el contrato.",
+     "note": "Very polite.",
+     "gap": "extend",
+     "id": "w50-i-was-wondering-if"
+    },
+    {
+     "en": "It's within budget.",
+     "es": "Está dentro del presupuesto.",
+     "note": "within.",
+     "gap": "within",
+     "id": "w50-it-s-within-budget"
+    },
+    {
+     "en": "Let me get back to you on that.",
+     "es": "Le respondo eso luego.",
+     "note": "get back.",
+     "gap": "back",
+     "id": "w50-let-me-get-back"
+    }
+   ],
+   "tip": {
+    "title": "Fewer vs less",
+    "body": [
+     "fewer + countable (fewer accidents). less + uncountable (less time)."
+    ],
+    "examples": [
+     {
+      "en": "less money, fewer problems",
+      "es": "menos dinero, menos problemas"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Supplier negotiation",
+    "setting": "A short negotiation.",
+    "lines": [
+     {
+      "who": "Supplier",
+      "en": "Prices went up by ten percent.",
+      "es": "Los precios subieron un diez por ciento."
+     },
+     {
+      "who": "Mafe",
+      "en": "I understand. I was wondering if you could keep last year's price.",
+      "es": "Entiendo. Me preguntaba si podrían mantener el precio del año pasado.",
+      "choices": [
+       {
+        "en": "I understand. I was wondering if you could keep last year's price.",
+        "ok": true,
+        "why": "Polite."
+       },
+       {
+        "en": "I was wondering if you can keep the price of last year.",
+        "ok": false,
+        "why": "if you could keep last year's price."
+       }
+      ]
+     },
+     {
+      "who": "Supplier",
+      "en": "Let me check.",
+      "es": "Déjeme revisar."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thanks. It needs to be within budget.",
+      "es": "Gracias. Tiene que estar dentro del presupuesto.",
+      "choices": [
+       {
+        "en": "Thanks. It needs to be within budget.",
+        "ok": true,
+        "why": "Firm."
+       },
+       {
+        "en": "It needs to be inside the budget.",
+        "ok": false,
+        "why": "within budget."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w50l3"
+  },
+  {
+   "title": "Oral check: a work case",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The situation was the following.",
+     "es": "La situación era la siguiente.",
+     "note": "Case opener.",
+     "gap": "following",
+     "id": "w50-the-situation-was-the"
+    },
+    {
+     "en": "The problem was that nobody followed the procedure.",
+     "es": "El problema era que nadie seguía el procedimiento.",
+     "note": "The problem was that...",
+     "gap": "procedure",
+     "id": "w50-the-problem-was-that"
+    },
+    {
+     "en": "What I did was talk to each supervisor.",
+     "es": "Lo que hice fue hablar con cada supervisor.",
+     "note": "What I did was...",
+     "gap": "supervisor",
+     "id": "w50-what-i-did-was"
+    },
+    {
+     "en": "As a result, compliance went up.",
+     "es": "Como resultado, el cumplimiento subió.",
+     "note": "As a result.",
+     "gap": "compliance",
+     "id": "w50-as-a-result-compliance"
+    },
+    {
+     "en": "If it happened again, I would act faster.",
+     "es": "Si pasara otra vez, actuaría más rápido.",
+     "note": "Second conditional.",
+     "gap": "faster",
+     "id": "w50-if-it-happened-again"
+    },
+    {
+     "en": "It taught me to listen first.",
+     "es": "Me enseñó a escuchar primero.",
+     "note": "teach + to.",
+     "gap": "taught",
+     "id": "w50-it-taught-me-to"
+    }
+   ],
+   "tip": {
+    "title": "Case structure",
+    "body": [
+     "Situation → problem → action → result → lesson."
+    ],
+    "examples": [
+     {
+      "en": "What I did was call a meeting.",
+      "es": "Lo que hice fue convocar una reunión."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Oral check with Mike",
+    "setting": "Mike asks for a work case.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Tell me about a problem you solved.",
+      "es": "Cuéntame un problema que resolviste."
+     },
+     {
+      "who": "Mafe",
+      "en": "The problem was that nobody followed the procedure. What I did was talk to each supervisor.",
+      "es": "El problema era que nadie seguía el procedimiento. Lo que hice fue hablar con cada supervisor.",
+      "choices": [
+       {
+        "en": "The problem was that nobody followed the procedure. What I did was talk to each supervisor.",
+        "ok": true,
+        "why": "Case structure."
+       },
+       {
+        "en": "The problem was nobody follow the procedure.",
+        "ok": false,
+        "why": "nobody followed."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Result?",
+      "es": "¿Resultado?"
+     },
+     {
+      "who": "Mafe",
+      "en": "As a result, compliance went up. It taught me to listen first.",
+      "es": "Como resultado, el cumplimiento subió. Me enseñó a escuchar primero.",
+      "choices": [
+       {
+        "en": "As a result, compliance went up. It taught me to listen first.",
+        "ok": true,
+        "why": "Result + lesson."
+       },
+       {
+        "en": "It taught me listen first.",
+        "ok": false,
+        "why": "taught me to listen."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w50l4"
+  }
+ ]
+}

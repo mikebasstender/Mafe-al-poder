@@ -1,0 +1,455 @@
+{
+ "id": "w45",
+ "title": "Safety inspections and audits",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Preparing an audit",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The audit is scheduled for next Tuesday.",
+     "es": "La auditoría está programada para el próximo martes.",
+     "note": "be scheduled.",
+     "gap": "scheduled",
+     "id": "w45-the-audit-is-scheduled"
+    },
+    {
+     "en": "All records must be up to date.",
+     "es": "Todos los registros deben estar al día.",
+     "note": "up to date.",
+     "gap": "date",
+     "id": "w45-all-records-must-be"
+    },
+    {
+     "en": "The fire extinguishers are checked every month.",
+     "es": "Los extintores se revisan cada mes.",
+     "note": "Present passive.",
+     "gap": "checked",
+     "id": "w45-the-fire-extinguishers-are"
+    },
+    {
+     "en": "Training certificates are kept in this folder.",
+     "es": "Los certificados de capacitación se guardan en esta carpeta.",
+     "note": "Passive.",
+     "gap": "kept",
+     "id": "w45-training-certificates-are-kept"
+    },
+    {
+     "en": "Do we have to show the risk matrix?",
+     "es": "¿Tenemos que mostrar la matriz de riesgos?",
+     "note": "have to.",
+     "gap": "matrix",
+     "id": "w45-do-we-have-to"
+    },
+    {
+     "en": "We don't have to print everything.",
+     "es": "No tenemos que imprimir todo.",
+     "note": "don't have to = not necessary.",
+     "gap": "print",
+     "id": "w45-we-don-t-have"
+    }
+   ],
+   "tip": {
+    "title": "Must / have to / don't have to",
+    "body": [
+     "must, have to = obligación. mustn't = prohibido. don't have to = no es necesario."
+    ],
+    "examples": [
+     {
+      "en": "You mustn't smoke here.",
+      "es": "Prohibido fumar aquí."
+     },
+     {
+      "en": "You don't have to stay.",
+      "es": "No tienes que quedarte."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Audit prep",
+    "setting": "Priya prepares documents.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "Do we have to print everything?",
+      "es": "¿Tenemos que imprimir todo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No, we don't have to. But all records must be up to date.",
+      "es": "No. Pero todos los registros deben estar al día.",
+      "choices": [
+       {
+        "en": "No, we don't have to. But all records must be up to date.",
+        "ok": true,
+        "why": "don't have to / must."
+       },
+       {
+        "en": "No, we mustn't. But records must be update.",
+        "ok": false,
+        "why": "don't have to / up to date."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Where are the certificates?",
+      "es": "¿Dónde están los certificados?"
+     },
+     {
+      "who": "Mafe",
+      "en": "They're kept in this folder.",
+      "es": "Se guardan en esta carpeta.",
+      "choices": [
+       {
+        "en": "They're kept in this folder.",
+        "ok": true,
+        "why": "Passive."
+       },
+       {
+        "en": "They keep in this folder.",
+        "ok": false,
+        "why": "They're kept."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w45l1"
+  },
+  {
+   "title": "During the inspection",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Could you show me the emergency plan?",
+     "es": "¿Me muestra el plan de emergencia?",
+     "note": "Auditor request.",
+     "gap": "emergency",
+     "id": "w45-could-you-show-me"
+    },
+    {
+     "en": "When was this last inspected?",
+     "es": "¿Cuándo se inspeccionó esto por última vez?",
+     "note": "Passive question.",
+     "gap": "inspected",
+     "id": "w45-when-was-this-last"
+    },
+    {
+     "en": "This exit is blocked.",
+     "es": "Esta salida está bloqueada.",
+     "note": "Finding.",
+     "gap": "blocked",
+     "id": "w45-this-exit-is-blocked"
+    },
+    {
+     "en": "The label is missing.",
+     "es": "Falta la etiqueta.",
+     "note": "missing = falta.",
+     "gap": "missing",
+     "id": "w45-the-label-is-missing"
+    },
+    {
+     "en": "Who is responsible for this area?",
+     "es": "¿Quién es responsable de esta área?",
+     "note": "responsible for.",
+     "gap": "responsible",
+     "id": "w45-who-is-responsible-for"
+    },
+    {
+     "en": "Let me take a photo as evidence.",
+     "es": "Déjeme tomar una foto como evidencia.",
+     "note": "evidence.",
+     "gap": "evidence",
+     "id": "w45-let-me-take-a"
+    }
+   ],
+   "tip": {
+    "title": "Passive questions",
+    "body": [
+     "When was it inspected? Who is it checked by? How often is it cleaned?"
+    ],
+    "examples": [
+     {
+      "en": "How often is it cleaned?",
+      "es": "¿Cada cuánto se limpia?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The auditor",
+    "setting": "An external auditor visits.",
+    "lines": [
+     {
+      "who": "Auditor",
+      "en": "When was this extinguisher last inspected?",
+      "es": "¿Cuándo se inspeccionó este extintor por última vez?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It was inspected last month. Here's the record.",
+      "es": "Se inspeccionó el mes pasado. Aquí está el registro.",
+      "choices": [
+       {
+        "en": "It was inspected last month. Here's the record.",
+        "ok": true,
+        "why": "Passive past."
+       },
+       {
+        "en": "It inspected last month.",
+        "ok": false,
+        "why": "It was inspected."
+       }
+      ]
+     },
+     {
+      "who": "Auditor",
+      "en": "And this exit is blocked.",
+      "es": "Y esta salida está bloqueada."
+     },
+     {
+      "who": "Mafe",
+      "en": "You're right. Who is responsible for this area? We'll fix it now.",
+      "es": "Tiene razón. ¿Quién es responsable de esta área? Lo arreglamos ya.",
+      "choices": [
+       {
+        "en": "You're right. Who is responsible for this area? We'll fix it now.",
+        "ok": true,
+        "why": "Accept + act."
+       },
+       {
+        "en": "No, it's not blocked.",
+        "ok": false,
+        "why": "Accept the finding."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w45l2"
+  },
+  {
+   "title": "Findings",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We found three non-conformities.",
+     "es": "Encontramos tres no conformidades.",
+     "note": "non-conformity.",
+     "gap": "found",
+     "id": "w45-we-found-three-non"
+    },
+    {
+     "en": "This is a minor finding.",
+     "es": "Este es un hallazgo menor.",
+     "note": "finding.",
+     "gap": "minor",
+     "id": "w45-this-is-a-minor"
+    },
+    {
+     "en": "It needs to be fixed within thirty days.",
+     "es": "Hay que corregirlo en treinta días.",
+     "note": "needs to be + participle.",
+     "gap": "fixed",
+     "id": "w45-it-needs-to-be"
+    },
+    {
+     "en": "The root cause hasn't been identified.",
+     "es": "No se ha identificado la causa raíz.",
+     "note": "Present perfect passive.",
+     "gap": "identified",
+     "id": "w45-the-root-cause-hasn"
+    },
+    {
+     "en": "Overall, the site is in good condition.",
+     "es": "En general, la planta está en buen estado.",
+     "note": "Overall.",
+     "gap": "condition",
+     "id": "w45-overall-the-site-is"
+    },
+    {
+     "en": "Good practices were observed in the warehouse.",
+     "es": "Se observaron buenas prácticas en la bodega.",
+     "note": "Positive finding.",
+     "gap": "observed",
+     "id": "w45-good-practices-were-observed"
+    }
+   ],
+   "tip": {
+    "title": "Needs to be done",
+    "body": [
+     "need to be + participle: It needs to be fixed. The form needs to be signed."
+    ],
+    "examples": [
+     {
+      "en": "The door needs to be repaired.",
+      "es": "La puerta necesita ser reparada."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Closing meeting",
+    "setting": "The auditor gives results.",
+    "lines": [
+     {
+      "who": "Auditor",
+      "en": "We found three minor findings.",
+      "es": "Encontramos tres hallazgos menores."
+     },
+     {
+      "who": "Mafe",
+      "en": "Thank you. When do they need to be fixed?",
+      "es": "Gracias. ¿Para cuándo hay que corregirlos?",
+      "choices": [
+       {
+        "en": "Thank you. When do they need to be fixed?",
+        "ok": true,
+        "why": "Passive need."
+       },
+       {
+        "en": "When they need to fix?",
+        "ok": false,
+        "why": "need to be fixed."
+       }
+      ]
+     },
+     {
+      "who": "Auditor",
+      "en": "Within thirty days. Overall, the site is in good condition.",
+      "es": "En treinta días. En general, la planta está en buen estado."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great. We'll send you an action plan.",
+      "es": "Perfecto. Le enviamos un plan de acción.",
+      "choices": [
+       {
+        "en": "Great. We'll send you an action plan.",
+        "ok": true,
+        "why": "Next step."
+       },
+       {
+        "en": "Great. We send you action plan.",
+        "ok": false,
+        "why": "We'll send you an action plan."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w45l3"
+  },
+  {
+   "title": "Action plans",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Each action has an owner and a due date.",
+     "es": "Cada acción tiene un responsable y una fecha.",
+     "note": "owner.",
+     "gap": "owner",
+     "id": "w45-each-action-has-an"
+    },
+    {
+     "en": "We will replace the damaged signs.",
+     "es": "Reemplazaremos las señales dañadas.",
+     "note": "will.",
+     "gap": "replace",
+     "id": "w45-we-will-replace-the"
+    },
+    {
+     "en": "Training will be repeated in May.",
+     "es": "La capacitación se repetirá en mayo.",
+     "note": "Future passive.",
+     "gap": "repeated",
+     "id": "w45-training-will-be-repeated"
+    },
+    {
+     "en": "Progress will be reviewed monthly.",
+     "es": "El avance se revisará mensualmente.",
+     "note": "Future passive.",
+     "gap": "reviewed",
+     "id": "w45-progress-will-be-reviewed"
+    },
+    {
+     "en": "This action has been completed.",
+     "es": "Esta acción ya se completó.",
+     "note": "Present perfect passive.",
+     "gap": "completed",
+     "id": "w45-this-action-has-been"
+    },
+    {
+     "en": "We'll keep you posted.",
+     "es": "Lo mantendremos informado.",
+     "note": "keep posted.",
+     "gap": "posted",
+     "id": "w45-we-ll-keep-you"
+    }
+   ],
+   "tip": {
+    "title": "Passive in all tenses",
+    "body": [
+     "is done / was done / has been done / will be done."
+    ],
+    "examples": [
+     {
+      "en": "It has been fixed.",
+      "es": "Ya se arregló."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Follow-up call",
+    "setting": "The auditor calls a month later.",
+    "lines": [
+     {
+      "who": "Auditor",
+      "en": "How's the action plan going?",
+      "es": "¿Cómo va el plan de acción?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Two actions have been completed. The damaged signs were replaced.",
+      "es": "Dos acciones ya se completaron. Las señales dañadas se reemplazaron.",
+      "choices": [
+       {
+        "en": "Two actions have been completed. The damaged signs were replaced.",
+        "ok": true,
+        "why": "Passive."
+       },
+       {
+        "en": "Two actions completed. The signs replaced.",
+        "ok": false,
+        "why": "have been completed / were replaced."
+       }
+      ]
+     },
+     {
+      "who": "Auditor",
+      "en": "And training?",
+      "es": "¿Y la capacitación?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Training will be repeated in May. We'll keep you posted.",
+      "es": "Se repetirá en mayo. Lo mantendremos informado.",
+      "choices": [
+       {
+        "en": "Training will be repeated in May. We'll keep you posted.",
+        "ok": true,
+        "why": "Future passive."
+       },
+       {
+        "en": "Training will repeat in May.",
+        "ok": false,
+        "why": "will be repeated."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w45l4"
+  }
+ ]
+}

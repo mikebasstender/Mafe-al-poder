@@ -1,0 +1,451 @@
+{
+ "id": "w42",
+ "title": "Meetings",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Opening a meeting",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Thanks for coming, everyone.",
+     "es": "Gracias a todos por venir.",
+     "note": "Opening.",
+     "gap": "coming",
+     "id": "w42-thanks-for-coming-everyone"
+    },
+    {
+     "en": "The purpose of this meeting is to plan the audit.",
+     "es": "El propósito de esta reunión es planear la auditoría.",
+     "note": "State the purpose.",
+     "gap": "purpose",
+     "id": "w42-the-purpose-of-this"
+    },
+    {
+     "en": "We have three items on the agenda.",
+     "es": "Tenemos tres puntos en la agenda.",
+     "note": "items.",
+     "gap": "items",
+     "id": "w42-we-have-three-items"
+    },
+    {
+     "en": "Let's try to finish by eleven.",
+     "es": "Intentemos terminar a las once.",
+     "note": "by = no later than.",
+     "gap": "finish",
+     "id": "w42-let-s-try-to"
+    },
+    {
+     "en": "Can someone take the minutes?",
+     "es": "¿Alguien puede tomar el acta?",
+     "note": "take minutes.",
+     "gap": "minutes",
+     "id": "w42-can-someone-take-the"
+    },
+    {
+     "en": "Let's get started.",
+     "es": "Empecemos.",
+     "note": "Start.",
+     "gap": "started",
+     "id": "w42-let-s-get-started"
+    }
+   ],
+   "tip": {
+    "title": "Running a meeting",
+    "body": [
+     "Purpose → agenda → time → roles (minutes, timekeeper)."
+    ],
+    "examples": [
+     {
+      "en": "Let's move on to item two.",
+      "es": "Pasemos al punto dos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Monday meeting",
+    "setting": "You chair the meeting.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Thanks for coming, everyone. The purpose of this meeting is to plan the audit.",
+      "es": "Gracias por venir. El propósito es planear la auditoría.",
+      "choices": [
+       {
+        "en": "Thanks for coming, everyone. The purpose of this meeting is to plan the audit.",
+        "ok": true,
+        "why": "Clear opening."
+       },
+       {
+        "en": "Thanks for come. The purpose is plan the audit.",
+        "ok": false,
+        "why": "Thanks for coming... is to plan."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "How long will it take?",
+      "es": "¿Cuánto tomará?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Let's try to finish by eleven. Can someone take the minutes?",
+      "es": "Intentemos terminar a las once. ¿Alguien toma el acta?",
+      "choices": [
+       {
+        "en": "Let's try to finish by eleven. Can someone take the minutes?",
+        "ok": true,
+        "why": "Time + roles."
+       },
+       {
+        "en": "Let's try to finish until eleven.",
+        "ok": false,
+        "why": "by eleven."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "I'll do it.",
+      "es": "Yo lo hago."
+     }
+    ]
+   },
+   "id": "w42l1"
+  },
+  {
+   "title": "Participating",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Can I add something here?",
+     "es": "¿Puedo agregar algo aquí?",
+     "note": "Join in.",
+     "gap": "add",
+     "id": "w42-can-i-add-something"
+    },
+    {
+     "en": "I'd like to come back to what Tom said.",
+     "es": "Quisiera volver a lo que dijo Tom.",
+     "note": "come back to.",
+     "gap": "back",
+     "id": "w42-i-d-like-to"
+    },
+    {
+     "en": "Sorry, could you clarify that?",
+     "es": "Perdón, ¿podrías aclarar eso?",
+     "note": "clarify.",
+     "gap": "clarify",
+     "id": "w42-sorry-could-you-clarify"
+    },
+    {
+     "en": "I agree up to a point.",
+     "es": "Estoy de acuerdo hasta cierto punto.",
+     "note": "Partial agreement.",
+     "gap": "point",
+     "id": "w42-i-agree-up-to"
+    },
+    {
+     "en": "I'm not sure that's the best option.",
+     "es": "No estoy segura de que sea la mejor opción.",
+     "note": "Soft disagreement.",
+     "gap": "option",
+     "id": "w42-i-m-not-sure"
+    },
+    {
+     "en": "Just to be clear, are we changing the date?",
+     "es": "Para que quede claro, ¿cambiamos la fecha?",
+     "note": "Check.",
+     "gap": "clear",
+     "id": "w42-just-to-be-clear"
+    }
+   ],
+   "tip": {
+    "title": "Soft disagreement",
+    "body": [
+     "I'm not sure... / I agree up to a point, but... / I see it differently."
+    ],
+    "examples": [
+     {
+      "en": "I see it a bit differently.",
+      "es": "Lo veo un poco distinto."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Discussion",
+    "setting": "Tom proposes an idea.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "We should do the audit in one day.",
+      "es": "Deberíamos hacer la auditoría en un día."
+     },
+     {
+      "who": "Mafe",
+      "en": "I agree up to a point, but I'm not sure that's the best option.",
+      "es": "Estoy de acuerdo hasta cierto punto, pero no sé si es la mejor opción.",
+      "choices": [
+       {
+        "en": "I agree up to a point, but I'm not sure that's the best option.",
+        "ok": true,
+        "why": "Soft."
+       },
+       {
+        "en": "No, that's a bad idea.",
+        "ok": false,
+        "why": "Too direct."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Why not?",
+      "es": "¿Por qué no?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Can I add something? The plant is too big for one day.",
+      "es": "¿Puedo agregar algo? La planta es demasiado grande para un día.",
+      "choices": [
+       {
+        "en": "Can I add something? The plant is too big for one day.",
+        "ok": true,
+        "why": "Reason."
+       },
+       {
+        "en": "Can I add something? The plant is very big for one day.",
+        "ok": false,
+        "why": "too big for."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w42l2"
+  },
+  {
+   "title": "Action points",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "So, what are the next steps?",
+     "es": "Entonces, ¿cuáles son los próximos pasos?",
+     "note": "Close discussion.",
+     "gap": "steps",
+     "id": "w42-so-what-are-the"
+    },
+    {
+     "en": "Tom will contact the supplier.",
+     "es": "Tom contactará al proveedor.",
+     "note": "will for tasks.",
+     "gap": "contact",
+     "id": "w42-tom-will-contact-the"
+    },
+    {
+     "en": "Who's going to prepare the report?",
+     "es": "¿Quién va a preparar el reporte?",
+     "note": "going to.",
+     "gap": "prepare",
+     "id": "w42-who-s-going-to"
+    },
+    {
+     "en": "Can you get it done by Friday?",
+     "es": "¿Lo puedes tener listo para el viernes?",
+     "note": "get it done.",
+     "gap": "done",
+     "id": "w42-can-you-get-it"
+    },
+    {
+     "en": "I'll send everyone a summary.",
+     "es": "Le envío un resumen a todos.",
+     "note": "summary.",
+     "gap": "summary",
+     "id": "w42-i-ll-send-everyone"
+    },
+    {
+     "en": "Let's meet again next Monday.",
+     "es": "Volvamos a reunirnos el próximo lunes.",
+     "note": "Follow-up.",
+     "gap": "again",
+     "id": "w42-let-s-meet-again"
+    }
+   ],
+   "tip": {
+    "title": "Action points",
+    "body": [
+     "Who + what + when: Tom will call the supplier by Friday."
+    ],
+    "examples": [
+     {
+      "en": "Priya will update the list by Monday.",
+      "es": "Priya actualizará la lista antes del lunes."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Closing the meeting",
+    "setting": "You assign tasks.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "So, what are the next steps? Tom will contact the supplier.",
+      "es": "Entonces, ¿próximos pasos? Tom contactará al proveedor.",
+      "choices": [
+       {
+        "en": "So, what are the next steps? Tom will contact the supplier.",
+        "ok": true,
+        "why": "Action points."
+       },
+       {
+        "en": "So, which are the next steps?",
+        "ok": false,
+        "why": "what are the next steps."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "OK. By when?",
+      "es": "Ok. ¿Para cuándo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Can you get it done by Friday? I'll send everyone a summary.",
+      "es": "¿Lo puedes tener para el viernes? Le envío un resumen a todos.",
+      "choices": [
+       {
+        "en": "Can you get it done by Friday? I'll send everyone a summary.",
+        "ok": true,
+        "why": "Deadline."
+       },
+       {
+        "en": "Can you get it done until Friday?",
+        "ok": false,
+        "why": "by Friday."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Sure.",
+      "es": "Claro."
+     }
+    ]
+   },
+   "id": "w42l3"
+  },
+  {
+   "title": "Online meetings",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Sorry, I was on mute.",
+     "es": "Perdón, estaba en silencio.",
+     "note": "Common.",
+     "gap": "mute",
+     "id": "w42-sorry-i-was-on"
+    },
+    {
+     "en": "Your video is frozen.",
+     "es": "Tu video está congelado.",
+     "note": "frozen.",
+     "gap": "frozen",
+     "id": "w42-your-video-is-frozen"
+    },
+    {
+     "en": "Could you turn on your camera?",
+     "es": "¿Podrías prender la cámara?",
+     "note": "turn on.",
+     "gap": "camera",
+     "id": "w42-could-you-turn-on"
+    },
+    {
+     "en": "Let's give everyone a minute to join.",
+     "es": "Demos un minuto para que todos se conecten.",
+     "note": "join.",
+     "gap": "join",
+     "id": "w42-let-s-give-everyone"
+    },
+    {
+     "en": "I'll put the link in the chat.",
+     "es": "Pongo el enlace en el chat.",
+     "note": "link.",
+     "gap": "link",
+     "id": "w42-i-ll-put-the"
+    },
+    {
+     "en": "I have to drop off in five minutes.",
+     "es": "Me tengo que salir en cinco minutos.",
+     "note": "drop off = leave a call.",
+     "gap": "drop",
+     "id": "w42-i-have-to-drop"
+    }
+   ],
+   "tip": {
+    "title": "Turn on / turn off",
+    "body": [
+     "turn on/off the camera, the mic, the lights."
+    ],
+    "examples": [
+     {
+      "en": "Please turn off your mic.",
+      "es": "Por favor apaguen el micrófono."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Video meeting",
+    "setting": "The call starts.",
+    "lines": [
+     {
+      "who": "Oliver",
+      "en": "Mafe, your video is frozen.",
+      "es": "Mafe, tu video está congelado."
+     },
+     {
+      "who": "Mafe",
+      "en": "Sorry, my connection is bad. I'll turn off my camera.",
+      "es": "Perdón, mi conexión está mala. Voy a apagar la cámara.",
+      "choices": [
+       {
+        "en": "Sorry, my connection is bad. I'll turn off my camera.",
+        "ok": true,
+        "why": "turn off."
+       },
+       {
+        "en": "Sorry, I'll close my camera.",
+        "ok": false,
+        "why": "turn off."
+       }
+      ]
+     },
+     {
+      "who": "Oliver",
+      "en": "No problem.",
+      "es": "No hay problema."
+     },
+     {
+      "who": "Mafe",
+      "en": "And I have to drop off in five minutes.",
+      "es": "Y tengo que salirme en cinco minutos.",
+      "choices": [
+       {
+        "en": "And I have to drop off in five minutes.",
+        "ok": true,
+        "why": "drop off."
+       },
+       {
+        "en": "And I have to go out in five minutes.",
+        "ok": false,
+        "why": "drop off (a call)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w42l4"
+  }
+ ]
+}

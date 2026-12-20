@@ -1,0 +1,459 @@
+{
+ "id": "w43",
+ "title": "Projects and deadlines",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Talking about the future",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We're going to launch the project in March.",
+     "es": "Vamos a lanzar el proyecto en marzo.",
+     "note": "going to = plan.",
+     "gap": "launch",
+     "id": "w43-we-re-going-to"
+    },
+    {
+     "en": "The new system will save a lot of time.",
+     "es": "El nuevo sistema ahorrará mucho tiempo.",
+     "note": "will = prediction.",
+     "gap": "save",
+     "id": "w43-the-new-system-will"
+    },
+    {
+     "en": "The contractors start on Monday.",
+     "es": "Los contratistas empiezan el lunes.",
+     "note": "Present simple for schedules.",
+     "gap": "contractors",
+     "id": "w43-the-contractors-start-on"
+    },
+    {
+     "en": "I'm meeting the engineers tomorrow.",
+     "es": "Me reúno con los ingenieros mañana.",
+     "note": "Present continuous = arrangement.",
+     "gap": "engineers",
+     "id": "w43-i-m-meeting-the"
+    },
+    {
+     "en": "It's going to be tight.",
+     "es": "Va a estar apretado.",
+     "note": "Prediction with evidence.",
+     "gap": "tight",
+     "id": "w43-it-s-going-to"
+    },
+    {
+     "en": "I'll let you know.",
+     "es": "Te aviso.",
+     "note": "Promise.",
+     "gap": "know",
+     "id": "w43-i-ll-let-you"
+    }
+   ],
+   "tip": {
+    "title": "Future forms",
+    "body": [
+     "going to: plans. will: predictions, promises, decisions now. present continuous: arrangements. present simple: timetables."
+    ],
+    "examples": [
+     {
+      "en": "The train leaves at six.",
+      "es": "El tren sale a las seis."
+     },
+     {
+      "en": "I'll help you.",
+      "es": "Te ayudo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Project kickoff",
+    "setting": "The Director asks about the new project.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "When does the project start?",
+      "es": "¿Cuándo empieza el proyecto?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We're going to launch it in March. The contractors start on Monday.",
+      "es": "Lo vamos a lanzar en marzo. Los contratistas empiezan el lunes.",
+      "choices": [
+       {
+        "en": "We're going to launch it in March. The contractors start on Monday.",
+        "ok": true,
+        "why": "Future forms."
+       },
+       {
+        "en": "We will to launch it in March.",
+        "ok": false,
+        "why": "We're going to launch."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Will we finish on time?",
+      "es": "¿Terminaremos a tiempo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's going to be tight, but I think we'll make it.",
+      "es": "Va a estar apretado, pero creo que lo lograremos.",
+      "choices": [
+       {
+        "en": "It's going to be tight, but I think we'll make it.",
+        "ok": true,
+        "why": "Prediction."
+       },
+       {
+        "en": "Is going to be tight.",
+        "ok": false,
+        "why": "It's going to be."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w43l1"
+  },
+  {
+   "title": "Deadlines",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The deadline is the end of the month.",
+     "es": "La fecha límite es fin de mes.",
+     "note": "deadline.",
+     "gap": "deadline",
+     "id": "w43-the-deadline-is-the"
+    },
+    {
+     "en": "We're behind schedule.",
+     "es": "Vamos atrasados.",
+     "note": "behind schedule.",
+     "gap": "behind",
+     "id": "w43-we-re-behind-schedule"
+    },
+    {
+     "en": "We're on track.",
+     "es": "Vamos bien.",
+     "note": "on track.",
+     "gap": "track",
+     "id": "w43-we-re-on-track"
+    },
+    {
+     "en": "Can we extend the deadline?",
+     "es": "¿Podemos extender el plazo?",
+     "note": "extend.",
+     "gap": "extend",
+     "id": "w43-can-we-extend-the"
+    },
+    {
+     "en": "We need to speed things up.",
+     "es": "Necesitamos acelerar las cosas.",
+     "note": "speed up.",
+     "gap": "speed",
+     "id": "w43-we-need-to-speed"
+    },
+    {
+     "en": "It's due tomorrow.",
+     "es": "Se vence mañana.",
+     "note": "due = para entregar.",
+     "gap": "due",
+     "id": "w43-it-s-due-tomorrow"
+    }
+   ],
+   "tip": {
+    "title": "On track / behind / ahead",
+    "body": [
+     "on track = a tiempo. behind schedule = atrasado. ahead of schedule = adelantado."
+    ],
+    "examples": [
+     {
+      "en": "We're ahead of schedule.",
+      "es": "Vamos adelantados."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Status update",
+    "setting": "Priya reports a problem.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "We're behind schedule with the training.",
+      "es": "Vamos atrasados con la capacitación."
+     },
+     {
+      "who": "Mafe",
+      "en": "When is it due?",
+      "es": "¿Para cuándo es?",
+      "choices": [
+       {
+        "en": "When is it due?",
+        "ok": true,
+        "why": "due."
+       },
+       {
+        "en": "When is the due?",
+        "ok": false,
+        "why": "When is it due?"
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Friday.",
+      "es": "El viernes."
+     },
+     {
+      "who": "Mafe",
+      "en": "We need to speed things up. Otherwise, I'll ask to extend the deadline.",
+      "es": "Hay que acelerar. Si no, pido extender el plazo.",
+      "choices": [
+       {
+        "en": "We need to speed things up. Otherwise, I'll ask to extend the deadline.",
+        "ok": true,
+        "why": "Plan."
+       },
+       {
+        "en": "We need to speed up things.",
+        "ok": false,
+        "why": "speed things up."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w43l2"
+  },
+  {
+   "title": "Progress updates",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We've completed sixty percent of the work.",
+     "es": "Hemos completado el sesenta por ciento del trabajo.",
+     "note": "Present perfect for progress.",
+     "gap": "completed",
+     "id": "w43-we-ve-completed-sixty"
+    },
+    {
+     "en": "We haven't received the materials yet.",
+     "es": "Aún no hemos recibido los materiales.",
+     "note": "yet.",
+     "gap": "received",
+     "id": "w43-we-haven-t-received"
+    },
+    {
+     "en": "The first phase is already done.",
+     "es": "La primera fase ya está lista.",
+     "note": "already.",
+     "gap": "phase",
+     "id": "w43-the-first-phase-is"
+    },
+    {
+     "en": "We ran into a problem with the permits.",
+     "es": "Nos encontramos con un problema con los permisos.",
+     "note": "run into = encontrar.",
+     "gap": "permits",
+     "id": "w43-we-ran-into-a"
+    },
+    {
+     "en": "It's taking longer than expected.",
+     "es": "Está tomando más de lo esperado.",
+     "note": "than expected.",
+     "gap": "expected",
+     "id": "w43-it-s-taking-longer"
+    },
+    {
+     "en": "Everything is under control.",
+     "es": "Todo está bajo control.",
+     "note": "Reassure.",
+     "gap": "control",
+     "id": "w43-everything-is-under-control"
+    }
+   ],
+   "tip": {
+    "title": "Already / yet / still",
+    "body": [
+     "already = ya (positive). yet = todavía (negative/question). still = aún (continuing)."
+    ],
+    "examples": [
+     {
+      "en": "Have you finished yet?",
+      "es": "¿Ya terminaste?"
+     },
+     {
+      "en": "I still haven't finished.",
+      "es": "Todavía no he terminado."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Weekly report",
+    "setting": "The Director wants an update.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "How's the project going?",
+      "es": "¿Cómo va el proyecto?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We've completed sixty percent. The first phase is already done.",
+      "es": "Hemos completado el sesenta por ciento. La primera fase ya está lista.",
+      "choices": [
+       {
+        "en": "We've completed sixty percent. The first phase is already done.",
+        "ok": true,
+        "why": "Present perfect."
+       },
+       {
+        "en": "We completed sixty percent until now.",
+        "ok": false,
+        "why": "We've completed."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Any problems?",
+      "es": "¿Algún problema?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We haven't received the materials yet, but everything is under control.",
+      "es": "Aún no recibimos los materiales, pero todo está bajo control.",
+      "choices": [
+       {
+        "en": "We haven't received the materials yet, but everything is under control.",
+        "ok": true,
+        "why": "yet."
+       },
+       {
+        "en": "We didn't receive the materials still.",
+        "ok": false,
+        "why": "haven't received... yet."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w43l3"
+  },
+  {
+   "title": "Priorities",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "This is our top priority.",
+     "es": "Esta es nuestra máxima prioridad.",
+     "note": "top priority.",
+     "gap": "priority",
+     "id": "w43-this-is-our-top"
+    },
+    {
+     "en": "Let's focus on what matters most.",
+     "es": "Enfoquémonos en lo más importante.",
+     "note": "focus on.",
+     "gap": "focus",
+     "id": "w43-let-s-focus-on"
+    },
+    {
+     "en": "That can wait until next week.",
+     "es": "Eso puede esperar hasta la próxima semana.",
+     "note": "until.",
+     "gap": "wait",
+     "id": "w43-that-can-wait-until"
+    },
+    {
+     "en": "We need to make the most of our time.",
+     "es": "Necesitamos aprovechar al máximo el tiempo.",
+     "note": "make the most of.",
+     "gap": "most",
+     "id": "w43-we-need-to-make"
+    },
+    {
+     "en": "I'm juggling three projects.",
+     "es": "Estoy haciendo malabares con tres proyectos.",
+     "note": "juggle.",
+     "gap": "juggling",
+     "id": "w43-i-m-juggling-three"
+    },
+    {
+     "en": "Could you take this off my plate?",
+     "es": "¿Podrías encargarte de esto por mí?",
+     "note": "off my plate = quitarme una tarea.",
+     "gap": "plate",
+     "id": "w43-could-you-take-this"
+    }
+   ],
+   "tip": {
+    "title": "Make the most of",
+    "body": [
+     "make the most of = aprovechar al máximo."
+    ],
+    "examples": [
+     {
+      "en": "Make the most of today.",
+      "es": "Aprovecha el día."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Too much work",
+    "setting": "You talk to Priya.",
+    "lines": [
+     {
+      "who": "Priya",
+      "en": "You look stressed.",
+      "es": "Te ves estresada."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm juggling three projects. Could you take the training off my plate?",
+      "es": "Tengo tres proyectos encima. ¿Te puedes encargar de la capacitación?",
+      "choices": [
+       {
+        "en": "I'm juggling three projects. Could you take the training off my plate?",
+        "ok": true,
+        "why": "Idiom."
+       },
+       {
+        "en": "Could you take the training of my plate?",
+        "ok": false,
+        "why": "off my plate."
+       }
+      ]
+     },
+     {
+      "who": "Priya",
+      "en": "Sure. What's the top priority?",
+      "es": "Claro. ¿Qué es lo más prioritario?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The audit. The rest can wait until next week.",
+      "es": "La auditoría. Lo demás puede esperar a la próxima semana.",
+      "choices": [
+       {
+        "en": "The audit. The rest can wait until next week.",
+        "ok": true,
+        "why": "Priorities."
+       },
+       {
+        "en": "The rest can wait to next week.",
+        "ok": false,
+        "why": "until next week."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w43l4"
+  }
+ ]
+}

@@ -1,0 +1,453 @@
+{
+ "id": "w49",
+ "title": "Numbers, budgets and data",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Big numbers",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The budget is two million dollars.",
+     "es": "El presupuesto es de dos millones de dólares.",
+     "note": "million (no s after a number).",
+     "gap": "million",
+     "id": "w49-the-budget-is-two"
+    },
+    {
+     "en": "We have about three hundred employees.",
+     "es": "Tenemos unos trescientos empleados.",
+     "note": "hundred (no s).",
+     "gap": "hundred",
+     "id": "w49-we-have-about-three"
+    },
+    {
+     "en": "It costs fifteen thousand pesos.",
+     "es": "Cuesta quince mil pesos.",
+     "note": "thousand.",
+     "gap": "thousand",
+     "id": "w49-it-costs-fifteen-thousand"
+    },
+    {
+     "en": "That's one point five percent.",
+     "es": "Es uno coma cinco por ciento.",
+     "note": "Decimal = point.",
+     "gap": "point",
+     "id": "w49-that-s-one-point"
+    },
+    {
+     "en": "Roughly half of the workers agreed.",
+     "es": "Aproximadamente la mitad estuvo de acuerdo.",
+     "note": "roughly = aprox.",
+     "gap": "half",
+     "id": "w49-roughly-half-of-the"
+    },
+    {
+     "en": "Two thirds of the incidents were minor.",
+     "es": "Dos tercios de los incidentes fueron menores.",
+     "note": "Fractions.",
+     "gap": "thirds",
+     "id": "w49-two-thirds-of-the"
+    }
+   ],
+   "tip": {
+    "title": "Numbers in English",
+    "body": [
+     "Decimals with point: 1.5 = one point five. Thousands with comma: 2,000.",
+     "No plural after a number: two million, three hundred."
+    ],
+    "examples": [
+     {
+      "en": "3.2% = three point two percent",
+      "es": "3,2 % = tres coma dos por ciento"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Budget meeting",
+    "setting": "Finance asks about costs.",
+    "lines": [
+     {
+      "who": "Finance",
+      "en": "What's the safety budget?",
+      "es": "¿Cuál es el presupuesto de seguridad?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Two million dollars. Roughly half goes to training.",
+      "es": "Dos millones de dólares. Aproximadamente la mitad va a capacitación.",
+      "choices": [
+       {
+        "en": "Two million dollars. Roughly half goes to training.",
+        "ok": true,
+        "why": "Numbers."
+       },
+       {
+        "en": "Two millions dollars.",
+        "ok": false,
+        "why": "two million."
+       }
+      ]
+     },
+     {
+      "who": "Finance",
+      "en": "And the accident rate?",
+      "es": "¿Y la tasa de accidentes?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It's one point five percent.",
+      "es": "Es uno coma cinco por ciento.",
+      "choices": [
+       {
+        "en": "It's one point five percent.",
+        "ok": true,
+        "why": "Decimal."
+       },
+       {
+        "en": "It's one comma five percent.",
+        "ok": false,
+        "why": "one point five."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w49l1"
+  },
+  {
+   "title": "Comparing data",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Accidents are lower than last year.",
+     "es": "Los accidentes son menos que el año pasado.",
+     "note": "Comparative.",
+     "gap": "lower",
+     "id": "w49-accidents-are-lower-than"
+    },
+    {
+     "en": "This is the safest month on record.",
+     "es": "Es el mes más seguro registrado.",
+     "note": "Superlative.",
+     "gap": "safest",
+     "id": "w49-this-is-the-safest"
+    },
+    {
+     "en": "Costs are twice as high as expected.",
+     "es": "Los costos son el doble de lo esperado.",
+     "note": "twice as... as.",
+     "gap": "twice",
+     "id": "w49-costs-are-twice-as"
+    },
+    {
+     "en": "It's not as expensive as the other option.",
+     "es": "No es tan caro como la otra opción.",
+     "note": "not as... as.",
+     "gap": "expensive",
+     "id": "w49-it-s-not-as"
+    },
+    {
+     "en": "Plant A performs better than Plant B.",
+     "es": "La planta A rinde mejor que la B.",
+     "note": "better than.",
+     "gap": "performs",
+     "id": "w49-plant-a-performs-better"
+    },
+    {
+     "en": "The gap is getting smaller.",
+     "es": "La brecha se está reduciendo.",
+     "note": "get + comparative.",
+     "gap": "gap",
+     "id": "w49-the-gap-is-getting"
+    }
+   ],
+   "tip": {
+    "title": "Comparatives",
+    "body": [
+     "short: lower, safer. long: more expensive. irregular: better, worse.",
+     "twice as high as = el doble."
+    ],
+    "examples": [
+     {
+      "en": "It's three times bigger.",
+      "es": "Es tres veces más grande."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Monthly results",
+    "setting": "The Director reviews data.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "How did we do this month?",
+      "es": "¿Cómo nos fue este mes?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Great. Accidents are lower than last year. It's the safest month on record.",
+      "es": "Genial. Menos accidentes que el año pasado. Es el mes más seguro registrado.",
+      "choices": [
+       {
+        "en": "Great. Accidents are lower than last year. It's the safest month on record.",
+        "ok": true,
+        "why": "Comparatives."
+       },
+       {
+        "en": "Accidents are more low than last year.",
+        "ok": false,
+        "why": "lower."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "And costs?",
+      "es": "¿Y los costos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Costs are twice as high as expected, but it's worth it.",
+      "es": "Los costos son el doble de lo esperado, pero vale la pena.",
+      "choices": [
+       {
+        "en": "Costs are twice as high as expected, but it's worth it.",
+        "ok": true,
+        "why": "twice as... as."
+       },
+       {
+        "en": "Costs are two times high than expected.",
+        "ok": false,
+        "why": "twice as high as."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w49l2"
+  },
+  {
+   "title": "Explaining a chart",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The vertical axis shows the number of incidents.",
+     "es": "El eje vertical muestra el número de incidentes.",
+     "note": "axis.",
+     "gap": "axis",
+     "id": "w49-the-vertical-axis-shows"
+    },
+    {
+     "en": "There was a peak in July.",
+     "es": "Hubo un pico en julio.",
+     "note": "peak.",
+     "gap": "peak",
+     "id": "w49-there-was-a-peak"
+    },
+    {
+     "en": "The figures dropped after the training.",
+     "es": "Las cifras bajaron después de la capacitación.",
+     "note": "figures = numbers.",
+     "gap": "dropped",
+     "id": "w49-the-figures-dropped-after"
+    },
+    {
+     "en": "Sales have doubled since January.",
+     "es": "Las ventas se han duplicado desde enero.",
+     "note": "double.",
+     "gap": "doubled",
+     "id": "w49-sales-have-doubled-since"
+    },
+    {
+     "en": "The trend is clearly positive.",
+     "es": "La tendencia es claramente positiva.",
+     "note": "trend.",
+     "gap": "trend",
+     "id": "w49-the-trend-is-clearly"
+    },
+    {
+     "en": "These numbers speak for themselves.",
+     "es": "Estos números hablan por sí solos.",
+     "note": "Idiom.",
+     "gap": "speak",
+     "id": "w49-these-numbers-speak-for"
+    }
+   ],
+   "tip": {
+    "title": "Describing change",
+    "body": [
+     "rise, increase, double / fall, drop, decrease / peak, level off."
+    ],
+    "examples": [
+     {
+      "en": "Costs leveled off in June.",
+      "es": "Los costos se estabilizaron en junio."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Board presentation",
+    "setting": "A board member asks about the chart.",
+    "lines": [
+     {
+      "who": "Board",
+      "en": "What happened in July?",
+      "es": "¿Qué pasó en julio?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There was a peak in July. After the training, the figures dropped.",
+      "es": "Hubo un pico en julio. Después de la capacitación, las cifras bajaron.",
+      "choices": [
+       {
+        "en": "There was a peak in July. After the training, the figures dropped.",
+        "ok": true,
+        "why": "Trend language."
+       },
+       {
+        "en": "There was a pick in July.",
+        "ok": false,
+        "why": "peak."
+       }
+      ]
+     },
+     {
+      "who": "Board",
+      "en": "Impressive.",
+      "es": "Impresionante."
+     },
+     {
+      "who": "Mafe",
+      "en": "The trend is clearly positive. These numbers speak for themselves.",
+      "es": "La tendencia es claramente positiva. Los números hablan solos.",
+      "choices": [
+       {
+        "en": "The trend is clearly positive. These numbers speak for themselves.",
+        "ok": true,
+        "why": "Strong close."
+       },
+       {
+        "en": "These numbers speak by themselves.",
+        "ok": false,
+        "why": "speak for themselves."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w49l3"
+  },
+  {
+   "title": "Budget talk",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We're over budget.",
+     "es": "Nos pasamos del presupuesto.",
+     "note": "over budget.",
+     "gap": "over",
+     "id": "w49-we-re-over-budget"
+    },
+    {
+     "en": "We came in under budget.",
+     "es": "Quedamos por debajo del presupuesto.",
+     "note": "under budget.",
+     "gap": "under",
+     "id": "w49-we-came-in-under"
+    },
+    {
+     "en": "We need to cut costs.",
+     "es": "Necesitamos recortar costos.",
+     "note": "cut costs.",
+     "gap": "cut",
+     "id": "w49-we-need-to-cut"
+    },
+    {
+     "en": "It's a one-time investment.",
+     "es": "Es una inversión única.",
+     "note": "investment.",
+     "gap": "investment",
+     "id": "w49-it-s-a-one"
+    },
+    {
+     "en": "The return on investment is high.",
+     "es": "El retorno de la inversión es alto.",
+     "note": "ROI.",
+     "gap": "return",
+     "id": "w49-the-return-on-investment"
+    },
+    {
+     "en": "Can we afford it?",
+     "es": "¿Nos alcanza para eso?",
+     "note": "afford = poder pagar.",
+     "gap": "afford",
+     "id": "w49-can-we-afford-it"
+    }
+   ],
+   "tip": {
+    "title": "Afford",
+    "body": [
+     "can afford = tener con qué pagar. We can't afford to lose time."
+    ],
+    "examples": [
+     {
+      "en": "We can't afford it.",
+      "es": "No nos alcanza."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "New equipment",
+    "setting": "Finance hesitates.",
+    "lines": [
+     {
+      "who": "Finance",
+      "en": "Can we afford new harnesses?",
+      "es": "¿Nos alcanza para arneses nuevos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. We came in under budget this year, and it's a one-time investment.",
+      "es": "Sí. Quedamos por debajo del presupuesto y es una inversión única.",
+      "choices": [
+       {
+        "en": "Yes. We came in under budget this year, and it's a one-time investment.",
+        "ok": true,
+        "why": "Argument."
+       },
+       {
+        "en": "Yes. We came under the budget.",
+        "ok": false,
+        "why": "came in under budget."
+       }
+      ]
+     },
+     {
+      "who": "Finance",
+      "en": "What's the return?",
+      "es": "¿Cuál es el retorno?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The return on investment is high: fewer accidents, fewer costs.",
+      "es": "El retorno es alto: menos accidentes, menos costos.",
+      "choices": [
+       {
+        "en": "The return on investment is high: fewer accidents, fewer costs.",
+        "ok": true,
+        "why": "fewer (countable)."
+       },
+       {
+        "en": "less accidents, less costs.",
+        "ok": false,
+        "why": "fewer accidents."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w49l4"
+  }
+ ]
+}

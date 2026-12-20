@@ -1,0 +1,468 @@
+{
+ "id": "w44",
+ "title": "Training a team",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Giving instructions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "First, put on your gloves.",
+     "es": "Primero, pónganse los guantes.",
+     "note": "Sequence + imperative.",
+     "gap": "gloves",
+     "id": "w44-first-put-on-your"
+    },
+    {
+     "en": "Next, check the pressure gauge.",
+     "es": "Luego, revisen el manómetro.",
+     "note": "Next.",
+     "gap": "pressure",
+     "id": "w44-next-check-the-pressure"
+    },
+    {
+     "en": "Make sure the valve is closed.",
+     "es": "Asegúrense de que la válvula esté cerrada.",
+     "note": "make sure.",
+     "gap": "sure",
+     "id": "w44-make-sure-the-valve"
+    },
+    {
+     "en": "Never leave the machine running.",
+     "es": "Nunca dejen la máquina encendida.",
+     "note": "Never + imperative.",
+     "gap": "running",
+     "id": "w44-never-leave-the-machine"
+    },
+    {
+     "en": "Once you've finished, sign the checklist.",
+     "es": "Una vez terminen, firmen la lista.",
+     "note": "Once.",
+     "gap": "Once",
+     "id": "w44-once-you-ve-finished"
+    },
+    {
+     "en": "If in doubt, ask your supervisor.",
+     "es": "Si tienen dudas, pregunten a su supervisor.",
+     "note": "If in doubt.",
+     "gap": "doubt",
+     "id": "w44-if-in-doubt-ask"
+    }
+   ],
+   "tip": {
+    "title": "Sequencing",
+    "body": [
+     "First, next, then, after that, once you've..., finally."
+    ],
+    "examples": [
+     {
+      "en": "Once you've checked it, sign here.",
+      "es": "Una vez lo revisen, firmen aquí."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Machine training",
+    "setting": "New workers listen.",
+    "lines": [
+     {
+      "who": "Worker",
+      "en": "What do we do first?",
+      "es": "¿Qué hacemos primero?"
+     },
+     {
+      "who": "Mafe",
+      "en": "First, put on your gloves. Next, make sure the valve is closed.",
+      "es": "Primero, pónganse los guantes. Luego asegúrense de que la válvula esté cerrada.",
+      "choices": [
+       {
+        "en": "First, put on your gloves. Next, make sure the valve is closed.",
+        "ok": true,
+        "why": "Sequence."
+       },
+       {
+        "en": "First, put your gloves. Next, make sure the valve closed.",
+        "ok": false,
+        "why": "put on... is closed."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "And at the end?",
+      "es": "¿Y al final?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Once you've finished, sign the checklist. Never leave the machine running.",
+      "es": "Al terminar, firmen la lista. Nunca dejen la máquina encendida.",
+      "choices": [
+       {
+        "en": "Once you've finished, sign the checklist. Never leave the machine running.",
+        "ok": true,
+        "why": "Rules."
+       },
+       {
+        "en": "Never leave the machine run.",
+        "ok": false,
+        "why": "running."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w44l1"
+  },
+  {
+   "title": "Checking understanding",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Does that make sense?",
+     "es": "¿Tiene sentido?",
+     "note": "Check.",
+     "gap": "sense",
+     "id": "w44-does-that-make-sense"
+    },
+    {
+     "en": "Can you show me how you'd do it?",
+     "es": "¿Me muestras cómo lo harías?",
+     "note": "Demo.",
+     "gap": "show",
+     "id": "w44-can-you-show-me"
+    },
+    {
+     "en": "Any questions so far?",
+     "es": "¿Preguntas hasta aquí?",
+     "note": "so far.",
+     "gap": "far",
+     "id": "w44-any-questions-so-far"
+    },
+    {
+     "en": "Let's go over it one more time.",
+     "es": "Repasémoslo una vez más.",
+     "note": "go over = repasar.",
+     "gap": "over",
+     "id": "w44-let-s-go-over"
+    },
+    {
+     "en": "Tell me in your own words.",
+     "es": "Dímelo con tus propias palabras.",
+     "note": "Check.",
+     "gap": "own",
+     "id": "w44-tell-me-in-your"
+    },
+    {
+     "en": "Exactly, that's it.",
+     "es": "Exacto, eso es.",
+     "note": "Confirm.",
+     "gap": "Exactly",
+     "id": "w44-exactly-that-s-it"
+    }
+   ],
+   "tip": {
+    "title": "Go over",
+    "body": [
+     "go over = repasar / revisar. Let's go over the steps."
+    ],
+    "examples": [
+     {
+      "en": "Let's go over it again.",
+      "es": "Repasémoslo otra vez."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "After the demo",
+    "setting": "You check the team.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Any questions so far? Does that make sense?",
+      "es": "¿Preguntas hasta aquí? ¿Tiene sentido?",
+      "choices": [
+       {
+        "en": "Any questions so far? Does that make sense?",
+        "ok": true,
+        "why": "Check."
+       },
+       {
+        "en": "Any question until here?",
+        "ok": false,
+        "why": "Any questions so far?"
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "I think so.",
+      "es": "Creo que sí."
+     },
+     {
+      "who": "Mafe",
+      "en": "Can you show me how you'd do it?",
+      "es": "¿Me muestras cómo lo harías?",
+      "choices": [
+       {
+        "en": "Can you show me how you'd do it?",
+        "ok": true,
+        "why": "Demo."
+       },
+       {
+        "en": "Can you show me how you do it?",
+        "ok": false,
+        "why": "how you'd do it."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Gloves, valve, gauge...",
+      "es": "Guantes, válvula, manómetro..."
+     },
+     {
+      "who": "Mafe",
+      "en": "Exactly, that's it.",
+      "es": "Exacto, eso es.",
+      "choices": [
+       {
+        "en": "Exactly, that's it.",
+        "ok": true,
+        "why": "Confirm."
+       },
+       {
+        "en": "Exactly, is that.",
+        "ok": false,
+        "why": "that's it."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w44l2"
+  },
+  {
+   "title": "Encouraging learners",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "You're doing great.",
+     "es": "Lo estás haciendo muy bien.",
+     "note": "Praise.",
+     "gap": "great",
+     "id": "w44-you-re-doing-great"
+    },
+    {
+     "en": "Don't worry, everyone makes mistakes.",
+     "es": "Tranquilo, todos cometemos errores.",
+     "note": "make mistakes.",
+     "gap": "mistakes",
+     "id": "w44-don-t-worry-everyone"
+    },
+    {
+     "en": "Take your time.",
+     "es": "Tómate tu tiempo.",
+     "note": "Patience.",
+     "gap": "time",
+     "id": "w44-take-your-time"
+    },
+    {
+     "en": "You're getting the hang of it.",
+     "es": "Le estás cogiendo el truco.",
+     "note": "get the hang of.",
+     "gap": "hang",
+     "id": "w44-you-re-getting-the"
+    },
+    {
+     "en": "Practice makes perfect.",
+     "es": "La práctica hace al maestro.",
+     "note": "Saying.",
+     "gap": "Practice",
+     "id": "w44-practice-makes-perfect"
+    },
+    {
+     "en": "I'm here if you need me.",
+     "es": "Aquí estoy si me necesitas.",
+     "note": "Support.",
+     "gap": "need",
+     "id": "w44-i-m-here-if"
+    }
+   ],
+   "tip": {
+    "title": "Get the hang of",
+    "body": [
+     "get the hang of something = aprender a hacerlo bien."
+    ],
+    "examples": [
+     {
+      "en": "I'm getting the hang of English!",
+      "es": "¡Le estoy cogiendo el truco al inglés!"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A nervous trainee",
+    "setting": "A new worker is nervous.",
+    "lines": [
+     {
+      "who": "Trainee",
+      "en": "I made a mistake again.",
+      "es": "Me equivoqué otra vez."
+     },
+     {
+      "who": "Mafe",
+      "en": "Don't worry, everyone makes mistakes. Take your time.",
+      "es": "Tranquilo, todos nos equivocamos. Tómate tu tiempo.",
+      "choices": [
+       {
+        "en": "Don't worry, everyone makes mistakes. Take your time.",
+        "ok": true,
+        "why": "Encourage."
+       },
+       {
+        "en": "Don't worry, everyone does mistakes.",
+        "ok": false,
+        "why": "makes mistakes."
+       }
+      ]
+     },
+     {
+      "who": "Trainee",
+      "en": "Thanks.",
+      "es": "Gracias."
+     },
+     {
+      "who": "Mafe",
+      "en": "Look, you're getting the hang of it!",
+      "es": "¡Mira, ya le estás cogiendo el truco!",
+      "choices": [
+       {
+        "en": "Look, you're getting the hang of it!",
+        "ok": true,
+        "why": "Praise."
+       },
+       {
+        "en": "You're getting the hand of it!",
+        "ok": false,
+        "why": "hang."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w44l3"
+  },
+  {
+   "title": "Toolbox talks",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Today's topic is working at heights.",
+     "es": "El tema de hoy es trabajo en alturas.",
+     "note": "Toolbox talk opener.",
+     "gap": "heights",
+     "id": "w44-today-s-topic-is"
+    },
+    {
+     "en": "Always wear a harness above two meters.",
+     "es": "Siempre usen arnés por encima de dos metros.",
+     "note": "Rule.",
+     "gap": "harness",
+     "id": "w44-always-wear-a-harness"
+    },
+    {
+     "en": "Inspect your equipment before every use.",
+     "es": "Inspeccionen su equipo antes de cada uso.",
+     "note": "before + noun.",
+     "gap": "Inspect",
+     "id": "w44-inspect-your-equipment-before"
+    },
+    {
+     "en": "Report anything that looks damaged.",
+     "es": "Reporten lo que se vea dañado.",
+     "note": "Report.",
+     "gap": "damaged",
+     "id": "w44-report-anything-that-looks"
+    },
+    {
+     "en": "Last month there were two near misses.",
+     "es": "El mes pasado hubo dos casi accidentes.",
+     "note": "near miss = casi accidente.",
+     "gap": "near",
+     "id": "w44-last-month-there-were"
+    },
+    {
+     "en": "Look out for each other.",
+     "es": "Cuídense entre ustedes.",
+     "note": "look out for.",
+     "gap": "each",
+     "id": "w44-look-out-for-each"
+    }
+   ],
+   "tip": {
+    "title": "Near miss",
+    "body": [
+     "near miss = incidente sin lesión que pudo ser grave. Report every near miss."
+    ],
+    "examples": [
+     {
+      "en": "Report every near miss.",
+      "es": "Reporten todo casi accidente."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Morning toolbox talk",
+    "setting": "Five minutes before work.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "Today's topic is working at heights. Always wear a harness above two meters.",
+      "es": "El tema hoy es trabajo en alturas. Siempre usen arnés por encima de dos metros.",
+      "choices": [
+       {
+        "en": "Today's topic is working at heights. Always wear a harness above two meters.",
+        "ok": true,
+        "why": "Clear."
+       },
+       {
+        "en": "Today topic is work in heights.",
+        "ok": false,
+        "why": "Today's topic is working at heights."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Even for a quick job?",
+      "es": "¿Incluso para un trabajo rápido?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Even for a quick job. Last month there were two near misses.",
+      "es": "Incluso rápido. El mes pasado hubo dos casi accidentes.",
+      "choices": [
+       {
+        "en": "Even for a quick job. Last month there were two near misses.",
+        "ok": true,
+        "why": "Evidence."
+       },
+       {
+        "en": "Last month there was two near misses.",
+        "ok": false,
+        "why": "there were (plural)."
+       }
+      ]
+     },
+     {
+      "who": "Worker",
+      "en": "Got it.",
+      "es": "Entendido."
+     }
+    ]
+   },
+   "id": "w44l4"
+  }
+ ]
+}

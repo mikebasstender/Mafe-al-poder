@@ -1,0 +1,461 @@
+{
+ "id": "w48",
+ "title": "Problem solving and decisions",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "First conditional",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "If we don't act now, someone will get hurt.",
+     "es": "Si no actuamos ahora, alguien saldrá herido.",
+     "note": "If + present, will + verb.",
+     "gap": "act",
+     "id": "w48-if-we-don-t"
+    },
+    {
+     "en": "If the alarm sounds, leave the building.",
+     "es": "Si suena la alarma, salgan del edificio.",
+     "note": "If + present, imperative.",
+     "gap": "alarm",
+     "id": "w48-if-the-alarm-sounds"
+    },
+    {
+     "en": "We'll miss the deadline unless we get help.",
+     "es": "No cumpliremos el plazo a menos que nos ayuden.",
+     "note": "unless = if not.",
+     "gap": "unless",
+     "id": "w48-we-ll-miss-the"
+    },
+    {
+     "en": "What will happen if the supplier says no?",
+     "es": "¿Qué pasará si el proveedor dice que no?",
+     "note": "Question.",
+     "gap": "happen",
+     "id": "w48-what-will-happen-if"
+    },
+    {
+     "en": "If it rains, we'll postpone the drill.",
+     "es": "Si llueve, aplazamos el simulacro.",
+     "note": "Real possibility.",
+     "gap": "postpone",
+     "id": "w48-if-it-rains-we"
+    },
+    {
+     "en": "As soon as I know, I'll tell you.",
+     "es": "Apenas sepa, te cuento.",
+     "note": "as soon as + present.",
+     "gap": "soon",
+     "id": "w48-as-soon-as-i"
+    }
+   ],
+   "tip": {
+    "title": "First conditional",
+    "body": [
+     "Real future possibility: If + present simple, will + verb.",
+     "Never will after if: If it rains (not if it will rain)."
+    ],
+    "examples": [
+     {
+      "en": "If you call, I'll answer.",
+      "es": "Si llamas, contesto."
+     },
+     {
+      "en": "When I arrive, I'll text you.",
+      "es": "Cuando llegue, te escribo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Weather problem",
+    "setting": "The drill is tomorrow.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "It might rain tomorrow.",
+      "es": "Puede que llueva mañana."
+     },
+     {
+      "who": "Mafe",
+      "en": "If it rains, we'll postpone the drill.",
+      "es": "Si llueve, aplazamos el simulacro.",
+      "choices": [
+       {
+        "en": "If it rains, we'll postpone the drill.",
+        "ok": true,
+        "why": "First conditional."
+       },
+       {
+        "en": "If it will rain, we postpone.",
+        "ok": false,
+        "why": "If it rains, we'll postpone."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "And if the fire brigade can't come?",
+      "es": "¿Y si los bomberos no pueden venir?"
+     },
+     {
+      "who": "Mafe",
+      "en": "As soon as I know, I'll tell you.",
+      "es": "Apenas sepa, te cuento.",
+      "choices": [
+       {
+        "en": "As soon as I know, I'll tell you.",
+        "ok": true,
+        "why": "as soon as."
+       },
+       {
+        "en": "As soon as I will know, I tell you.",
+        "ok": false,
+        "why": "As soon as I know, I'll tell you."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w48l1"
+  },
+  {
+   "title": "Analyzing problems",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What's causing the problem?",
+     "es": "¿Qué está causando el problema?",
+     "note": "Cause.",
+     "gap": "causing",
+     "id": "w48-what-s-causing-the"
+    },
+    {
+     "en": "Let's look at the facts.",
+     "es": "Miremos los hechos.",
+     "note": "Facts first.",
+     "gap": "facts",
+     "id": "w48-let-s-look-at"
+    },
+    {
+     "en": "The main issue is a lack of training.",
+     "es": "El problema principal es la falta de capacitación.",
+     "note": "lack of.",
+     "gap": "lack",
+     "id": "w48-the-main-issue-is"
+    },
+    {
+     "en": "It might be related to the new shift.",
+     "es": "Puede estar relacionado con el nuevo turno.",
+     "note": "related to.",
+     "gap": "related",
+     "id": "w48-it-might-be-related"
+    },
+    {
+     "en": "Let's ask five whys.",
+     "es": "Hagamos los cinco porqués.",
+     "note": "Root cause method.",
+     "gap": "whys",
+     "id": "w48-let-s-ask-five"
+    },
+    {
+     "en": "That's the root of the problem.",
+     "es": "Esa es la raíz del problema.",
+     "note": "root.",
+     "gap": "root",
+     "id": "w48-that-s-the-root"
+    }
+   ],
+   "tip": {
+    "title": "Might / may / could",
+    "body": [
+     "Possibility: It might be the shift. It could be the machine."
+    ],
+    "examples": [
+     {
+      "en": "It may be a software issue.",
+      "es": "Puede ser un problema del software."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Too many incidents",
+    "setting": "Incidents went up last month.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Why did incidents go up?",
+      "es": "¿Por qué subieron los incidentes?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Let's look at the facts. It might be related to the new night shift.",
+      "es": "Miremos los hechos. Puede estar relacionado con el nuevo turno nocturno.",
+      "choices": [
+       {
+        "en": "Let's look at the facts. It might be related to the new night shift.",
+        "ok": true,
+        "why": "Hypothesis."
+       },
+       {
+        "en": "Let's look the facts. It might related to the shift.",
+        "ok": false,
+        "why": "look at... be related to."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Why?",
+      "es": "¿Por qué?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The main issue is a lack of training. That's the root of the problem.",
+      "es": "El problema principal es falta de capacitación. Esa es la raíz.",
+      "choices": [
+       {
+        "en": "The main issue is a lack of training. That's the root of the problem.",
+        "ok": true,
+        "why": "Conclusion."
+       },
+       {
+        "en": "The main issue is the lack of the training.",
+        "ok": false,
+        "why": "a lack of training."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w48l2"
+  },
+  {
+   "title": "Suggesting solutions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Why don't we hire a trainer?",
+     "es": "¿Por qué no contratamos un capacitador?",
+     "note": "Why don't we.",
+     "gap": "hire",
+     "id": "w48-why-don-t-we"
+    },
+    {
+     "en": "How about rotating the shifts?",
+     "es": "¿Qué tal si rotamos los turnos?",
+     "note": "How about + -ing.",
+     "gap": "rotating",
+     "id": "w48-how-about-rotating-the"
+    },
+    {
+     "en": "One option would be to buy new equipment.",
+     "es": "Una opción sería comprar equipo nuevo.",
+     "note": "One option would be.",
+     "gap": "option",
+     "id": "w48-one-option-would-be"
+    },
+    {
+     "en": "I suggest we start with a pilot.",
+     "es": "Sugiero que empecemos con un piloto.",
+     "note": "suggest + we + verb.",
+     "gap": "pilot",
+     "id": "w48-i-suggest-we-start"
+    },
+    {
+     "en": "The pros outweigh the cons.",
+     "es": "Los pros pesan más que los contras.",
+     "note": "outweigh.",
+     "gap": "pros",
+     "id": "w48-the-pros-outweigh-the"
+    },
+    {
+     "en": "Let's weigh up our options.",
+     "es": "Sopesemos nuestras opciones.",
+     "note": "weigh up.",
+     "gap": "weigh",
+     "id": "w48-let-s-weigh-up"
+    }
+   ],
+   "tip": {
+    "title": "Suggest",
+    "body": [
+     "suggest + -ing (I suggest starting...) or suggest + that + subject + verb (I suggest we start...). Not: suggest to start."
+    ],
+    "examples": [
+     {
+      "en": "I suggest waiting.",
+      "es": "Sugiero esperar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Brainstorming",
+    "setting": "The team looks for solutions.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "What can we do?",
+      "es": "¿Qué podemos hacer?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Why don't we hire a trainer? And how about rotating the shifts?",
+      "es": "¿Por qué no contratamos un capacitador? ¿Y si rotamos los turnos?",
+      "choices": [
+       {
+        "en": "Why don't we hire a trainer? And how about rotating the shifts?",
+        "ok": true,
+        "why": "Suggestions."
+       },
+       {
+        "en": "How about rotate the shifts?",
+        "ok": false,
+        "why": "How about rotating."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "That's expensive.",
+      "es": "Eso es caro."
+     },
+     {
+      "who": "Mafe",
+      "en": "I suggest we start with a pilot. Let's weigh up our options.",
+      "es": "Sugiero empezar con un piloto. Sopesemos las opciones.",
+      "choices": [
+       {
+        "en": "I suggest we start with a pilot. Let's weigh up our options.",
+        "ok": true,
+        "why": "suggest."
+       },
+       {
+        "en": "I suggest to start with a pilot.",
+        "ok": false,
+        "why": "I suggest we start."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Good idea.",
+      "es": "Buena idea."
+     }
+    ]
+   },
+   "id": "w48l3"
+  },
+  {
+   "title": "Making decisions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We've decided to go with option B.",
+     "es": "Decidimos ir con la opción B.",
+     "note": "go with = choose.",
+     "gap": "decided",
+     "id": "w48-we-ve-decided-to"
+    },
+    {
+     "en": "It wasn't an easy decision.",
+     "es": "No fue una decisión fácil.",
+     "note": "make a decision.",
+     "gap": "decision",
+     "id": "w48-it-wasn-t-an"
+    },
+    {
+     "en": "On balance, it's the best choice.",
+     "es": "Considerando todo, es la mejor opción.",
+     "note": "On balance.",
+     "gap": "balance",
+     "id": "w48-on-balance-it-s"
+    },
+    {
+     "en": "We'll review it in three months.",
+     "es": "Lo revisaremos en tres meses.",
+     "note": "Review.",
+     "gap": "review",
+     "id": "w48-we-ll-review-it"
+    },
+    {
+     "en": "I'll take full responsibility.",
+     "es": "Asumo toda la responsabilidad.",
+     "note": "Leadership.",
+     "gap": "responsibility",
+     "id": "w48-i-ll-take-full"
+    },
+    {
+     "en": "Let's put it to a vote.",
+     "es": "Pongámoslo a votación.",
+     "note": "vote.",
+     "gap": "vote",
+     "id": "w48-let-s-put-it"
+    }
+   ],
+   "tip": {
+    "title": "Make a decision",
+    "body": [
+     "make a decision (not do a decision). take responsibility."
+    ],
+    "examples": [
+     {
+      "en": "We made the right decision.",
+      "es": "Tomamos la decisión correcta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Final decision",
+    "setting": "The Director asks for your choice.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "So, what's your decision?",
+      "es": "¿Y cuál es su decisión?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We've decided to go with option B. On balance, it's the best choice.",
+      "es": "Decidimos ir con la opción B. Considerando todo, es la mejor.",
+      "choices": [
+       {
+        "en": "We've decided to go with option B. On balance, it's the best choice.",
+        "ok": true,
+        "why": "Decision."
+       },
+       {
+        "en": "We've decided to go for option B. In balance...",
+        "ok": false,
+        "why": "On balance."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "And if it fails?",
+      "es": "¿Y si falla?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'll take full responsibility. We'll review it in three months.",
+      "es": "Asumo toda la responsabilidad. La revisamos en tres meses.",
+      "choices": [
+       {
+        "en": "I'll take full responsibility. We'll review it in three months.",
+        "ok": true,
+        "why": "Leadership."
+       },
+       {
+        "en": "I'll take all the responsible.",
+        "ok": false,
+        "why": "full responsibility."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w48l4"
+  }
+ ]
+}
