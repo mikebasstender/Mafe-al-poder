@@ -146,3 +146,7 @@ button.hold{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-
 button.hold.on{transform:scale(1.04);box-shadow:0 0 0 6px rgba(255,91,20,.25)}
 .btns:has(.hold){flex-wrap:wrap}
 .btns .hold{flex:1 1 100%;min-height:64px;font-size:18px}
+.review{margin-top:14px;padding:12px 14px;border-radius:12px;background:rgba(127,127,127,.12);line-height:1.45}
+.review .pct{font-family:'Barlow Condensed',sans-serif;font-size:28px;margin-right:6px;vertical-align:-3px}
+.review.good .pct{color:#1f9d6b}.review.mid .pct{color:#e0a100}.review.low .pct{color:#ff5b14}
+.foot button.suggest{box-shadow:0 0 0 3px rgba(255,91,20,.45)}

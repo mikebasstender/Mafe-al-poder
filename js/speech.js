@@ -155,15 +155,26 @@ function recognizeOnce(lang, ms) {
   });
 }
 
+// Palabras casi iguales cuentan (Colombia/Columbia, Mafe/Maffy): el reconocedor a veces escribe parecido
+function lev(a, b) {
+  const d = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) { let prev = d[0]; d[0] = i;
+    for (let j = 1; j <= b.length; j++) { const t = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = t; } }
+  return d[b.length];
+}
+const near = (a, b) => a === b || (a.length >= 4 && lev(a, b) <= (a.length >= 8 ? 2 : 1));
+
 // Compara lo reconocido con la frase: % de palabras correctas, en orden
 export function similarity(target, heard) {
   const C = { "i'm": 'i am', "you're": 'you are', "we're": 'we are', "they're": 'they are', "it's": 'it is', "that's": 'that is', "what's": 'what is', "there's": 'there is', "let's": 'let us', "don't": 'do not', "doesn't": 'does not', "didn't": 'did not', "can't": 'cannot', "won't": 'will not', "isn't": 'is not', "aren't": 'are not', "wasn't": 'was not', "i've": 'i have', "we've": 'we have', "i'll": 'i will', "i'd": 'i would', "haven't": 'have not', "couldn't": 'could not', "shouldn't": 'should not' };
-  const norm = s => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]/g, ' ').split(/\s+/).filter(Boolean).flatMap(w => (C[w] || w).split(' '));
+  const U = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '), TN = ',,twenty,thirty,forty,fifty,sixty,seventy,eighty,ninety'.split(',');
+  const num = n => n < 20 ? U[n] : n < 100 ? TN[Math.floor(n / 10)] + (n % 10 ? ' ' + U[n % 10] : '') : String(n);
+  const norm = s => s.toLowerCase().replace(/[’‘]/g, "'").replace(/(\d+)/g, (m, d) => ' ' + num(+d) + ' ').replace(/-/g, ' ').replace(/[^a-z0-9' ]/g, ' ').split(/\s+/).filter(Boolean).flatMap(w => (C[w] || w).split(' '));
   const a = norm(target), b = norm(heard);
   const dp = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
   for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
-    dp[i][j] = a[i - 1] === b[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+    dp[i][j] = near(a[i - 1], b[j - 1]) ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
   const hit = dp[a.length][b.length];
-  const missing = a.filter(w => !b.includes(w));
+  const missing = a.filter(w => !b.some(x => near(w, x)));
   return { score: a.length ? hit / a.length : 0, missing };
 }

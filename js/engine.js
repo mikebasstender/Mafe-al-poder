@@ -1,6 +1,7 @@
 // Motor de sesiones: arma la sesión diaria y dibuja cada ejercicio.
 import * as store from './store.js';
 import * as voice from './speech.js';
+import * as asr from './asr.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -201,9 +202,9 @@ const EX = {
     el.innerHTML = `<div class="prompt"><h2>${t('Ahora dilo tú','Now you say it')}</h2><p>${t('Escucha el modelo, grábate y compara.','Listen, record yourself and compare.')}</p></div>${sayBox(p, true)}
       <div class="rec"><div class="wave" id="wave">${'<i></i>'.repeat(32)}</div>
       <div class="btns"><button class="pri" id="r">${t('Grabar', 'Record')}</button><button class="sec" id="c" disabled>${t('Comparar', 'Compare')}</button></div>
-      ${voice.canRecognize() ? '<button class="sec wide" id="sr" style="margin-top:10px">Revisar mi pronunciación</button>' : ''}
       <p class="heard" id="heard"></p></div>`;
     wirePlay(el);
+    if (asr.asrSupported()) asr.warmup().catch(() => {}); // empieza a cargar el revisor mientras escucha el modelo
     const bars = [...el.querySelectorAll('#wave i')]; let bi = 0;
     const rb = el.querySelector('#r'), cb = el.querySelector('#c');
     if (!voice.canRecord()) { rb.disabled = true; rb.textContent = 'Grabación no disponible'; }
@@ -219,7 +220,7 @@ const EX = {
       const tooShort = Date.now() - t0 < 600;
       mine = await voice.stopRecording(); delete rb.dataset.on; rb.textContent = HOLD; cb.disabled = !mine;
       if (tooShort) { heard.textContent = 'Mantén el botón presionado mientras hablas y suéltalo al terminar.'; return; }
-      if (mine) { heard.textContent = 'Comparando: primero el modelo, luego tú.'; await voice.speak(p.en); await voice.playBlob(mine); heard.textContent = ''; }
+      if (mine) { el.querySelector('.review')?.remove(); review(mine); heard.textContent = 'Comparando: primero el modelo, luego tú.'; await voice.speak(p.en); await voice.playBlob(mine); heard.textContent = ''; }
     };
     rb.onpointerdown = e => {
       if (rb.disabled) return; e.preventDefault(); held = true; t0 = Date.now();
@@ -235,41 +236,20 @@ const EX = {
     rb.onpointerup = rb.onpointercancel = () => { release(); };
     rb.oncontextmenu = e => e.preventDefault();
     cb.onclick = async () => { await voice.speak(p.en); await voice.playBlob(mine); };
-    const sr = el.querySelector('#sr');
-    if (sr) sr.onclick = async () => {
-      const h = el.querySelector('#heard');
-      if (rb.dataset.on) { mine = await voice.stopRecording(); delete rb.dataset.on; rb.textContent = HOLD; rb.classList.remove('on'); held = false; cb.disabled = !mine; }
-      if (localStorage.getItem('mafe.srfail')) return dictate(h);
-      h.textContent = 'Escuchando… di la frase.';
+    // Revisión automática: el reconocedor del app transcribe la grabación y da el puntaje
+    async function review(blob) {
+      if (!asr.asrSupported()) return;
+      const box = document.createElement('p'); box.className = 'review'; heard.after(box);
+      box.textContent = asr.asrReady() ? 'Revisando tu pronunciación…' : 'Preparando el revisor de pronunciación (solo la primera vez)…';
       try {
-        const alts = await voice.recognize(store.get().settings.accent);
-        if (!alts.length) { h.textContent = 'No te escuché. Intenta de nuevo, más cerca del micrófono.'; return; }
-        const best = alts.map(a => ({ a, ...voice.similarity(p.en, a) })).sort((x, y) => y.score - x.score)[0];
-        const pct = Math.round(best.score * 100);
-        h.innerHTML = `Entendí: <b>${esc(best.a)}</b> (${pct}%)` + (best.missing.length ? `<br>Practica: ${best.missing.map(esc).join(', ')}` : '');
-      } catch (e) {
-        h.innerHTML = /not-allowed|service-not-allowed/.test(e) ? 'El iPhone bloqueó el reconocimiento. Activa <b>Ajustes > General > Teclado > Activar dictado</b> y, si Safari lo pide, permite el reconocimiento de voz. Luego vuelve a intentarlo.'
-          : e === 'audio-capture' ? 'El micrófono está ocupado. Cierra otras apps que lo usen e intenta de nuevo.'
-          : e === 'network' ? 'El reconocimiento necesita internet. Revisa la conexión.'
-          : '';
-        if (!/network|audio-capture/.test(e)) { localStorage.setItem('mafe.srfail', e); dictate(h); }
-      }
-    };
-    // Plan B en iPhone: el dictado del teclado (siempre funciona si está activado)
-    function dictate(h) {
-      h.innerHTML = `Toca el cuadro, luego el <b>micrófono del teclado</b> 🎤 y di la frase. Después toca <b>Revisar</b>.
-        <input id="dict" class="dict" autocomplete="off" autocapitalize="off" spellcheck="false" lang="en" placeholder="Di la frase aquí…">
-        <button class="sec" id="dictgo">Revisar</button><div id="dictout"></div>`;
-      const inp = h.querySelector('#dict'), out = h.querySelector('#dictout');
-      const check = () => {
-        const a = inp.value.trim(); if (!a) { out.textContent = 'No hay texto todavía. Usa el micrófono del teclado.'; return; }
-        const r = voice.similarity(p.en, a), pct = Math.round(r.score * 100);
-        out.innerHTML = `Entendí: <b>${esc(a)}</b> (${pct}%)` + (r.missing.length ? `<br>Practica: ${r.missing.map(esc).join(', ')}` : '');
-        inp.blur();
-      };
-      h.querySelector('#dictgo').onclick = check;
-      inp.onkeydown = e => { if (e.key === 'Enter') check(); };
-      inp.focus();
+        const said = await asr.transcribe(blob, f => { box.textContent = `Preparando el revisor de pronunciación (solo la primera vez): ${Math.round(f * 100)}%`; });
+        if (!box.isConnected) return;
+        if (!said) { box.textContent = 'No te escuché bien. Mantén el botón, habla cerca del micrófono y suelta al terminar.'; return; }
+        const r = voice.similarity(p.en, said), pct = Math.round(r.score * 100);
+        box.className = 'review ' + (pct >= 80 ? 'good' : pct >= 50 ? 'mid' : 'low');
+        box.innerHTML = `<b class="pct">${pct}%</b> Entendí: “${esc(said)}”` + (r.missing.length ? `<br>Practica: <b>${r.missing.map(esc).join(', ')}</b>` : '<br>¡Perfecto! Se entendió todo.');
+        f.querySelector(pct >= 80 ? '#good' : '#again')?.classList.add('suggest');
+      } catch (e) { if (box.isConnected) box.textContent = 'No se pudo revisar esta vez. Compara tu grabación con el modelo.'; console.warn(e); }
     }
     const f = document.createElement('div'); f.className = 'foot';
     f.innerHTML = `<button class="sec" id="again">${t('Me costó','It was hard')}</button><button class="pri" id="good">${t('Me salió bien','I got it')}</button>`;
