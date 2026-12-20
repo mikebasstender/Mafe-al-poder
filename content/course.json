@@ -140,19 +140,23 @@
   },
   "u17": {
    "week": 17,
-   "title": "Tell me about yourself"
+   "title": "Tell me about yourself",
+   "file": "content/units/u17.json"
   },
   "u18": {
    "week": 18,
-   "title": "Strengths and weaknesses"
+   "title": "Strengths and weaknesses",
+   "file": "content/units/u18.json"
   },
   "u19": {
    "week": 19,
-   "title": "Situational questions"
+   "title": "Situational questions",
+   "file": "content/units/u19.json"
   },
   "u20": {
    "week": 20,
-   "title": "Mock exam"
+   "title": "Mock exam",
+   "file": "content/units/u20.json"
   }
  },
  "extras": {

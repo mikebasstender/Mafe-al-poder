@@ -1,0 +1,506 @@
+{
+ "id": "u18",
+ "title": "Strengths and weaknesses",
+ "chapter": {
+  "kicker": "Chapter 18, The Director",
+  "title": "El director",
+  "paragraphs": [
+   {
+    "en": "The director's office is big and quiet.",
+    "es": "La oficina del director es grande y tranquila."
+   },
+   {
+    "en": "\"What are your strengths?\" he asks.",
+    "es": "\"¿Cuáles son sus fortalezas?\", pregunta."
+   },
+   {
+    "en": "\"I stay calm in emergencies. You can ask my team.\"",
+    "es": "\"Mantengo la calma en emergencias. Puede preguntarle a mi equipo.\""
+   },
+   {
+    "en": "\"And your weaknesses?\" Mafe smiles. \"My English. But I'm working on it every day.\"",
+    "es": "\"¿Y sus debilidades?\" Mafe sonríe. \"Mi inglés. Pero trabajo en eso todos los días.\""
+   },
+   {
+    "en": "The director laughs. \"Your English is very good.\"",
+    "es": "El director se ríe. \"Su inglés es muy bueno.\""
+   }
+  ],
+  "questions": [
+   {
+    "q": "What is Mafe's strength?",
+    "options": [
+     "She stays calm",
+     "She runs fast",
+     "She cooks well"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What weakness does she say?",
+    "options": [
+     "Time",
+     "Her English",
+     "Math"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the director think of her English?",
+    "options": [
+     "It's bad",
+     "It's very good",
+     "It's OK"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Strengths",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "One of my strengths is attention to detail.",
+     "es": "Una de mis fortalezas es la atención al detalle.",
+     "note": "One of my + plural.",
+     "gap": "strengths",
+     "id": "u18-one-of-my-strengths"
+    },
+    {
+     "en": "I stay calm in emergencies.",
+     "es": "Mantengo la calma en emergencias.",
+     "note": "stay calm.",
+     "gap": "calm",
+     "id": "u18-i-stay-calm-in"
+    },
+    {
+     "en": "I'm very organized.",
+     "es": "Soy muy organizada.",
+     "note": "organized.",
+     "gap": "organized",
+     "id": "u18-i-m-very-organized"
+    },
+    {
+     "en": "I'm a natural leader.",
+     "es": "Soy líder por naturaleza.",
+     "note": "natural leader.",
+     "gap": "leader",
+     "id": "u18-i-m-a-natural"
+    },
+    {
+     "en": "I communicate clearly with all levels.",
+     "es": "Me comunico con claridad con todos los niveles.",
+     "note": "clearly = claramente.",
+     "gap": "clearly",
+     "id": "u18-i-communicate-clearly-with"
+    },
+    {
+     "en": "My team trusts me.",
+     "es": "Mi equipo confía en mí.",
+     "note": "trust = confiar.",
+     "gap": "trusts",
+     "id": "u18-my-team-trusts-me"
+    }
+   ],
+   "tip": {
+    "title": "Strength + example",
+    "body": [
+     "Never say a strength without an example: I stay calm. For example, last year..."
+    ],
+    "examples": [
+     {
+      "en": "For example,...",
+      "es": "Por ejemplo,..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Your strengths",
+    "setting": "Classic question.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "What are your main strengths?",
+      "es": "¿Cuáles son sus principales fortalezas?"
+     },
+     {
+      "who": "Mafe",
+      "en": "One of my strengths is that I stay calm in emergencies.",
+      "es": "Una de mis fortalezas es que mantengo la calma en emergencias.",
+      "choices": [
+       {
+        "en": "One of my strengths is that I stay calm in emergencies.",
+        "ok": true,
+        "why": "One of my strengths is..."
+       },
+       {
+        "en": "One of my strength is...",
+        "ok": false,
+        "why": "One of my strengths (plural)."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Can you give an example?",
+      "es": "¿Puede dar un ejemplo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. Last year we had a fire, and I evacuated eighty people safely.",
+      "es": "Sí. El año pasado tuvimos un incendio y evacué a ochenta personas con seguridad.",
+      "choices": [
+       {
+        "en": "Yes. Last year we had a fire, and I evacuated eighty people safely.",
+        "ok": true,
+        "why": "Concrete example."
+       },
+       {
+        "en": "Yes. Last year we have a fire.",
+        "ok": false,
+        "why": "Past: we had."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u18l1"
+  },
+  {
+   "title": "Weaknesses",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "My weakness is that I'm a perfectionist.",
+     "es": "Mi debilidad es que soy perfeccionista.",
+     "note": "Common answer; add how you manage it.",
+     "gap": "perfectionist",
+     "id": "u18-my-weakness-is-that"
+    },
+    {
+     "en": "Sometimes I take on too much work.",
+     "es": "A veces asumo demasiado trabajo.",
+     "note": "take on = asumir.",
+     "gap": "take",
+     "id": "u18-sometimes-i-take-on"
+    },
+    {
+     "en": "My English is not perfect yet.",
+     "es": "Mi inglés todavía no es perfecto.",
+     "note": "Honest weakness.",
+     "gap": "yet",
+     "id": "u18-my-english-is-not"
+    },
+    {
+     "en": "I'm working on it.",
+     "es": "Estoy trabajando en eso.",
+     "note": "Always show improvement.",
+     "gap": "working",
+     "id": "u18-i-m-working-on"
+    },
+    {
+     "en": "I've learned to delegate.",
+     "es": "He aprendido a delegar.",
+     "note": "delegate.",
+     "gap": "delegate",
+     "id": "u18-i-ve-learned-to"
+    },
+    {
+     "en": "Now I use a task list to manage my time.",
+     "es": "Ahora uso una lista de tareas para manejar mi tiempo.",
+     "note": "Solution.",
+     "gap": "manage",
+     "id": "u18-now-i-use-a"
+    }
+   ],
+   "tip": {
+    "title": "Weakness + solution",
+    "body": [
+     "Real weakness → what you do to improve: My English is not perfect yet, so I study every day."
+    ],
+    "examples": [
+     {
+      "en": "I'm working on it.",
+      "es": "Estoy trabajando en eso."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Your weakness",
+    "setting": "The question everyone fears.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "What is your biggest weakness?",
+      "es": "¿Cuál es su mayor debilidad?"
+     },
+     {
+      "who": "Mafe",
+      "en": "My English is not perfect yet, but I'm working on it every day.",
+      "es": "Mi inglés aún no es perfecto, pero trabajo en eso todos los días.",
+      "choices": [
+       {
+        "en": "My English is not perfect yet, but I'm working on it every day.",
+        "ok": true,
+        "why": "Weakness + action."
+       },
+       {
+        "en": "I don't have weaknesses.",
+        "ok": false,
+        "why": "Nobody believes that answer."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "How?",
+      "es": "¿Cómo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I have classes three hours a week, and I practice with an app.",
+      "es": "Tengo clases tres horas a la semana y practico con una app.",
+      "choices": [
+       {
+        "en": "I have classes three hours a week, and I practice with an app.",
+        "ok": true,
+        "why": "Concrete plan."
+       },
+       {
+        "en": "I have classes three hours for week.",
+        "ok": false,
+        "why": "three hours a week."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u18l2"
+  },
+  {
+   "title": "Achievements",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm proud of reducing accidents by forty percent.",
+     "es": "Estoy orgullosa de reducir los accidentes un cuarenta por ciento.",
+     "note": "proud of + -ing.",
+     "gap": "proud",
+     "id": "u18-i-m-proud-of"
+    },
+    {
+     "en": "I implemented a new safety program.",
+     "es": "Implementé un programa de seguridad nuevo.",
+     "note": "implement.",
+     "gap": "implemented",
+     "id": "u18-i-implemented-a-new"
+    },
+    {
+     "en": "We passed the ISO 45001 audit.",
+     "es": "Aprobamos la auditoría ISO 45001.",
+     "note": "pass an audit.",
+     "gap": "audit",
+     "id": "u18-we-passed-the-iso"
+    },
+    {
+     "en": "I trained more than two hundred workers.",
+     "es": "Capacité a más de doscientos trabajadores.",
+     "note": "more than.",
+     "gap": "trained",
+     "id": "u18-i-trained-more-than"
+    },
+    {
+     "en": "The company recognized my work.",
+     "es": "La empresa reconoció mi trabajo.",
+     "note": "recognize.",
+     "gap": "recognized",
+     "id": "u18-the-company-recognized-my"
+    },
+    {
+     "en": "It was a team effort.",
+     "es": "Fue un esfuerzo de equipo.",
+     "note": "Humble and strong.",
+     "gap": "effort",
+     "id": "u18-it-was-a-team"
+    }
+   ],
+   "tip": {
+    "title": "STAR, simple version",
+    "body": [
+     "Situation → Task → Action → Result.",
+     "Situation: There were many accidents. Action: I implemented a program. Result: Accidents decreased by 40%."
+    ],
+    "examples": [
+     {
+      "en": "The result was...",
+      "es": "El resultado fue..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Your achievement",
+    "setting": "Use STAR.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Tell me about an achievement.",
+      "es": "Cuénteme de un logro."
+     },
+     {
+      "who": "Mafe",
+      "en": "There were many accidents, so I implemented a new safety program.",
+      "es": "Había muchos accidentes, así que implementé un programa de seguridad nuevo.",
+      "choices": [
+       {
+        "en": "There were many accidents, so I implemented a new safety program.",
+        "ok": true,
+        "why": "Situation + action."
+       },
+       {
+        "en": "There was many accidents.",
+        "ok": false,
+        "why": "There were (plural)."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "And the result?",
+      "es": "¿Y el resultado?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Accidents decreased by forty percent. It was a team effort.",
+      "es": "Los accidentes bajaron un cuarenta por ciento. Fue un esfuerzo de equipo.",
+      "choices": [
+       {
+        "en": "Accidents decreased by forty percent. It was a team effort.",
+        "ok": true,
+        "why": "Result with a number."
+       },
+       {
+        "en": "Accidents decreased in forty percent.",
+        "ok": false,
+        "why": "decreased by."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u18l3"
+  },
+  {
+   "title": "Difficult situations",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I had a conflict with a colleague.",
+     "es": "Tuve un conflicto con un colega.",
+     "note": "colleague = colega.",
+     "gap": "conflict",
+     "id": "u18-i-had-a-conflict"
+    },
+    {
+     "en": "I listened to his point of view.",
+     "es": "Escuché su punto de vista.",
+     "note": "listen to.",
+     "gap": "listened",
+     "id": "u18-i-listened-to-his"
+    },
+    {
+     "en": "We found a solution together.",
+     "es": "Encontramos una solución juntos.",
+     "note": "find → found.",
+     "gap": "found",
+     "id": "u18-we-found-a-solution"
+    },
+    {
+     "en": "I learned to be more patient.",
+     "es": "Aprendí a ser más paciente.",
+     "note": "learn to.",
+     "gap": "patient",
+     "id": "u18-i-learned-to-be"
+    },
+    {
+     "en": "The situation was stressful.",
+     "es": "La situación fue estresante.",
+     "note": "stressful.",
+     "gap": "stressful",
+     "id": "u18-the-situation-was-stressful"
+    },
+    {
+     "en": "In the end, everything worked out.",
+     "es": "Al final, todo salió bien.",
+     "note": "work out = salir bien.",
+     "gap": "worked",
+     "id": "u18-in-the-end-everything"
+    }
+   ],
+   "tip": {
+    "title": "Telling a difficult story",
+    "body": [
+     "Use past simple and end positively: In the end, everything worked out."
+    ],
+    "examples": [
+     {
+      "en": "In the end,...",
+      "es": "Al final,..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "A conflict",
+    "setting": "Behavioral question.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Tell me about a conflict at work.",
+      "es": "Cuénteme de un conflicto en el trabajo."
+     },
+     {
+      "who": "Mafe",
+      "en": "I had a conflict with a colleague, so I listened to his point of view.",
+      "es": "Tuve un conflicto con un colega, así que escuché su punto de vista.",
+      "choices": [
+       {
+        "en": "I had a conflict with a colleague, so I listened to his point of view.",
+        "ok": true,
+        "why": "Past + action."
+       },
+       {
+        "en": "I had a conflict with a colleague, so I listened his point of view.",
+        "ok": false,
+        "why": "listen to."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "What happened then?",
+      "es": "¿Qué pasó luego?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We found a solution together. In the end, everything worked out.",
+      "es": "Encontramos una solución juntos. Al final todo salió bien.",
+      "choices": [
+       {
+        "en": "We found a solution together. In the end, everything worked out.",
+        "ok": true,
+        "why": "Positive ending."
+       },
+       {
+        "en": "We finded a solution together.",
+        "ok": false,
+        "why": "find → found."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u18l4"
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "id": "u17",
+ "title": "Tell me about yourself",
+ "chapter": {
+  "kicker": "Chapter 17, Evacuation",
+  "title": "Evacuación",
+  "paragraphs": [
+   {
+    "en": "The helicopter lands at 9 a.m. The wind is strong.",
+    "es": "El helicóptero aterriza a las 9 a.m. El viento es fuerte."
+   },
+   {
+    "en": "Mafe counts everyone: Chief Ortiz, Dr. Kim, Laura, Sam. Five people. All safe.",
+    "es": "Mafe cuenta a todos: el jefe Ortiz, el Dr. Kim, Laura, Sam. Cinco personas. Todos a salvo."
+   },
+   {
+    "en": "The pilot says: \"The director wants to meet you, Mafe.\"",
+    "es": "El piloto dice: \"El director quiere conocerte, Mafe.\""
+   },
+   {
+    "en": "\"Me? Why?\" \"He wants to offer you a job. But first, an interview.\"",
+    "es": "\"¿Yo? ¿Por qué?\" \"Quiere ofrecerte un trabajo. Pero primero, una entrevista.\""
+   },
+   {
+    "en": "Mafe looks at the station one last time and smiles.",
+    "es": "Mafe mira la estación una última vez y sonríe."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How many people are there?",
+    "options": [
+     "Four",
+     "Five",
+     "Six"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who wants to meet Mafe?",
+    "options": [
+     "The pilot",
+     "The director",
+     "Sam"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the director want?",
+    "options": [
+     "To offer her a job",
+     "To close the station",
+     "A report"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Your introduction",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm an occupational health and safety professional.",
+     "es": "Soy profesional en seguridad y salud en el trabajo.",
+     "note": "Strong first sentence.",
+     "gap": "professional",
+     "id": "u17-i-m-an-occupational"
+    },
+    {
+     "en": "I have five years of experience in the energy sector.",
+     "es": "Tengo cinco años de experiencia en el sector energético.",
+     "note": "years of experience. Cambia los datos por los reales.",
+     "gap": "experience",
+     "id": "u17-i-have-five-years"
+    },
+    {
+     "en": "Currently, I work as a safety coordinator.",
+     "es": "Actualmente trabajo como coordinadora de seguridad.",
+     "note": "Currently = now.",
+     "gap": "coordinator",
+     "id": "u17-currently-i-work-as"
+    },
+    {
+     "en": "I'm passionate about protecting people.",
+     "es": "Me apasiona proteger a las personas.",
+     "note": "passionate about + -ing.",
+     "gap": "passionate",
+     "id": "u17-i-m-passionate-about"
+    },
+    {
+     "en": "I'm finishing my engineering degree.",
+     "es": "Estoy terminando mi ingeniería.",
+     "note": "Present continuous.",
+     "gap": "finishing",
+     "id": "u17-i-m-finishing-my"
+    },
+    {
+     "en": "I'm looking for new challenges.",
+     "es": "Busco nuevos retos.",
+     "note": "look for = buscar.",
+     "gap": "challenges",
+     "id": "u17-i-m-looking-for"
+    }
+   ],
+   "tip": {
+    "title": "The 4-part answer",
+    "body": [
+     "1. Who you are. 2. Experience. 3. What you do now. 4. What you want next.",
+     "60 to 90 seconds. Practice it until it sounds natural, not memorized."
+    ],
+    "examples": [
+     {
+      "en": "I'm a safety professional.",
+      "es": "Soy profesional de seguridad."
+     },
+     {
+      "en": "I'm looking for new challenges.",
+      "es": "Busco nuevos retos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The interview begins",
+    "setting": "The director starts the interview.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "So, tell me about yourself.",
+      "es": "Entonces, hábleme de usted."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm an occupational health and safety professional with five years of experience.",
+      "es": "Soy profesional en SST con cinco años de experiencia.",
+      "choices": [
+       {
+        "en": "I'm an occupational health and safety professional with five years of experience.",
+        "ok": true,
+        "why": "Who + experience."
+       },
+       {
+        "en": "I'm an occupational health and safety professional with five years of experiences.",
+        "ok": false,
+        "why": "experience is uncountable: no -s."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "What do you do now?",
+      "es": "¿Qué hace ahora?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Currently, I work as a safety coordinator, and I'm looking for new challenges.",
+      "es": "Actualmente trabajo como coordinadora de seguridad y busco nuevos retos.",
+      "choices": [
+       {
+        "en": "Currently, I work as a safety coordinator, and I'm looking for new challenges.",
+        "ok": true,
+        "why": "Now + next."
+       },
+       {
+        "en": "Actually, I work as a safety coordinator.",
+        "ok": false,
+        "why": "Actually = en realidad. Use Currently."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u17l1"
+  },
+  {
+   "title": "Why this job?",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm interested in this position because...",
+     "es": "Me interesa este cargo porque...",
+     "note": "interested in.",
+     "gap": "position",
+     "id": "u17-i-m-interested-in"
+    },
+    {
+     "en": "Your company has an excellent safety culture.",
+     "es": "Su empresa tiene una excelente cultura de seguridad.",
+     "note": "Show you researched the company.",
+     "gap": "culture",
+     "id": "u17-your-company-has-an"
+    },
+    {
+     "en": "I can contribute my experience.",
+     "es": "Puedo aportar mi experiencia.",
+     "note": "contribute = aportar.",
+     "gap": "contribute",
+     "id": "u17-i-can-contribute-my"
+    },
+    {
+     "en": "This role matches my skills.",
+     "es": "Este rol encaja con mis habilidades.",
+     "note": "match = encajar.",
+     "gap": "matches",
+     "id": "u17-this-role-matches-my"
+    },
+    {
+     "en": "I want to grow with the company.",
+     "es": "Quiero crecer con la empresa.",
+     "note": "grow with.",
+     "gap": "grow",
+     "id": "u17-i-want-to-grow"
+    },
+    {
+     "en": "I'd love to be part of your team.",
+     "es": "Me encantaría ser parte de su equipo.",
+     "note": "I'd love to = me encantaría.",
+     "gap": "love",
+     "id": "u17-i-d-love-to"
+    }
+   ],
+   "tip": {
+    "title": "I'd like / I'd love",
+    "body": [
+     "I'd = I would. I'd like to, I'd love to + verb: very polite and natural."
+    ],
+    "examples": [
+     {
+      "en": "I'd like to join your team.",
+      "es": "Me gustaría unirme a su equipo."
+     },
+     {
+      "en": "I'd love to learn more.",
+      "es": "Me encantaría aprender más."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Why us?",
+    "setting": "The director asks about your motivation.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Why do you want to work with us?",
+      "es": "¿Por qué quiere trabajar con nosotros?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Your company has an excellent safety culture, and this role matches my skills.",
+      "es": "Su empresa tiene una excelente cultura de seguridad y este rol encaja con mis habilidades.",
+      "choices": [
+       {
+        "en": "Your company has an excellent safety culture, and this role matches my skills.",
+        "ok": true,
+        "why": "Company + you."
+       },
+       {
+        "en": "Because I need money.",
+        "ok": false,
+        "why": "Honest, but not a good interview answer."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "What can you bring?",
+      "es": "¿Qué puede aportar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I can contribute my experience in risk management.",
+      "es": "Puedo aportar mi experiencia en gestión de riesgos.",
+      "choices": [
+       {
+        "en": "I can contribute my experience in risk management.",
+        "ok": true,
+        "why": "Concrete value."
+       },
+       {
+        "en": "I can contribute with my experiences.",
+        "ok": false,
+        "why": "contribute my experience."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u17l2"
+  },
+  {
+   "title": "Asking questions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Do you have any questions for us?",
+     "es": "¿Tiene alguna pregunta para nosotros?",
+     "note": "Always say yes.",
+     "gap": "questions",
+     "id": "u17-do-you-have-any"
+    },
+    {
+     "en": "What does a typical day look like?",
+     "es": "¿Cómo es un día típico?",
+     "note": "Good question to ask.",
+     "gap": "typical",
+     "id": "u17-what-does-a-typical"
+    },
+    {
+     "en": "How big is the team?",
+     "es": "¿Qué tan grande es el equipo?",
+     "note": "How big...?",
+     "gap": "team",
+     "id": "u17-how-big-is-the"
+    },
+    {
+     "en": "What are the next steps in the process?",
+     "es": "¿Cuáles son los próximos pasos del proceso?",
+     "note": "Always ask this.",
+     "gap": "process",
+     "id": "u17-what-are-the-next"
+    },
+    {
+     "en": "Is there training for new employees?",
+     "es": "¿Hay capacitación para empleados nuevos?",
+     "note": "Shows interest in growing.",
+     "gap": "training",
+     "id": "u17-is-there-training-for"
+    },
+    {
+     "en": "When can I expect an answer?",
+     "es": "¿Cuándo puedo esperar una respuesta?",
+     "note": "expect = esperar.",
+     "gap": "expect",
+     "id": "u17-when-can-i-expect"
+    }
+   ],
+   "tip": {
+    "title": "Always ask questions",
+    "body": [
+     "At the end of an interview, asking 1 or 2 questions shows interest.",
+     "Never say: No, I don't have questions."
+    ],
+    "examples": [
+     {
+      "en": "What are the next steps?",
+      "es": "¿Cuáles son los próximos pasos?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "End of the interview",
+    "setting": "The director gives you the floor.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Do you have any questions for us?",
+      "es": "¿Tiene alguna pregunta para nosotros?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. What does a typical day look like?",
+      "es": "Sí. ¿Cómo es un día típico?",
+      "choices": [
+       {
+        "en": "Yes. What does a typical day look like?",
+        "ok": true,
+        "why": "Shows interest."
+       },
+       {
+        "en": "No, no questions.",
+        "ok": false,
+        "why": "Always ask at least one question."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Busy! Lots of inspections.",
+      "es": "¡Ocupado! Muchas inspecciones."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great. And what are the next steps in the process?",
+      "es": "Perfecto. ¿Y cuáles son los próximos pasos del proceso?",
+      "choices": [
+       {
+        "en": "Great. And what are the next steps in the process?",
+        "ok": true,
+        "why": "Professional closing question."
+       },
+       {
+        "en": "Great. And what are the next step of process?",
+        "ok": false,
+        "why": "next steps in the process."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u17l3"
+  },
+  {
+   "title": "Small details",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Nice to meet you. Thank you for having me.",
+     "es": "Mucho gusto. Gracias por recibirme.",
+     "note": "Thank you for having me = gracias por invitarme.",
+     "gap": "having",
+     "id": "u17-nice-to-meet-you"
+    },
+    {
+     "en": "Sorry, could you repeat the question?",
+     "es": "Perdón, ¿podría repetir la pregunta?",
+     "note": "Totally OK in interviews.",
+     "gap": "repeat",
+     "id": "u17-sorry-could-you-repeat"
+    },
+    {
+     "en": "Let me think about that for a second.",
+     "es": "Déjeme pensarlo un segundo.",
+     "note": "Buy time.",
+     "gap": "second",
+     "id": "u17-let-me-think-about"
+    },
+    {
+     "en": "To be honest,...",
+     "es": "Para ser honesta,...",
+     "note": "Before a sincere answer.",
+     "gap": "honest",
+     "id": "u17-to-be-honest"
+    },
+    {
+     "en": "I'm available to start in June.",
+     "es": "Estoy disponible para empezar en junio.",
+     "note": "available = disponible.",
+     "gap": "available",
+     "id": "u17-i-m-available-to"
+    },
+    {
+     "en": "Thank you for your time and consideration.",
+     "es": "Gracias por su tiempo y consideración.",
+     "note": "Final sentence.",
+     "gap": "consideration",
+     "id": "u17-thank-you-for-your"
+    }
+   ],
+   "tip": {
+    "title": "Buying time",
+    "body": [
+     "Let me think about that. / That's a good question. / To be honest...",
+     "Silence is worse than a short phrase."
+    ],
+    "examples": [
+     {
+      "en": "That's a good question.",
+      "es": "Es una buena pregunta."
+     },
+     {
+      "en": "Let me think.",
+      "es": "Déjeme pensar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Start and finish well",
+    "setting": "The full interview frame.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "Welcome, Mafe.",
+      "es": "Bienvenida, Mafe."
+     },
+     {
+      "who": "Mafe",
+      "en": "Nice to meet you. Thank you for having me.",
+      "es": "Mucho gusto. Gracias por recibirme.",
+      "choices": [
+       {
+        "en": "Nice to meet you. Thank you for having me.",
+        "ok": true,
+        "why": "Perfect start."
+       },
+       {
+        "en": "Nice to meet you. Thank you for have me.",
+        "ok": false,
+        "why": "for having me."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "When can you start?",
+      "es": "¿Cuándo puede empezar?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm available to start in June. Thank you for your time and consideration.",
+      "es": "Estoy disponible para empezar en junio. Gracias por su tiempo y consideración.",
+      "choices": [
+       {
+        "en": "I'm available to start in June. Thank you for your time and consideration.",
+        "ok": true,
+        "why": "Perfect finish."
+       },
+       {
+        "en": "I'm available for start on June.",
+        "ok": false,
+        "why": "available to start in June."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u17l4"
+  }
+ ]
+}

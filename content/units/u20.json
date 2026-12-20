@@ -1,0 +1,536 @@
+{
+ "id": "u20",
+ "title": "Mock exam",
+ "chapter": {
+  "kicker": "Chapter 20, Day One",
+  "title": "Día uno",
+  "paragraphs": [
+   {
+    "en": "A week later, Mafe gets an email: \"Congratulations! You got the job.\"",
+    "es": "Una semana después, Mafe recibe un correo: \"¡Felicitaciones! Obtuvo el trabajo.\""
+   },
+   {
+    "en": "She is the new Head of Safety for all the stations.",
+    "es": "Es la nueva jefa de seguridad de todas las estaciones."
+   },
+   {
+    "en": "Her team is waiting: Chief Ortiz, Laura, Dr. Kim and Sam.",
+    "es": "Su equipo la espera: el jefe Ortiz, Laura, el Dr. Kim y Sam."
+   },
+   {
+    "en": "\"Good morning, everyone. Let's get started,\" she says. In English.",
+    "es": "\"Buenos días a todos. Empecemos\", dice. En inglés."
+   },
+   {
+    "en": "Day Zero is over. Day One begins.",
+    "es": "El Día Cero terminó. Empieza el Día Uno."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What does the email say?",
+    "options": [
+     "You got the job",
+     "Try again",
+     "Come back tomorrow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is Mafe's new job?",
+    "options": [
+     "Scientist",
+     "Head of Safety",
+     "Pilot"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What begins?",
+    "options": [
+     "Day Zero",
+     "Day One",
+     "The lockdown"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "Grammar review 1",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "She has worked here since 2020.",
+     "es": "Ella trabaja aquí desde 2020.",
+     "note": "since + point in time; for + duration.",
+     "gap": "since",
+     "id": "u20-she-has-worked-here"
+    },
+    {
+     "en": "If it rains, we will stay inside.",
+     "es": "Si llueve, nos quedaremos adentro.",
+     "note": "First conditional.",
+     "gap": "rains",
+     "id": "u20-if-it-rains-we"
+    },
+    {
+     "en": "He doesn't like meetings.",
+     "es": "A él no le gustan las reuniones.",
+     "note": "he doesn't + base verb.",
+     "gap": "doesn't",
+     "id": "u20-he-doesn-t-like"
+    },
+    {
+     "en": "There were three incidents last month.",
+     "es": "Hubo tres incidentes el mes pasado.",
+     "note": "There were = hubo (plural).",
+     "gap": "were",
+     "id": "u20-there-were-three-incidents"
+    },
+    {
+     "en": "This is the safest option.",
+     "es": "Esta es la opción más segura.",
+     "note": "safe → safer → the safest.",
+     "gap": "safest",
+     "id": "u20-this-is-the-safest"
+    },
+    {
+     "en": "You mustn't use your phone here.",
+     "es": "No debes usar tu teléfono aquí.",
+     "note": "mustn't = prohibited.",
+     "gap": "mustn't",
+     "id": "u20-you-mustn-t-use"
+    }
+   ],
+   "tip": {
+    "title": "Exam tips",
+    "body": [
+     "Read every option before you choose.",
+     "Look for time words: yesterday (past), since (present perfect), if (conditional)."
+    ],
+    "examples": [
+     {
+      "en": "yesterday → past simple",
+      "es": "ayer → pasado simple"
+     },
+     {
+      "en": "since / for → present perfect",
+      "es": "desde / por → presente perfecto"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam: speaking part 1",
+    "setting": "The examiner asks simple questions.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "Where are you from?",
+      "es": "¿De dónde es?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm from Colombia. I live in Bogotá.",
+      "es": "Soy de Colombia. Vivo en Bogotá.",
+      "choices": [
+       {
+        "en": "I'm from Colombia. I live in Bogotá.",
+        "ok": true,
+        "why": "Simple and correct."
+       },
+       {
+        "en": "I'm of Colombia.",
+        "ok": false,
+        "why": "from."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "How long have you studied English?",
+      "es": "¿Cuánto tiempo ha estudiado inglés?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I have studied English for five months.",
+      "es": "He estudiado inglés por cinco meses.",
+      "choices": [
+       {
+        "en": "I have studied English for five months.",
+        "ok": true,
+        "why": "Present perfect + for."
+       },
+       {
+        "en": "I study English since five months.",
+        "ok": false,
+        "why": "have studied ... for."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u20l1"
+  },
+  {
+   "title": "Grammar review 2",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I would travel if I had more time.",
+     "es": "Viajaría si tuviera más tiempo.",
+     "note": "Second conditional.",
+     "gap": "had",
+     "id": "u20-i-would-travel-if"
+    },
+    {
+     "en": "We are going to open a new plant.",
+     "es": "Vamos a abrir una nueva planta.",
+     "note": "going to = plan.",
+     "gap": "going",
+     "id": "u20-we-are-going-to"
+    },
+    {
+     "en": "The report was written by the manager.",
+     "es": "El reporte fue escrito por el gerente.",
+     "note": "Passive: was + participle.",
+     "gap": "written",
+     "id": "u20-the-report-was-written"
+    },
+    {
+     "en": "I'm used to working long hours.",
+     "es": "Estoy acostumbrada a trabajar muchas horas.",
+     "note": "be used to + -ing.",
+     "gap": "used",
+     "id": "u20-i-m-used-to"
+    },
+    {
+     "en": "She asked me to send the file.",
+     "es": "Ella me pidió enviar el archivo.",
+     "note": "ask someone to + verb.",
+     "gap": "asked",
+     "id": "u20-she-asked-me-to"
+    },
+    {
+     "en": "I've just received your email.",
+     "es": "Acabo de recibir tu correo.",
+     "note": "just = acabar de.",
+     "gap": "received",
+     "id": "u20-i-ve-just-received"
+    }
+   ],
+   "tip": {
+    "title": "Passive voice",
+    "body": [
+     "was/were + participle: The report was written. The workers were trained."
+    ],
+    "examples": [
+     {
+      "en": "The area was cleaned.",
+      "es": "El área fue limpiada."
+     },
+     {
+      "en": "The rules were changed.",
+      "es": "Las reglas fueron cambiadas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam: speaking part 2",
+    "setting": "Talk about a topic for one minute.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "Describe your job.",
+      "es": "Describa su trabajo."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm responsible for safety. I inspect areas, train workers and write reports.",
+      "es": "Soy responsable de la seguridad. Inspecciono áreas, capacito trabajadores y escribo reportes.",
+      "choices": [
+       {
+        "en": "I'm responsible for safety. I inspect areas, train workers and write reports.",
+        "ok": true,
+        "why": "List of tasks."
+       },
+       {
+        "en": "I'm responsible of safety.",
+        "ok": false,
+        "why": "responsible for."
+       }
+      ]
+     },
+     {
+      "who": "Examiner",
+      "en": "What do you like about it?",
+      "es": "¿Qué le gusta de él?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I like it because I protect people every day.",
+      "es": "Me gusta porque protejo a las personas todos los días.",
+      "choices": [
+       {
+        "en": "I like it because I protect people every day.",
+        "ok": true,
+        "why": "Reason with because."
+       },
+       {
+        "en": "I like because I protect people.",
+        "ok": false,
+        "why": "I like it."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u20l2"
+  },
+  {
+   "title": "Full interview 1",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Thank you for the opportunity.",
+     "es": "Gracias por la oportunidad.",
+     "note": "Opening or closing.",
+     "gap": "opportunity",
+     "id": "u20-thank-you-for-the"
+    },
+    {
+     "en": "I believe I'm a good fit for this role.",
+     "es": "Creo que encajo bien en este cargo.",
+     "note": "a good fit = encajar bien.",
+     "gap": "fit",
+     "id": "u20-i-believe-i-m"
+    },
+    {
+     "en": "I have the experience and the motivation.",
+     "es": "Tengo la experiencia y la motivación.",
+     "note": "Strong summary.",
+     "gap": "motivation",
+     "id": "u20-i-have-the-experience"
+    },
+    {
+     "en": "I'm a quick learner and a team player.",
+     "es": "Aprendo rápido y trabajo bien en equipo.",
+     "note": "team player.",
+     "gap": "player",
+     "id": "u20-i-m-a-quick"
+    },
+    {
+     "en": "I'm confident I can add value.",
+     "es": "Confío en que puedo aportar valor.",
+     "note": "add value.",
+     "gap": "value",
+     "id": "u20-i-m-confident-i"
+    },
+    {
+     "en": "I'm looking forward to the next steps.",
+     "es": "Quedo atenta a los próximos pasos.",
+     "note": "look forward to.",
+     "gap": "forward",
+     "id": "u20-i-m-looking-forward"
+    }
+   ],
+   "tip": {
+    "title": "Closing strong",
+    "body": [
+     "Summarize: experience + motivation + fit. Then thank them."
+    ],
+    "examples": [
+     {
+      "en": "I'm a good fit for this role.",
+      "es": "Encajo bien en este cargo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Final interview, part 1",
+    "setting": "The complete interview starts.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Tell me about yourself.",
+      "es": "Hábleme de usted."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm a safety professional with five years of experience in the energy sector.",
+      "es": "Soy profesional de seguridad con cinco años de experiencia en el sector energético.",
+      "choices": [
+       {
+        "en": "I'm a safety professional with five years of experience in the energy sector.",
+        "ok": true,
+        "why": "Strong start."
+       },
+       {
+        "en": "I'm a safety professional with five years of experiences.",
+        "ok": false,
+        "why": "experience, no -s."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Why should we hire you?",
+      "es": "¿Por qué deberíamos contratarla?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I believe I'm a good fit for this role. I have the experience and the motivation.",
+      "es": "Creo que encajo bien en este cargo. Tengo la experiencia y la motivación.",
+      "choices": [
+       {
+        "en": "I believe I'm a good fit for this role. I have the experience and the motivation.",
+        "ok": true,
+        "why": "Confident answer."
+       },
+       {
+        "en": "Because I am the best of the world.",
+        "ok": false,
+        "why": "Too much. Stay professional."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u20l3"
+  },
+  {
+   "title": "Full interview 2",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Could you tell me more about the team?",
+     "es": "¿Podría contarme más sobre el equipo?",
+     "note": "Good question to ask.",
+     "gap": "tell",
+     "id": "u20-could-you-tell-me"
+    },
+    {
+     "en": "What are the biggest challenges in this role?",
+     "es": "¿Cuáles son los mayores retos de este cargo?",
+     "note": "Smart question.",
+     "gap": "challenges",
+     "id": "u20-what-are-the-biggest"
+    },
+    {
+     "en": "My salary expectations are in line with the market.",
+     "es": "Mis expectativas salariales están acordes con el mercado.",
+     "note": "Safe answer about money.",
+     "gap": "salary",
+     "id": "u20-my-salary-expectations-are"
+    },
+    {
+     "en": "I'm available for a second interview.",
+     "es": "Estoy disponible para una segunda entrevista.",
+     "note": "available for.",
+     "gap": "available",
+     "id": "u20-i-m-available-for"
+    },
+    {
+     "en": "It was a pleasure talking to you.",
+     "es": "Fue un placer hablar con usted.",
+     "note": "Closing.",
+     "gap": "pleasure",
+     "id": "u20-it-was-a-pleasure"
+    },
+    {
+     "en": "Have a nice afternoon.",
+     "es": "Que tenga una buena tarde.",
+     "note": "Polite goodbye.",
+     "gap": "afternoon",
+     "id": "u20-have-a-nice-afternoon"
+    }
+   ],
+   "tip": {
+    "title": "Money questions",
+    "body": [
+     "Safe answer: My salary expectations are in line with the market. / I'm open to discussing it."
+    ],
+    "examples": [
+     {
+      "en": "I'm open to discussing it.",
+      "es": "Estoy abierta a conversarlo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Final interview, part 2",
+    "setting": "The interview ends.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "What are your salary expectations?",
+      "es": "¿Cuáles son sus expectativas salariales?"
+     },
+     {
+      "who": "Mafe",
+      "en": "My salary expectations are in line with the market, but I'm open to discussing it.",
+      "es": "Mis expectativas están acordes con el mercado, pero estoy abierta a conversarlo.",
+      "choices": [
+       {
+        "en": "My salary expectations are in line with the market, but I'm open to discussing it.",
+        "ok": true,
+        "why": "Professional answer."
+       },
+       {
+        "en": "I want a lot of money.",
+        "ok": false,
+        "why": "Too direct."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Any questions for us?",
+      "es": "¿Preguntas para nosotros?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. What are the biggest challenges in this role?",
+      "es": "Sí. ¿Cuáles son los mayores retos de este cargo?",
+      "choices": [
+       {
+        "en": "Yes. What are the biggest challenges in this role?",
+        "ok": true,
+        "why": "Smart question."
+       },
+       {
+        "en": "No, thank you.",
+        "ok": false,
+        "why": "Always ask something."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Great question. It was a pleasure, Mafe.",
+      "es": "Excelente pregunta. Fue un placer, Mafe."
+     },
+     {
+      "who": "Mafe",
+      "en": "It was a pleasure talking to you. Thank you for the opportunity.",
+      "es": "Fue un placer hablar con usted. Gracias por la oportunidad.",
+      "choices": [
+       {
+        "en": "It was a pleasure talking to you. Thank you for the opportunity.",
+        "ok": true,
+        "why": "Perfect ending."
+       },
+       {
+        "en": "It was a pleasure talk to you.",
+        "ok": false,
+        "why": "pleasure talking."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u20l4"
+  }
+ ]
+}

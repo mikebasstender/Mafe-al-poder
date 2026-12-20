@@ -1,0 +1,511 @@
+{
+ "id": "u19",
+ "title": "Situational questions",
+ "chapter": {
+  "kicker": "Chapter 19, What Would You Do?",
+  "title": "¿Qué harías?",
+  "paragraphs": [
+   {
+    "en": "The director gives Mafe three cases.",
+    "es": "El director le da a Mafe tres casos."
+   },
+   {
+    "en": "\"What would you do if a worker refused to wear PPE?\"",
+    "es": "\"¿Qué haría si un trabajador se negara a usar EPP?\""
+   },
+   {
+    "en": "\"I would stop the work and talk to him first.\"",
+    "es": "\"Detendría el trabajo y primero hablaría con él.\""
+   },
+   {
+    "en": "\"And if your boss asked you to ignore a risk?\" \"I wouldn't do it. Safety comes first.\"",
+    "es": "\"¿Y si su jefe le pidiera ignorar un riesgo?\" \"No lo haría. La seguridad es primero.\""
+   },
+   {
+    "en": "The director writes something and nods.",
+    "es": "El director escribe algo y asiente."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How many cases does the director give?",
+    "options": [
+     "Two",
+     "Three",
+     "Four"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What would Mafe do first with the worker?",
+    "options": [
+     "Fire him",
+     "Stop the work and talk",
+     "Call the police"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Would Mafe ignore a risk?",
+    "options": [
+     "Yes",
+     "No",
+     "Maybe"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "title": "What would you do?",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "What would you do if...?",
+     "es": "¿Qué harías si...?",
+     "note": "Hypothetical question.",
+     "gap": "would",
+     "id": "u19-what-would-you-do"
+    },
+    {
+     "en": "I would stop the work immediately.",
+     "es": "Detendría el trabajo inmediatamente.",
+     "note": "would + verb.",
+     "gap": "immediately",
+     "id": "u19-i-would-stop-the"
+    },
+    {
+     "en": "I would talk to the worker first.",
+     "es": "Hablaría primero con el trabajador.",
+     "note": "would + verb.",
+     "gap": "talk",
+     "id": "u19-i-would-talk-to"
+    },
+    {
+     "en": "I wouldn't ignore it.",
+     "es": "No lo ignoraría.",
+     "note": "wouldn't = would not.",
+     "gap": "ignore",
+     "id": "u19-i-wouldn-t-ignore"
+    },
+    {
+     "en": "If I were you, I'd report it.",
+     "es": "Si yo fuera tú, lo reportaría.",
+     "note": "If I were you = si yo fuera tú.",
+     "gap": "were",
+     "id": "u19-if-i-were-you"
+    },
+    {
+     "en": "Safety always comes first.",
+     "es": "La seguridad siempre es primero.",
+     "note": "come first.",
+     "gap": "comes",
+     "id": "u19-safety-always-comes-first"
+    }
+   ],
+   "tip": {
+    "title": "Second conditional",
+    "body": [
+     "If + past, would + verb = imaginary situation: If I had time, I would travel.",
+     "With be: If I were... (also for I/he/she)."
+    ],
+    "examples": [
+     {
+      "en": "If I were the manager, I would hire more staff.",
+      "es": "Si yo fuera la gerente, contrataría más personal."
+     },
+     {
+      "en": "What would you do?",
+      "es": "¿Qué harías?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Case 1",
+    "setting": "Situational interview.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "What would you do if a worker refused to wear PPE?",
+      "es": "¿Qué haría si un trabajador se negara a usar EPP?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I would stop the work and talk to the worker first.",
+      "es": "Detendría el trabajo y hablaría primero con el trabajador.",
+      "choices": [
+       {
+        "en": "I would stop the work and talk to the worker first.",
+        "ok": true,
+        "why": "would + verb."
+       },
+       {
+        "en": "I will stop the work.",
+        "ok": false,
+        "why": "Hypothetical: would."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "And if he still refused?",
+      "es": "¿Y si aún se negara?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I wouldn't let him work. I would report it to his supervisor.",
+      "es": "No lo dejaría trabajar. Lo reportaría a su supervisor.",
+      "choices": [
+       {
+        "en": "I wouldn't let him work. I would report it to his supervisor.",
+        "ok": true,
+        "why": "Clear decision."
+       },
+       {
+        "en": "I wouldn't let him to work.",
+        "ok": false,
+        "why": "let + person + verb."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u19l1"
+  },
+  {
+   "title": "Priorities",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "My first priority would be the people.",
+     "es": "Mi primera prioridad serían las personas.",
+     "note": "priority.",
+     "gap": "priority",
+     "id": "u19-my-first-priority-would"
+    },
+    {
+     "en": "Then I would secure the area.",
+     "es": "Luego aseguraría el área.",
+     "note": "secure = asegurar.",
+     "gap": "secure",
+     "id": "u19-then-i-would-secure"
+    },
+    {
+     "en": "I would inform my manager.",
+     "es": "Informaría a mi gerente.",
+     "note": "inform.",
+     "gap": "inform",
+     "id": "u19-i-would-inform-my"
+    },
+    {
+     "en": "I would investigate the root cause.",
+     "es": "Investigaría la causa raíz.",
+     "note": "investigate.",
+     "gap": "investigate",
+     "id": "u19-i-would-investigate-the"
+    },
+    {
+     "en": "It depends on the situation.",
+     "es": "Depende de la situación.",
+     "note": "depend on.",
+     "gap": "depends",
+     "id": "u19-it-depends-on-the"
+    },
+    {
+     "en": "I would follow the emergency procedure.",
+     "es": "Seguiría el procedimiento de emergencia.",
+     "note": "procedure.",
+     "gap": "follow",
+     "id": "u19-i-would-follow-the"
+    }
+   ],
+   "tip": {
+    "title": "Order your answer",
+    "body": [
+     "People → area → inform → investigate.",
+     "Use: First... Then... After that... Finally..."
+    ],
+    "examples": [
+     {
+      "en": "My first priority would be...",
+      "es": "Mi primera prioridad sería..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Case 2",
+    "setting": "A chemical spill.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "There is a chemical spill. What would you do?",
+      "es": "Hay un derrame químico. ¿Qué haría?"
+     },
+     {
+      "who": "Mafe",
+      "en": "My first priority would be the people. Then I would secure the area.",
+      "es": "Mi primera prioridad serían las personas. Luego aseguraría el área.",
+      "choices": [
+       {
+        "en": "My first priority would be the people. Then I would secure the area.",
+        "ok": true,
+        "why": "Clear priorities."
+       },
+       {
+        "en": "My first priority will be the people.",
+        "ok": false,
+        "why": "Hypothetical: would be."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "And after that?",
+      "es": "¿Y después?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I would inform my manager and investigate the root cause.",
+      "es": "Informaría a mi gerente e investigaría la causa raíz.",
+      "choices": [
+       {
+        "en": "I would inform my manager and investigate the root cause.",
+        "ok": true,
+        "why": "Complete answer."
+       },
+       {
+        "en": "I would informed my manager.",
+        "ok": false,
+        "why": "would + base verb."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u19l2"
+  },
+  {
+   "title": "Ethics",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I would never put people at risk.",
+     "es": "Nunca pondría a las personas en riesgo.",
+     "note": "put at risk.",
+     "gap": "risk",
+     "id": "u19-i-would-never-put"
+    },
+    {
+     "en": "That would be against the law.",
+     "es": "Eso iría contra la ley.",
+     "note": "against the law.",
+     "gap": "law",
+     "id": "u19-that-would-be-against"
+    },
+    {
+     "en": "I would explain the consequences.",
+     "es": "Explicaría las consecuencias.",
+     "note": "consequences.",
+     "gap": "explain",
+     "id": "u19-i-would-explain-the"
+    },
+    {
+     "en": "I would look for an alternative.",
+     "es": "Buscaría una alternativa.",
+     "note": "alternative.",
+     "gap": "alternative",
+     "id": "u19-i-would-look-for"
+    },
+    {
+     "en": "I would document everything.",
+     "es": "Documentaría todo.",
+     "note": "document.",
+     "gap": "document",
+     "id": "u19-i-would-document-everything"
+    },
+    {
+     "en": "It's a matter of principle.",
+     "es": "Es una cuestión de principios.",
+     "note": "matter of principle.",
+     "gap": "principle",
+     "id": "u19-it-s-a-matter"
+    }
+   ],
+   "tip": {
+    "title": "Would never",
+    "body": [
+     "I would never + verb: strong ethical answer."
+    ],
+    "examples": [
+     {
+      "en": "I would never lie.",
+      "es": "Nunca mentiría."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Case 3",
+    "setting": "Pressure from the boss.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "What if your boss asked you to ignore a risk to finish on time?",
+      "es": "¿Y si su jefe le pidiera ignorar un riesgo para terminar a tiempo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I would explain the consequences. I would never put people at risk.",
+      "es": "Le explicaría las consecuencias. Nunca pondría en riesgo a las personas.",
+      "choices": [
+       {
+        "en": "I would explain the consequences. I would never put people at risk.",
+        "ok": true,
+        "why": "Ethical and clear."
+       },
+       {
+        "en": "I would ignore it, he is the boss.",
+        "ok": false,
+        "why": "Bad answer for a safety role."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Even if he insisted?",
+      "es": "¿Aunque insistiera?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. I would look for an alternative and document everything.",
+      "es": "Sí. Buscaría una alternativa y documentaría todo.",
+      "choices": [
+       {
+        "en": "Yes. I would look for an alternative and document everything.",
+        "ok": true,
+        "why": "Professional."
+       },
+       {
+        "en": "Yes. I would looking for an alternative.",
+        "ok": false,
+        "why": "would look."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u19l3"
+  },
+  {
+   "title": "Teamwork",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I prefer working in a team.",
+     "es": "Prefiero trabajar en equipo.",
+     "note": "prefer + -ing.",
+     "gap": "prefer",
+     "id": "u19-i-prefer-working-in"
+    },
+    {
+     "en": "I would ask for help if I needed it.",
+     "es": "Pediría ayuda si la necesitara.",
+     "note": "Second conditional.",
+     "gap": "needed",
+     "id": "u19-i-would-ask-for"
+    },
+    {
+     "en": "I would share the information with everyone.",
+     "es": "Compartiría la información con todos.",
+     "note": "share with.",
+     "gap": "share",
+     "id": "u19-i-would-share-the"
+    },
+    {
+     "en": "Everyone has a role.",
+     "es": "Cada uno tiene un rol.",
+     "note": "role.",
+     "gap": "role",
+     "id": "u19-everyone-has-a-role"
+    },
+    {
+     "en": "Good communication avoids accidents.",
+     "es": "La buena comunicación evita accidentes.",
+     "note": "avoid = evitar.",
+     "gap": "avoids",
+     "id": "u19-good-communication-avoids-accidents"
+    },
+    {
+     "en": "I support my colleagues.",
+     "es": "Apoyo a mis colegas.",
+     "note": "support.",
+     "gap": "support",
+     "id": "u19-i-support-my-colleagues"
+    }
+   ],
+   "tip": {
+    "title": "Teamwork words",
+    "body": [
+     "share, support, collaborate, communicate, trust."
+    ],
+    "examples": [
+     {
+      "en": "We collaborate a lot.",
+      "es": "Colaboramos mucho."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Team question",
+    "setting": "The interviewer asks about teamwork.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Do you prefer working alone or in a team?",
+      "es": "¿Prefiere trabajar sola o en equipo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I prefer working in a team. Good communication avoids accidents.",
+      "es": "Prefiero trabajar en equipo. La buena comunicación evita accidentes.",
+      "choices": [
+       {
+        "en": "I prefer working in a team. Good communication avoids accidents.",
+        "ok": true,
+        "why": "Preference + reason."
+       },
+       {
+        "en": "I prefer work in team.",
+        "ok": false,
+        "why": "prefer working in a team."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "What would you do if you needed help?",
+      "es": "¿Qué haría si necesitara ayuda?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I would ask my colleagues. Everyone has a role.",
+      "es": "Les pediría a mis colegas. Cada uno tiene un rol.",
+      "choices": [
+       {
+        "en": "I would ask my colleagues. Everyone has a role.",
+        "ok": true,
+        "why": "Good answer."
+       },
+       {
+        "en": "I would asked my colleagues.",
+        "ok": false,
+        "why": "would ask."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "u19l4"
+  }
+ ]
+}
