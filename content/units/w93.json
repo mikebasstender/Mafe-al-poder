@@ -1,0 +1,451 @@
+{
+ "id": "w93",
+ "title": "Key word transformations",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Same meaning, different words",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I haven't seen him for years.",
+     "es": "Hace años que no lo veo.",
+     "note": "Original.",
+     "gap": "years",
+     "id": "w93-i-haven-t-seen"
+    },
+    {
+     "en": "It's years since I last saw him.",
+     "es": "Hace años que lo vi por última vez.",
+     "note": "It's ... since.",
+     "gap": "since",
+     "id": "w93-it-s-years-since"
+    },
+    {
+     "en": "The last time I saw him was years ago.",
+     "es": "La última vez que lo vi fue hace años.",
+     "note": "The last time.",
+     "gap": "last",
+     "id": "w93-the-last-time-i"
+    },
+    {
+     "en": "She's too young to drive.",
+     "es": "Es muy joven para manejar.",
+     "note": "too + adj + to.",
+     "gap": "young",
+     "id": "w93-she-s-too-young"
+    },
+    {
+     "en": "She isn't old enough to drive.",
+     "es": "No tiene edad suficiente para manejar.",
+     "note": "not + adj + enough.",
+     "gap": "enough",
+     "id": "w93-she-isn-t-old"
+    },
+    {
+     "en": "It wasn't necessary to come.",
+     "es": "No era necesario venir.",
+     "note": "= You didn't need to come.",
+     "gap": "necessary",
+     "id": "w93-it-wasn-t-necessary"
+    }
+   ],
+   "tip": {
+    "title": "Transformations",
+    "body": [
+     "Same meaning, new structure: too ↔ not enough; for ↔ since / last time; necessary ↔ need."
+    ],
+    "examples": [
+     {
+      "en": "You didn't need to come.",
+      "es": "No necesitabas venir."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam drill",
+    "setting": "Mike gives a sentence.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Rewrite with ENOUGH: The room is too small for us.",
+      "es": "Reescribe con ENOUGH."
+     },
+     {
+      "who": "Mafe",
+      "en": "The room isn't big enough for us.",
+      "es": "El salón no es lo bastante grande.",
+      "choices": [
+       {
+        "en": "The room isn't big enough for us.",
+        "ok": true,
+        "why": "not + adj + enough."
+       },
+       {
+        "en": "The room isn't enough big for us.",
+        "ok": false,
+        "why": "big enough."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Now with SINCE: I haven't been there for two years.",
+      "es": "Ahora con SINCE."
+     },
+     {
+      "who": "Mafe",
+      "en": "It's two years since I was last there.",
+      "es": "Hace dos años que no voy.",
+      "choices": [
+       {
+        "en": "It's two years since I was last there.",
+        "ok": true,
+        "why": "It's ... since."
+       },
+       {
+        "en": "It's two years since I haven't been there.",
+        "ok": false,
+        "why": "since I was last there."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w93l1"
+  },
+  {
+   "title": "Passive and causative",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "They are repairing the machine.",
+     "es": "Están reparando la máquina.",
+     "note": "Active.",
+     "gap": "repairing",
+     "id": "w93-they-are-repairing-the"
+    },
+    {
+     "en": "The machine is being repaired.",
+     "es": "La máquina está siendo reparada.",
+     "note": "Passive continuous.",
+     "gap": "being",
+     "id": "w93-the-machine-is-being"
+    },
+    {
+     "en": "Someone stole my bag.",
+     "es": "Alguien robó mi bolso.",
+     "note": "Active.",
+     "gap": "stole",
+     "id": "w93-someone-stole-my-bag"
+    },
+    {
+     "en": "I had my bag stolen.",
+     "es": "Me robaron el bolso.",
+     "note": "have + object + participle.",
+     "gap": "stolen",
+     "id": "w93-i-had-my-bag"
+    },
+    {
+     "en": "People say he's the best.",
+     "es": "La gente dice que es el mejor.",
+     "note": "Active.",
+     "gap": "say",
+     "id": "w93-people-say-he-s"
+    },
+    {
+     "en": "He is said to be the best.",
+     "es": "Se dice que es el mejor.",
+     "note": "Impersonal passive.",
+     "gap": "said",
+     "id": "w93-he-is-said-to"
+    }
+   ],
+   "tip": {
+    "title": "Common transformations",
+    "body": [
+     "Active → passive; someone did X to me → I had X done; people say → it is said / he is said to."
+    ],
+    "examples": [
+     {
+      "en": "It is believed that...",
+      "es": "Se cree que..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam drill 2",
+    "setting": "More practice.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Rewrite with BEING: They are painting the office.",
+      "es": "Reescribe con BEING."
+     },
+     {
+      "who": "Mafe",
+      "en": "The office is being painted.",
+      "es": "Están pintando la oficina.",
+      "choices": [
+       {
+        "en": "The office is being painted.",
+        "ok": true,
+        "why": "Passive continuous."
+       },
+       {
+        "en": "The office is been painted.",
+        "ok": false,
+        "why": "is being painted."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "With SAID: People say she's very strict.",
+      "es": "Con SAID."
+     },
+     {
+      "who": "Mafe",
+      "en": "She is said to be very strict.",
+      "es": "Se dice que es muy estricta.",
+      "choices": [
+       {
+        "en": "She is said to be very strict.",
+        "ok": true,
+        "why": "Impersonal passive."
+       },
+       {
+        "en": "She is said that she is strict.",
+        "ok": false,
+        "why": "She is said to be."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w93l2"
+  },
+  {
+   "title": "Conditionals and wishes",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I don't have time, so I can't help.",
+     "es": "No tengo tiempo, así que no puedo ayudar.",
+     "note": "Fact.",
+     "gap": "time",
+     "id": "w93-i-don-t-have"
+    },
+    {
+     "en": "If I had time, I would help.",
+     "es": "Si tuviera tiempo, ayudaría.",
+     "note": "Second conditional.",
+     "gap": "would",
+     "id": "w93-if-i-had-time"
+    },
+    {
+     "en": "I wish I had more time.",
+     "es": "Ojalá tuviera más tiempo.",
+     "note": "wish + past.",
+     "gap": "wish",
+     "id": "w93-i-wish-i-had"
+    },
+    {
+     "en": "I didn't study, so I failed.",
+     "es": "No estudié y reprobé.",
+     "note": "Fact.",
+     "gap": "failed",
+     "id": "w93-i-didn-t-study"
+    },
+    {
+     "en": "If I had studied, I would have passed.",
+     "es": "Si hubiera estudiado, habría aprobado.",
+     "note": "Third conditional.",
+     "gap": "studied",
+     "id": "w93-if-i-had-studied"
+    },
+    {
+     "en": "Unless you hurry, you'll miss the bus.",
+     "es": "Si no te apuras, perderás el bus.",
+     "note": "unless = if not.",
+     "gap": "Unless",
+     "id": "w93-unless-you-hurry-you"
+    }
+   ],
+   "tip": {
+    "title": "Unless",
+    "body": [
+     "unless = if... not: If you don't hurry → Unless you hurry."
+    ],
+    "examples": [
+     {
+      "en": "Unless it rains, we'll go.",
+      "es": "A menos que llueva, iremos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam drill 3",
+    "setting": "Mike tests conditionals.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "With UNLESS: If you don't wear a helmet, you can't enter.",
+      "es": "Con UNLESS."
+     },
+     {
+      "who": "Mafe",
+      "en": "Unless you wear a helmet, you can't enter.",
+      "es": "A menos que uses casco, no puedes entrar.",
+      "choices": [
+       {
+        "en": "Unless you wear a helmet, you can't enter.",
+        "ok": true,
+        "why": "unless."
+       },
+       {
+        "en": "Unless you don't wear a helmet, you can't enter.",
+        "ok": false,
+        "why": "No double negative."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "With WISH: I'm sorry I didn't call her.",
+      "es": "Con WISH."
+     },
+     {
+      "who": "Mafe",
+      "en": "I wish I had called her.",
+      "es": "Ojalá la hubiera llamado.",
+      "choices": [
+       {
+        "en": "I wish I had called her.",
+        "ok": true,
+        "why": "wish + past perfect."
+       },
+       {
+        "en": "I wish I called her.",
+        "ok": false,
+        "why": "had called."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w93l3"
+  },
+  {
+   "title": "Phrasal verbs and expressions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "We postponed the meeting.",
+     "es": "Aplazamos la reunión.",
+     "note": "Formal.",
+     "gap": "postponed",
+     "id": "w93-we-postponed-the-meeting"
+    },
+    {
+     "en": "We put off the meeting.",
+     "es": "Aplazamos la reunión.",
+     "note": "put off = postpone.",
+     "gap": "put",
+     "id": "w93-we-put-off-the"
+    },
+    {
+     "en": "I can't tolerate noise.",
+     "es": "No tolero el ruido.",
+     "note": "Formal.",
+     "gap": "tolerate",
+     "id": "w93-i-can-t-tolerate"
+    },
+    {
+     "en": "I can't put up with noise.",
+     "es": "No aguanto el ruido.",
+     "note": "put up with.",
+     "gap": "with",
+     "id": "w93-i-can-t-put"
+    },
+    {
+     "en": "She resembles her mother.",
+     "es": "Se parece a su mamá.",
+     "note": "Formal.",
+     "gap": "resembles",
+     "id": "w93-she-resembles-her-mother"
+    },
+    {
+     "en": "She takes after her mother.",
+     "es": "Salió a su mamá.",
+     "note": "take after.",
+     "gap": "after",
+     "id": "w93-she-takes-after-her"
+    }
+   ],
+   "tip": {
+    "title": "Formal ↔ phrasal",
+    "body": [
+     "postpone = put off; tolerate = put up with; resemble = take after; cancel = call off; investigate = look into."
+    ],
+    "examples": [
+     {
+      "en": "We'll look into it.",
+      "es": "Lo investigaremos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam drill 4",
+    "setting": "Phrasal verbs.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "With OFF: They cancelled the inspection.",
+      "es": "Con OFF."
+     },
+     {
+      "who": "Mafe",
+      "en": "They called off the inspection.",
+      "es": "Cancelaron la inspección.",
+      "choices": [
+       {
+        "en": "They called off the inspection.",
+        "ok": true,
+        "why": "call off."
+       },
+       {
+        "en": "They called the inspection out.",
+        "ok": false,
+        "why": "called off."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "With INTO: We'll investigate the problem.",
+      "es": "Con INTO."
+     },
+     {
+      "who": "Mafe",
+      "en": "We'll look into the problem.",
+      "es": "Investigaremos el problema.",
+      "choices": [
+       {
+        "en": "We'll look into the problem.",
+        "ok": true,
+        "why": "look into."
+       },
+       {
+        "en": "We'll look in to the problem.",
+        "ok": false,
+        "why": "look into."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w93l4"
+  }
+ ]
+}

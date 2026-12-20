@@ -1,0 +1,451 @@
+{
+ "id": "w92",
+ "title": "Word formation",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Prefixes",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "That's impossible.",
+     "es": "Eso es imposible.",
+     "note": "im- before p, m, b.",
+     "gap": "impossible",
+     "id": "w92-that-s-impossible"
+    },
+    {
+     "en": "The instructions were unclear.",
+     "es": "Las instrucciones no eran claras.",
+     "note": "un- = not.",
+     "gap": "unclear",
+     "id": "w92-the-instructions-were-unclear"
+    },
+    {
+     "en": "He's irresponsible.",
+     "es": "Es irresponsable.",
+     "note": "ir- before r.",
+     "gap": "irresponsible",
+     "id": "w92-he-s-irresponsible"
+    },
+    {
+     "en": "I disagree with that decision.",
+     "es": "No estoy de acuerdo con esa decisión.",
+     "note": "dis- = opposite.",
+     "gap": "disagree",
+     "id": "w92-i-disagree-with-that"
+    },
+    {
+     "en": "We need to redesign the process.",
+     "es": "Hay que rediseñar el proceso.",
+     "note": "re- = again.",
+     "gap": "redesign",
+     "id": "w92-we-need-to-redesign"
+    },
+    {
+     "en": "She misunderstood the message.",
+     "es": "Entendió mal el mensaje.",
+     "note": "mis- = wrongly.",
+     "gap": "misunderstood",
+     "id": "w92-she-misunderstood-the-message"
+    }
+   ],
+   "tip": {
+    "title": "Negative prefixes",
+    "body": [
+     "un- (unsafe), in- (incorrect), im- (impossible), il- (illegal), ir- (irregular), dis- (dishonest)."
+    ],
+    "examples": [
+     {
+      "en": "It's illegal to remove the guard.",
+      "es": "Es ilegal quitar la guarda."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Audit finding",
+    "setting": "An auditor reviews a procedure.",
+    "lines": [
+     {
+      "who": "Auditor",
+      "en": "Are these instructions clear?",
+      "es": "¿Son claras estas instrucciones?"
+     },
+     {
+      "who": "Mafe",
+      "en": "No, they're unclear. Workers misunderstood step three.",
+      "es": "No, no son claras. Los trabajadores entendieron mal el paso tres.",
+      "choices": [
+       {
+        "en": "No, they're unclear. Workers misunderstood step three.",
+        "ok": true,
+        "why": "Prefixes."
+       },
+       {
+        "en": "No, they're inclear. Workers disunderstood it.",
+        "ok": false,
+        "why": "unclear... misunderstood."
+       }
+      ]
+     },
+     {
+      "who": "Auditor",
+      "en": "What will you do?",
+      "es": "¿Qué harán?"
+     },
+     {
+      "who": "Mafe",
+      "en": "We'll redesign the procedure. Skipping step three is irresponsible.",
+      "es": "Rediseñaremos el procedimiento. Saltar el paso tres es irresponsable.",
+      "choices": [
+       {
+        "en": "We'll redesign the procedure. Skipping step three is irresponsible.",
+        "ok": true,
+        "why": "Prefixes."
+       },
+       {
+        "en": "It's unresponsible.",
+        "ok": false,
+        "why": "irresponsible."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w92l1"
+  },
+  {
+   "title": "Noun suffixes",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Safety is our top priority.",
+     "es": "La seguridad es nuestra prioridad.",
+     "note": "safe → safety.",
+     "gap": "Safety",
+     "id": "w92-safety-is-our-top"
+    },
+    {
+     "en": "The improvement was clear.",
+     "es": "La mejora fue clara.",
+     "note": "-ment.",
+     "gap": "improvement",
+     "id": "w92-the-improvement-was-clear"
+    },
+    {
+     "en": "We need a quick decision.",
+     "es": "Necesitamos una decisión rápida.",
+     "note": "-sion.",
+     "gap": "decision",
+     "id": "w92-we-need-a-quick"
+    },
+    {
+     "en": "Her kindness surprised me.",
+     "es": "Su amabilidad me sorprendió.",
+     "note": "-ness.",
+     "gap": "kindness",
+     "id": "w92-her-kindness-surprised-me"
+    },
+    {
+     "en": "The investigation took a month.",
+     "es": "La investigación duró un mes.",
+     "note": "-ation.",
+     "gap": "investigation",
+     "id": "w92-the-investigation-took-a"
+    },
+    {
+     "en": "Leadership is learned.",
+     "es": "El liderazgo se aprende.",
+     "note": "-ship.",
+     "gap": "Leadership",
+     "id": "w92-leadership-is-learned"
+    }
+   ],
+   "tip": {
+    "title": "Nouns from verbs and adjectives",
+    "body": [
+     "-ment (improve → improvement), -tion (inspect → inspection), -ness (aware → awareness), -ity (able → ability), -ship (leader → leadership)."
+    ],
+    "examples": [
+     {
+      "en": "Awareness saves lives.",
+      "es": "La conciencia salva vidas."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Annual report",
+    "setting": "You present results.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "What changed this year?",
+      "es": "¿Qué cambió este año?"
+     },
+     {
+      "who": "Mafe",
+      "en": "There was a big improvement in safety awareness.",
+      "es": "Hubo una gran mejora en la conciencia de seguridad.",
+      "choices": [
+       {
+        "en": "There was a big improvement in safety awareness.",
+        "ok": true,
+        "why": "Noun suffixes."
+       },
+       {
+        "en": "There was a big improve in safe awareness.",
+        "ok": false,
+        "why": "improvement... safety."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "Why?",
+      "es": "¿Por qué?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Better leadership and a faster investigation process.",
+      "es": "Mejor liderazgo y un proceso de investigación más rápido.",
+      "choices": [
+       {
+        "en": "Better leadership and a faster investigation process.",
+        "ok": true,
+        "why": "Nouns."
+       },
+       {
+        "en": "Better leadering and a faster investigate process.",
+        "ok": false,
+        "why": "leadership... investigation."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w92l2"
+  },
+  {
+   "title": "Adjective suffixes",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "It was a successful project.",
+     "es": "Fue un proyecto exitoso.",
+     "note": "-ful.",
+     "gap": "successful",
+     "id": "w92-it-was-a-successful"
+    },
+    {
+     "en": "The noise is harmful.",
+     "es": "El ruido es dañino.",
+     "note": "-ful.",
+     "gap": "harmful",
+     "id": "w92-the-noise-is-harmful"
+    },
+    {
+     "en": "This tool is useless.",
+     "es": "Esta herramienta es inútil.",
+     "note": "-less = without.",
+     "gap": "useless",
+     "id": "w92-this-tool-is-useless"
+    },
+    {
+     "en": "The results are reliable.",
+     "es": "Los resultados son confiables.",
+     "note": "-able.",
+     "gap": "reliable",
+     "id": "w92-the-results-are-reliable"
+    },
+    {
+     "en": "She's very creative.",
+     "es": "Es muy creativa.",
+     "note": "-ive.",
+     "gap": "creative",
+     "id": "w92-she-s-very-creative"
+    },
+    {
+     "en": "It's an economical solution.",
+     "es": "Es una solución económica.",
+     "note": "-al.",
+     "gap": "economical",
+     "id": "w92-it-s-an-economical"
+    }
+   ],
+   "tip": {
+    "title": "-ful vs -less",
+    "body": [
+     "careful (con cuidado) ↔ careless (descuidado); useful ↔ useless; harmful ↔ harmless."
+    ],
+    "examples": [
+     {
+      "en": "Careless workers cause accidents.",
+      "es": "Los trabajadores descuidados causan accidentes."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Tool review",
+    "setting": "Tom shows a new tool.",
+    "lines": [
+     {
+      "who": "Tom",
+      "en": "What do you think of this tool?",
+      "es": "¿Qué opinas de esta herramienta?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Honestly, it's useless. The old one was more reliable.",
+      "es": "Honestamente, es inútil. La vieja era más confiable.",
+      "choices": [
+       {
+        "en": "Honestly, it's useless. The old one was more reliable.",
+        "ok": true,
+        "why": "Adjective suffixes."
+       },
+       {
+        "en": "Honestly, it's useful-less.",
+        "ok": false,
+        "why": "useless."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "And the new gloves?",
+      "es": "¿Y los guantes nuevos?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Those are great. A successful and economical choice.",
+      "es": "Esos son geniales. Una elección exitosa y económica.",
+      "choices": [
+       {
+        "en": "Those are great. A successful and economical choice.",
+        "ok": true,
+        "why": "Adjectives."
+       },
+       {
+        "en": "A success and economic choice.",
+        "ok": false,
+        "why": "successful... economical."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w92l3"
+  },
+  {
+   "title": "Word families",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Decide, decision, decisive.",
+     "es": "Decidir, decisión, decisivo.",
+     "note": "Family.",
+     "gap": "decision",
+     "id": "w92-decide-decision-decisive"
+    },
+    {
+     "en": "Responsible, responsibility, responsibly.",
+     "es": "Responsable, responsabilidad, responsablemente.",
+     "note": "Family.",
+     "gap": "responsibility",
+     "id": "w92-responsible-responsibility-responsibly"
+    },
+    {
+     "en": "Compete, competition, competitive.",
+     "es": "Competir, competencia, competitivo.",
+     "note": "Family.",
+     "gap": "competitive",
+     "id": "w92-compete-competition-competitive"
+    },
+    {
+     "en": "Succeed, success, successful.",
+     "es": "Tener éxito, éxito, exitoso.",
+     "note": "Family.",
+     "gap": "success",
+     "id": "w92-succeed-success-successful"
+    },
+    {
+     "en": "Prevent, prevention, preventive.",
+     "es": "Prevenir, prevención, preventivo.",
+     "note": "Family.",
+     "gap": "prevention",
+     "id": "w92-prevent-prevention-preventive"
+    },
+    {
+     "en": "Rely, reliability, reliable.",
+     "es": "Depender, confiabilidad, confiable.",
+     "note": "Family.",
+     "gap": "reliable",
+     "id": "w92-rely-reliability-reliable"
+    }
+   ],
+   "tip": {
+    "title": "Learn families",
+    "body": [
+     "When you learn a word, learn its family: verb, noun, adjective, adverb. Exams test it!"
+    ],
+    "examples": [
+     {
+      "en": "Prevention is better than cure.",
+      "es": "Más vale prevenir que curar."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam practice",
+    "setting": "Mike tests word families.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Complete: She is very ___ (compete).",
+      "es": "Completa: Ella es muy ___ (compete)."
+     },
+     {
+      "who": "Mafe",
+      "en": "She is very competitive.",
+      "es": "Es muy competitiva.",
+      "choices": [
+       {
+        "en": "She is very competitive.",
+        "ok": true,
+        "why": "Adjective."
+       },
+       {
+        "en": "She is very competition.",
+        "ok": false,
+        "why": "competitive."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Now: ___ is better than cure (prevent).",
+      "es": "Ahora: ___ is better than cure (prevent)."
+     },
+     {
+      "who": "Mafe",
+      "en": "Prevention is better than cure.",
+      "es": "Más vale prevenir que curar.",
+      "choices": [
+       {
+        "en": "Prevention is better than cure.",
+        "ok": true,
+        "why": "Noun."
+       },
+       {
+        "en": "Preventive is better than cure.",
+        "ok": false,
+        "why": "Prevention."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w92l4"
+  }
+ ]
+}

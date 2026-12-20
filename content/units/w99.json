@@ -1,0 +1,451 @@
+{
+ "id": "w99",
+ "title": "Final grammar review",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Tenses",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've been working here since 2025.",
+     "es": "Trabajo aquí desde 2025.",
+     "note": "Present perfect continuous.",
+     "gap": "since",
+     "id": "w99-i-ve-been-working"
+    },
+    {
+     "en": "By the time we arrived, they had left.",
+     "es": "Cuando llegamos, ya se habían ido.",
+     "note": "Past perfect.",
+     "gap": "left",
+     "id": "w99-by-the-time-we"
+    },
+    {
+     "en": "This time next year, I'll be living in London.",
+     "es": "El próximo año a esta hora estaré viviendo en Londres.",
+     "note": "Future continuous.",
+     "gap": "living",
+     "id": "w99-this-time-next-year"
+    },
+    {
+     "en": "By May, I'll have passed the exam.",
+     "es": "Para mayo habré aprobado el examen.",
+     "note": "Future perfect.",
+     "gap": "passed",
+     "id": "w99-by-may-i-ll"
+    },
+    {
+     "en": "I used to be shy, but I'm not anymore.",
+     "es": "Antes era tímida, pero ya no.",
+     "note": "used to.",
+     "gap": "shy",
+     "id": "w99-i-used-to-be"
+    },
+    {
+     "en": "I'm getting used to speaking English.",
+     "es": "Me estoy acostumbrando a hablar inglés.",
+     "note": "get used to + -ing.",
+     "gap": "used",
+     "id": "w99-i-m-getting-used"
+    }
+   ],
+   "tip": {
+    "title": "Used to vs get used to",
+    "body": [
+     "used to + verb = past habit. be/get used to + -ing = be/become accustomed."
+    ],
+    "examples": [
+     {
+      "en": "I'm used to working late.",
+      "es": "Estoy acostumbrada a trabajar tarde."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Final review",
+    "setting": "Mike tests tenses.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "How long have you worked here?",
+      "es": "¿Hace cuánto trabajas aquí?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I've been working here since 2025.",
+      "es": "Trabajo aquí desde 2025.",
+      "choices": [
+       {
+        "en": "I've been working here since 2025.",
+        "ok": true,
+        "why": "Present perfect continuous."
+       },
+       {
+        "en": "I'm working here since 2025.",
+        "ok": false,
+        "why": "I've been working."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And by May?",
+      "es": "¿Y para mayo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "By May, I'll have passed the exam!",
+      "es": "¡Para mayo habré aprobado el examen!",
+      "choices": [
+       {
+        "en": "By May, I'll have passed the exam!",
+        "ok": true,
+        "why": "Future perfect."
+       },
+       {
+        "en": "By May, I'll pass the exam.",
+        "ok": false,
+        "why": "I'll have passed."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w99l1"
+  },
+  {
+   "title": "Modals",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "You should have told me.",
+     "es": "Debiste decírmelo.",
+     "note": "Criticism of the past.",
+     "gap": "told",
+     "id": "w99-you-should-have-told"
+    },
+    {
+     "en": "She must have forgotten.",
+     "es": "Debe haberlo olvidado.",
+     "note": "Past deduction.",
+     "gap": "forgotten",
+     "id": "w99-she-must-have-forgotten"
+    },
+    {
+     "en": "He can't have done it alone.",
+     "es": "No puede haberlo hecho solo.",
+     "note": "Negative deduction.",
+     "gap": "alone",
+     "id": "w99-he-can-t-have"
+    },
+    {
+     "en": "You don't have to come.",
+     "es": "No tienes que venir.",
+     "note": "No obligation.",
+     "gap": "have",
+     "id": "w99-you-don-t-have"
+    },
+    {
+     "en": "You mustn't smoke here.",
+     "es": "No debes fumar aquí.",
+     "note": "Prohibition.",
+     "gap": "smoke",
+     "id": "w99-you-mustn-t-smoke"
+    },
+    {
+     "en": "We'd better leave now.",
+     "es": "Más vale que nos vayamos ya.",
+     "note": "had better.",
+     "gap": "better",
+     "id": "w99-we-d-better-leave"
+    }
+   ],
+   "tip": {
+    "title": "Mustn't vs don't have to",
+    "body": [
+     "mustn't = prohibido. don't have to = no es necesario."
+    ],
+    "examples": [
+     {
+      "en": "You don't have to wear a tie.",
+      "es": "No tienes que usar corbata."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Modals check",
+    "setting": "Mike tests modals.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Your colleague didn't come. Deduce.",
+      "es": "Tu colega no vino. Deduce."
+     },
+     {
+      "who": "Mafe",
+      "en": "She must have forgotten.",
+      "es": "Debe haberlo olvidado.",
+      "choices": [
+       {
+        "en": "She must have forgotten.",
+        "ok": true,
+        "why": "Past deduction."
+       },
+       {
+        "en": "She must forget.",
+        "ok": false,
+        "why": "must have forgotten."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Smoking in the plant?",
+      "es": "¿Fumar en la planta?"
+     },
+     {
+      "who": "Mafe",
+      "en": "You mustn't smoke here. It's prohibited.",
+      "es": "No debes fumar aquí. Está prohibido.",
+      "choices": [
+       {
+        "en": "You mustn't smoke here. It's prohibited.",
+        "ok": true,
+        "why": "Prohibition."
+       },
+       {
+        "en": "You don't have to smoke here.",
+        "ok": false,
+        "why": "mustn't = prohibido."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w99l2"
+  },
+  {
+   "title": "Clauses and structure",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The woman who called is my boss.",
+     "es": "La mujer que llamó es mi jefa.",
+     "note": "Relative clause.",
+     "gap": "called",
+     "id": "w99-the-woman-who-called"
+    },
+    {
+     "en": "London, which I love, is expensive.",
+     "es": "Londres, que me encanta, es caro.",
+     "note": "Non-defining.",
+     "gap": "which",
+     "id": "w99-london-which-i-love"
+    },
+    {
+     "en": "Not only is she smart, but she's also kind.",
+     "es": "No solo es inteligente, también es amable.",
+     "note": "Inversion.",
+     "gap": "only",
+     "id": "w99-not-only-is-she"
+    },
+    {
+     "en": "Having finished the report, she went home.",
+     "es": "Habiendo terminado el informe, se fue a casa.",
+     "note": "Participle clause.",
+     "gap": "Having",
+     "id": "w99-having-finished-the-report"
+    },
+    {
+     "en": "I'd rather you didn't tell anyone.",
+     "es": "Preferiría que no le dijeras a nadie.",
+     "note": "would rather + past.",
+     "gap": "rather",
+     "id": "w99-i-d-rather-you"
+    },
+    {
+     "en": "It's time we made a decision.",
+     "es": "Ya es hora de que decidamos.",
+     "note": "It's time + past.",
+     "gap": "made",
+     "id": "w99-it-s-time-we"
+    }
+   ],
+   "tip": {
+    "title": "Advanced structures",
+    "body": [
+     "Participle clauses, inversion, would rather + past, it's time + past: these show B2 range."
+    ],
+    "examples": [
+     {
+      "en": "It's high time we left.",
+      "es": "Ya es hora de irnos."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Structure check",
+    "setting": "Mike challenges you.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Combine: She finished the report. She went home. Use HAVING.",
+      "es": "Combina con HAVING."
+     },
+     {
+      "who": "Mafe",
+      "en": "Having finished the report, she went home.",
+      "es": "Habiendo terminado el informe, se fue a casa.",
+      "choices": [
+       {
+        "en": "Having finished the report, she went home.",
+        "ok": true,
+        "why": "Participle."
+       },
+       {
+        "en": "Having finish the report, she went home.",
+        "ok": false,
+        "why": "Having finished."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Start with 'Not only'.",
+      "es": "Empieza con 'Not only'."
+     },
+     {
+      "who": "Mafe",
+      "en": "Not only is she smart, but she's also kind.",
+      "es": "No solo es inteligente, también es amable.",
+      "choices": [
+       {
+        "en": "Not only is she smart, but she's also kind.",
+        "ok": true,
+        "why": "Inversion."
+       },
+       {
+        "en": "Not only she is smart...",
+        "ok": false,
+        "why": "Not only is she."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w99l3"
+  },
+  {
+   "title": "Common B2 errors",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'm looking forward to seeing you.",
+     "es": "Espero verte pronto.",
+     "note": "to + -ing.",
+     "gap": "seeing",
+     "id": "w99-i-m-looking-forward"
+    },
+    {
+     "en": "It depends on the situation.",
+     "es": "Depende de la situación.",
+     "note": "depend on (not of).",
+     "gap": "depends",
+     "id": "w99-it-depends-on-the"
+    },
+    {
+     "en": "I've lived here for ten years.",
+     "es": "Vivo aquí desde hace diez años.",
+     "note": "Not 'I live here since'.",
+     "gap": "lived",
+     "id": "w99-i-ve-lived-here"
+    },
+    {
+     "en": "She explained the problem to me.",
+     "es": "Me explicó el problema.",
+     "note": "explain something to someone.",
+     "gap": "explained",
+     "id": "w99-she-explained-the-problem"
+    },
+    {
+     "en": "The news is good.",
+     "es": "Las noticias son buenas.",
+     "note": "news = singular.",
+     "gap": "news",
+     "id": "w99-the-news-is-good"
+    },
+    {
+     "en": "I'm interested in the position.",
+     "es": "Me interesa el cargo.",
+     "note": "interested in.",
+     "gap": "interested",
+     "id": "w99-i-m-interested-in"
+    }
+   ],
+   "tip": {
+    "title": "Spanish traps",
+    "body": [
+     "depend ON, explain TO me, interested IN, news IS, information IS (no -s), married TO."
+    ],
+    "examples": [
+     {
+      "en": "The information is correct.",
+      "es": "La información es correcta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Error hunt",
+    "setting": "Mike reads your email.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Fix: 'I look forward to see you.'",
+      "es": "Corrige."
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm looking forward to seeing you.",
+      "es": "Espero verte.",
+      "choices": [
+       {
+        "en": "I'm looking forward to seeing you.",
+        "ok": true,
+        "why": "to + -ing."
+       },
+       {
+        "en": "I look forward to see you.",
+        "ok": false,
+        "why": "to seeing."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Fix: 'She explained me the problem.'",
+      "es": "Corrige."
+     },
+     {
+      "who": "Mafe",
+      "en": "She explained the problem to me.",
+      "es": "Me explicó el problema.",
+      "choices": [
+       {
+        "en": "She explained the problem to me.",
+        "ok": true,
+        "why": "explain to."
+       },
+       {
+        "en": "She explained me the problem.",
+        "ok": false,
+        "why": "explained the problem to me."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w99l4"
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "id": "w98",
+ "title": "Senior job interview",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "STAR answers",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The situation was a serious gas leak.",
+     "es": "La situación fue una fuga de gas grave.",
+     "note": "S = Situation.",
+     "gap": "leak",
+     "id": "w98-the-situation-was-a"
+    },
+    {
+     "en": "My task was to evacuate the plant.",
+     "es": "Mi tarea era evacuar la planta.",
+     "note": "T = Task.",
+     "gap": "evacuate",
+     "id": "w98-my-task-was-to"
+    },
+    {
+     "en": "I coordinated the teams and called emergency services.",
+     "es": "Coordiné los equipos y llamé a emergencias.",
+     "note": "A = Action (use I).",
+     "gap": "coordinated",
+     "id": "w98-i-coordinated-the-teams"
+    },
+    {
+     "en": "As a result, nobody was injured.",
+     "es": "Como resultado, nadie resultó herido.",
+     "note": "R = Result.",
+     "gap": "injured",
+     "id": "w98-as-a-result-nobody"
+    },
+    {
+     "en": "We reduced incidents by forty percent.",
+     "es": "Redujimos los incidentes en un cuarenta por ciento.",
+     "note": "Numbers in results.",
+     "gap": "reduced",
+     "id": "w98-we-reduced-incidents-by"
+    },
+    {
+     "en": "Let me give you a specific example.",
+     "es": "Déjeme darle un ejemplo concreto.",
+     "note": "Introduce STAR.",
+     "gap": "specific",
+     "id": "w98-let-me-give-you"
+    }
+   ],
+   "tip": {
+    "title": "STAR",
+    "body": [
+     "Situation → Task → Action (what YOU did) → Result (with numbers). About 1-2 minutes."
+    ],
+    "examples": [
+     {
+      "en": "Let me give you an example.",
+      "es": "Le doy un ejemplo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Crisis question",
+    "setting": "A panel interview.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Tell us about a time you handled a crisis.",
+      "es": "Cuéntenos sobre una vez que manejó una crisis."
+     },
+     {
+      "who": "Mafe",
+      "en": "Let me give you a specific example. The situation was a serious gas leak, and my task was to evacuate the plant.",
+      "es": "Un ejemplo concreto: una fuga de gas grave y mi tarea era evacuar la planta.",
+      "choices": [
+       {
+        "en": "Let me give you a specific example. The situation was a serious gas leak, and my task was to evacuate the plant.",
+        "ok": true,
+        "why": "S + T."
+       },
+       {
+        "en": "One time there was a problem and we fixed.",
+        "ok": false,
+        "why": "Be specific: STAR."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "What did you do?",
+      "es": "¿Qué hizo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I coordinated the teams and called emergency services. As a result, nobody was injured.",
+      "es": "Coordiné los equipos y llamé a emergencias. Nadie resultó herido.",
+      "choices": [
+       {
+        "en": "I coordinated the teams and called emergency services. As a result, nobody was injured.",
+        "ok": true,
+        "why": "A + R."
+       },
+       {
+        "en": "We coordinated and nobody injured.",
+        "ok": false,
+        "why": "I coordinated... nobody was injured."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w98l1"
+  },
+  {
+   "title": "Leadership competencies",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I lead by example.",
+     "es": "Lidero con el ejemplo.",
+     "note": "Style.",
+     "gap": "example",
+     "id": "w98-i-lead-by-example"
+    },
+    {
+     "en": "I delegate according to people's strengths.",
+     "es": "Delego según las fortalezas de cada uno.",
+     "note": "Delegation.",
+     "gap": "strengths",
+     "id": "w98-i-delegate-according-to"
+    },
+    {
+     "en": "I handled a conflict between two supervisors.",
+     "es": "Manejé un conflicto entre dos supervisores.",
+     "note": "Conflict.",
+     "gap": "conflict",
+     "id": "w98-i-handled-a-conflict"
+    },
+    {
+     "en": "I built a strong safety culture.",
+     "es": "Construí una cultura de seguridad sólida.",
+     "note": "Culture.",
+     "gap": "culture",
+     "id": "w98-i-built-a-strong"
+    },
+    {
+     "en": "I'm comfortable making difficult decisions.",
+     "es": "Me siento cómoda tomando decisiones difíciles.",
+     "note": "Decisions.",
+     "gap": "comfortable",
+     "id": "w98-i-m-comfortable-making"
+    },
+    {
+     "en": "I always ask my team for feedback.",
+     "es": "Siempre pido retroalimentación a mi equipo.",
+     "note": "Feedback.",
+     "gap": "feedback",
+     "id": "w98-i-always-ask-my"
+    }
+   ],
+   "tip": {
+    "title": "Senior level",
+    "body": [
+     "Show impact on the organization: culture, strategy, people, numbers."
+    ],
+    "examples": [
+     {
+      "en": "I built a high-performing team.",
+      "es": "Construí un equipo de alto rendimiento."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Leadership style",
+    "setting": "The panel continues.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "How would you describe your leadership style?",
+      "es": "¿Cómo describiría su estilo de liderazgo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I lead by example and I delegate according to people's strengths.",
+      "es": "Lidero con el ejemplo y delego según fortalezas.",
+      "choices": [
+       {
+        "en": "I lead by example and I delegate according to people's strengths.",
+        "ok": true,
+        "why": "Style."
+       },
+       {
+        "en": "I am the boss and people do what I say.",
+        "ok": false,
+        "why": "Too authoritarian."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "What's your biggest achievement?",
+      "es": "¿Su mayor logro?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I built a strong safety culture. We reduced incidents by forty percent.",
+      "es": "Construí una cultura de seguridad. Redujimos incidentes un cuarenta por ciento.",
+      "choices": [
+       {
+        "en": "I built a strong safety culture. We reduced incidents by forty percent.",
+        "ok": true,
+        "why": "Impact."
+       },
+       {
+        "en": "I made a safety culture strong.",
+        "ok": false,
+        "why": "built a strong safety culture."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w98l2"
+  },
+  {
+   "title": "Difficult questions",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "My greatest weakness used to be public speaking.",
+     "es": "Mi mayor debilidad solía ser hablar en público.",
+     "note": "Weakness + used to.",
+     "gap": "weakness",
+     "id": "w98-my-greatest-weakness-used"
+    },
+    {
+     "en": "I've worked hard to improve it.",
+     "es": "He trabajado duro para mejorarla.",
+     "note": "Show growth.",
+     "gap": "improve",
+     "id": "w98-i-ve-worked-hard"
+    },
+    {
+     "en": "I'm looking for a new challenge.",
+     "es": "Busco un nuevo reto.",
+     "note": "Why leave.",
+     "gap": "challenge",
+     "id": "w98-i-m-looking-for"
+    },
+    {
+     "en": "In five years, I see myself leading a regional team.",
+     "es": "En cinco años me veo liderando un equipo regional.",
+     "note": "Future.",
+     "gap": "regional",
+     "id": "w98-in-five-years-i"
+    },
+    {
+     "en": "My salary expectations are in line with the market.",
+     "es": "Mis expectativas salariales están acordes al mercado.",
+     "note": "Salary.",
+     "gap": "market",
+     "id": "w98-my-salary-expectations-are"
+    },
+    {
+     "en": "That's a great question. Let me think.",
+     "es": "Excelente pregunta. Déjeme pensar.",
+     "note": "Buy time.",
+     "gap": "think",
+     "id": "w98-that-s-a-great"
+    }
+   ],
+   "tip": {
+    "title": "Weakness",
+    "body": [
+     "Give a real weakness, then what you did to improve it. Never say 'I'm a perfectionist.'"
+    ],
+    "examples": [
+     {
+      "en": "I used to struggle with...",
+      "es": "Antes me costaba..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "The hard one",
+    "setting": "A tough question.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "What's your greatest weakness?",
+      "es": "¿Su mayor debilidad?"
+     },
+     {
+      "who": "Mafe",
+      "en": "My greatest weakness used to be speaking English. I've worked hard to improve it, as you can hear.",
+      "es": "Mi debilidad solía ser hablar inglés. He trabajado duro, como puede oír.",
+      "choices": [
+       {
+        "en": "My greatest weakness used to be speaking English. I've worked hard to improve it, as you can hear.",
+        "ok": true,
+        "why": "Weakness + growth."
+       },
+       {
+        "en": "I don't have weakness, I'm perfectionist.",
+        "ok": false,
+        "why": "Cliché: give a real one."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "Impressive. Why are you leaving your company?",
+      "es": "Impresionante. ¿Por qué deja su empresa?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I'm looking for a new challenge where I can have a bigger impact.",
+      "es": "Busco un reto donde tenga más impacto.",
+      "choices": [
+       {
+        "en": "I'm looking for a new challenge where I can have a bigger impact.",
+        "ok": true,
+        "why": "Positive."
+       },
+       {
+        "en": "Because my boss is terrible.",
+        "ok": false,
+        "why": "Stay positive."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w98l3"
+  },
+  {
+   "title": "Closing the interview",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Do you have any questions for us?",
+     "es": "¿Tiene preguntas para nosotros?",
+     "note": "Interviewer.",
+     "gap": "questions",
+     "id": "w98-do-you-have-any"
+    },
+    {
+     "en": "What are the biggest challenges for this role?",
+     "es": "¿Cuáles son los mayores retos del cargo?",
+     "note": "Good question.",
+     "gap": "challenges",
+     "id": "w98-what-are-the-biggest"
+    },
+    {
+     "en": "How do you measure success in this position?",
+     "es": "¿Cómo miden el éxito en este cargo?",
+     "note": "Good question.",
+     "gap": "measure",
+     "id": "w98-how-do-you-measure"
+    },
+    {
+     "en": "What are the next steps?",
+     "es": "¿Cuáles son los siguientes pasos?",
+     "note": "Process.",
+     "gap": "steps",
+     "id": "w98-what-are-the-next"
+    },
+    {
+     "en": "Thank you for your time.",
+     "es": "Gracias por su tiempo.",
+     "note": "Close.",
+     "gap": "time",
+     "id": "w98-thank-you-for-your"
+    },
+    {
+     "en": "I'm very excited about this opportunity.",
+     "es": "Estoy muy entusiasmada con esta oportunidad.",
+     "note": "Close.",
+     "gap": "opportunity",
+     "id": "w98-i-m-very-excited"
+    }
+   ],
+   "tip": {
+    "title": "Always ask",
+    "body": [
+     "Never say 'No questions.' Ask about challenges, success, team or next steps."
+    ],
+    "examples": [
+     {
+      "en": "What does a typical day look like?",
+      "es": "¿Cómo es un día típico?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Final minutes",
+    "setting": "The interview ends.",
+    "lines": [
+     {
+      "who": "Interviewer",
+      "en": "Do you have any questions for us?",
+      "es": "¿Alguna pregunta?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. How do you measure success in this position?",
+      "es": "Sí. ¿Cómo miden el éxito en este cargo?",
+      "choices": [
+       {
+        "en": "Yes. How do you measure success in this position?",
+        "ok": true,
+        "why": "Ask."
+       },
+       {
+        "en": "No, I don't have questions.",
+        "ok": false,
+        "why": "Always ask one."
+       }
+      ]
+     },
+     {
+      "who": "Interviewer",
+      "en": "By incident rates and team engagement.",
+      "es": "Por tasas de incidentes y compromiso del equipo."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great. Thank you for your time. I'm very excited about this opportunity.",
+      "es": "Gracias por su tiempo. Me entusiasma esta oportunidad.",
+      "choices": [
+       {
+        "en": "Great. Thank you for your time. I'm very excited about this opportunity.",
+        "ok": true,
+        "why": "Close."
+       },
+       {
+        "en": "Great. Thanks for your times.",
+        "ok": false,
+        "why": "your time."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w98l4"
+  }
+ ]
+}

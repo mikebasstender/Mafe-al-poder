@@ -197,7 +197,15 @@
    "goal": "Habilidades de examen B2 y simulacro final.",
    "units": [
     "u35",
-    "u36"
+    "w92",
+    "w93",
+    "w94",
+    "w95",
+    "u36",
+    "w97",
+    "w98",
+    "w99",
+    "w100"
    ]
   }
  ],
@@ -661,6 +669,46 @@
    "week": 90,
    "title": "Review: fluency",
    "file": "content/units/w90.json"
+  },
+  "w92": {
+   "week": 92,
+   "title": "Word formation",
+   "file": "content/units/w92.json"
+  },
+  "w93": {
+   "week": 93,
+   "title": "Key word transformations",
+   "file": "content/units/w93.json"
+  },
+  "w94": {
+   "week": 94,
+   "title": "Writing B2: essays and reports",
+   "file": "content/units/w94.json"
+  },
+  "w95": {
+   "week": 95,
+   "title": "Listening B2",
+   "file": "content/units/w95.json"
+  },
+  "w97": {
+   "week": 97,
+   "title": "Speaking B2: collaborative task",
+   "file": "content/units/w97.json"
+  },
+  "w98": {
+   "week": 98,
+   "title": "Senior job interview",
+   "file": "content/units/w98.json"
+  },
+  "w99": {
+   "week": 99,
+   "title": "Final grammar review",
+   "file": "content/units/w99.json"
+  },
+  "w100": {
+   "week": 100,
+   "title": "Graduation: my story in English",
+   "file": "content/units/w100.json"
   }
  },
  "extras": {

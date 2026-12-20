@@ -1,0 +1,451 @@
+{
+ "id": "w94",
+ "title": "Writing B2: essays and reports",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Essay structure",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "In recent years, workplace safety has improved.",
+     "es": "En los últimos años la seguridad laboral ha mejorado.",
+     "note": "Introduction.",
+     "gap": "recent",
+     "id": "w94-in-recent-years-workplace"
+    },
+    {
+     "en": "This essay will discuss the advantages and disadvantages.",
+     "es": "Este ensayo discutirá ventajas y desventajas.",
+     "note": "Purpose.",
+     "gap": "discuss",
+     "id": "w94-this-essay-will-discuss"
+    },
+    {
+     "en": "On the one hand, technology saves time.",
+     "es": "Por un lado, la tecnología ahorra tiempo.",
+     "note": "Contrast 1.",
+     "gap": "one",
+     "id": "w94-on-the-one-hand"
+    },
+    {
+     "en": "On the other hand, it can create new risks.",
+     "es": "Por otro lado, puede crear nuevos riesgos.",
+     "note": "Contrast 2.",
+     "gap": "other",
+     "id": "w94-on-the-other-hand"
+    },
+    {
+     "en": "Furthermore, training is essential.",
+     "es": "Además, la capacitación es esencial.",
+     "note": "Addition.",
+     "gap": "Furthermore",
+     "id": "w94-furthermore-training-is-essential"
+    },
+    {
+     "en": "In conclusion, the benefits outweigh the risks.",
+     "es": "En conclusión, los beneficios superan los riesgos.",
+     "note": "Conclusion.",
+     "gap": "outweigh",
+     "id": "w94-in-conclusion-the-benefits"
+    }
+   ],
+   "tip": {
+    "title": "Essay plan",
+    "body": [
+     "Intro (topic + purpose) → Paragraph 1 (for) → Paragraph 2 (against) → Conclusion (your opinion). 140-190 words."
+    ],
+    "examples": [
+     {
+      "en": "To sum up...",
+      "es": "En resumen..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Planning an essay",
+    "setting": "Mike gives a topic.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Topic: Should companies let people work from home?",
+      "es": "Tema: ¿Deberían las empresas permitir el teletrabajo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "On the one hand, it saves time. On the other hand, it can be isolating.",
+      "es": "Por un lado ahorra tiempo. Por otro lado, puede aislar.",
+      "choices": [
+       {
+        "en": "On the one hand, it saves time. On the other hand, it can be isolating.",
+        "ok": true,
+        "why": "Contrast."
+       },
+       {
+        "en": "In one hand, it saves time. In other hand...",
+        "ok": false,
+        "why": "On the one hand... On the other hand."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And your conclusion?",
+      "es": "¿Y tu conclusión?"
+     },
+     {
+      "who": "Mafe",
+      "en": "In conclusion, a hybrid model is the best option.",
+      "es": "En conclusión, un modelo híbrido es la mejor opción.",
+      "choices": [
+       {
+        "en": "In conclusion, a hybrid model is the best option.",
+        "ok": true,
+        "why": "Conclusion."
+       },
+       {
+        "en": "For conclude, hybrid is the best.",
+        "ok": false,
+        "why": "In conclusion."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w94l1"
+  },
+  {
+   "title": "Formal register",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I am writing to express my concern.",
+     "es": "Escribo para expresar mi preocupación.",
+     "note": "Formal opening.",
+     "gap": "concern",
+     "id": "w94-i-am-writing-to"
+    },
+    {
+     "en": "It is widely believed that...",
+     "es": "Se cree ampliamente que...",
+     "note": "Impersonal.",
+     "gap": "widely",
+     "id": "w94-it-is-widely-believed"
+    },
+    {
+     "en": "Nevertheless, there are some drawbacks.",
+     "es": "Sin embargo, hay algunas desventajas.",
+     "note": "Formal contrast.",
+     "gap": "Nevertheless",
+     "id": "w94-nevertheless-there-are-some"
+    },
+    {
+     "en": "As a result, accidents decreased.",
+     "es": "Como resultado, los accidentes disminuyeron.",
+     "note": "Consequence.",
+     "gap": "decreased",
+     "id": "w94-as-a-result-accidents"
+    },
+    {
+     "en": "Avoid contractions in formal writing.",
+     "es": "Evita contracciones en escritura formal.",
+     "note": "do not, not don't.",
+     "gap": "contractions",
+     "id": "w94-avoid-contractions-in-formal"
+    },
+    {
+     "en": "I look forward to hearing from you.",
+     "es": "Quedo atenta a su respuesta.",
+     "note": "Formal close.",
+     "gap": "forward",
+     "id": "w94-i-look-forward-to"
+    }
+   ],
+   "tip": {
+    "title": "Formal vs informal",
+    "body": [
+     "get → obtain, buy → purchase, help → assist, but → however, also → furthermore, a lot of → a significant number of."
+    ],
+    "examples": [
+     {
+      "en": "We would like to obtain further information.",
+      "es": "Quisiéramos obtener más información."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Rewrite formally",
+    "setting": "Mike gives an informal sentence.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Make it formal: We got a lot of complaints, but we fixed them.",
+      "es": "Hazlo formal."
+     },
+     {
+      "who": "Mafe",
+      "en": "We received a significant number of complaints; however, they were resolved.",
+      "es": "Recibimos un número significativo de quejas; sin embargo, se resolvieron.",
+      "choices": [
+       {
+        "en": "We received a significant number of complaints; however, they were resolved.",
+        "ok": true,
+        "why": "Formal."
+       },
+       {
+        "en": "We got lots of complaints, but we fixed them, OK?",
+        "ok": false,
+        "why": "Too informal."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And the closing?",
+      "es": "¿Y el cierre?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I look forward to hearing from you.",
+      "es": "Quedo atenta a su respuesta.",
+      "choices": [
+       {
+        "en": "I look forward to hearing from you.",
+        "ok": true,
+        "why": "Formal close."
+       },
+       {
+        "en": "I look forward to hear from you.",
+        "ok": false,
+        "why": "to hearing."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w94l2"
+  },
+  {
+   "title": "Reports",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The aim of this report is to evaluate the training program.",
+     "es": "El objetivo de este informe es evaluar el programa de capacitación.",
+     "note": "Aim.",
+     "gap": "aim",
+     "id": "w94-the-aim-of-this"
+    },
+    {
+     "en": "The findings are summarized below.",
+     "es": "Los hallazgos se resumen abajo.",
+     "note": "Findings.",
+     "gap": "findings",
+     "id": "w94-the-findings-are-summarized"
+    },
+    {
+     "en": "The majority of staff found it useful.",
+     "es": "La mayoría del personal lo encontró útil.",
+     "note": "Data.",
+     "gap": "majority",
+     "id": "w94-the-majority-of-staff"
+    },
+    {
+     "en": "Only a minority complained about the timing.",
+     "es": "Solo una minoría se quejó del horario.",
+     "note": "Data.",
+     "gap": "minority",
+     "id": "w94-only-a-minority-complained"
+    },
+    {
+     "en": "It is recommended that sessions be shorter.",
+     "es": "Se recomienda que las sesiones sean más cortas.",
+     "note": "Recommendation.",
+     "gap": "recommended",
+     "id": "w94-it-is-recommended-that"
+    },
+    {
+     "en": "Use headings to organize the report.",
+     "es": "Usa títulos para organizar el informe.",
+     "note": "Format.",
+     "gap": "headings",
+     "id": "w94-use-headings-to-organize"
+    }
+   ],
+   "tip": {
+    "title": "Report format",
+    "body": [
+     "Title → Introduction (aim) → Findings (headings) → Recommendations. Impersonal, clear, with headings."
+    ],
+    "examples": [
+     {
+      "en": "It is suggested that...",
+      "es": "Se sugiere que..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Report review",
+    "setting": "The Director reads your draft.",
+    "lines": [
+     {
+      "who": "Director",
+      "en": "What's the aim of this report?",
+      "es": "¿Cuál es el objetivo del informe?"
+     },
+     {
+      "who": "Mafe",
+      "en": "The aim of this report is to evaluate the training program.",
+      "es": "Evaluar el programa de capacitación.",
+      "choices": [
+       {
+        "en": "The aim of this report is to evaluate the training program.",
+        "ok": true,
+        "why": "Aim."
+       },
+       {
+        "en": "The aim of this report is evaluate.",
+        "ok": false,
+        "why": "is to evaluate."
+       }
+      ]
+     },
+     {
+      "who": "Director",
+      "en": "And your recommendation?",
+      "es": "¿Y tu recomendación?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It is recommended that sessions be shorter and more practical.",
+      "es": "Se recomienda sesiones más cortas y prácticas.",
+      "choices": [
+       {
+        "en": "It is recommended that sessions be shorter and more practical.",
+        "ok": true,
+        "why": "Recommendation."
+       },
+       {
+        "en": "It is recommended that sessions are being shorter.",
+        "ok": false,
+        "why": "be shorter."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w94l3"
+  },
+  {
+   "title": "Linking ideas",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Although it is expensive, it is worth it.",
+     "es": "Aunque es caro, vale la pena.",
+     "note": "Although + clause.",
+     "gap": "Although",
+     "id": "w94-although-it-is-expensive"
+    },
+    {
+     "en": "Despite the cost, we bought it.",
+     "es": "A pesar del costo, lo compramos.",
+     "note": "Despite + noun.",
+     "gap": "Despite",
+     "id": "w94-despite-the-cost-we"
+    },
+    {
+     "en": "Due to the rain, the event was cancelled.",
+     "es": "Debido a la lluvia, se canceló el evento.",
+     "note": "Due to + noun.",
+     "gap": "Due",
+     "id": "w94-due-to-the-rain"
+    },
+    {
+     "en": "Therefore, we need more staff.",
+     "es": "Por lo tanto, necesitamos más personal.",
+     "note": "Therefore.",
+     "gap": "Therefore",
+     "id": "w94-therefore-we-need-more"
+    },
+    {
+     "en": "Whereas some agree, others do not.",
+     "es": "Mientras unos están de acuerdo, otros no.",
+     "note": "Whereas = contrast.",
+     "gap": "Whereas",
+     "id": "w94-whereas-some-agree-others"
+    },
+    {
+     "en": "In addition to this, costs fell.",
+     "es": "Además de esto, los costos bajaron.",
+     "note": "In addition to.",
+     "gap": "addition",
+     "id": "w94-in-addition-to-this"
+    }
+   ],
+   "tip": {
+    "title": "Despite vs although",
+    "body": [
+     "although + subject + verb: Although it rained... / despite + noun or -ing: Despite the rain / Despite raining."
+    ],
+    "examples": [
+     {
+      "en": "Despite being tired, she finished.",
+      "es": "A pesar del cansancio, terminó."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Linkers check",
+    "setting": "Mike checks linkers.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Join: It was expensive. We bought it. Use DESPITE.",
+      "es": "Une con DESPITE."
+     },
+     {
+      "who": "Mafe",
+      "en": "Despite the cost, we bought it.",
+      "es": "A pesar del costo, lo compramos.",
+      "choices": [
+       {
+        "en": "Despite the cost, we bought it.",
+        "ok": true,
+        "why": "Despite + noun."
+       },
+       {
+        "en": "Despite it was expensive, we bought it.",
+        "ok": false,
+        "why": "Despite the cost / Although it was expensive."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Now: It rained. The event was cancelled. Use DUE TO.",
+      "es": "Ahora con DUE TO."
+     },
+     {
+      "who": "Mafe",
+      "en": "Due to the rain, the event was cancelled.",
+      "es": "Debido a la lluvia, se canceló.",
+      "choices": [
+       {
+        "en": "Due to the rain, the event was cancelled.",
+        "ok": true,
+        "why": "Due to + noun."
+       },
+       {
+        "en": "Due to it rained, the event was cancelled.",
+        "ok": false,
+        "why": "Due to the rain."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w94l4"
+  }
+ ]
+}

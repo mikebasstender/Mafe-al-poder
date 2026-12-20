@@ -1,0 +1,451 @@
+{
+ "id": "w97",
+ "title": "Speaking B2: collaborative task",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Starting the discussion",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Shall we start with this one?",
+     "es": "¿Empezamos con esta?",
+     "note": "Start.",
+     "gap": "start",
+     "id": "w97-shall-we-start-with"
+    },
+    {
+     "en": "What do you think about this option?",
+     "es": "¿Qué piensas de esta opción?",
+     "note": "Invite.",
+     "gap": "option",
+     "id": "w97-what-do-you-think"
+    },
+    {
+     "en": "Let's look at each option in turn.",
+     "es": "Veamos cada opción una por una.",
+     "note": "Organize.",
+     "gap": "turn",
+     "id": "w97-let-s-look-at"
+    },
+    {
+     "en": "Would you like to go first?",
+     "es": "¿Quieres empezar tú?",
+     "note": "Polite.",
+     "gap": "first",
+     "id": "w97-would-you-like-to"
+    },
+    {
+     "en": "We need to decide which is the most effective.",
+     "es": "Debemos decidir cuál es la más efectiva.",
+     "note": "Task.",
+     "gap": "effective",
+     "id": "w97-we-need-to-decide"
+    },
+    {
+     "en": "We have about two minutes.",
+     "es": "Tenemos unos dos minutos.",
+     "note": "Time.",
+     "gap": "minutes",
+     "id": "w97-we-have-about-two"
+    }
+   ],
+   "tip": {
+    "title": "Collaborative task",
+    "body": [
+     "You and a partner discuss options and reach a decision. Talk WITH your partner, not to the examiner."
+    ],
+    "examples": [
+     {
+      "en": "Shall we start?",
+      "es": "¿Empezamos?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam start",
+    "setting": "The examiner gives the task.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "Discuss which of these ideas would most improve safety at work.",
+      "es": "Discutan cuál de estas ideas mejoraría más la seguridad."
+     },
+     {
+      "who": "Mafe",
+      "en": "Shall we start with training? What do you think about it?",
+      "es": "¿Empezamos con capacitación? ¿Qué piensas?",
+      "choices": [
+       {
+        "en": "Shall we start with training? What do you think about it?",
+        "ok": true,
+        "why": "Start + invite."
+       },
+       {
+        "en": "I start. Training is the best. Finish.",
+        "ok": false,
+        "why": "Invite your partner."
+       }
+      ]
+     },
+     {
+      "who": "Partner",
+      "en": "I think it's essential.",
+      "es": "Creo que es esencial."
+     },
+     {
+      "who": "Mafe",
+      "en": "I agree. Let's look at each option in turn.",
+      "es": "De acuerdo. Veamos cada opción.",
+      "choices": [
+       {
+        "en": "I agree. Let's look at each option in turn.",
+        "ok": true,
+        "why": "Organize."
+       },
+       {
+        "en": "I agree. Let's look each option in turns.",
+        "ok": false,
+        "why": "look at each option in turn."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w97l1"
+  },
+  {
+   "title": "Agreeing and disagreeing politely",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "That's a good point, but...",
+     "es": "Buen punto, pero...",
+     "note": "Partial agree.",
+     "gap": "point",
+     "id": "w97-that-s-a-good"
+    },
+    {
+     "en": "I see what you mean, however...",
+     "es": "Entiendo lo que dices; sin embargo...",
+     "note": "Polite disagree.",
+     "gap": "mean",
+     "id": "w97-i-see-what-you"
+    },
+    {
+     "en": "I'm not sure I agree.",
+     "es": "No estoy segura de estar de acuerdo.",
+     "note": "Soft disagree.",
+     "gap": "sure",
+     "id": "w97-i-m-not-sure"
+    },
+    {
+     "en": "I couldn't agree more.",
+     "es": "Totalmente de acuerdo.",
+     "note": "Strong agree.",
+     "gap": "more",
+     "id": "w97-i-couldn-t-agree"
+    },
+    {
+     "en": "That's true to some extent.",
+     "es": "Eso es cierto hasta cierto punto.",
+     "note": "Partial.",
+     "gap": "extent",
+     "id": "w97-that-s-true-to"
+    },
+    {
+     "en": "Fair enough.",
+     "es": "Es justo.",
+     "note": "Accept.",
+     "gap": "Fair",
+     "id": "w97-fair-enough"
+    }
+   ],
+   "tip": {
+    "title": "Soft disagreement",
+    "body": [
+     "Avoid 'You're wrong.' Use: I see what you mean, but... / I'm not sure I agree."
+    ],
+    "examples": [
+     {
+      "en": "I take your point, but...",
+      "es": "Acepto tu punto, pero..."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Exam discussion",
+    "setting": "Your partner prefers cameras.",
+    "lines": [
+     {
+      "who": "Partner",
+      "en": "I think cameras are the most effective.",
+      "es": "Creo que las cámaras son lo más efectivo."
+     },
+     {
+      "who": "Mafe",
+      "en": "I see what you mean, however cameras don't change behavior by themselves.",
+      "es": "Entiendo; sin embargo, las cámaras solas no cambian el comportamiento.",
+      "choices": [
+       {
+        "en": "I see what you mean, however cameras don't change behavior by themselves.",
+        "ok": true,
+        "why": "Polite disagree."
+       },
+       {
+        "en": "You're wrong, cameras are bad.",
+        "ok": false,
+        "why": "Too direct."
+       }
+      ]
+     },
+     {
+      "who": "Partner",
+      "en": "Hmm, that's true to some extent.",
+      "es": "Mm, cierto hasta cierto punto."
+     },
+     {
+      "who": "Mafe",
+      "en": "Fair enough. Maybe cameras plus training?",
+      "es": "Es justo. ¿Quizá cámaras más capacitación?",
+      "choices": [
+       {
+        "en": "Fair enough. Maybe cameras plus training?",
+        "ok": true,
+        "why": "Compromise."
+       },
+       {
+        "en": "Fair enough. Maybe cameras plus train?",
+        "ok": false,
+        "why": "training."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w97l2"
+  },
+  {
+   "title": "Speculating and comparing",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "This would probably be the cheapest.",
+     "es": "Esta probablemente sería la más barata.",
+     "note": "Speculate.",
+     "gap": "cheapest",
+     "id": "w97-this-would-probably-be"
+    },
+    {
+     "en": "It might not work in a small company.",
+     "es": "Puede que no funcione en una empresa pequeña.",
+     "note": "might.",
+     "gap": "small",
+     "id": "w97-it-might-not-work"
+    },
+    {
+     "en": "Compared to training, cameras are expensive.",
+     "es": "Comparado con capacitar, las cámaras son caras.",
+     "note": "Compare.",
+     "gap": "Compared",
+     "id": "w97-compared-to-training-cameras"
+    },
+    {
+     "en": "This one has more long-term benefits.",
+     "es": "Esta tiene más beneficios a largo plazo.",
+     "note": "Compare.",
+     "gap": "long-term",
+     "id": "w97-this-one-has-more"
+    },
+    {
+     "en": "The main drawback is the cost.",
+     "es": "La principal desventaja es el costo.",
+     "note": "drawback.",
+     "gap": "drawback",
+     "id": "w97-the-main-drawback-is"
+    },
+    {
+     "en": "It depends on the size of the company.",
+     "es": "Depende del tamaño de la empresa.",
+     "note": "depend on.",
+     "gap": "depends",
+     "id": "w97-it-depends-on-the"
+    }
+   ],
+   "tip": {
+    "title": "Speculating",
+    "body": [
+     "would probably, might, could, I imagine that..., It depends on..."
+    ],
+    "examples": [
+     {
+      "en": "I imagine it would be popular.",
+      "es": "Imagino que sería popular."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Weighing options",
+    "setting": "Continue the task.",
+    "lines": [
+     {
+      "who": "Partner",
+      "en": "What about rewards for safe behavior?",
+      "es": "¿Y premios por comportamiento seguro?"
+     },
+     {
+      "who": "Mafe",
+      "en": "It might work, but it depends on the size of the company.",
+      "es": "Podría funcionar, pero depende del tamaño de la empresa.",
+      "choices": [
+       {
+        "en": "It might work, but it depends on the size of the company.",
+        "ok": true,
+        "why": "Speculate."
+       },
+       {
+        "en": "It might works, but it depends of the size.",
+        "ok": false,
+        "why": "might work... depends on."
+       }
+      ]
+     },
+     {
+      "who": "Partner",
+      "en": "And the cost?",
+      "es": "¿Y el costo?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Compared to cameras, it's cheaper. The main drawback is that it's short-term.",
+      "es": "Comparado con cámaras es más barato. La desventaja es que es a corto plazo.",
+      "choices": [
+       {
+        "en": "Compared to cameras, it's cheaper. The main drawback is that it's short-term.",
+        "ok": true,
+        "why": "Compare."
+       },
+       {
+        "en": "Compared with cameras, it's more cheap.",
+        "ok": false,
+        "why": "cheaper."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w97l3"
+  },
+  {
+   "title": "Reaching a decision",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "So, have we decided?",
+     "es": "Entonces, ¿decidimos?",
+     "note": "Move to decision.",
+     "gap": "decided",
+     "id": "w97-so-have-we-decided"
+    },
+    {
+     "en": "Shall we go for training, then?",
+     "es": "¿Nos quedamos con capacitación, entonces?",
+     "note": "go for = choose.",
+     "gap": "go",
+     "id": "w97-shall-we-go-for"
+    },
+    {
+     "en": "Let's agree to disagree.",
+     "es": "Aceptemos que no estamos de acuerdo.",
+     "note": "No consensus.",
+     "gap": "agree",
+     "id": "w97-let-s-agree-to"
+    },
+    {
+     "en": "We both think that training is key.",
+     "es": "Ambos pensamos que la capacitación es clave.",
+     "note": "Summary.",
+     "gap": "both",
+     "id": "w97-we-both-think-that"
+    },
+    {
+     "en": "I think we've reached an agreement.",
+     "es": "Creo que llegamos a un acuerdo.",
+     "note": "reach an agreement.",
+     "gap": "reached",
+     "id": "w97-i-think-we-ve"
+    },
+    {
+     "en": "Sorry, I interrupted you. Go ahead.",
+     "es": "Perdón, te interrumpí. Sigue.",
+     "note": "Turn-taking.",
+     "gap": "interrupted",
+     "id": "w97-sorry-i-interrupted-you"
+    }
+   ],
+   "tip": {
+    "title": "Decision phrases",
+    "body": [
+     "It's OK not to agree in the exam! What matters is the discussion. Close with: So, shall we go for...?"
+    ],
+    "examples": [
+     {
+      "en": "Let's go for this one.",
+      "es": "Escojamos esta."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Closing the task",
+    "setting": "Examiner says one minute left.",
+    "lines": [
+     {
+      "who": "Examiner",
+      "en": "You have one minute to decide.",
+      "es": "Tienen un minuto para decidir."
+     },
+     {
+      "who": "Mafe",
+      "en": "So, shall we go for training, then?",
+      "es": "¿Nos quedamos con capacitación?",
+      "choices": [
+       {
+        "en": "So, shall we go for training, then?",
+        "ok": true,
+        "why": "Decision."
+       },
+       {
+        "en": "So, we go to training?",
+        "ok": false,
+        "why": "shall we go for."
+       }
+      ]
+     },
+     {
+      "who": "Partner",
+      "en": "Yes, with some cameras.",
+      "es": "Sí, con algunas cámaras."
+     },
+     {
+      "who": "Mafe",
+      "en": "Great. I think we've reached an agreement.",
+      "es": "Genial. Creo que llegamos a un acuerdo.",
+      "choices": [
+       {
+        "en": "Great. I think we've reached an agreement.",
+        "ok": true,
+        "why": "Close."
+       },
+       {
+        "en": "Great. I think we've arrived an agreement.",
+        "ok": false,
+        "why": "reached an agreement."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w97l4"
+  }
+ ]
+}

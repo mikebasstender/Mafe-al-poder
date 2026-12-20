@@ -1,0 +1,439 @@
+{
+ "id": "w95",
+ "title": "Listening B2",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Attitude and opinion",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "She sounded quite skeptical.",
+     "es": "Sonaba bastante escéptica.",
+     "note": "Attitude.",
+     "gap": "skeptical",
+     "id": "w95-she-sounded-quite-skeptical"
+    },
+    {
+     "en": "He seemed enthusiastic about the idea.",
+     "es": "Parecía entusiasmado con la idea.",
+     "note": "Attitude.",
+     "gap": "enthusiastic",
+     "id": "w95-he-seemed-enthusiastic-about"
+    },
+    {
+     "en": "The speaker is critical of the plan.",
+     "es": "El hablante critica el plan.",
+     "note": "critical of.",
+     "gap": "critical",
+     "id": "w95-the-speaker-is-critical"
+    },
+    {
+     "en": "She was reluctant to agree.",
+     "es": "Estaba reacia a aceptar.",
+     "note": "reluctant.",
+     "gap": "reluctant",
+     "id": "w95-she-was-reluctant-to"
+    },
+    {
+     "en": "He was being ironic.",
+     "es": "Estaba siendo irónico.",
+     "note": "ironic.",
+     "gap": "ironic",
+     "id": "w95-he-was-being-ironic"
+    },
+    {
+     "en": "Listen to tone, not just words.",
+     "es": "Escucha el tono, no solo las palabras.",
+     "note": "Strategy.",
+     "gap": "tone",
+     "id": "w95-listen-to-tone-not"
+    }
+   ],
+   "tip": {
+    "title": "Attitude words",
+    "body": [
+     "skeptical, enthusiastic, critical, reluctant, ironic, indifferent, optimistic, concerned. Exams ask: How does the speaker feel?"
+    ],
+    "examples": [
+     {
+      "en": "She seems indifferent.",
+      "es": "Parece indiferente."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "After a listening task",
+    "setting": "Mike asks about the recording.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "How did the manager feel about the plan?",
+      "es": "¿Cómo se sentía el gerente con el plan?"
+     },
+     {
+      "who": "Mafe",
+      "en": "He sounded skeptical. He said 'interesting' but his tone was flat.",
+      "es": "Sonaba escéptico. Dijo 'interesante' pero con tono plano.",
+      "choices": [
+       {
+        "en": "He sounded skeptical. He said 'interesting' but his tone was flat.",
+        "ok": true,
+        "why": "Attitude."
+       },
+       {
+        "en": "He sounded skeptic.",
+        "ok": false,
+        "why": "skeptical."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And the engineer?",
+      "es": "¿Y la ingeniera?"
+     },
+     {
+      "who": "Mafe",
+      "en": "She was enthusiastic, but reluctant to change the budget.",
+      "es": "Estaba entusiasmada, pero reacia a cambiar el presupuesto.",
+      "choices": [
+       {
+        "en": "She was enthusiastic, but reluctant to change the budget.",
+        "ok": true,
+        "why": "Attitude."
+       },
+       {
+        "en": "She was reluctant for change the budget.",
+        "ok": false,
+        "why": "reluctant to change."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w95l1"
+  },
+  {
+   "title": "Detail and distractors",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "The meeting was moved from Tuesday to Thursday.",
+     "es": "La reunión se movió del martes al jueves.",
+     "note": "Distractor: both days are mentioned.",
+     "gap": "moved",
+     "id": "w95-the-meeting-was-moved"
+    },
+    {
+     "en": "At first I thought it was fifteen, but it's fifty.",
+     "es": "Primero pensé que era quince, pero es cincuenta.",
+     "note": "Correction.",
+     "gap": "fifty",
+     "id": "w95-at-first-i-thought"
+    },
+    {
+     "en": "Actually, let me correct that.",
+     "es": "En realidad, déjame corregir eso.",
+     "note": "Signal of change.",
+     "gap": "correct",
+     "id": "w95-actually-let-me-correct"
+    },
+    {
+     "en": "Not the red one, the blue one.",
+     "es": "No el rojo, el azul.",
+     "note": "Contrast.",
+     "gap": "blue",
+     "id": "w95-not-the-red-one"
+    },
+    {
+     "en": "Read the questions before you listen.",
+     "es": "Lee las preguntas antes de escuchar.",
+     "note": "Strategy.",
+     "gap": "questions",
+     "id": "w95-read-the-questions-before"
+    },
+    {
+     "en": "Write key words while you listen.",
+     "es": "Anota palabras clave mientras escuchas.",
+     "note": "Strategy.",
+     "gap": "key",
+     "id": "w95-write-key-words-while"
+    }
+   ],
+   "tip": {
+    "title": "Distractors",
+    "body": [
+     "Exams mention several options. Listen for: actually, sorry, I mean, it was changed to..."
+    ],
+    "examples": [
+     {
+      "en": "Sorry, I mean Friday.",
+      "es": "Perdón, quise decir viernes."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Tricky message",
+    "setting": "A voicemail.",
+    "lines": [
+     {
+      "who": "Voicemail",
+      "en": "The inspection is on Monday... sorry, I mean Wednesday, at nine.",
+      "es": "La inspección es el lunes... perdón, el miércoles a las nueve."
+     },
+     {
+      "who": "Mafe",
+      "en": "So the inspection is on Wednesday at nine.",
+      "es": "Entonces la inspección es el miércoles a las nueve.",
+      "choices": [
+       {
+        "en": "So the inspection is on Wednesday at nine.",
+        "ok": true,
+        "why": "Correction caught."
+       },
+       {
+        "en": "So the inspection is on Monday at nine.",
+        "ok": false,
+        "why": "Distractor: it changed to Wednesday."
+       }
+      ]
+     },
+     {
+      "who": "Tom",
+      "en": "Are you sure?",
+      "es": "¿Segura?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Yes. She said 'sorry, I mean Wednesday'.",
+      "es": "Sí. Dijo 'perdón, quise decir miércoles'.",
+      "choices": [
+       {
+        "en": "Yes. She said 'sorry, I mean Wednesday'.",
+        "ok": true,
+        "why": "Signal."
+       },
+       {
+        "en": "Yes. She said sorry I mean Wednesday, I think maybe.",
+        "ok": false,
+        "why": "Be confident."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w95l2"
+  },
+  {
+   "title": "Inference",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "He must be new here.",
+     "es": "Debe ser nuevo aquí.",
+     "note": "Deduction.",
+     "gap": "new",
+     "id": "w95-he-must-be-new"
+    },
+    {
+     "en": "She can't be serious.",
+     "es": "No puede estar hablando en serio.",
+     "note": "Negative deduction.",
+     "gap": "serious",
+     "id": "w95-she-can-t-be"
+    },
+    {
+     "en": "They might have missed the bus.",
+     "es": "Puede que hayan perdido el bus.",
+     "note": "Past possibility.",
+     "gap": "missed",
+     "id": "w95-they-might-have-missed"
+    },
+    {
+     "en": "What does the speaker imply?",
+     "es": "¿Qué insinúa el hablante?",
+     "note": "imply.",
+     "gap": "imply",
+     "id": "w95-what-does-the-speaker"
+    },
+    {
+     "en": "Read between the lines.",
+     "es": "Lee entre líneas.",
+     "note": "Inference.",
+     "gap": "lines",
+     "id": "w95-read-between-the-lines"
+    },
+    {
+     "en": "The answer isn't said directly.",
+     "es": "La respuesta no se dice directamente.",
+     "note": "Inference.",
+     "gap": "directly",
+     "id": "w95-the-answer-isn-t"
+    }
+   ],
+   "tip": {
+    "title": "Inference",
+    "body": [
+     "Exams ask what is implied: use clues (tone, context) and modals: must, might, can't."
+    ],
+    "examples": [
+     {
+      "en": "She must have been tired.",
+      "es": "Debe haber estado cansada."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "What's implied?",
+    "setting": "Mike plays a recording.",
+    "lines": [
+     {
+      "who": "Recording",
+      "en": "I'd love to come, but I've got so much on my plate this week.",
+      "es": "Me encantaría ir, pero tengo muchísimo trabajo esta semana."
+     },
+     {
+      "who": "Mike",
+      "en": "Is she coming?",
+      "es": "¿Va a venir?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Probably not. She implies she's too busy.",
+      "es": "Probablemente no. Insinúa que está muy ocupada.",
+      "choices": [
+       {
+        "en": "Probably not. She implies she's too busy.",
+        "ok": true,
+        "why": "Inference."
+       },
+       {
+        "en": "Yes, she would love to come.",
+        "ok": false,
+        "why": "'but' + too busy = no."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Exactly. Read between the lines.",
+      "es": "Exacto. Lee entre líneas."
+     }
+    ]
+   },
+   "id": "w95l3"
+  },
+  {
+   "title": "Note-taking",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Use abbreviations to save time.",
+     "es": "Usa abreviaturas para ahorrar tiempo.",
+     "note": "Strategy.",
+     "gap": "abbreviations",
+     "id": "w95-use-abbreviations-to-save"
+    },
+    {
+     "en": "Focus on numbers, names and dates.",
+     "es": "Enfócate en números, nombres y fechas.",
+     "note": "Strategy.",
+     "gap": "dates",
+     "id": "w95-focus-on-numbers-names"
+    },
+    {
+     "en": "Don't write full sentences.",
+     "es": "No escribas oraciones completas.",
+     "note": "Strategy.",
+     "gap": "full",
+     "id": "w95-don-t-write-full"
+    },
+    {
+     "en": "Check spelling after you listen.",
+     "es": "Revisa la ortografía después.",
+     "note": "Strategy.",
+     "gap": "spelling",
+     "id": "w95-check-spelling-after-you"
+    },
+    {
+     "en": "Could you spell that, please?",
+     "es": "¿Puede deletrearlo, por favor?",
+     "note": "Real life.",
+     "gap": "spell",
+     "id": "w95-could-you-spell-that"
+    },
+    {
+     "en": "Can I just confirm the details?",
+     "es": "¿Puedo confirmar los datos?",
+     "note": "Real life.",
+     "gap": "confirm",
+     "id": "w95-can-i-just-confirm"
+    }
+   ],
+   "tip": {
+    "title": "Gap-fill listening",
+    "body": [
+     "Predict the type of word (number, name, noun) before listening. Write exactly what you hear."
+    ],
+    "examples": [
+     {
+      "en": "Was that one five or five zero?",
+      "es": "¿Era uno-cinco o cinco-cero?"
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Phone booking",
+    "setting": "You book a training room.",
+    "lines": [
+     {
+      "who": "Receptionist",
+      "en": "The booking is under Mr. Whitfield, room fourteen.",
+      "es": "La reserva está a nombre del Sr. Whitfield, sala catorce."
+     },
+     {
+      "who": "Mafe",
+      "en": "Could you spell that, please?",
+      "es": "¿Puede deletrearlo?",
+      "choices": [
+       {
+        "en": "Could you spell that, please?",
+        "ok": true,
+        "why": "Real life."
+       },
+       {
+        "en": "Can you spelling that?",
+        "ok": false,
+        "why": "spell."
+       }
+      ]
+     },
+     {
+      "who": "Receptionist",
+      "en": "W-H-I-T-F-I-E-L-D.",
+      "es": "W-H-I-T-F-I-E-L-D."
+     },
+     {
+      "who": "Mafe",
+      "en": "Can I just confirm the details? Room fourteen, one-four?",
+      "es": "¿Confirmo los datos? Sala catorce, uno-cuatro?",
+      "choices": [
+       {
+        "en": "Can I just confirm the details? Room fourteen, one-four?",
+        "ok": true,
+        "why": "Confirm."
+       },
+       {
+        "en": "Room forty, four-zero?",
+        "ok": false,
+        "why": "fourteen = one-four."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w95l4"
+  }
+ ]
+}

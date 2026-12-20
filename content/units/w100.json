@@ -1,0 +1,445 @@
+{
+ "id": "w100",
+ "title": "Graduation: my story in English",
+ "chapter": null,
+ "lessons": [
+  {
+   "title": "Where I started",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "Two years ago, I couldn't say a word in English.",
+     "es": "Hace dos años no podía decir una palabra en inglés.",
+     "note": "Past ability.",
+     "gap": "word",
+     "id": "w100-two-years-ago-i"
+    },
+    {
+     "en": "I was nervous every time someone spoke to me.",
+     "es": "Me ponía nerviosa cada vez que alguien me hablaba.",
+     "note": "Past feeling.",
+     "gap": "nervous",
+     "id": "w100-i-was-nervous-every"
+    },
+    {
+     "en": "My first sentence was 'My name is Mafe.'",
+     "es": "Mi primera frase fue 'Me llamo Mafe.'",
+     "note": "Memory.",
+     "gap": "first",
+     "id": "w100-my-first-sentence-was"
+    },
+    {
+     "en": "I used to translate everything in my head.",
+     "es": "Antes traducía todo en mi cabeza.",
+     "note": "used to.",
+     "gap": "translate",
+     "id": "w100-i-used-to-translate"
+    },
+    {
+     "en": "Learning a language felt impossible.",
+     "es": "Aprender un idioma parecía imposible.",
+     "note": "felt + adjective.",
+     "gap": "impossible",
+     "id": "w100-learning-a-language-felt"
+    },
+    {
+     "en": "But I decided not to give up.",
+     "es": "Pero decidí no rendirme.",
+     "note": "give up.",
+     "gap": "give",
+     "id": "w100-but-i-decided-not"
+    }
+   ],
+   "tip": {
+    "title": "Telling your story",
+    "body": [
+     "Past: used to, couldn't, was. Present: now I can, I've learned. Future: I'll, I'm going to."
+    ],
+    "examples": [
+     {
+      "en": "I couldn't, but now I can.",
+      "es": "No podía, pero ahora puedo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Graduation speech, part 1",
+    "setting": "You speak at your graduation.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "Mafe, tell everyone where you started.",
+      "es": "Mafe, cuéntales dónde empezaste."
+     },
+     {
+      "who": "Mafe",
+      "en": "Two years ago, I couldn't say a word in English. My first sentence was 'My name is Mafe.'",
+      "es": "Hace dos años no podía decir una palabra. Mi primera frase fue 'Me llamo Mafe.'",
+      "choices": [
+       {
+        "en": "Two years ago, I couldn't say a word in English. My first sentence was 'My name is Mafe.'",
+        "ok": true,
+        "why": "Past."
+       },
+       {
+        "en": "Two years ago, I can't say a word in English.",
+        "ok": false,
+        "why": "couldn't."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "And how did you feel?",
+      "es": "¿Y cómo te sentías?"
+     },
+     {
+      "who": "Mafe",
+      "en": "Learning a language felt impossible, but I decided not to give up.",
+      "es": "Parecía imposible, pero decidí no rendirme.",
+      "choices": [
+       {
+        "en": "Learning a language felt impossible, but I decided not to give up.",
+        "ok": true,
+        "why": "give up."
+       },
+       {
+        "en": "But I decided don't give up.",
+        "ok": false,
+        "why": "decided not to give up."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w100l1"
+  },
+  {
+   "title": "What I learned",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I've learned that mistakes are part of the process.",
+     "es": "Aprendí que los errores son parte del proceso.",
+     "note": "Present perfect.",
+     "gap": "mistakes",
+     "id": "w100-i-ve-learned-that"
+    },
+    {
+     "en": "I've become more confident.",
+     "es": "Me he vuelto más segura.",
+     "note": "become.",
+     "gap": "confident",
+     "id": "w100-i-ve-become-more"
+    },
+    {
+     "en": "Every day, a little bit better.",
+     "es": "Cada día, un poquito mejor.",
+     "note": "Motto.",
+     "gap": "better",
+     "id": "w100-every-day-a-little"
+    },
+    {
+     "en": "Music and stories helped me the most.",
+     "es": "La música y las historias fueron lo que más me ayudó.",
+     "note": "Reflection.",
+     "gap": "most",
+     "id": "w100-music-and-stories-helped"
+    },
+    {
+     "en": "I can now lead a meeting in English.",
+     "es": "Ahora puedo dirigir una reunión en inglés.",
+     "note": "Present ability.",
+     "gap": "lead",
+     "id": "w100-i-can-now-lead"
+    },
+    {
+     "en": "I even survived a zombie apocalypse in English!",
+     "es": "¡Hasta sobreviví a un apocalipsis zombi en inglés!",
+     "note": "Humor.",
+     "gap": "survived",
+     "id": "w100-i-even-survived-a"
+    }
+   ],
+   "tip": {
+    "title": "Present perfect for experience",
+    "body": [
+     "I've learned, I've become, I've passed: results that matter now."
+    ],
+    "examples": [
+     {
+      "en": "I've grown so much.",
+      "es": "He crecido muchísimo."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Graduation speech, part 2",
+    "setting": "You continue.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "What did you learn?",
+      "es": "¿Qué aprendiste?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I've learned that mistakes are part of the process. I've become more confident.",
+      "es": "Aprendí que los errores son parte del proceso. Me volví más segura.",
+      "choices": [
+       {
+        "en": "I've learned that mistakes are part of the process. I've become more confident.",
+        "ok": true,
+        "why": "Present perfect."
+       },
+       {
+        "en": "I learned that mistakes is part of the process.",
+        "ok": false,
+        "why": "mistakes are."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "What can you do now?",
+      "es": "¿Qué puedes hacer ahora?"
+     },
+     {
+      "who": "Mafe",
+      "en": "I can now lead a meeting in English. I even survived a zombie apocalypse!",
+      "es": "Puedo dirigir una reunión en inglés. ¡Hasta sobreviví un apocalipsis zombi!",
+      "choices": [
+       {
+        "en": "I can now lead a meeting in English. I even survived a zombie apocalypse!",
+        "ok": true,
+        "why": "Ability + humor."
+       },
+       {
+        "en": "I can now to lead a meeting.",
+        "ok": false,
+        "why": "can lead (no to)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w100l2"
+  },
+  {
+   "title": "Thank you",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "I'd like to thank my teacher and partner, Mike.",
+     "es": "Quiero agradecer a mi profesor y pareja, Mike.",
+     "note": "Thanks.",
+     "gap": "thank",
+     "id": "w100-i-d-like-to"
+    },
+    {
+     "en": "Thank you for your patience.",
+     "es": "Gracias por tu paciencia.",
+     "note": "Thanks.",
+     "gap": "patience",
+     "id": "w100-thank-you-for-your"
+    },
+    {
+     "en": "I couldn't have done it without you.",
+     "es": "No lo habría logrado sin ti.",
+     "note": "Gratitude.",
+     "gap": "without",
+     "id": "w100-i-couldn-t-have"
+    },
+    {
+     "en": "You believed in me when I didn't.",
+     "es": "Creíste en mí cuando yo no.",
+     "note": "Emotion.",
+     "gap": "believed",
+     "id": "w100-you-believed-in-me"
+    },
+    {
+     "en": "This achievement is ours.",
+     "es": "Este logro es nuestro.",
+     "note": "Shared.",
+     "gap": "achievement",
+     "id": "w100-this-achievement-is-ours"
+    },
+    {
+     "en": "I'm so grateful.",
+     "es": "Estoy muy agradecida.",
+     "note": "grateful.",
+     "gap": "grateful",
+     "id": "w100-i-m-so-grateful"
+    }
+   ],
+   "tip": {
+    "title": "Gratitude",
+    "body": [
+     "I couldn't have done it without you = no lo habría logrado sin ti (past modal)."
+    ],
+    "examples": [
+     {
+      "en": "I'm truly grateful.",
+      "es": "Estoy realmente agradecida."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Graduation speech, part 3",
+    "setting": "The emotional part.",
+    "lines": [
+     {
+      "who": "Mafe",
+      "en": "I'd like to thank my teacher and partner, Mike. I couldn't have done it without you.",
+      "es": "Quiero agradecer a Mike. No lo habría logrado sin ti.",
+      "choices": [
+       {
+        "en": "I'd like to thank my teacher and partner, Mike. I couldn't have done it without you.",
+        "ok": true,
+        "why": "Gratitude."
+       },
+       {
+        "en": "I couldn't do it without you.",
+        "ok": false,
+        "why": "couldn't have done."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "You did all the work.",
+      "es": "Tú hiciste todo el trabajo."
+     },
+     {
+      "who": "Mafe",
+      "en": "You believed in me when I didn't. This achievement is ours.",
+      "es": "Creíste en mí cuando yo no. Este logro es nuestro.",
+      "choices": [
+       {
+        "en": "You believed in me when I didn't. This achievement is ours.",
+        "ok": true,
+        "why": "Emotion."
+       },
+       {
+        "en": "You believed on me.",
+        "ok": false,
+        "why": "believed in."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w100l3"
+  },
+  {
+   "title": "What's next",
+   "minutes": 20,
+   "phrases": [
+    {
+     "en": "This is not the end; it's the beginning.",
+     "es": "Esto no es el final; es el comienzo.",
+     "note": "Future.",
+     "gap": "beginning",
+     "id": "w100-this-is-not-the"
+    },
+    {
+     "en": "I'm ready for my interview.",
+     "es": "Estoy lista para mi entrevista.",
+     "note": "ready for.",
+     "gap": "ready",
+     "id": "w100-i-m-ready-for"
+    },
+    {
+     "en": "I'll keep reading in English every day.",
+     "es": "Seguiré leyendo en inglés cada día.",
+     "note": "keep + -ing.",
+     "gap": "reading",
+     "id": "w100-i-ll-keep-reading"
+    },
+    {
+     "en": "My next goal is C1.",
+     "es": "Mi próxima meta es C1.",
+     "note": "Goal.",
+     "gap": "goal",
+     "id": "w100-my-next-goal-is"
+    },
+    {
+     "en": "If I can do this, I can do anything.",
+     "es": "Si puedo hacer esto, puedo hacer cualquier cosa.",
+     "note": "First conditional.",
+     "gap": "anything",
+     "id": "w100-if-i-can-do"
+    },
+    {
+     "en": "Mafe al poder!",
+     "es": "¡Mafe al poder!",
+     "note": "Motto.",
+     "id": "w100-mafe-al-poder"
+    }
+   ],
+   "tip": {
+    "title": "Final words",
+    "body": [
+     "End strong: a short sentence, a pause, a smile."
+    ],
+    "examples": [
+     {
+      "en": "The best is yet to come.",
+      "es": "Lo mejor está por venir."
+     }
+    ]
+   },
+   "dialogue": {
+    "title": "Graduation speech, the end",
+    "setting": "Last words.",
+    "lines": [
+     {
+      "who": "Mike",
+      "en": "So, what's next?",
+      "es": "¿Y ahora qué?"
+     },
+     {
+      "who": "Mafe",
+      "en": "This is not the end; it's the beginning. I'm ready for my interview.",
+      "es": "Esto no es el final; es el comienzo. Estoy lista para mi entrevista.",
+      "choices": [
+       {
+        "en": "This is not the end; it's the beginning. I'm ready for my interview.",
+        "ok": true,
+        "why": "Future."
+       },
+       {
+        "en": "This is not the final; it's the start.",
+        "ok": false,
+        "why": "the end... the beginning."
+       }
+      ]
+     },
+     {
+      "who": "Mike",
+      "en": "Any last words?",
+      "es": "¿Últimas palabras?"
+     },
+     {
+      "who": "Mafe",
+      "en": "If I can do this, I can do anything. Mafe al poder!",
+      "es": "Si puedo con esto, puedo con todo. ¡Mafe al poder!",
+      "choices": [
+       {
+        "en": "If I can do this, I can do anything. Mafe al poder!",
+        "ok": true,
+        "why": "Close."
+       },
+       {
+        "en": "If I can do this, I can to do anything.",
+        "ok": false,
+        "why": "can do (no to)."
+       }
+      ]
+     }
+    ]
+   },
+   "id": "w100l4"
+  }
+ ]
+}
