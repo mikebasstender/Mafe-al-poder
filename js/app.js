@@ -33,13 +33,13 @@ const views = {
     const d = new Date();
     const dayN = Math.floor((d - new Date(store.get().started + 'T00:00')) / 864e5) + 1;
     const weekday = d.toLocaleDateString('es-CO', { weekday: 'long' });
-    return `<header class="hi"><div><p class="mute small">${weekday[0].toUpperCase() + weekday.slice(1)}, día ${dayN}</p><h1>Hola, Mafe</h1></div>
+    return `<header class="hi"><div><p class="mute small">${weekday[0].toUpperCase() + weekday.slice(1)}, día ${dayN}</p><h1>${currentWeek() > 1 ? 'Hi, Mafe' : 'Hola, Mafe'}</h1></div>
         <div class="streak" aria-label="Racha de ${st} días"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1c1 3 4 4 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-7z" fill="var(--or)"/></svg>${st} ${st === 1 ? 'día' : 'días'}</div></header>
       <div class="hero">${heroStation}<a class="cap" href="#capitulo-${esc(l.unit.id)}" style="text-decoration:none"><small>${esc(l.unit.chapter?.kicker || 'Capítulo 1, Day Zero')}</small><h2>${esc(l.unit.chapter?.title || 'Tu primer día en la estación')}</h2></a></div>
       <main><div class="today">
-        <div class="row"><div><p style="opacity:.7" class="small">${doneToday ? 'Sesión de hoy completa. Puedes hacer otra' : 'Sesión de hoy'}</p><h2>${esc(l.title)}</h2></div><div class="min">${l.minutes || 20}<span style="font-size:20px"> min</span></div></div>
+        <div class="row"><div><p style="opacity:.7" class="small">${currentWeek() > 1 ? (doneToday ? 'Done for today. Want more?' : "Today's session") : (doneToday ? 'Sesión de hoy completa. Puedes hacer otra' : 'Sesión de hoy')}</p><h2>${esc(l.title)}</h2></div><div class="min">${l.minutes || 20}<span style="font-size:20px"> min</span></div></div>
         <div class="steps">${['Repaso', 'Frases', 'Graba', 'Diálogo', 'Prueba'].map(s => `<div class="${doneToday ? 'done' : ''}"><i></i>${s}</div>`).join('')}</div>
-        <a class="btn pri wide" href="#leccion-${esc(l.id)}">${doneToday ? 'Practicar otra vez' : 'Empezar sesión'}</a>
+        <a class="btn pri wide" href="#leccion-${esc(l.id)}">${currentWeek() > 1 ? (doneToday ? 'Practice again' : 'Start session') : (doneToday ? 'Practicar otra vez' : 'Empezar sesión')}</a>
       </div>
       <section class="pad"><div class="list">${extras()}</div></section></main>`;
   },
@@ -265,8 +265,9 @@ function lesson(id) {
   const l = allLessons().find(x => x.id === id) || (course.specials || []).find(x => x.id === id);
   if (!l) { location.hash = '#hoy'; return; }
   app.classList.add('focus');
+  const wk = l.unit ? course.units[l.unit.id].week : 2;
   runSession(view, {
-    lesson: l, bank,
+    lesson: l, bank, level: wk <= 1 ? 0 : wk <= 10 ? 1 : 2,
     onExit: () => { location.hash = '#hoy'; },
     onDone: r => {
       view.innerHTML = `<div class="done-screen"><p class="mute">Sesión completa</p><div class="big">${r.score}%</div>
@@ -289,7 +290,8 @@ function route() {
   if (h.startsWith('capitulo-')) { app.classList.add('focus'); window.scrollTo(0, 0); return chapter(h.slice(9)); }
   const v = views[h] ? h : 'hoy';
   view.innerHTML = views[v]();
-  document.querySelectorAll('#nav a').forEach(a => a.toggleAttribute('aria-current', a.dataset.v === v));
+  const en = currentWeek() > 1, names = { hoy: ['Hoy', 'Today'], ruta: ['Ruta', 'Path'], canciones: ['Canciones', 'Songs'], progreso: ['Progreso', 'Progress'] };
+  document.querySelectorAll('#nav a').forEach(a => { a.toggleAttribute('aria-current', a.dataset.v === v); a.lastChild.textContent = names[a.dataset.v][en ? 1 : 0]; });
   window.scrollTo(0, 0);
   if (v === 'progreso') wireBackup();
 }

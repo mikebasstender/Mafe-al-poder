@@ -8,7 +8,12 @@ const words = s => s.replace(/[.,!?]/g, '').split(/\s+/).filter(Boolean);
 const same = (a, b) => words(a).join(' ').toLowerCase() === words(b).join(' ').toLowerCase();
 
 const ICON_PLAY = '<svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8a5 5 0 0 1 0 8M18.5 5.5a8.5 8.5 0 0 1 0 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>';
-const PHASES = ['Repaso', 'Frases', 'Graba', 'Diálogo', 'Prueba'];
+const PHASES = [['Repaso', 'Review'], ['Frases', 'Phrases'], ['Graba', 'Speak'], ['Diálogo', 'Dialogue'], ['Prueba', 'Quiz']];
+// Inmersión: 0 = apoyo en español, 1 = instrucciones en inglés y traducción al tocar, 2 = casi todo en inglés
+let LV = 0;
+const t = (es, en) => LV ? en : es;
+const trans = es => LV ? `<button class="reveal" type="button" data-es="${esc(es)}">${LV > 1 ? 'Show translation' : 'Ver traducción'}</button>` : `<span class="es">${esc(es)}</span>`;
+document.addEventListener('click', e => { const b = e.target.closest('.reveal'); if (b) { const s = document.createElement('span'); s.className = 'es'; s.textContent = b.dataset.es; b.replaceWith(s); } });
 
 // ---------- Armar la sesión ----------
 export function buildSession(lesson, bank) {
@@ -34,7 +39,8 @@ export function buildSession(lesson, bank) {
 }
 
 // ---------- Reproductor de sesión ----------
-export function runSession(root, { lesson, bank, onExit, onDone }) {
+export function runSession(root, { lesson, bank, onExit, onDone, level = 0 }) {
+  LV = level;
   const steps = buildSession(lesson, bank);
   const t0 = Date.now();
   let i = 0, right = 0, total = 0, missed = [];
@@ -44,7 +50,7 @@ export function runSession(root, { lesson, bank, onExit, onDone }) {
     root.innerHTML = `
       <div class="top"><button id="x" aria-label="Salir de la sesión"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.5"/></svg></button>
         <div class="bar"><i style="width:${Math.round(i / steps.length * 100)}%"></i></div><span class="small">${i + 1}/${steps.length}</span></div>
-      <p class="phase">${PHASES[s.phase]}</p><div id="ex"></div>`;
+      <p class="phase">${t(...PHASES[s.phase])}</p><div id="ex"></div>`;
     root.querySelector('#x').onclick = () => { voice.speak(''); onExit(); };
     window.scrollTo(0, 0);
     EX[s.type](root.querySelector('#ex'), s, result);
@@ -70,7 +76,7 @@ export function runSession(root, { lesson, bank, onExit, onDone }) {
 
 // ---------- Piezas comunes ----------
 const sayBox = (p, showEs) => `<div class="say"><button class="play" data-say="${esc(p.en)}" aria-label="Escuchar">${ICON_PLAY}</button>
-  <div><strong>${esc(p.en)}</strong>${showEs ? `<span class="es">${esc(p.es)}</span>` : ''}</div></div>`;
+  <div><strong>${esc(p.en)}</strong>${showEs ? trans(p.es) : ''}</div></div>`;
 
 function wirePlay(el) { el.querySelectorAll('[data-say]').forEach(b => b.onclick = () => voice.speak(b.dataset.say)); }
 
@@ -78,8 +84,8 @@ function feedback(el, ok, p, extra = '') {
   const box = document.createElement('div');
   box.className = 'fb ' + (ok ? 'good' : 'bad');
   box.innerHTML = ok
-    ? `<h3>Correcto</h3>${p?.note ? `<p>${esc(p.note)}</p>` : ''}${extra}`
-    : `<h3>Así no</h3>${extra}<p>Correcto: <b>${esc(p.en)}</b><br><span class="mute">${esc(p.es)}</span></p>${p.note ? `<p>${esc(p.note)}</p>` : ''}`;
+    ? `<h3>${t('Correcto', 'Correct')}</h3>${p?.note ? `<p>${esc(p.note)}</p>` : ''}${extra}`
+    : `<h3>${t('Así no', 'Not quite')}</h3>${extra}<p>${t('Correcto', 'Answer')}: <b>${esc(p.en)}</b><br><span class="mute">${esc(p.es)}</span></p>${p.note ? `<p>${esc(p.note)}</p>` : ''}`;
   el.append(box);
 }
 
@@ -92,19 +98,19 @@ function footer(el, label, fn) {
 // ---------- Ejercicios ----------
 const EX = {
   learn(el, { p }, next) {
-    el.innerHTML = `<div class="prompt"><h2>Frase nueva</h2><p>Escúchala y repítela en voz alta.</p></div>${sayBox(p, true)}
+    el.innerHTML = `<div class="prompt"><h2>${t('Frase nueva','New phrase')}</h2><p>${t('Escúchala y repítela en voz alta.','Listen and repeat it out loud.')}</p></div>${sayBox(p, true)}
       <div class="accents">${voice.ACCENTS.map(a => `<button class="sec" data-l="${a.lang}">${a.label}</button>`).join('')}</div>
       ${p.note ? `<div class="tip"><p>${esc(p.note)}</p></div>` : ''}`;
     wirePlay(el);
     el.querySelectorAll('[data-l]').forEach(b => b.onclick = () => voice.speak(p.en, { lang: b.dataset.l }));
     voice.speak(p.en);
-    footer(el, 'Entendido', () => next(null));
+    footer(el, t('Entendido','Got it'), () => next(null));
   },
 
   listen(el, { p, others }, next) {
     const opts = shuffle([p, ...others.slice(0, 2)]);
-    el.innerHTML = `<div class="prompt"><h2>Escucha y elige</h2><p>¿Qué significa?</p></div>
-      <div class="say"><button class="play" data-say="${esc(p.en)}" aria-label="Escuchar">${ICON_PLAY}</button><strong>Toca para escuchar</strong></div>
+    el.innerHTML = `<div class="prompt"><h2>${t('Escucha y elige','Listen and choose')}</h2><p>${t('¿Qué significa?','What does it mean?')}</p></div>
+      <div class="say"><button class="play" data-say="${esc(p.en)}" aria-label="Escuchar">${ICON_PLAY}</button><strong>${t('Toca para escuchar','Tap to listen')}</strong></div>
       <div class="opts">${opts.map(o => `<button class="sec" data-id="${esc(o.id)}">${esc(o.es)}</button>`).join('')}</div>`;
     wirePlay(el); voice.speak(p.en);
     choice(el, p, next, () => el.querySelector('.say strong').textContent = p.en);
@@ -112,7 +118,7 @@ const EX = {
 
   choose(el, { p, others }, next) {
     const opts = shuffle([p, ...others.slice(0, 2)]);
-    el.innerHTML = `<div class="prompt"><h2>¿Cómo se dice?</h2><p>${esc(p.es)}</p></div>
+    el.innerHTML = `<div class="prompt"><h2>${t('¿Cómo se dice?','How do you say it?')}</h2><p>${esc(p.es)}</p></div>
       <div class="opts" style="margin-top:20px">${opts.map(o => `<button class="sec" data-id="${esc(o.id)}">${esc(o.en)}</button>`).join('')}</div>`;
     choice(el, p, next);
   },
@@ -122,7 +128,7 @@ const EX = {
     const extra = others.length ? words(others[0].en).filter(w => !target.includes(w)).slice(0, 2) : [];
     const tiles = shuffle([...target, ...extra]).map((w, k) => ({ w, k }));
     const picked = [];
-    el.innerHTML = `<div class="prompt"><h2>Arma la frase</h2><p>${esc(p.es)}</p></div>
+    el.innerHTML = `<div class="prompt"><h2>${t('Arma la frase','Build the sentence')}</h2><p>${esc(p.es)}</p></div>
       <div class="answer" id="ans" aria-label="Tu respuesta"></div><div class="tiles" id="tiles"></div>`;
     const draw = () => {
       el.querySelector('#ans').innerHTML = picked.map(t => `<button data-k="${t.k}">${esc(t.w)}</button>`).join('');
@@ -135,13 +141,13 @@ const EX = {
       draw();
     };
     draw();
-    footer(el, 'Comprobar', () => {
+    footer(el, t('Comprobar','Check'), () => {
       if (el.dataset.locked) return; el.dataset.locked = 1;
       const ok = same(picked.map(t => t.w).join(' '), p.en);
       el.querySelector('.foot').remove();
       feedback(el, ok, p, ok ? '' : `<p>Tu respuesta: ${esc(picked.map(t => t.w).join(' ') || '(vacía)')}</p>`);
       voice.speak(p.en);
-      footer(el, 'Continuar', () => next(ok, p));
+      footer(el, t('Continuar','Continue'), () => next(ok, p));
     });
   },
 
@@ -149,7 +155,7 @@ const EX = {
     const w = words(p.en);
     const target = p.gap || w.reduce((a, b) => b.length > a.length ? b : a, '');
     const shown = p.en.replace(new RegExp(`\\b${target.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`), '<input id="g" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Palabra que falta">');
-    el.innerHTML = `<div class="prompt"><h2>Completa</h2><p>${esc(p.es)}</p></div>
+    el.innerHTML = `<div class="prompt"><h2>${t('Completa','Fill in the gap')}</h2><p>${esc(p.es)}</p></div>
       <div class="say gap"><button class="play" data-say="${esc(p.en)}" aria-label="Escuchar">${ICON_PLAY}</button><strong>${shown}</strong></div>`;
     wirePlay(el);
     const input = el.querySelector('#g'); input.style.width = `${Math.max(4, target.length + 1)}ch`;
@@ -158,18 +164,18 @@ const EX = {
       const ok = input.value.trim().toLowerCase() === target.toLowerCase();
       input.disabled = true; el.querySelector('.foot').remove();
       feedback(el, ok, p, ok ? '' : `<p>Faltaba: <b>${esc(target)}</b></p>`);
-      footer(el, 'Continuar', () => next(ok, p));
+      footer(el, t('Continuar','Continue'), () => next(ok, p));
     };
     input.onkeydown = e => { if (e.key === 'Enter') check(); };
-    footer(el, 'Comprobar', check);
+    footer(el, t('Comprobar','Check'), check);
     setTimeout(() => input.focus(), 50);
   },
 
   speak(el, { p }, next) {
     let mine = null;
-    el.innerHTML = `<div class="prompt"><h2>Ahora dilo tú</h2><p>Escucha el modelo, grábate y compara.</p></div>${sayBox(p, true)}
+    el.innerHTML = `<div class="prompt"><h2>${t('Ahora dilo tú','Now you say it')}</h2><p>${t('Escucha el modelo, grábate y compara.','Listen, record yourself and compare.')}</p></div>${sayBox(p, true)}
       <div class="rec"><div class="wave" id="wave">${'<i></i>'.repeat(32)}</div>
-      <div class="btns"><button class="pri" id="r">Grabar</button><button class="sec" id="c" disabled>Comparar</button></div>
+      <div class="btns"><button class="pri" id="r">${t('Grabar', 'Record')}</button><button class="sec" id="c" disabled>${t('Comparar', 'Compare')}</button></div>
       ${voice.canRecognize() ? '<button class="sec wide" id="sr" style="margin-top:10px">Revisar mi pronunciación</button>' : ''}
       <p class="heard" id="heard"></p></div>`;
     wirePlay(el);
@@ -199,7 +205,7 @@ const EX = {
       } catch { h.textContent = 'El reconocimiento no está disponible aquí. Compara tu grabación con el modelo.'; }
     };
     const f = document.createElement('div'); f.className = 'foot';
-    f.innerHTML = '<button class="sec" id="again">Me costó</button><button class="pri" id="good">Me salió bien</button>';
+    f.innerHTML = `<button class="sec" id="again">${t('Me costó','It was hard')}</button><button class="pri" id="good">${t('Me salió bien','I got it')}</button>`;
     el.append(f);
     f.querySelector('#again').onclick = () => next(false, p);
     f.querySelector('#good').onclick = () => next(true, p);
@@ -211,16 +217,16 @@ const EX = {
     const chat = el.querySelector('#chat'), pick = el.querySelector('#pick');
     const add = (ln, me) => {
       const div = document.createElement('div'); div.className = 'line' + (me ? ' me' : '');
-      div.innerHTML = `<small>${esc(ln.who)}</small>${esc(ln.en)}<button data-say="${esc(ln.en)}" aria-label="Escuchar">${ICON_PLAY.replace(/28/g, '18')}</button><small>${esc(ln.es)}</small>`;
+      div.innerHTML = `<small>${esc(ln.who)}</small>${esc(ln.en)}<button data-say="${esc(ln.en)}" aria-label="Escuchar">${ICON_PLAY.replace(/28/g, '18')}</button>${LV ? `<small>${trans(ln.es)}</small>` : `<small>${esc(ln.es)}</small>`}`;
       chat.append(div); wirePlay(div); if (!me) voice.speak(ln.en);
     };
     const step = () => {
       pick.innerHTML = '';
-      if (k >= d.lines.length) { footer(el, 'Continuar', () => next(null)); return; }
+      if (k >= d.lines.length) { footer(el, t('Continuar','Continue'), () => next(null)); return; }
       const ln = d.lines[k];
-      if (!ln.choices) { add(ln); k++; footer(pick, 'Siguiente', step); return; }
+      if (!ln.choices) { add(ln); k++; footer(pick, t('Siguiente','Next'), step); return; }
       asked++;
-      pick.innerHTML = `<p class="phase" style="margin-top:16px">Tu respuesta:</p><div class="opts">${shuffle(ln.choices).map(c => `<button class="sec" data-ok="${c.ok ? 1 : ''}" data-why="${esc(c.why || '')}" data-en="${esc(c.en)}">${esc(c.en)}</button>`).join('')}</div>`;
+      pick.innerHTML = `<p class="phase" style="margin-top:16px">${t('Tu respuesta:','Your answer:')}</p><div class="opts">${shuffle(ln.choices).map(c => `<button class="sec" data-ok="${c.ok ? 1 : ''}" data-why="${esc(c.why || '')}" data-en="${esc(c.en)}">${esc(c.en)}</button>`).join('')}</div>`;
       pick.querySelectorAll('[data-en]').forEach(b => b.onclick = () => {
         const good = !!b.dataset.ok; if (good) ok++;
         pick.querySelectorAll('button').forEach(x => { x.disabled = true; if (x.dataset.ok) x.classList.add('ok'); });
@@ -228,7 +234,7 @@ const EX = {
         const why = document.createElement('div'); why.className = 'fb ' + (good ? 'good' : 'bad');
         why.innerHTML = `<h3>${good ? 'Bien dicho' : 'Mejor la otra'}</h3><p>${esc(b.dataset.why)}</p>`;
         pick.append(why);
-        footer(pick, 'Seguir', () => { add({ ...ln, en: ln.choices.find(c => c.ok).en }, true); k++; step(); });
+        footer(pick, t('Seguir','Continue'), () => { add({ ...ln, en: ln.choices.find(c => c.ok).en }, true); k++; step(); });
       });
     };
     step();
@@ -239,7 +245,7 @@ const EX = {
       <div class="tip">${tip.body.map(b => `<p>${esc(b)}</p>`).join('<br>')}</div>
       ${tip.examples ? `<div class="chat">${tip.examples.map(x => `<div class="line"><b>${esc(x.en)}</b><button data-say="${esc(x.en)}" aria-label="Escuchar">${ICON_PLAY.replace(/28/g, '18')}</button><small>${esc(x.es)}</small></div>`).join('')}</div>` : ''}`;
     wirePlay(el);
-    footer(el, 'Entendido', () => next(null));
+    footer(el, t('Entendido','Got it'), () => next(null));
   }
 };
 
@@ -250,7 +256,7 @@ function choice(el, p, next, reveal) {
     if (!ok) b.classList.add('no');
     reveal?.();
     feedback(el, ok, p);
-    footer(el, 'Continuar', () => next(ok, p));
+    footer(el, t('Continuar','Continue'), () => next(ok, p));
   });
 }
 

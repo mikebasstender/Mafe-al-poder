@@ -2,8 +2,8 @@
 import { get, save } from './store.js';
 
 export const ACCENTS = [
-  { lang: 'en-US', label: 'EE. UU.' },
-  { lang: 'en-GB', label: 'Reino Unido' },
+  { lang: 'en-US', label: 'US' },
+  { lang: 'en-GB', label: 'UK' },
   { lang: 'en-AU', label: 'Australia' }
 ];
 

@@ -117,3 +117,4 @@ header.hi{display:flex;justify-content:space-between;align-items:center;padding:
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .line small[hidden]{display:none}
 .btns button:disabled,button.wide:disabled{opacity:.45}
+.reveal{min-height:32px;padding:0;margin-top:4px;font-size:14px;font-weight:600;color:var(--mute);text-decoration:underline;display:block}
