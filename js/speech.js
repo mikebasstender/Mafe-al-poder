@@ -128,7 +128,23 @@ export function playBlob(blob) {
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
 export const canRecognize = () => !!SR;
 
-export function recognize(lang = 'en-US', ms = 6000) {
+// Libera el audio antes de escuchar (iOS aborta el reconocimiento si hay audio activo)
+function releaseAudio() {
+  try { if (speechSynthesis?.speaking) speechSynthesis.cancel(); } catch {}
+  player.pause(); done(); player.removeAttribute('src'); try { player.load(); } catch {}
+}
+
+export async function recognize(lang = 'en-US', ms = 6000) {
+  releaseAudio();
+  try { return await recognizeOnce(lang, ms); }
+  catch (e) {
+    if (e !== 'aborted') throw e;
+    await new Promise(r => setTimeout(r, 400));
+    return recognizeOnce(lang, ms);
+  }
+}
+
+function recognizeOnce(lang, ms) {
   return new Promise((res, rej) => {
     const r = new SR(); r.lang = lang; r.interimResults = false; r.maxAlternatives = 3;
     let done = false; const end = v => { if (!done) { done = true; res(v); } };
@@ -141,7 +157,8 @@ export function recognize(lang = 'en-US', ms = 6000) {
 
 // Compara lo reconocido con la frase: % de palabras correctas, en orden
 export function similarity(target, heard) {
-  const norm = s => s.toLowerCase().replace(/[^a-z' ]/g, ' ').split(/\s+/).filter(Boolean);
+  const C = { "i'm": 'i am', "you're": 'you are', "we're": 'we are', "they're": 'they are', "it's": 'it is', "that's": 'that is', "what's": 'what is', "there's": 'there is', "let's": 'let us', "don't": 'do not', "doesn't": 'does not', "didn't": 'did not', "can't": 'cannot', "won't": 'will not', "isn't": 'is not', "aren't": 'are not', "wasn't": 'was not', "i've": 'i have', "we've": 'we have', "i'll": 'i will', "i'd": 'i would', "haven't": 'have not', "couldn't": 'could not', "shouldn't": 'should not' };
+  const norm = s => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]/g, ' ').split(/\s+/).filter(Boolean).flatMap(w => (C[w] || w).split(' '));
   const a = norm(target), b = norm(heard);
   const dp = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
   for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)

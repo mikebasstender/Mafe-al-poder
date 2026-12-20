@@ -207,22 +207,40 @@ const EX = {
     const bars = [...el.querySelectorAll('#wave i')]; let bi = 0;
     const rb = el.querySelector('#r'), cb = el.querySelector('#c');
     if (!voice.canRecord()) { rb.disabled = true; rb.textContent = 'Grabación no disponible'; }
-    rb.onclick = async () => {
-      if (rb.dataset.on) {
-        mine = await voice.stopRecording(); delete rb.dataset.on; rb.textContent = 'Grabar de nuevo'; cb.disabled = !mine; return;
-      }
-      try {
-        bars.forEach(b => b.style.height = '3px'); bi = 0;
-        await voice.startRecording(lv => { bars[bi % bars.length].style.height = `${Math.max(6, lv * 100)}%`; bi++; });
-        rb.dataset.on = 1; rb.textContent = 'Detener';
-      } catch { el.querySelector('#heard').textContent = 'Permite el micrófono en Ajustes > Safari para grabarte.'; }
+    // Mantener presionado para grabar (como WhatsApp); al soltar, compara solo
+    const HOLD = t('Mantén para grabar', 'Hold to record');
+    rb.textContent = HOLD; rb.classList.add('hold');
+    let held = false, starting = null, t0 = 0;
+    const heard = el.querySelector('#heard');
+    const release = async () => {
+      if (!held) return; held = false; rb.classList.remove('on');
+      if (starting) { try { await starting; } catch { return; } }
+      if (!rb.dataset.on) return;
+      const tooShort = Date.now() - t0 < 600;
+      mine = await voice.stopRecording(); delete rb.dataset.on; rb.textContent = HOLD; cb.disabled = !mine;
+      if (tooShort) { heard.textContent = 'Mantén el botón presionado mientras hablas y suéltalo al terminar.'; return; }
+      if (mine) { heard.textContent = 'Comparando: primero el modelo, luego tú.'; await voice.speak(p.en); await voice.playBlob(mine); heard.textContent = ''; }
     };
+    rb.onpointerdown = e => {
+      if (rb.disabled) return; e.preventDefault(); held = true; t0 = Date.now();
+      try { rb.setPointerCapture(e.pointerId); } catch {}
+      rb.classList.add('on'); rb.textContent = t('Suelta para comparar', 'Release to compare');
+      voice.speak(''); bars.forEach(b => b.style.height = '3px'); bi = 0;
+      starting = voice.startRecording(lv => { bars[bi % bars.length].style.height = `${Math.max(6, lv * 100)}%`; bi++; })
+        .then(() => { rb.dataset.on = 1; t0 = Date.now(); if (!held) release(); })
+        .catch(() => { held = false; rb.classList.remove('on'); rb.textContent = HOLD; heard.textContent = 'Permite el micrófono en Ajustes > Safari para grabarte.'; throw 0; })
+        .finally(() => { starting = null; });
+      starting.catch(() => {});
+    };
+    rb.onpointerup = rb.onpointercancel = () => { release(); };
+    rb.oncontextmenu = e => e.preventDefault();
     cb.onclick = async () => { await voice.speak(p.en); await voice.playBlob(mine); };
     const sr = el.querySelector('#sr');
     if (sr) sr.onclick = async () => {
       const h = el.querySelector('#heard');
-      if (rb.dataset.on) { mine = await voice.stopRecording(); delete rb.dataset.on; rb.textContent = 'Grabar de nuevo'; cb.disabled = !mine; }
-      voice.speak(''); h.textContent = 'Escuchando… di la frase.';
+      if (rb.dataset.on) { mine = await voice.stopRecording(); delete rb.dataset.on; rb.textContent = HOLD; rb.classList.remove('on'); held = false; cb.disabled = !mine; }
+      if (localStorage.getItem('mafe.srfail')) return dictate(h);
+      h.textContent = 'Escuchando… di la frase.';
       try {
         const alts = await voice.recognize(store.get().settings.accent);
         if (!alts.length) { h.textContent = 'No te escuché. Intenta de nuevo, más cerca del micrófono.'; return; }
@@ -233,9 +251,26 @@ const EX = {
         h.innerHTML = /not-allowed|service-not-allowed/.test(e) ? 'El iPhone bloqueó el reconocimiento. Activa <b>Ajustes > General > Teclado > Activar dictado</b> y, si Safari lo pide, permite el reconocimiento de voz. Luego vuelve a intentarlo.'
           : e === 'audio-capture' ? 'El micrófono está ocupado. Cierra otras apps que lo usen e intenta de nuevo.'
           : e === 'network' ? 'El reconocimiento necesita internet. Revisa la conexión.'
-          : `No se pudo revisar (${esc(e)}). Compara tu grabación con el modelo.`;
+          : '';
+        if (!/network|audio-capture/.test(e)) { localStorage.setItem('mafe.srfail', e); dictate(h); }
       }
     };
+    // Plan B en iPhone: el dictado del teclado (siempre funciona si está activado)
+    function dictate(h) {
+      h.innerHTML = `Toca el cuadro, luego el <b>micrófono del teclado</b> 🎤 y di la frase. Después toca <b>Revisar</b>.
+        <input id="dict" class="dict" autocomplete="off" autocapitalize="off" spellcheck="false" lang="en" placeholder="Di la frase aquí…">
+        <button class="sec" id="dictgo">Revisar</button><div id="dictout"></div>`;
+      const inp = h.querySelector('#dict'), out = h.querySelector('#dictout');
+      const check = () => {
+        const a = inp.value.trim(); if (!a) { out.textContent = 'No hay texto todavía. Usa el micrófono del teclado.'; return; }
+        const r = voice.similarity(p.en, a), pct = Math.round(r.score * 100);
+        out.innerHTML = `Entendí: <b>${esc(a)}</b> (${pct}%)` + (r.missing.length ? `<br>Practica: ${r.missing.map(esc).join(', ')}` : '');
+        inp.blur();
+      };
+      h.querySelector('#dictgo').onclick = check;
+      inp.onkeydown = e => { if (e.key === 'Enter') check(); };
+      inp.focus();
+    }
     const f = document.createElement('div'); f.className = 'foot';
     f.innerHTML = `<button class="sec" id="again">${t('Me costó','It was hard')}</button><button class="pri" id="good">${t('Me salió bien','I got it')}</button>`;
     el.append(f);
