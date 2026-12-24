@@ -280,7 +280,7 @@ const EX = {
         box.className = 'review ' + (pct >= 80 ? 'good' : pct >= 50 ? 'mid' : 'low');
         box.innerHTML = `<b class="pct">${pct}%</b> Entendí: “${esc(said)}”` + (r.missing.length ? `<br>Practica: <b>${r.missing.map(esc).join(', ')}</b>` : '<br>¡Perfecto! Se entendió todo.');
         f.querySelector(pct >= 80 ? '#good' : '#again')?.classList.add('suggest');
-      } catch (e) { if (box.isConnected) box.textContent = 'No se pudo revisar esta vez. Compara tu grabación con el modelo.'; console.warn(e); }
+      } catch (e) { if (box.isConnected) box.innerHTML = `No pude calificarte esta vez <small class="mute">(${esc(String(e?.message || e).slice(0, 90))})</small>. Compara tu grabación con el modelo.`; console.warn(e); }
     }
     const f = document.createElement('div'); f.className = 'foot';
     f.innerHTML = `<button class="sec" id="again">${t('Me costó','It was hard')}</button><button class="pri" id="good">${t('Me salió bien','I got it')}</button>`;

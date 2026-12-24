@@ -92,8 +92,23 @@ export function setAccent(lang) { get().settings.accent = lang; save(); }
 let rec = null, chunks = [], stream = null;
 export const canRecord = () => !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
 
+// Un solo AudioContext para todo el app: iOS limita cuántos se pueden crear
+let actx = null;
+export function audioCtx() {
+  if (!actx || actx.state === 'closed') actx = new (window.AudioContext || window.webkitAudioContext)();
+  if (actx.state === 'suspended') actx.resume().catch(() => {});
+  return actx;
+}
+
+// El micrófono queda abierto unos segundos entre grabaciones: no vuelve a pedir permiso ni tarda en arrancar
+let idle = 0;
+const releaseMic = () => { if (rec) return; stream?.getTracks().forEach(t => t.stop()); stream = null; };
+addEventListener('pagehide', releaseMic);
+document.addEventListener('visibilitychange', () => { if (document.hidden) releaseMic(); });
+
 export async function startRecording(onLevel) {
-  stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  clearTimeout(idle);
+  if (!stream || !stream.getAudioTracks().some(t => t.readyState === 'live')) stream = await navigator.mediaDevices.getUserMedia({ audio: true });
   chunks = [];
   rec = new MediaRecorder(stream);
   rec.ondataavailable = e => e.data.size && chunks.push(e.data);
@@ -104,23 +119,23 @@ export async function startRecording(onLevel) {
 export function stopRecording() {
   return new Promise(res => {
     if (!rec) return res(null);
-    rec.onstop = () => {
-      stream.getTracks().forEach(t => t.stop());
-      const blob = new Blob(chunks, { type: rec.mimeType || 'audio/mp4' });
-      rec = null; res(blob);
+    const r = rec;
+    r.onstop = () => {
+      const blob = new Blob(chunks, { type: r.mimeType || 'audio/mp4' });
+      rec = null; clearTimeout(idle); idle = setTimeout(releaseMic, 25000); res(blob);
     };
-    rec.stop();
+    r.stop();
   });
 }
 
 function meter(s, onLevel) {
   try {
-    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const ctx = audioCtx();
     const an = ctx.createAnalyser(); an.fftSize = 256;
-    ctx.createMediaStreamSource(s).connect(an);
+    const src = ctx.createMediaStreamSource(s); src.connect(an);
     const buf = new Uint8Array(an.frequencyBinCount);
     const tick = () => {
-      if (!rec) { ctx.close(); return; }
+      if (!rec) { try { src.disconnect(); } catch {} return; }
       an.getByteTimeDomainData(buf);
       let peak = 0; for (const v of buf) peak = Math.max(peak, Math.abs(v - 128));
       onLevel(peak / 128); requestAnimationFrame(tick);

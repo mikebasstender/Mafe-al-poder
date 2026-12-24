@@ -40,7 +40,13 @@ export async function review(blob, target, box) {
     box.className = 'review ' + (pct >= 80 ? 'good' : pct >= 50 ? 'mid' : 'low');
     box.innerHTML = `<b class="pct">${pct}%</b> Entendí: “${esc(said)}”` + (r.missing.length ? `<br>Practica: <b>${r.missing.map(esc).join(', ')}</b>` : '');
     return { pct, said };
-  } catch (e) { console.warn(e); box.textContent = 'No se pudo revisar esta vez.'; return null; }
+  } catch (e) {
+    console.warn(e);
+    box.className = 'review';
+    box.innerHTML = `No pude calificarte esta vez <small class="mute">(${esc(String(e?.message || e).slice(0, 90))})</small>. Escucha y compara: primero el modelo, luego tú.`;
+    await voice.speak(target); await voice.playBlob(blob);
+    return null;
+  }
 }
 
 // ---- Curva de entonación (tono de voz en el tiempo) ----

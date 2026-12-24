@@ -30,19 +30,19 @@ async function load(onProgress) {
 
 // Blob grabado (mp4/webm) -> Float32Array mono a 16 kHz
 export async function toPCM(blob) {
+  const { audioCtx } = await import('./speech.js');
   const buf = await blob.arrayBuffer();
-  const AC = window.AudioContext || window.webkitAudioContext;
-  const ctx = new AC();
-  const audio = await new Promise((res, rej) => ctx.decodeAudioData(buf, res, rej));
-  ctx.close?.();
-  const len = Math.ceil(audio.duration * 16000);
-  const off = new OfflineAudioContext(1, len, 16000);
-  const src = off.createBufferSource(); src.buffer = audio; src.connect(off.destination); src.start();
-  return (await off.startRendering()).getChannelData(0);
+  const audio = await new Promise((res, rej) => audioCtx().decodeAudioData(buf, res, e => rej(e || new Error('no se pudo leer el audio'))));
+  // mezcla a mono y re-muestrea a 16 kHz en JavaScript (sin OfflineAudioContext, que en iOS da problemas)
+  const n = audio.length, ch = audio.numberOfChannels, mono = new Float32Array(n);
+  for (let c = 0; c < ch; c++) { const d = audio.getChannelData(c); for (let i = 0; i < n; i++) mono[i] += d[i] / ch; }
+  const ratio = audio.sampleRate / 16000, len = Math.floor(n / ratio), out = new Float32Array(len);
+  for (let i = 0; i < len; i++) { const a = Math.floor(i * ratio), b = Math.max(a + 1, Math.floor((i + 1) * ratio)); let sum = 0; for (let k = a; k < b && k < n; k++) sum += mono[k]; out[i] = sum / (b - a); } // promedio por ventana = filtro simple anti-alias
+  return out;
 }
 
 export const asrReady = () => !!pipe;
-export const asrSupported = () => typeof WebAssembly === 'object' && !!(window.OfflineAudioContext);
+export const asrSupported = () => typeof WebAssembly === 'object';
 
 export async function transcribe(blob, onProgress) {
   const [p, pcm] = await Promise.all([load(onProgress), toPCM(blob)]);
