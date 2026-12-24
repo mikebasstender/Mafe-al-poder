@@ -275,7 +275,7 @@ const EX = {
       try {
         const said = await asr.transcribe(blob, f => { box.textContent = `Preparando el revisor de pronunciación (solo la primera vez): ${Math.round(f * 100)}%`; });
         if (!box.isConnected) return;
-        if (!said) { box.textContent = 'No te escuché bien. Mantén el botón, habla cerca del micrófono y suelta al terminar.'; return; }
+        if (!said) { box.innerHTML = `No te escuché. Mantén el botón, habla fuerte y cerca del micrófono. <small class="mute">(${esc(asr.lastInfo)})</small>`; return; }
         const r = voice.similarity(p.en, said), pct = Math.round(r.score * 100);
         box.className = 'review ' + (pct >= 80 ? 'good' : pct >= 50 ? 'mid' : 'low');
         box.innerHTML = `<b class="pct">${pct}%</b> Entendí: “${esc(said)}”` + (r.missing.length ? `<br>Practica: <b>${r.missing.map(esc).join(', ')}</b>` : '<br>¡Perfecto! Se entendió todo.');

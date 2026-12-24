@@ -35,7 +35,7 @@ export async function review(blob, target, box) {
   box.className = 'review'; box.textContent = asr.asrReady() ? 'Revisando…' : 'Preparando el revisor (solo la primera vez)…';
   try {
     const said = await asr.transcribe(blob, f => { box.textContent = `Preparando el revisor (solo la primera vez): ${Math.round(f * 100)}%`; });
-    if (!said) { box.textContent = 'No te escuché bien. Habla cerca del micrófono.'; return { pct: 0, said: '' }; }
+    if (!said) { box.innerHTML = `No te escuché. Habla más fuerte y cerca del micrófono. <small class="mute">(${esc(asr.lastInfo)})</small>`; return { pct: 0, said: '' }; }
     const r = voice.similarity(target, said), pct = Math.round(r.score * 100);
     box.className = 'review ' + (pct >= 80 ? 'good' : pct >= 50 ? 'mid' : 'low');
     box.innerHTML = `<b class="pct">${pct}%</b> Entendí: “${esc(said)}”` + (r.missing.length ? `<br>Practica: <b>${r.missing.map(esc).join(', ')}</b>` : '');

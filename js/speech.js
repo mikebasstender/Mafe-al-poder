@@ -112,8 +112,29 @@ export async function startRecording(onLevel) {
   chunks = [];
   rec = new MediaRecorder(stream);
   rec.ondataavailable = e => e.data.size && chunks.push(e.data);
-  rec.start();
-  if (onLevel) meter(stream, onLevel);
+  rec.start(250);
+  capture(stream, onLevel);
+}
+
+// Captura directa del sonido (PCM) mientras se graba: el revisor no depende de decodificar el archivo del iPhone
+let cap = null;
+function capture(s, onLevel) {
+  try {
+    const ctx = audioCtx(), src = ctx.createMediaStreamSource(s);
+    const proc = ctx.createScriptProcessor(4096, 1, 1), parts = [];
+    const mute = ctx.createGain(); mute.gain.value = 0;
+    proc.onaudioprocess = e => { const d = e.inputBuffer.getChannelData(0); parts.push(new Float32Array(d));
+      if (onLevel) { let p = 0; for (let i = 0; i < d.length; i += 16) p = Math.max(p, Math.abs(d[i])); onLevel(Math.min(1, p * 1.6)); } };
+    src.connect(proc); proc.connect(mute); mute.connect(ctx.destination);
+    cap = { src, proc, mute, parts, rate: ctx.sampleRate };
+  } catch { cap = null; }
+}
+function endCapture() {
+  if (!cap) return null; const c = cap; cap = null;
+  try { c.src.disconnect(); c.proc.disconnect(); c.mute.disconnect(); } catch {}
+  const n = c.parts.reduce((a, p) => a + p.length, 0); if (!n) return null;
+  const data = new Float32Array(n); let o = 0; for (const p of c.parts) { data.set(p, o); o += p.length; }
+  return { data, rate: c.rate };
 }
 
 export function stopRecording() {
@@ -122,26 +143,11 @@ export function stopRecording() {
     const r = rec;
     r.onstop = () => {
       const blob = new Blob(chunks, { type: r.mimeType || 'audio/mp4' });
+      blob.pcm = endCapture();
       rec = null; clearTimeout(idle); idle = setTimeout(releaseMic, 25000); res(blob);
     };
     r.stop();
   });
-}
-
-function meter(s, onLevel) {
-  try {
-    const ctx = audioCtx();
-    const an = ctx.createAnalyser(); an.fftSize = 256;
-    const src = ctx.createMediaStreamSource(s); src.connect(an);
-    const buf = new Uint8Array(an.frequencyBinCount);
-    const tick = () => {
-      if (!rec) { try { src.disconnect(); } catch {} return; }
-      an.getByteTimeDomainData(buf);
-      let peak = 0; for (const v of buf) peak = Math.max(peak, Math.abs(v - 128));
-      onLevel(peak / 128); requestAnimationFrame(tick);
-    };
-    tick();
-  } catch { /* sin medidor, la grabación sigue */ }
 }
 
 export function playBlob(blob) {
